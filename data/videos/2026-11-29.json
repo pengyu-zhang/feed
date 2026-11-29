@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "id": "yt-i2b1kfZ37c4",
+   "kind": "video",
+   "source": "Nodus Labs",
+   "source_url": "https://www.youtube.com/@noduslabs",
+   "title": "How we Built a Graph Memory into a Legal App",
+   "url": "https://www.youtube.com/watch?v=i2b1kfZ37c4",
+   "published": "2026-11-28T16:19:56+00:00",
+   "basis": "transcript",
+   "brief_zh": "Nodus Labs 在法律演练应用 Legalplay 中接入 InfraNodus 知识图谱作为记忆层。他们的评测显示,把图谱检索排在相似度检索之前,能找回全部 28 条关键事实,效果好于只用相似度检索。",
+   "background_zh": "Legalplay 帮用户演练法律纠纷,内部有策略师、写信人、对手、规划师、法官等多个 agent,对话上下文很长。上下文一长,LLM 容易丢掉退款金额、对方是谁这类重要事实,所以团队想加一层图谱记忆。",
+   "conclusion_zh": "作者认为,图谱记忆既能提高长上下文应用的回答质量,也能让开发者看清 agent 记住了什么。他建议自己试一试:拿 API key 接入,再用评测对比有图谱和没图谱的差别。下一期视频会讲在另一个应用中加入图谱 RAG。",
+   "brief_en": "Nodus Labs added an InfraNodus knowledge graph as a memory layer to the legal rehearsal app Legalplay. In their evals, putting graph retrieval ahead of similarity search recovered all 28 key facts, which beat similarity search alone.",
+   "background_en": "Legalplay helps users rehearse legal disputes. It runs several agents, such as a strategist, a writer, an adversary, a planner and a judge, so its context grows very long. LLMs tend to lose key facts in long context, such as the refund amount or who the other party is. The team therefore added a graph memory layer.",
+   "conclusion_en": "The author holds that graph memory improves answer quality in long-context apps and shows developers what the agents remember. He suggests trying it by getting an API key and comparing results with and without the graph in an eval. The next video will cover adding graph RAG to another application.",
+   "points_zh": [
+    "图谱记忆保存案件里最关键的事实,同时让人能直接观察 agent 记住了什么。图谱里记录谁和谁打交道、退款金额、和解底线等内容。开发者不用翻长对话,看图就能了解案情,还能手动补上缺失的事实,也能在 InfraNodus 里生成简短摘要。这项功能需要用户自己选择开启,因为数据会同时存到 InfraNodus,不只留在 Legalplay。",
+    "图谱检索能跨多跳找到相似度检索找不到的相关事实。例如搜索某个数据支持请求,相似度检索只返回提到它的语句。图谱则会从它跳到 GDPR,再跳到相关公司,再跳到 Amazon,把关联事实一并取回。作者说这在案情复杂的法律场景里尤其有用。",
+    "评测结果显示,图谱检索的效果最好。测试用了真实和虚构案例,共 28 条关键事实,分布在两个项目的七次请求中。只取最近 50 条语句,一条也没找对。标准 RAG 相似度检索找对约一半。加上图谱 RAG 后,正确找回的事实从 23 条增加到 28 条,另外还有 10 条“谁是谁”的事实。限制相似度检索的名额、多用图谱取回的语句时,全部事实都找回来了。这是他们自己的评测,作者说细节见文章。",
+    "接入方式有三种,由简到繁。最简单的是在 Claude 对话或 Claude Code 里连接 InfraNodus 的 MCP server,它自带记忆工具,让 Claude 保存项目记忆即可。第二种是装 graph memory 插件,让 Claude 更有结构地使用记忆,适合大项目,也可以自动保存。第三种是在自己的应用里调用 memory API(Legalplay 用的就是这种),只需要 InfraNodus 的 API key,有免费试用。",
+    "在 Claude 里可以用内置命令跑评测。它会启动一个默认可用的 skill,引导你回答问题,生成一组评测用的问题或陈述,再分别对比有图谱和没有图谱的结果。评测可能很贵,需要设预算并用便宜的模型。小规模大约 20 到 30 美元,大规模需要 100 到 150 美元的 API 额度。用 Claude 订阅会便宜很多,可能只占用每月或每周的额度。"
+   ],
+   "points_en": [
+    "The graph memory stores the most important facts of a case and lets people see what the agents remember. It records who deals with whom, the refund amount and the settlement target. Developers can read the graph instead of long chats, add missing facts by hand and generate a short summary in InfraNodus. Users must opt in to this feature, because their data then goes to InfraNodus as well as Legalplay.",
+    "Graph retrieval can follow several hops to find related facts that similarity search misses. For example, a search for a data support request would reach GDPR, then the related company, then Amazon, and return facts along that path. Similarity search returns only statements that mention the request itself. The author says this helps most in complex legal cases.",
+    "The evals showed graph retrieval working best. The test used real and fake cases with 28 key facts, spread over seven requests in two projects. Retrieving the latest 50 statements found none of the facts. Standard RAG similarity search found about half. Adding graph RAG raised the correctly retrieved facts from 23 to 28, plus 10 who-is-who facts. When the similarity search share was capped and more statements came from the graph, all facts were retrieved. These are the team's own evals, and the author points to the article for details.",
+    "There are three ways to set it up, from simplest to most involved. The simplest is to connect the InfraNodus MCP server in a Claude conversation or Claude Code, which has memory tools, and ask Claude to save project memories. The second is the graph memory plugin, which guides Claude to use memory in a more structured way, suits bigger projects and can save automatically. The third is the memory API inside your own app, which Legalplay uses. It needs only an InfraNodus API key, and a free trial is available.",
+    "In Claude, a built-in command can run the evals. It starts a default skill that asks questions to build a set of test questions or statements, then compares results with and without the graph. Evals can be costly, so the author advises setting a budget and using a cheaper model. A small run needs about 20 to 30 dollars and a larger run 100 to 150 dollars of API credits. A Claude subscription is much cheaper and may fit within the monthly or weekly usage."
+   ],
+   "topics": [
+    "Graph memory",
+    "GraphRAG",
+    "LLM agents"
+   ]
+  },
+  {
+   "id": "yt-1Ogy04Rv7Wg",
+   "kind": "video",
+   "source": "硅谷101",
+   "source_url": "https://www.youtube.com/@TheValley101",
+   "title": "个人智能体，究竟是一门好生意吗？｜对话Grokbot、Harvey、Creao AI及Pokee AI【Alignment 2026】",
+   "url": "https://www.youtube.com/watch?v=1Ogy04Rv7Wg",
+   "published": "2026-11-28T16:00:21+00:00",
+   "basis": "transcript",
+   "brief_zh": "四位一线构建者的共同看法是：个人智能体要成立，瓶颈已不只是模型，而在信任、对人的位置的重新设计、云端基础设施和成本；多数日常任务小模型已经够用，因此本地运行有机会改变成本结构。",
+   "background_zh": "马斯克称 Grok Bot 的运行成本相对收入已高得难以持续，个人智能体面临商业模式的第一次考验。这场圆桌在硅谷101的 Alignment 2026 大会上进行，主持人是 Gen 首席 AI 与创新官 Howie Xu。嘉宾有 CREAO 联合创始人兼 CTO Peter Pang、Pokee AI 创始人 Bill Zhu、Harvey 工程负责人 Joey Wang，以及 SpaceXAI（Grok Bot）设计师 Peng Zheng。",
+   "conclusion_zh": "嘉宾们没有给出统一结论，但方向相近：智能体要做成，需要建立用户信任、把人从每一步中抽出来、用 AI 原生方式重建团队，并把大部分日常任务交给更小、更便宜、能在本地运行的模型。主持人最后说，他相信未来五年数字员工和个人助理会无处不在。",
+   "brief_en": "The four builders agree that models are no longer the only bottleneck for personal agents. Trust, how humans fit into the loop, cloud infrastructure and cost matter too. They also say small models already handle most daily tasks, so local operation could change the cost structure.",
+   "background_en": "Elon Musk said Grok Bot's running cost is too high relative to its revenue, so personal agents face their first test of a business model. This panel took place at Silicon Valley 101's Alignment 2026 conference. The host was Howie Xu, Chief AI and Innovation Officer at Gen. The guests were Peter Pang (co-founder and CTO of CREAO), Bill Zhu (founder of Pokee AI), Joey Wang (engineering lead at Harvey) and Peng Zheng (designer at SpaceXAI, working on Grok Bot).",
+   "conclusion_en": "The panel does not give one joint conclusion, but the directions are close. Agents need user trust, a way to take people out of every step, AI-native teams, and smaller, cheaper models that handle most daily tasks, including on local devices. The host ends by saying he believes digital employees and personal assistants will be everywhere within five years.",
+   "points_zh": [
+    "各家对智能体瓶颈的判断不同，但都不只指向模型本身。Peter 认为是 harness 和云端基础设施：把本地智能体放进云端虚拟机远远不够，运行时、文件系统、记忆、上下文管理、安全都要从头做。Joey 认为是信任：Harvey 的第一批客户相信团队能一起把法律 AI 做出来，才愿意交出数据，数据给得越多智能体越有用。Peng 认为是“人还在回路里”：智能体在人睡觉或坐飞机时就停了，所以要让它们像数字同事一样对结果负责。后来 Peter 还补充说，一年前的主要障碍是人的观念，现在大家已基本认同。",
+    "Grok Bot 的产品设计刻意把用户从“驾驶座”上拉开。Peng 说现有智能体产品的三栏界面（对话列表、聊天、产物面板）默认用户在亲自推动每一步。他们改成给智能体设定角色和身份，让用户把它们编成团队、委派整项工作，并尽量减少“MD 文件”“tool call”这类术语。Agent 自己用的电脑上线时很惊艳，但后来被弱化，因为它只是智能体的工具之一。用户研究发现，用户不需要看到每个中间步骤，只需要确信智能体在正确的路上，所以他们用动态头像来表现状态。Peng 也说这要看场景：专业开发者仍然需要完整数据，普通知识工作者则不需要。",
+    "Joey 提出要“活在自己的智能体里”。Harvey 的工程师大多不懂法律，法务人员又忙，没人真正用产品，问题往往要等告警或客户反馈才被发现，而公司出于隐私不记录客户信息，很难复现。所以他们自己用 Gmail、Slack 的接入和内部智能体做日常工作，才发现可用性、可靠性和延迟问题，也摸清了团队级和项目级记忆该怎么设计，并把内部智能体合并进 Harvey 的产品。他还说，用户查看思考过程和引用的次数随信任提高而下降，所以主界面大约每三个月重新设计一次。",
+    "要拿到智能体的全部收益，需要整个团队按 AI 原生的方式重建，而不是只改一个职能。Peter 以 CREAO 自己的经验说，如果只提升工程，瓶颈会转到 PM 和设计，整体只提升 10% 到 20%；各职能一起转变才可能达到 10 倍甚至 100 倍。Grok Bot 被说成是一个内部原型，核心团队约一个月完成，Peng 自己的设计里约 5% 是手工做的，其余由智能体按他定义的规则（token、组件、间距、颜色、字体）批量展开。他还建议应用层公司专注自己的领域知识，尽量用现成的 agent 基础设施，不要自己重造。",
+    "小模型和本地运行能接手多少任务，是成本问题的关键。Peter 说 CREAO 两个月前流量主要走前沿模型，现在超过 95% 走自托管的开源权重和 flash 模型，测得的轮数和任务质量只有很小的退步，留存和转化未受影响（这是他们自己的流量数据）。Bill 说今天的 27B 到 30B 开源小模型落后前沿模型约 6 个月，两年前这个差距是两到三年；他预计两年内手机上约 10B 的模型能达到 Luna 级能力，他自己的 Isaac 模型已在一些用例上达到 Luna 水平。他们在消费级 AI PC（32GB 内存）上跑 30 多 B 的模型，上下文从原先最多约 16K 提到 200K，prefill 超过每秒 1000 token，decode 每秒约 20 token；在数据中心 GPU 上吞吐约为同尺寸模型的 5 倍。他还说，仅调整预训练数据分布，在合成实验里就能让小模型多记住 10 倍的内容，细节会在下周的博客中发布。这些数字都出自嘉宾本人的产品和实验。",
+    "隐私是推动本地和私有部署的另一个原因。Bill 说企业不愿把诉讼文件和内部 SOP 交给公有云，消费者也不愿交出银行信息和对话，所以企业在转向私有部署、AI 盒子、工作站和 AI PC。但他也提到，AI PC 的出货量预计 2026 年约 1.43 亿台，2027 年约 1.65 亿台，增长不到 20%，而且 Copilot PC 上 95% 的负载仍在云端。他认为 Anthropic、OpenAI 这类公司不太会做小模型，因为这和它们卖算力的商业模式相冲突，它们会继续做更大的模型去解决聚变、癌症等难题。"
+   ],
+   "points_en": [
+    "The panelists name different bottlenecks, but none points only at the model. Peter says it is the harness and cloud infrastructure. Putting a local agent in a cloud virtual machine is not enough, because the runtime, file system, memory, context management and security all need to be built from the ground up. Joey says it is trust. Harvey's first customers believed the team could build legal AI with them, so they handed over data, and the more data they gave, the more useful the agent became. Peng says it is the human in the loop. Agents stop when the user sleeps or boards a plane, so agents should work like digital colleagues who own the outcome. Peter added that a year ago the main obstacle was people's mindset, and that most people now accept the case for AI.",
+    "Grok Bot's design deliberately pulls the user out of the driver's seat. Peng says the common three-panel agent interface (chat list, chat, artifact panel) assumes the user pushes every step. His team instead gives agents roles and identities. Users organize them into teams and delegate whole jobs, and the interface avoids terms such as \"MD files\" and \"tool calls\". The computer the agent uses was impressive at launch, but the team later played it down because it is only one of the agent's tools. User research showed that people do not need to see every intermediate step. They need confidence that the agent is on the right track, so the team uses a dynamic avatar to show status. Peng adds that this depends on the user. Professional developers still want full detail, and ordinary knowledge workers do not.",
+    "Joey argues that a team should live inside its own agent. At Harvey, most engineers are not lawyers and the legal staff are busy, so few people used the product themselves. Problems surfaced only through alerts or customer reports, and Harvey does not log customer data for privacy reasons, so they were hard to reproduce. Using Gmail, Slack and an internal agent for daily work exposed usability, reliability and latency problems. It also showed how to design team-level and project-level memory, and the internal agent is now being merged into Harvey's product. He adds that users check thinking traces and citations less often as trust grows, so Harvey redesigns its main agent interface about every three months.",
+    "Peter says the full gain from agents needs the whole team rebuilt in an AI-native way, not one function changed. From CREAO's experience, improving only engineering moves the bottleneck to PM and design, and the company gains about 10% to 20%. If every function changes together, the gain could reach 10 to 100 times. Peng describes Grok Bot as an internal prototype that a small team finished in about a month. About 5% of his own design work was manual. He defined rules for tokens, components, spacing, color and typography, and agents scaled them across the screens. Peter also advises application-layer companies to focus on their domain knowledge and use existing agent infrastructure instead of rebuilding it.",
+    "How much small and local models can take over is central to the cost question. Peter says two months ago most of CREAO's traffic went to frontier models, and now over 95% goes to self-hosted open-weight and flash models. The team measured only small regressions in turns and task quality, and retention and conversion were unaffected. This is CREAO's own traffic data. Bill says today's open 27B to 30B models trail frontier models by about 6 months, compared with 2 to 3 years two years ago. He expects a model of about 10B parameters with Luna-level ability to run on a phone within two years, and says his Isaac model already reaches Luna level on some use cases. On a consumer AI PC with 32GB of memory, Pokee runs a model of 30-something billion parameters. Context grows from about 16K tokens at most to 200K, prefill exceeds 1,000 tokens per second and decode is about 20 tokens per second. On data center GPUs, throughput is about 5 times that of a model of similar size. He also says that in a synthetic experiment, changing only the pre-training data distribution let a small model memorize 10 times more, and he plans to publish a blog post next week. All these figures come from the guests' own products and experiments.",
+    "Privacy is another reason for local and private deployment. Bill says enterprises do not want to send litigation files or internal procedures to a public cloud, and consumers do not want to hand over bank details or conversations. So enterprises are moving to private deployments, AI boxes, workstations and AI PCs. He also notes that AI PC shipments are forecast at about 143 million in 2026 and 165 million in 2027, which is growth of under 20%, and that 95% of the workload on Copilot PCs still runs in the cloud. He thinks companies such as Anthropic and OpenAI are unlikely to build small models, because that conflicts with a business model built on selling compute. He expects them to keep making larger models to attack problems such as fusion and cancer."
+   ],
+   "topics": [
+    "AI agents",
+    "On-device models",
+    "Agent infrastructure"
+   ]
+  }
+ ],
+ "generated_at": "2026-11-29T05:20:29.326884+00:00"
+}
