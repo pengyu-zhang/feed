@@ -1,0 +1,439 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "id": "2f64bd331a36",
+   "kind": "blog",
+   "source": "seangoedecke.com",
+   "source_url": "https://seangoedecke.com",
+   "title": "Just pick the smarter model",
+   "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
+   "published": "2026-12-01T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，几乎所有情况下都应该选你付得起的最聪明的模型，而不是为任务挑最小的模型。",
+   "background_zh": "每次有新模型发布，总有人说现有模型对任何任务都已经够聪明，还有人把为任务选最小模型看作一项核心的 AI 技能。作者不同意这种看法。",
+   "conclusion_zh": "对任何问题，都应该投入尽可能多的智能：自己的、认识的最强的人的，以及现在的大语言模型的。如果你主管一家科技公司，就该雇你负担得起的最聪明的人，并租用最聪明的 LLM。作者说的例外是批量数据处理或大规模纯机械的改写。",
+   "brief_en": "The author argues that in almost all cases you should pick the smartest model you can afford, not the smallest model that fits the task.",
+   "background_en": "Each time a new model appears, some people say existing models are already smart enough for any task. Some also treat picking the smallest model for a task as a core AI skill. The author disagrees.",
+   "conclusion_en": "For any problem, you should aim as much intelligence at it as possible: your own, that of the most capable people you know, and now that of large language models. A leader at a tech company should hire the smartest people and rent the smartest LLMs that they can afford. The author names one exception: batch data processing or large-scale, purely mechanical rewrites.",
+   "points_zh": [
+    "更贵的模型往往反而更省钱，因为按 token 计费而不是按解决的问题计费。作者举例：很聪明的模型单价可能是五倍，但如果只用十分之一的 token 就能解决问题，成本效率就是两倍。他在脚注里提到，看 SWEbench 就会发现，单价低的模型总花费常常比贵的模型更高。",
+    "你并不真正知道自己有什么问题。现实问题细节很多，比如“用户注册时偶尔出 bug”背后，可能还藏着数据库资源配置不足、代码只是碰巧能跑、有注册请求被悄悄丢掉等一堆问题。只够解决第一层问题的模型有用，但能处理底下整摞问题的模型价值大得多。",
+    "几乎所有问题只要智能足够就能解决。找出真正的问题、先修根本原因、一眼解决简单问题，这些事在智能足够时都会变容易。作者举例：现代软件产品比任何个人能理解的都复杂，但一队聪明的人能多年把它建起来并维护好。",
+    "智能是质量上的差别，不是数量上的差别。作者认为科技公司相对传统企业的持久优势，来自它们招尽可能聪明的人，而不是一大群刚好够用的人。小而精的优秀工程师团队，能找到其他工程师花再多时间也看不到的解法。",
+    "作者自己能逐分钟感觉到聪明模型和笨模型的差别，体现在它怎么跟他说话、提出什么问题、认为哪些方面重要。所以他花不少精力去弄清当前最好的模型或模型组合是什么。"
+   ],
+   "points_en": [
+    "More expensive models are often cheaper, because you pay per token and not per solution. The author gives an example: a very smart model may cost five times as much per token, but if it solves the problem with one-tenth of the tokens, it is twice as cost-efficient. A footnote says that on SWEbench, models with cheap per-token prices often have a higher total spend than expensive ones.",
+    "You do not know what problems you really have. Real problems contain many details. A bug where users sometimes fail to sign up may hide an under-provisioned database, code that works only by accident, or signup attempts that are dropped without notice. A model that solves only the first problem helps, but a model that can handle the whole stack beneath it is worth much more.",
+    "Almost all problems can be solved with enough intelligence. Finding the real problems, fixing the root ones first and solving trivial ones at a glance all become easy when enough intelligence is applied. The author notes that modern software products are more complex than any one person can understand, yet teams of intelligent people build and maintain them for years.",
+    "Intelligence is a difference in quality, not quantity. The author says the lasting advantage of tech companies over traditional firms comes from hiring the smartest people they can afford, not a large crowd who are just smart enough. Small teams of very good engineers can find solutions that other engineers would never see, however much time they had.",
+    "The author says he can feel the difference between a smart and a weak model almost minute by minute. It shows in how the model talks to him, which problems it raises and which areas it treats as important. For this reason he spends much effort finding out which model, or combination of models, is currently best."
+   ],
+   "topics": [
+    "LLM selection",
+    "cost efficiency",
+    "AI engineering"
+   ]
+  },
+  {
+   "id": "af541568f0e3",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "An elementary refutation of ETH",
+   "url": "https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/",
+   "published": "2026-11-28T22:48:04+00:00",
+   "basis": "short",
+   "brief_zh": "Noam Mazor 和 Rafael Pass 发表了一份新的证明，用初等、自成一体的方法反驳了指数时间假设（ETH）。",
+   "background_zh": "一个月前 Anthropic 和 OpenAI 都发布了 ETH 不成立的证明，作者当时写过文章介绍。这是后续的又一份证明。",
+   "conclusion_zh": "作者只是转述这份新论文及其 AI 使用声明，没有另外下结论。",
+   "brief_en": "Noam Mazor and Rafael Pass have posted a new proof that refutes the exponential time hypothesis (ETH), using an elementary and self-contained argument.",
+   "background_en": "One month earlier, Anthropic and OpenAI both posted proofs that ETH is false, and the author wrote about them. This is a further proof.",
+   "conclusion_en": "The author only reports the new paper and its AI statement and draws no further conclusion.",
+   "points_zh": [
+    "新论文共 18 页，开头说明它给出的是对 ETH 反驳的另一种初等且自成一体的证明。",
+    "论文末尾的 AI 声明说，作者大量使用了 OpenAI ChatGPT（Astra）来学习这个问题和探索候选构造。构造与抽象的主要想法来自作者本人，ChatGPT 在探索定义和证明思路、把想法与草图形式化上帮了大忙，也用于协助写作和对稿子提反馈。"
+   ],
+   "points_en": [
+    "The new paper is 18 pages long. It opens by saying it gives an alternative elementary and self-contained proof of the refutation of ETH.",
+    "The paper ends with an AI statement. It says the authors used OpenAI ChatGPT (Astra) extensively to study the problem and explore candidate constructions. The main ideas behind the constructions and abstractions came from the authors. ChatGPT helped in exploring definitions and proof approaches and in formalizing ideas and sketches. It was also used for writing help and feedback on the manuscript."
+   ],
+   "topics": [
+    "computational complexity",
+    "AI-assisted proofs"
+   ]
+  },
+  {
+   "id": "48ac488aefa3",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Cryptography in the Age of AI",
+   "url": "https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/",
+   "published": "2026-11-28T20:07:12+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，AI 实验室手握“太危险而不敢发表”的密码学成果只是猜测，而且有理由怀疑：证明已被广泛相信的定理不会破坏加密，破解需要的是新想法。",
+   "background_zh": "有人猜测 AI 实验室压下了密码学方面的结果。依据之一是，近期发表的 AI 辅助数学证明所涉及的领域里，明显没有密码学。作者指出，佐证不等于证明。",
+   "conclusion_zh": "作者不排除某个大实验室已发现并藏起破解公钥密码的办法，但认为缺少密码学成果不足以证明这点，并给出了上面的反面理由。",
+   "brief_en": "The author says the idea that AI labs hold cryptography results too dangerous to publish is speculation, and gives a reason to doubt it: proving a widely believed theorem does not break encryption, since an attack needs a new idea.",
+   "background_en": "Some people suspect AI labs are withholding cryptography results. One piece of evidence is that cryptography is missing from the areas of math with recently published AI-assisted proofs. The author notes that supporting evidence is not proof.",
+   "conclusion_en": "The author allows that a big AI lab may have found a way to break public key cryptography and kept it private. He holds that the missing cryptography results do not show this, and he gives the reasoning above against it.",
+   "points_zh": [
+    "公钥密码的风险在于数学结构。基于整数分解或离散对数难题的公钥密码，在出现有实际威胁的量子计算机后会被攻破。作者还问：如果有人发现效率高得多的经典算法来破解它们呢？RSA 和 ECC 的各种变体有很多可被利用的数学结构，量子计算机或数学发现都可能利用它。",
+    "对称加密（如 AES）和安全哈希（如 SHA256）“混乱”与数学的比例高，少有人认为量子计算机或数学突破会威胁它们。作者引用 Ian Cassels 的话：密码学是数学与混乱的混合，没有混乱，数学就可能被用来对付你。",
+    "基于格的密码学也有很多数学结构，据信能抵御量子计算机攻击，但作者看不出它为什么该对新的数学发现免疫。",
+    "作者认为 AI 实验室未必握有破解方法的理由是：证明黎曼猜想这类被广泛相信的定理不会破坏加密，攻击需要新想法，而不是确认旧想法正确。AI 也许能帮人想出破解加密的新想法，但这比解决猜想更需要创造力。"
+   ],
+   "points_en": [
+    "Public key cryptography is at risk because of its mathematical structure. Systems based on integer factoring or the discrete logarithm problem will break if a cryptographically relevant quantum computer is built. The author also asks what would happen if someone found far more efficient classical algorithms. Variations on RSA and ECC have much structure that a quantum computer or a mathematical discovery could exploit.",
+    "Symmetric encryption such as AES and secure hashes such as SHA256 have a high ratio of muddle to mathematics. Few people believe quantum computers or mathematical breakthroughs threaten them. The author quotes Ian Cassels: cryptography is a mixture of mathematics and muddle, and without the muddle the mathematics can be used against you.",
+    "Lattice-based cryptography also has much mathematical structure and is believed to resist quantum attacks. The author does not see why it should be immune to new mathematical discoveries.",
+    "The author gives a reason to think no lab has such a break: proving a widely believed theorem, such as the Riemann Hypothesis, will not break encryption. An attack needs a new idea, not confirmation of an old one. AI may help someone find such an idea, but that takes more creativity than settling conjectures."
+   ],
+   "topics": [
+    "cryptography",
+    "AI and mathematics"
+   ]
+  },
+  {
+   "id": "c728b0d0205d",
+   "kind": "blog",
+   "source": "gilesthomas.com",
+   "source_url": "https://gilesthomas.com",
+   "title": "The Shaving of Yaks is a difficult matter",
+   "url": "https://www.gilesthomas.com/2026/11/yak-shaving",
+   "published": "2026-11-28T19:20:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者说自己没有停更，只是为了写 logit lens 的文章，一路陷入了一层又一层的“剃牦牛毛”式的前置工作。",
+   "background_zh": "作者两周多前刚发文庆祝在这个博客写作 20 年，这次想让期待下一篇文章的读者放心。",
+   "conclusion_zh": "作者希望这是最底层的一次岔路，不要一路“牦牛”下去，但也说走着瞧。",
+   "brief_en": "The author says he has not stopped writing. He is deep in yak-shaving: preparing a post on the logit lens led him through several side investigations.",
+   "background_en": "Just over two weeks earlier, the author posted to celebrate 20 years of writing on this blog. He now wants to reassure readers who await the next article.",
+   "conclusion_en": "The author hopes this is the lowest level of the diversion and that it will not be yaks all the way down. He adds that this remains to be seen.",
+   "points_zh": [
+    "起因是他开始研究 logit lens（一种 LLM 可解释性技术）。为了说明他想说的观点，他需要两个尽量相似的 LLM：一个做权重绑定（weight tying），一个不做。",
+    "他自三月以来没训练过权重绑定的模型，训练设置又改了不少，于是重新训练了一个。结果发现权重绑定模型比带独立输出头的模型更难训练。他对此做了研究，打算写出训练这类模型的发现，logit lens 的文章因此搁置。",
+    "随后他发现一件怪事：有次训练失败，权重在一步之内全部变成了非有限值。他用了 AMP，按他的理解 AMP 会过滤掉非有限梯度，所以这看起来几乎不可能。他相信已经弄清原因，也想写出来。"
+   ],
+   "points_en": [
+    "It began when he started looking into the logit lens, an LLM interpretability technique. To make his point he needed two LLMs as similar as possible, one with weight tying and one without.",
+    "He had not trained a weight-tied model since March and had changed his training setup since then, so he started a new training run. He found that weight-tied models are trickier to train than models with an independent output head. He put the logit lens post on hold to investigate and write up findings on training them.",
+    "He then noticed an odd failure. In one failed run, the weights all became non-finite in a single step. He uses AMP, which, as he understood it, filters out non-finite gradients, so this seemed hard to happen. He believes he has worked out the cause and wants to write it up."
+   ],
+   "topics": [
+    "LLM training",
+    "interpretability",
+    "blogging"
+   ]
+  },
+  {
+   "id": "27579e1d4037",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Measures of graph robustness",
+   "url": "https://www.johndcook.com/blog/2026/11/28/graph-robustness/",
+   "published": "2026-11-28T18:22:51+00:00",
+   "basis": "full",
+   "brief_zh": "衡量网络在节点被针对性攻击后碎成什么样，有完整性、韧度、toughness、scattering 和 rupture degree 五种常用指标，它们都由同一小套概念定义。",
+   "background_zh": "网络被有针对性地攻击节点后会分裂成多块，作者想把量化这种分裂程度的几种方法放在一起讲清楚。",
+   "conclusion_zh": "文章没有给出建议，只是列出这几个指标的定义，并指出精确计算很难，用猜测的 S 只能得到单侧界。",
+   "brief_en": "Five measures describe how badly a network fragments after a targeted attack on its nodes: integrity, tenacity, toughness, scattering and rupture degree. All of them are built from the same small set of concepts.",
+   "background_en": "A targeted attack on nodes can split a network into pieces. The author gathers several ways to quantify this damage.",
+   "conclusion_en": "The post gives no recommendation. It lists the definitions and notes that exact computation is hard, and that a guessed set S gives only a one-sided bound.",
+   "points_zh": [
+    "这些指标共用几个基本概念。给定图 G 和节点子集 S，G − S 是删掉 S 中的节点及相连的边后的新图，c(G − S) 是其中连通分量的个数，m(G − S) 是最大分量的节点数。如果 c(G − S) > 1，S 就叫 cutset。",
+    "integrity 和 tenacity 都取最小值，值越大越稳健。integrity 是对所有节点子集 S 取 |S| + m(G − S) 的最小值，|S| 可看作攻击的代价，m(G − S) 是造成的破坏。tenacity 是对所有 cutset 取 (|S| + m(G − S)) / c(G − S) 的最小值，同时从最大剩余分量的大小和分裂出的分量个数两方面衡量破坏。",
+    "toughness 是对所有 cutset 取 |S| / c(G − S) 的最小值，也就是攻击代价相对于分裂出的分量数的比值。作者说这类指标方向是反的，值越小越稳健，所以也可以说它们衡量的是脆弱性。",
+    "scattering 和 rupture degree 取的是最大值。scattering 是 c(G − S) − |S| 的最大值，与 toughness 类似，也是拿代价和分量数相比，但用差而不是比值，方向相反。rupture degree 在此基础上再减去最大剩余分量的大小，即 c(G − S) − |S| − m(G − S) 的最大值。",
+    "这些指标对大图都很难精确计算。任何一个对最优 S 的猜测都能给出单侧界，但很难估计这个猜测离最优还有多远。完全图没有 cutset，所以对 cutset 取极值的指标要为它另设约定值，比如完全图的 toughness 定义为 ∞。"
+   ],
+   "points_en": [
+    "The measures share a few basic concepts. For a graph G and a node subset S, G − S is the graph left after removing S and its edges. c(G − S) is the number of components and m(G − S) is the size of the largest component. S is a cutset if c(G − S) > 1.",
+    "Integrity and tenacity are minima, and larger values mean more robustness. Integrity is the minimum of |S| + m(G − S) over all subsets S, where |S| is the cost of the attack and m(G − S) is the damage. Tenacity is the minimum of (|S| + m(G − S)) / c(G − S) over all cutsets. It counts damage in two ways: the largest remaining component and the number of components created.",
+    "Toughness is the minimum of |S| / c(G − S) over all cutsets. It is the cost of an attack relative to the number of components it creates. The author notes that measures of this kind run backward, so smaller values are more robust. They can be read as measures of fragility.",
+    "Scattering and rupture degree are maxima. Scattering is the maximum of c(G − S) − |S|. It resembles toughness but uses a difference instead of a ratio and runs in the opposite direction. Rupture degree also subtracts the size of the largest remaining component: it is the maximum of c(G − S) − |S| − m(G − S).",
+    "All of these are hard to compute exactly for large graphs. Any guess at an optimal S gives a one-sided bound, but it is harder to tell how close the guess is to optimal. A complete graph has no cutsets, so measures that range over cutsets take conventional values for it. For example, the toughness of a complete graph is defined as ∞."
+   ],
+   "topics": [
+    "graph theory",
+    "network robustness"
+   ]
+  },
+  {
+   "id": "e6d4234f4e82",
+   "kind": "blog",
+   "source": "construction-physics.com",
+   "source_url": "https://construction-physics.com",
+   "title": "Reading List 11/28/2026",
+   "url": "https://www.construction-physics.com/p/reading-list-11282026",
+   "published": "2026-11-28T18:16:29+00:00",
+   "basis": "full",
+   "brief_zh": "这期每周阅读清单收集了建筑、基础设施和工业技术方面的新闻，其中最突出的是预制房屋公司 Boxabl 的财报给出了持续经营存疑的警告。",
+   "background_zh": "Construction Physics 每周汇总与建筑、基础设施和工业技术相关的新闻和链接。这一期约三分之二的内容在付费墙后面，这里只能覆盖可见的部分。",
+   "conclusion_zh": "这是一份链接清单，没有统一的结论。文中提到的 Starmind 卫星星座、亚洲电力需求和 Anthropic 内部算力使用等内容在可见文字中没有展开。",
+   "brief_en": "This weekly reading list collects news on buildings, infrastructure and industrial technology. The most prominent item is a going-concern warning in the financial statements of prefab housing startup Boxabl.",
+   "background_en": "Construction Physics publishes a weekly roundup of news and links on buildings, infrastructure and industrial technology. About two thirds of this issue is paywalled, so only the visible part is covered here.",
+   "conclusion_en": "This is a list of links with no single conclusion. The Starmind satellite constellation, Asian electricity demand and Anthropic's internal compute use are named in the intro, but the visible text does not cover them.",
+   "points_zh": [
+    "Boxabl 的财务状况很差。它是做可折叠房屋的初创公司，未经审计的中期财报称公司持续经营能力存在重大疑问。截至 2026 年 9 月 30 日的九个月里，净亏损 3590 万美元，经营现金流出 2490 万美元。累计亏损从 2025 年底的 7.760 亿美元增至 8.113 亿美元。公司说，如果不采取进一步行动，未来 12 个月运营需要更多资金。据 Yahoo 的链接，股价自今年上市以来跌了约 90%。作者把它称作预制房屋“墓地”的又一个候选。",
+    "芯片和工厂方面有三条消息。TSMC 正在考虑在 Texas 建一座造价 226 亿美元的晶圆厂。有说法称五角大楼在考虑向工厂自动化初创公司 Hadrian 贷款 150 亿美元，用于建十几座国防工厂。Nvidia 和 AMD 获准向中国出售 879,000 颗 AI 芯片，少于它们申请的 340 万颗。Nvidia 似乎还停止向新加坡、马来西亚、泰国和印度尼西亚发运 GPU，因为美国堵上了中国 AI 公司租用中国境外数据中心算力的漏洞。",
+    "美国陆军在 Iowa Army Ammunition Plant 引爆了 68 桶叠氮化铅炸药，约 5 吨。有人做了一个在线追踪器，估算由此产生的尘云的扩散情况。",
+    "其余是几条有趣的链接。一篇文章认为，人们不再建“漂亮”建筑的原因之一是维护成本更高，作者讲了自己参与大学校园导视设计时被后勤运维预算否决的经历。一个仪表盘展示美国各县最大的土地所有者，最大的似乎是木材公司 Weyerhaeuser。还有一个像 Sim City 的 San Francisco 等距地图。此外，作者的书 Origins of Efficiency 入选了 a16z 的 300 本书礼物清单。"
+   ],
+   "points_en": [
+    "Boxabl, a foldable housing startup, is in poor financial shape. Its unaudited interim statements say substantial doubt exists about its ability to continue as a going concern. In the nine months to 30 September 2026 it reported a net loss of $35.9 million and an operating cash outflow of $24.9 million. The accumulated deficit rose from $776.0 million at the end of 2025 to $811.3 million. The company says it needs more liquidity to operate over the next 12 months. A linked Yahoo item says the stock is down about 90% since the company went public this year. The author calls it another possible entry for the prefab housing graveyard.",
+    "Three items concern chips and factories. TSMC is considering a $22.6 billion fab in Texas. There are claims that the Pentagon is considering a $15 billion loan to factory automation startup Hadrian to build a dozen defense factories. Nvidia and AMD received approval to sell 879,000 AI chips to China, fewer than the 3.4 million they requested. Nvidia has also apparently stopped GPU shipments to Singapore, Malaysia, Thailand and Indonesia, after the US closed a loophole that let Chinese AI companies rent compute from data centers outside China.",
+    "The US Army detonated 68 drums of lead azide, about 5 tons, at the Iowa Army Ammunition Plant. Someone built an online tracker that estimates how the resulting dust cloud disperses.",
+    "The rest are short links. One essay argues that higher maintenance costs are one reason people stopped building beautiful architecture, and the author recalls plant operations budgets overruling campus signage designs at a university. A dashboard shows the largest landowners in US counties, and the largest appears to be Weyerhaeuser. There is also an explorable isometric map of San Francisco in the style of Sim City. The author's book Origins of Efficiency appears on a16z's gift guide of 300 books."
+   ],
+   "topics": [
+    "infrastructure",
+    "manufacturing",
+    "semiconductors"
+   ]
+  },
+  {
+   "id": "8b6b82f76dc9",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "published": "2026-11-28T17:45:40+00:00",
+   "basis": "full",
+   "brief_zh": "Simon Willison 认为，让模型写代码来生成图像，比用专门的图像模型更有用，因为结果可以直接编辑、反复修改。",
+   "background_zh": "2026 年下半年发布的前沿 LLM 在视觉推理和设计上明显进步。作者用 Gemini 4 Neon 试做了一张 SVG 海报，并回头反思自己原先认为 Anthropic 缺少图像模型是产品短板的判断。",
+   "conclusion_zh": "作者的立场是，对多数设计类需求，代码驱动的图像比专用图像模型更值得押注，照片级图像除外。",
+   "brief_en": "Simon Willison argues that images made by code-writing models are more useful than images from dedicated image models, because the results can be edited directly and changed again and again.",
+   "background_en": "Frontier LLMs released in the second half of 2026 are much better at visual reasoning and design. The author tried Gemini 4 Neon on an SVG poster and reconsidered his earlier view that Anthropic had a product gap in image generation.",
+   "conclusion_en": "The author's position is that code-driven images are the better bet for most design needs, with photorealistic images as the exception.",
+   "points_zh": [
+    "代码生成的图像可以直接编辑。作者让 Gemini 4 Neon 在 AI Studio 里做一张 1970 年代风格的 Kakapo 保育项目 SVG 海报。过程中有几轮迭代，因为 AI Studio 不渲染 SVG，模型看不到视觉错误，需要作者贴图提示。最终结果不错，数字是 AI Studio 通过 Google 搜索查到的，作者核对过都正确。文字可以直接改，也可以用 Inkscape、Adobe Illustrator 或 Boxy SVG 可视化编辑。",
+    "能用代码表示的图像形式都可以作为目标。接入编码 agent 环境的模型可以生成图像文件、HTML 和 CSS、2D Canvas、Blender 脚本、WebGPU shader、PDF 等。作者认为，Claude Opus 5.5、GPT-6 Astra 和 Gemini 4 Neon 能纯靠写代码做出够用的 3D 模型、贴图和精灵图，这是 vibe game development 近来火起来的原因之一。修改和复用也只是让模型再写代码。",
+    "直接输出位图的模型有局限。Stable Diffusion、DALL-E 和 Midjourney 是早期代表，近 15 个月出现了 Nano Banana 和 ChatGPT Images 这类 LLM 驱动的版本，擅长编辑已有图像并保留细节。但作者指出，它们放大后会出现怪异瑕疵，文字是直接生成的形状，没有字体排版那样的一致性保证，而且图像本身是扁平的，不能单独操控某个元素或图层。文末更新提到，Ideogram 4.0 声称通过结构化 JSON 提示支持 bounding-box 布局控制，这是作者写文章时不知道的进展。",
+    "作者的适用范围是：生成照片级真实图像时，专用图像模型仍有位置；但对他关心的解释性图表、可编辑海报、UI 组件、可视化和游戏素材，他觉得代码驱动的图像是更好的选择。",
+    "作者修正了自己对 Anthropic 的判断。他原以为没有图像生成模型是 Anthropic 的明显产品缺口，因为企业客户离不开 PowerPoint。现在 Claude 能做出有吸引力的演示文稿和网站设计，Claude Design 也提供完整的设计系统平台，全都基于代码驱动的图像。他把这看作 bitter lesson 的又一个例子：文本输出的 LLM 能力不断提升，最终能通过写代码处理视觉设计。"
+   ],
+   "points_en": [
+    "Code-generated images are directly editable. The author asked Gemini 4 Neon in AI Studio for a 1970s-style SVG poster for the Kakapo recovery project. It took several rounds, partly because AI Studio does not render SVGs, so the model could not see visual mistakes without help. The final poster was solid. AI Studio found the numbers through Google searches and the author checked that they are correct. The text can be edited in the SVG itself, or the file can be opened visually in Inkscape, Adobe Illustrator or Boxy SVG.",
+    "Any image format that code can produce is a possible target. A model in a coding agent environment can generate image files, HTML and CSS, 2D Canvas, Blender scripts, WebGPU shaders and PDF. The author says models such as Claude Opus 5.5, GPT-6 Astra and Gemini 4 Neon can make good-enough 3D models, textures and sprites purely through code. He names this as one reason vibe game development has grown quickly. Tweaking and remixing then means writing more code.",
+    "Models that output bitmaps directly have limits. Stable Diffusion, DALL-E and Midjourney were early leaders, and the past 15 months brought LLM-driven versions such as Nano Banana and ChatGPT Images. These edit existing images well and keep details. The author says they can still show odd glitches when zoomed in, they produce text as shapes without the consistency of real fonts, and their images are flat, so the user cannot take control of one element or layer. An update notes that Ideogram 4.0 claims bounding-box layout control through structured JSON prompting, which the author did not know about when he wrote the post.",
+    "The author sets a scope. Dedicated image models still have a place for photorealistic images. For what he cares about, which is explanatory diagrams, editable posters, UI components, visualizations and game assets, he thinks code-driven images are the better bet.",
+    "The author revises his view of Anthropic. He had thought the lack of an image model was a serious gap, since the business world runs on PowerPoint. Now Claude produces visually compelling presentations and website designs, and Claude Design offers a full design system platform, all built on code-driven images. He sees this as another variant of the bitter lesson: text-output LLMs kept improving until they could handle visual design by writing code."
+   ],
+   "topics": [
+    "code-driven images",
+    "SVG",
+    "LLMs"
+   ]
+  },
+  {
+   "id": "876f73b5bd4b",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Sets of equiangular lines",
+   "url": "https://www.johndcook.com/blog/2026/11/28/equiangular-lines/",
+   "published": "2026-11-28T16:20:51+00:00",
+   "basis": "full",
+   "brief_zh": "原点出发的等角直线组最多能有多少条，一般情况下还不知道，目前只有前 17 个维度的值是已知的，本周有论文给出了 d = 18、19、20 的值。",
+   "background_zh": "问题是：在 ℝn 中，过原点的一组直线，任意两条之间的夹角都相同，这样的直线最多有多少条。作者从简单的例子讲到已知的数值。",
+   "conclusion_zh": "N(d) 一般没有确定的公式，作者只列出了已知的数值，并指出新论文补充了三个维度，没有给出这些新值。",
+   "brief_en": "The maximum number of equiangular lines through the origin in ℝd is unknown in general. Values are known for the first 17 dimensions, and a paper posted this week gives d = 18, 19 and 20.",
+   "background_en": "The question is how many lines through the origin in ℝn can have the same angle between every pair. The author starts with simple examples and moves to the known values.",
+   "conclusion_en": "No general formula for N(d) is known. The author lists the known values and says a new paper adds three dimensions, without stating the new values.",
+   "points_zh": [
+    "最少有 n 条，但还可以更多。n 条坐标轴两两垂直，夹角都是 90°。在平面里，连接正六边形的对顶点可得到夹角 60° 的三条线。同样的做法可推广：把正 n-单形的中心放在原点，过原点和各顶点画线。",
+    "如果数的是向量而不是直线，这已经是最好结果：ℝn 中等角向量最多是 n + 1 个。但直线只关心方向，不关心正负，所以可能更多。",
+    "三维里最多是六条，由正二十面体的对顶点连线得到。12 个顶点是 (0, ±1, ±φ)、(±1, ±φ, 0)、(±φ, 0, ±1)，φ 是黄金分割比，正负号各分量独立选取。六条线经过 v 和 −v，任意两条线夹角的余弦要么是 φ² − 1，要么是 φ，由 φ 的定义方程可知这两个值相等。这个例子是最优的，三维中不可能有超过六条等角直线。",
+    "设 N(d) 为 ℝd 中等角直线的最大条数。一般情况下 N(d) 的值未知，只知道它不超过 d(d + 1)/2。OEIS A002853 给出了前 17 个值：1、3、6、6、10、16、28、28、28、28、28、28、28、28、36、40、48。本周发布的一篇论文给出了 d = 18、19、20 的值。"
+   ],
+   "points_en": [
+    "At least n lines are possible, and sometimes more. The n coordinate axes are mutually perpendicular, so they are equiangular at 90°. In the plane, joining opposite vertices of a regular hexagon gives three lines at 60°. The same idea extends to higher dimensions: place a regular n-simplex at the origin and draw lines from the origin through its vertices.",
+    "For vectors rather than lines, this is the best possible. The maximum number of equiangular vectors in ℝn is n + 1. Lines ignore sign, so more of them are possible.",
+    "In three dimensions the maximum is six, obtained from opposite vertices of a regular icosahedron. The 12 vertices are (0, ±1, ±φ), (±1, ±φ, 0) and (±φ, 0, ±1), where φ is the golden ratio and the signs are chosen independently. The six lines pass through v and −v. The cosine of the angle between any two is φ² − 1 or φ, and these are equal by the equation that defines φ. This example is optimal, so no more than six equiangular lines exist in three dimensions.",
+    "Let N(d) be the maximum number of equiangular lines in ℝd. Its value is not known in general, but it is bounded by d(d + 1)/2. OEIS A002853 lists the first 17 values: 1, 3, 6, 6, 10, 16, 28, 28, 28, 28, 28, 28, 28, 28, 36, 40, 48. A paper posted this week gives the values for d = 18, 19 and 20."
+   ],
+   "topics": [
+    "geometry",
+    "combinatorics"
+   ]
+  },
+  {
+   "id": "dd2d0099334f",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+   "url": "https://pluralistic.net/2026/11/28/power-player/",
+   "published": "2026-11-28T13:15:44+00:00",
+   "basis": "full",
+   "brief_zh": "Doctorow 认为，保守派和主流经济学的“自愿选择”“显示性偏好”“契约自由”都回避了权力关系，所以 Facebook 锁定、强制仲裁、封口条款和竞业禁止这类带强制性的安排，才会被说成人们自由的选择。",
+   "background_zh": "这是 Cory Doctorow 在 Pluralistic 上的一篇评论。起因是他本周听了前 Facebook 高管、举报人 Sarah Wynn-Williams 在伦敦 Southbank Centre 做的 Orwell Lecture，她正被 Meta 以仲裁和保密条款压制。",
+   "conclusion_zh": "作者的立场是，不考虑权力关系的自由，是强者对其他人的自由，他称之为施虐。原文在他提出“我们想要哪一种自由”并说很多人被说服、以为施虐者摧毁我们的自由对自己的繁荣必不可少时中断，后面的内容没有给出，所以他具体提出什么出路，这里无法说明。",
+   "brief_en": "Doctorow argues that conservative ideology and orthodox economics ignore power in their talk of voluntary choice, revealed preferences and freedom to contract, so coercive arrangements such as Facebook lock-in, binding arbitration, gag orders and noncompetes are presented as free choices.",
+   "background_en": "This is an opinion piece by Cory Doctorow on Pluralistic. It follows the Orwell Lecture that whistleblower and former Facebook executive Sarah Wynn-Williams gave this week at London's Southbank Centre. Meta is using arbitration and confidentiality clauses against her.",
+   "conclusion_en": "The author's position is that freedom without a theory of power is freedom for the powerful against everyone else, which he calls sadism. The text breaks off as he asks which freedom we want and says many people have been persuaded that sadists' freedom to destroy us is essential to our prosperity. The rest is missing, so the remedy he proposes cannot be reported here.",
+   "points_zh": [
+    "作者认为，保守派意识形态的共同点是无视权力：如果权力不存在，一切都是自愿选择，贫富就成了对错选择的奖惩。他举棉花糖实验为例：选择立刻吃一颗的孩子更多来自弱势家庭，长期见惯权威人物失信，所以不信“等一会儿有两颗”是理性的。作者据此说，这个实验证明的是富家孩子继承了父母的特权，而不是冲动与贫穷相关。",
+    "“显示性偏好”同样忽略权力。作者说，Facebook 靠网络效应把人留住：孩子球队的接送群、移民后留在国内的亲友、罕见病互助群、客户和受众都在上面，所以用户更像人质。他引用的数据是，Apple 提供一键关闭 Facebook 追踪后，96% 的 iOS 用户选择了关闭，作者称这才是真正显示出来的偏好。他还说，指责朋友软弱或愚蠢，反而替 Zuckerberg 开脱。",
+    "强制仲裁是“自愿”论述最典型的后果。作者说，仲裁原本只适用于规模相当的大公司之间，后来“法律与经济学”运动通过一系列精心挑选的案件一路打到最高法院，Scalia 参与其中，最终让格式合同里的仲裁条款几乎不受限制。仲裁员通常由对方公司付费，秘密审理，更倾向判公司胜诉，判给消费者和员工的赔偿也更低。仲裁条款之上还能叠加封口、竞业禁止和禁止贬损条款，违反仲裁令的人最终可能被真正的法官处以刑事制裁。",
+    "两个案例：Jeffrey Piccolo 的妻子在迪士尼乐园餐厅因被错误告知食物不含过敏原而去世，Disney 曾以他注册过 Disney Plus 免费试用为由，要求法院驳回诉讼，后来在舆论压力下收回，但保留了对其他案件这样做的权利。Wynn-Williams 因回忆录 Careless People 被 Meta 拖入仲裁，Meta 索赔超过 1.11 亿美元，仲裁员在她缺席、律师也不在场的情况下发出禁言令，甚至禁止她向美国国会及欧盟、英国议会作证。作者补充说，法院常以违背公共政策为由宣告合同条款无效，仲裁员却未必这样做，他认为这是整件事最关键的一环。",
+    "“契约自由”也是竞业禁止的依据，作者说它的本质是强者对弱者的支配。他指出，加州自 1872 年起禁止竞业协议，好莱坞和硅谷这两个知识产业却正是在那里成长的。他还说，主张无限竞业禁止的人，往往也反对无过错离婚、避孕和堕胎，支持选区划分操纵和选民压制，在他看来这种自由是离不开的工作、离不掉的丈夫、避不开的怀孕和罢免不了的政客。他引用 Peter Thiel 所写“我不再相信自由与民主是相容的”，并说奴役自己的自由与民主禁止奴隶制的权力确实互相冲突。"
+   ],
+   "points_en": [
+    "The author says conservative ideology shares one blind spot: it denies that power exists. If power does not exist, every outcome is a voluntary choice, and wealth and poverty become rewards and punishments for good and bad choices. He uses the marshmallow test as an example. The children who ate one marshmallow came more often from disadvantaged backgrounds and had seen authority figures break promises. In his reading, the test shows that rich children inherit privilege, not that impulsiveness is linked to poverty.",
+    "Revealed preferences also leave out power. The author says Facebook uses network effects to hold people: a little league car-pool group, relatives left behind after emigration, a support group for a rare disease, and customers and audiences are all on it. He calls users hostages. He cites one figure: when Apple added a one-click opt-out from Facebook tracking, 96% of iOS users took it, which he calls the true revealed preference. He adds that blaming friends as weak or foolish lets Zuckerberg off the hook.",
+    "The author treats binding arbitration as the clearest result of this thinking. He says arbitration was once limited to large firms of similar size. The Law and Economics movement then brought a series of chosen cases up to the Supreme Court, with Scalia taking part, until almost all limits on arbitration in adhesion contracts were gone. The arbitrator is often paid by the company, hears the case in secret, favours the company more than a judge or jury would and awards lower damages. Gag, noncompete and non-disparagement clauses can be stacked beneath it, and a real judge can later impose criminal sanctions for breaking an arbitrator's order.",
+    "He gives two cases. Jeffrey Piccolo's wife died at a Disney World restaurant after being wrongly told the food was free of allergens. Disney asked a court to dismiss his suit because he had once signed up for a Disney Plus free trial, then backed away after bad publicity but kept the right to do the same in other cases. Sarah Wynn-Williams was taken to arbitration by Meta over her memoir Careless People, and Meta seeks over $111m. Her arbitrator issued a gag order without her or her lawyer present and barred her from testifying to Congress and to the EU and UK Parliaments. The author adds that courts often void terms as against public policy, but an arbitrator may not, and he considers this the most important part.",
+    "Freedom to contract also supports noncompetes, which the author says are about the powerful dominating the powerless. He notes that California has banned them since 1872, and that Hollywood and Silicon Valley grew up there. He says people who want unlimited noncompetes also oppose no-fault divorce, contraception and abortion and favour gerrymandering and voter suppression. In his words, their freedom is a world of jobs you cannot quit, husbands you cannot divorce, pregnancies you cannot avoid or end and politicians you cannot vote out. He quotes Peter Thiel, who wrote that freedom and democracy are no longer compatible, and says the freedom to sell yourself into slavery conflicts with the power to outlaw slavery."
+   ],
+   "topics": [
+    "Power",
+    "Arbitration",
+    "Economics"
+   ]
+  },
+  {
+   "id": "e8acf16d5853",
+   "kind": "blog",
+   "source": "berthub.eu",
+   "source_url": "https://berthub.eu",
+   "title": "How to easily measure temperature with a Raspberry Pi",
+   "url": "https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/",
+   "published": "2026-11-28T12:50:00+00:00",
+   "basis": "full",
+   "brief_zh": "用一个 DS18B20 数字温度传感器、三根杜邦线和任意带排针的 Raspberry Pi，不用焊接，就能测室温：接线、改一行 config.txt、执行一条 pinctrl 命令即可。",
+   "background_zh": "作者 Bert Hubert 一直想用 Raspberry Pi 之类的设备便宜地测室温，但他不懂电子、也决定不焊接，又找不到合适的方案，最后用这个方法替换了原来的 Honeywell 温控器。他说这些步骤适用于 2026 年底。",
+   "conclusion_zh": "作者的结论是这套做法足够简单，并祝读者顺利。他欢迎读者指出页面上的错误，也想知道有没有人成功用只有两根线的“寄生模式”跑通。",
+   "brief_en": "A DS18B20 digital sensor, three DuPont wires and any Raspberry Pi with header pins can measure room temperature without soldering. It needs wiring, one line in config.txt and one pinctrl command.",
+   "background_en": "The author, Bert Hubert, wanted to measure room temperature cheaply with a Raspberry Pi. He is not an electronics person and does not solder, and he could not find a suitable approach. This method replaced his Honeywell thermostat, and he says the steps are current for late 2026.",
+   "conclusion_en": "The author presents this as an easy solution and wishes the reader good luck. He asks readers to report mistakes on the page and to tell him if they get the sensor working in parasitic mode with only two wires.",
+   "points_zh": [
+    "硬件很简单：任意带排针的 Raspberry Pi、一个 DS18B20、三根母对母杜邦线。DS18B20 价格约 1.5 欧元，有类似三极管的封装，也有可浸水的探头款。作者提醒市面上有假货，据说质量不好。",
+    "接线：先在 Pi 上运行 pinout 命令，确认第 1 脚的位置，接错可能烧坏设备。然后把 DS18B20 的 GND 接任一接地脚，Vdd 接任一 3.3V 脚，DQ 接 GPIO14（第 8 脚）。作者用的是朝向有弧度一面的方式，引脚顺序为 Vdd、DQ、GND，他的 Vdd 接在第 1 脚。",
+    "软件配置：在 /boot/firmware/config.txt 中加入 dtoverlay=w1-gpio,gpiopin=14，重启后运行 pinctrl set 14 pu，启用 Pi 内部约 50kΩ 的上拉电阻。数据手册要求 Vdd 与 DQ 之间接 5kΩ 电阻，作者的场景下 50kΩ 也能用。这条命令不会保存，每次开机都要重新执行，作者也说似乎不是非用 GPIO14 不可。",
+    "读数：所有 1-Wire 设备都在 /sys/bus/w1/devices 下，DS18B20 的序列号以 28 开头，执行 cat /sys/bus/w1/devices/28-*/temperature 得到 19625，即 19.625C。用手捏住传感器再读，数值会升高。内核已通过 w1_therm、w1_gpio 和 wire 模块处理协议。",
+    "使用上的注意：官方标称精度 ±0.5C，作者没有做过实测，只说它和被替换的 Honeywell 温控器读数一致。据说读取太频繁会让传感器自己发热，所以他限制为每分钟一次。如果要接长线或在一条总线上挂多个设备，大概需要推荐的 5kΩ 电阻，市面上有已集成该电阻、并把三个引脚变成三根线的转接板。"
+   ],
+   "points_en": [
+    "The hardware is simple: any Raspberry Pi with headers, one DS18B20 and three female-female DuPont wires. The sensor costs about 1.5 euro and comes in a transistor-like package or as a probe, some of which can be submerged. The author warns that counterfeit versions exist and are said to perform poorly.",
+    "For wiring, first run the pinout command on the Pi and find pin 1, because a mistake could damage the devices. Then connect GND on the sensor to any ground pin, Vdd to any 3.3V pin and DQ to GPIO14 (pin 8). He faces the arched side of the sensor, so the pins read Vdd, DQ, GND, and his Vdd goes to pin 1.",
+    "For software, add dtoverlay=w1-gpio,gpiopin=14 to /boot/firmware/config.txt, reboot and run pinctrl set 14 pu. This turns on the Pi's internal pull-up resistor of about 50kΩ. The data sheet asks for a 5kΩ resistor between Vdd and DQ, but 50kΩ works for his use. The command does not persist, so it must run after every power-up. He also notes that GPIO14 does not appear to be required.",
+    "To read the value, look under /sys/bus/w1/devices. DS18B20 serial numbers start with 28. Running cat /sys/bus/w1/devices/28-*/temperature returned 19625, which is 19.625C. Touching the sensor raises the reading. The kernel runs the protocol through the w1_therm, w1_gpio and wire modules.",
+    "He adds some practical notes. The stated accuracy is ±0.5C. He has not tested it, but it reads the same temperatures as the Honeywell thermostat it replaced. He has been told that frequent reads can heat the sensor, so he reads once a minute. Long cables or several devices on one bus will likely need the recommended 5kΩ resistor, and some adapters include it and give three wires instead of three pins."
+   ],
+   "topics": [
+    "Raspberry Pi",
+    "Sensors",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "fc1f89b3703b",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "What a booter PC game is",
+   "url": "https://dfarq.homeip.net/what-a-booter-pc-game-is/?utm_source=rss&utm_medium=rss&utm_campaign=what-a-booter-pc-game-is",
+   "published": "2026-11-28T12:00:20+00:00",
+   "basis": "full",
+   "brief_zh": "booter 是不依赖 DOS、插入软盘开机就自动运行的早期 PC 游戏，它们当年能省授权费、省内存、加载更快，也更难复制，今天只能从软盘运行，但可以用 Gotek 加载。",
+   "background_zh": "David Farquhar 常写复古电脑，他注意到人们谈早期 PC 游戏时常提到 booter 这个词，所以写文章解释它是什么、为何存在，以及今天玩它有什么困难。",
+   "conclusion_zh": "作者没有给出明确的总结，文章最后落在：booter 用起来不方便，但值得想挖掘冷门好游戏的人去找，而且 Gotek 能解决加载的问题。",
+   "brief_en": "A booter is an early PC game that runs automatically when its floppy disk is inserted at power-on, without DOS. Booters saved licensing cost and memory, loaded faster and were harder to copy. Today they can only run from floppy, but a Gotek can load them.",
+   "background_en": "David Farquhar writes about retro computers. People often use the word booter for early PC games, so he explains what it means, why booters existed and why they are a challenge today.",
+   "conclusion_en": "The author states no formal conclusion. The post ends with the view that booters are less convenient today but are a good place to find undiscovered games, and that a Gotek solves the loading problem.",
+   "points_zh": [
+    "booter 是开机即运行的游戏。普通软件要先用装有 MS-DOS 或 PC DOS 的软盘启动到 A 提示符，再换盘、输入程序名运行。booter 则是插入游戏盘、开机，游戏自己加载运行，通常不含 DOS，直接处理输入输出或调用 ROM BIOS，在硬件上直接运行。",
+    "当年这么做有三个好处。DOS 是单独销售的，不带 DOS 系统文件就省了授权费。没有 DOS 的开销，游戏能用更多内存，加载也更快。磁盘上多半没有标准 DOS 文件系统，DOS 自带的复制工具不能用，更难复制，但作者说并非不可能。",
+    "booter 在双密度 5.25 英寸软盘时代最常见。后来出现更大容量的软盘，硬盘也更普及、PC 内存更多，带 DOS 的额外开销就值得了；1980 年代中期硬盘开始变得买得起，那时的游戏就倾向于不做成 booter。",
+    "今天的缺点是只能从软盘加载，无法安装到硬盘，不如能在硬盘上运行的游戏方便。好处是想找没被发现的好游戏，booter 是个好去处，而且它们能通过 Gotek 加载，作者就是在他的 Tandy 1000EX 上这样用的。作者举的例子是他最喜欢的游戏之一 Micro League Baseball，它的 PC 版就是 booter。"
+   ],
+   "points_en": [
+    "A booter is a game that runs as soon as the machine starts. Normal software needs a floppy with MS-DOS or PC DOS to boot to an A prompt, then a swap of disks and the program name typed in. A booter loads and runs by itself from the game disk. It usually contains no DOS and handles input and output directly or through ROM BIOS calls.",
+    "The author gives three reasons for the design. DOS was sold separately, so leaving out its files saved licensing costs. Without DOS overhead the game had more memory and loaded faster. The disk probably had no standard DOS file system, so the copy utilities that came with DOS did not work. He says this did not make copying impossible.",
+    "Booters were most common in the days of double-density 5.25-inch floppies. Later, higher-capacity floppies appeared, hard drives became common and PCs had more RAM, so the DOS overhead was worth the trade-off. Games from the mid 1980s, when hard drives became affordable, tended to avoid the booter approach.",
+    "Today a booter must be loaded from floppy and cannot be installed to a hard drive, which makes it less convenient than games that run from one. The upside is that booters are a good place to look for undiscovered games, and they load from a Gotek. The author uses one on his Tandy 1000EX. His example is Micro League Baseball, one of his favourite games, whose PC version is a booter."
+   ],
+   "topics": [
+    "Retro computing",
+    "PC games",
+    "Floppy disks"
+   ]
+  },
+  {
+   "id": "3518577d38c1",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "This Week in Package Management: 28 November 2026",
+   "url": "https://nesbitt.io/2026/11/28/this-week-in-package-management.html",
+   "published": "2026-11-28T10:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "本周包管理器的主要消息是一连串安全修复和供应链防护：Hex.pm 的服务器被攻击者执行了命令，Composer、pnpm、Flatpak、Docker 和 uv 都发布了漏洞修复，另有多个生态公布了发布安全和资金方面的进展。",
+   "background_zh": "这是 Andrew Nesbitt 每周整理的包管理新闻，素材来自包管理器 OPML 订阅集合、他在 Mastodon 上的帖子和转发，以及读者发来的链接。版本控制和代码托管的新闻放在周三的另一期。",
+   "conclusion_zh": "这是一份周报，没有统一的结论。结尾作者说他发布了 markup v0.1.3，并邀请读者把下周的链接发到他的 Mastodon。",
+   "brief_en": "This week's package management news is mostly security fixes and supply-chain defences. Attackers ran commands on Hex.pm's servers, Composer, pnpm, Flatpak, Docker and uv shipped vulnerability fixes, and several ecosystems reported progress on publishing security and funding.",
+   "background_en": "This is Andrew Nesbitt's weekly roundup of package management news. He draws it from the package manager OPML feed collection, his Mastodon posts and boosts, and links people sent him. Version control and forge news appears in a separate Wednesday roundup.",
+   "conclusion_en": "This is a weekly roundup with no single conclusion. The author ends by noting that he tagged markup v0.1.3 and asks readers to send links for next week to his Mastodon account.",
+   "points_zh": [
+    "Hex.pm 披露，11 月 23 日有攻击者通过 CVE-2026-129514 在其网络服务器上执行了命令。application/vnd.hex+erlang 的解码器在路由和认证之前运行，接受带 __struct__ 键的 map，构造的 struct 进入错误报告代码，其中的模块、函数和参数取自请求。攻击者在 13 分钟内发了 69 个请求，之后六台服务器全部换成打过补丁的版本。团队核查了软件包和数据库，未发现改动，事件期间发布的 23 个版本都与审计日志吻合，包和注册表文件的校验和也一致。不过数据库读取没有日志，邮箱、bcrypt 密码哈希和 2FA 密钥可能被读取。Hex 用户应修改密码并重置 2FA，在带新签名系统的 Hex 客户端发布前，应从 repo.hex.pm 而不是镜像获取。Ash 3.38.0 修复了相关的 CVE-2026-124283。",
+    "其他工具发布了多项安全修复。Composer 2.11.3 和 2.2.33 修复了对 CVE-2024-24821 修复的绕过，在攻击者准备的目录里运行 composer validate 这类只读命令也可能以当前用户身份执行代码。pnpm 不再从配置文件读取 otp，这个值可被仓库用来把 ${NPM_TOKEN} 泄露给自己的注册表。Flatpak 1.18.6 修复了 extra-data 导致的主机上 setuid root 文件，以及 flatpak-portal 的沙箱逃逸。Docker Engine 29.10.1 修复了 docker cp 期间容器内进程可把只读绑定挂载变为可写的问题。uv 0.13.10 修复了一个低危的 ZIP 解析差异，同一个压缩包在 uv 和 pip 下安装出的文件不同。Homebrew 7.0.17 起强制执行证明信任策略，基本认证凭据只发给源 URL 的来源。",
+    "Packagist 和 RubyGems 在发布完整性上有进展。Packagist 新增只追加的公开日志，记录维护者增删、包转让、带提交引用的版本创建和被阻止的引用修改，由 Sovereign Tech Fund 通过 PHP Foundation 资助。稳定版本自 6 月起不可变，文章称这本可阻止 4 月有人强推恶意提交到 intercom/intercom-php 的 5.0.2 标签的攻击。Packagist 10 月的安装量为 74 亿次，去年同月为 31 亿次，2026 年运营成本约 100 万美元，路线图工作约 140 万美元。RubyGems 4.1 的内容寻址 gem 把预编译 gem 按单一 Ruby ABI 构建，并以 SHA-256 前缀命名，维护者可以在同一版本号下为新 Ruby 发布构建，旧客户端会跳过这类 gem。",
+    "几篇文章讨论如何发现和防范恶意包。Rust Foundation 的实验对 11 月 11 日到 21 日发布的 135,548 个 crate 文件按 0.0 到 1.0 打分，评估其是否可疑，由人工审查被标记的 crate。得分 0.9 及以上的有 4 个，全部是恶意的；阈值降到 0.35 时标记了 332 个，恶意的仍只有这 4 个。漏报评估计划在 2027 年 1 月进行。Astral 的文章给出保护 Python 项目的九项措施，包括把 GitHub Actions 固定到完整 SHA、需要批准的 Trusted Publishing、uv 中三天的依赖冷却期和只从 wheel 安装。GitHub 新的 Security Advisory Permissions 让更多人可以做分级和发布，据 Seth Larson 说，几位 PSRT 成员现在更积极地参与分诊。",
+    "各工具的功能更新：mise 新增 mise audit，用 OSV.dev 检查已装工具版本，发现问题时退出码为 1。vlt 1.9.0 增加暂存发布，待维护者批准后才正式发布。packaging 26.4 放弃 Python 3.9，据 Henry Schreiner 说，46 个基准测试中约 40 个更快了。pixi 0.85.0 把 platform 键改名为 subdir。winget 1.30 候选版加入源优先级。zizmor 1.33 新增 dangerous-checkout 审计。Renovate 45 在 pnpm 项目中让安全更新也走发布时间检查。此外 Yarn 4.19.0、Poetry 2.5.2 和 pipx 1.19.x 也有更新。",
+    "一些较小的技术话题：William Woodruff 发现 GitHub Actions 会运行含有 YAML 1.2.2 不允许的多行单引号标量的工作流。Farid Zakaria 的 trynix.dev 把编译成 WebAssembly 的 Linux 内核放进浏览器运行，另一个项目 tabc 作为 OCI 运行时在 Chromium 标签页里运行容器，比 runc 慢 11 到 36 倍。PEP 847 于 11 月 23 日被接受，要求索引在错误响应中使用 RFC 9457 的 application/problem+json，这是新成立的 Python Packaging Council 接受的第一个 PEP。Jamie Tanna 介绍了让 Nix 包覆盖 Go 程序版本号的做法。",
+    "生态治理与资金方面：Software Stewardship Lab 宣布了七个研究项目，其中包括由作者运营的 ecosyste.ms 的增长基金。Salve J. Nilsen 提出由社区所有的欧洲合作社来承担 Cyber Resilience Act 中 CPAN 的开源管理者角色。Dawn Foster 认为用单一厂商的开源替换专有厂商只是换了一种依赖。Sovereign Tech Agency 为欧盟试点所做的调查 11 月 30 日截止。Invest in Open Infrastructure 统计了 2001 到 2026 年 47 家资助方向 94 个开放研究基础设施提供的 6.63 亿美元资助。LWN 的 Joe Brockmeier 说，现在每天收到两三个用 LLM 生成的项目推介，以前每周只有一两条各类新闻线索，LWN 会拒绝这类推介，理由是被放弃的比例高，每个项目的社区只有一个订阅了 LLM 的人。"
+   ],
+   "points_en": [
+    "Hex.pm disclosed that on 23 November an attacker ran commands on its web servers through CVE-2026-129514. The decoder for the application/vnd.hex+erlang content type ran before routing and authentication and accepted maps with a __struct__ key. A crafted struct reached error reporting code that applied a module, function and arguments taken from the request. The attacker sent 69 requests over 13 minutes, then all six servers were replaced with a patched build. The team found packages and the database unchanged, and all 23 releases published during the incident match audit log entries. Database reads are not logged, so email addresses, bcrypt password hashes and 2FA secrets may have been read. Users should change passwords and reset 2FA and fetch from repo.hex.pm rather than mirrors until a new Hex client arrives. Ash 3.38.0 fixes a related bug, CVE-2026-124283.",
+    "Several other tools shipped security fixes. Composer 2.11.3 and 2.2.33 fix a bypass of the fix for CVE-2024-24821, where read-only commands such as composer validate in an attacker-prepared directory could execute code. pnpm stops reading otp from config files, which a repository could use to leak ${NPM_TOKEN}. Flatpak 1.18.6 fixes setuid root files created through extra-data and a sandbox escape in flatpak-portal. Docker Engine 29.10.1 fixes a bug where a container process could make a read-only bind mount writable during docker cp. uv 0.13.10 fixes a low severity ZIP parser differential between uv and pip. Homebrew 7.0.17 enforces its attestation trust policy and sends basic credentials only to the source URL's origin.",
+    "Packagist and RubyGems reported progress on release integrity. Packagist added an append-only public log of security-relevant events such as maintainer changes, package transfers, version creation with commit reference and blocked reference changes. The Sovereign Tech Fund funded it through the PHP Foundation. Stable versions have been immutable since June, which the post says would have blocked the April attack that force-pushed a malicious commit behind the 5.0.2 tag of intercom/intercom-php. Packagist served 7.4 billion installs in October, up from 3.1 billion a year earlier, and lists 2026 running costs of about $1M and roadmap work of about $1.4M. RubyGems 4.1 adds content-addressable gems, where a precompiled gem is built for one Ruby ABI and named by a prefix of its SHA-256. Maintainers can publish a build for a new Ruby under the same version, and older clients skip these gems.",
+    "Several posts deal with finding and preventing malicious packages. A Rust Foundation experiment scored 135,548 crate files published between 11 and 21 November from 0.0 to 1.0 for how malicious they look, and humans review flagged crates. Four crates scored 0.9 or higher and all four were malicious. At a threshold of 0.35, 332 crates were flagged and the same four were the only malicious ones. A false-negative evaluation is planned for January 2027. An Astral post lists nine measures for Python projects, including pinning GitHub Actions to full SHAs, Trusted Publishing behind an approval environment, three-day dependency cooldowns in uv and installing from wheels only. GitHub's new Security Advisory Permissions lets more people triage advisories, and Seth Larson says several PSRT members now triage more actively.",
+    "Tool releases added several features. mise adds mise audit, which checks installed tools against OSV.dev and exits 1 on findings. vlt 1.9.0 adds staged publishing that waits for maintainer approval. packaging 26.4 drops Python 3.9, and Henry Schreiner reports that around 40 of 46 benchmarks got faster. pixi 0.85.0 renames the platform key to subdir. The winget 1.30 release candidate adds source priorities. zizmor 1.33 adds a dangerous-checkout audit. Renovate 45 sends security updates in pnpm projects through the release age check. Yarn 4.19.0, Poetry 2.5.2 and pipx 1.19.x also have updates.",
+    "There are some smaller technical items. William Woodruff found that GitHub Actions runs workflows containing a multi-line single-quoted scalar that YAML 1.2.2 forbids. Farid Zakaria's trynix.dev runs programs in a browser using a Linux kernel compiled to WebAssembly, and his tabc OCI runtime runs containers in Chromium tabs at 11 to 36 times slower than runc. PEP 847 was accepted on 23 November. It asks indexes to send RFC 9457 application/problem+json bodies on errors, and it is the first PEP accepted by the new Python Packaging Council. Jamie Tanna describes how to let Nix packages override a Go program's version.",
+    "The roundup also covers ecosystem governance and funding. The Software Stewardship Lab announced seven research programs, including a growth fund for ecosyste.ms, which the author runs. Salve J. Nilsen proposes a community-owned European cooperative to take the Cyber Resilience Act steward role for CPAN. Dawn Foster argues that swapping a proprietary vendor for single-vendor open source trades one dependency for another. The Sovereign Tech Agency's survey for the EU pilot closes on 30 November. Invest in Open Infrastructure tracks $663M of grants from 47 funders to 94 open research infrastructures between 2001 and 2026. Joe Brockmeier says LWN now gets two or three pitches a day for LLM-generated projects, up from one or two news tips of any kind a week, and LWN turns them down because the abandon rate is high and each community is one person with an LLM subscription."
+   ],
+   "topics": [
+    "Package management",
+    "Supply chain security",
+    "Open source"
+   ]
+  },
+  {
+   "id": "03ae51522c06",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-charts-pie 0.1a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "published": "2026-11-28T06:28:23+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 发布了 datasette-charts-pie 0.1a0 插件，为 datasette-charts 增加饼图、环形图、旭日图和玫瑰图。",
+   "background_zh": "他本人不喜欢饼图和环形图，所以最初没把它们放进 datasette-charts。后来他需要一个插件来检验“添加新图表类型”的扩展能力，于是做了这个插件。",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison released datasette-charts-pie 0.1a0, a plugin that adds pie, donut, sunburst and rose charts to datasette-charts.",
+   "background_en": "He dislikes pie and donut charts, so he left them out of datasette-charts at first. He later needed a plugin to exercise the ability to add new chart types, and this is the result.",
+   "conclusion_en": "",
+   "points_zh": [
+    "这个插件是为了测试 datasette-charts 能否通过插件添加新图表类型而写的，顺带提供了四种图表：Pie、Donut、Sunburst 和 Rose。文中给出了这四种图表在 Datasette Lite 中的在线演示。"
+   ],
+   "points_en": [
+    "He wrote the plugin to test whether new chart types can be added to datasette-charts through plugins. It provides four chart types: Pie, Donut, Sunburst and Rose. The post links to live demos of all four in Datasette Lite."
+   ],
+   "topics": [
+    "Datasette",
+    "data visualization",
+    "plugins"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-11-29T05:17:52.579524+00:00"
+}
