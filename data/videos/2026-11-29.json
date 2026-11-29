@@ -2,6 +2,41 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "yt-OQ1xPKDb_Fo",
+   "kind": "video",
+   "source": "大雷早上好",
+   "source_url": "https://www.youtube.com/@dalei2025",
+   "title": "Copilot 寫完，我敢直接發嗎？｜大雷 11 月 AI 製作復盤",
+   "url": "https://www.youtube.com/watch?v=OQ1xPKDb_Fo",
+   "published": "2026-11-29T08:22:27+00:00",
+   "basis": "transcript",
+   "brief_zh": "大雷认为，AI 做出来的通知、画面和旁白交出去前，必须自己核对一遍，最好让对方先说出他看到了什么，再回头改卡住的那一句。",
+   "background_zh": "大雷是中文 AI 频道主，这期回顾自己 11 月剪的片子。起因是微软演示了 Copilot 写通知，邮件写周四、PPT 写周五，他借这个情境讲 AI 做到哪一步、哪些地方要自己看一眼。",
+   "conclusion_zh": "他会保留这些习惯：先回到原始出处，再动手改；用观众的位置检查，找到没听懂的那一秒。给观众的建议是，下次把 AI 做的文件、邮件或视频交给别人时，不要在旁边解释，先让对方说他看到了什么、打算做什么，听他卡在哪一步，再回去把那句说清楚。12 月他打算多用真人口播，把“为什么这么选”讲出来。",
+   "brief_en": "DaLei says that before handing over anything AI has made, such as a notice, a video or a narration, you should check it yourself. He suggests asking the other person to say what they see first, then fixing the step where they get stuck.",
+   "background_en": "DaLei is a Chinese-language AI channel host. In this episode he looks back at videos he edited in November. The trigger is a Microsoft demo in which Copilot writes a notice with Thursday in the email and Friday in the slides. He uses it to ask how far AI gets and where a person still has to look.",
+   "conclusion_en": "He will keep these habits: go back to the original source before editing, and check from the viewer's seat to find the second that did not land. His advice is that when you hand over AI-made files, emails or videos, you should not explain beside the person. Ask them what they see and what they plan to do, note where they get stuck, then fix that line. In December he plans to record more real-person narration explaining why he made each choice.",
+   "points_zh": [
+    "查消息时，能确定到哪一步就只说到哪一步。有观众问 Gestalt 是不是某个模型，他当时找不到能把两个名字对上的官方资料，所以回答还不能确定。他还提到，社区里三篇文章看起来是三个人在说，其实第三篇引用第二篇，第二篇指向第一篇，源头是同一份。他会把榜单里的那一行原文放给观众看，让人知道哪句能引用，哪句还要等。",
+    "给观众看的东西要让画面自己说话，而不是只让人信他的话。他用 Claude Fable 5.2 的赛车演示举例，只挑一个弯：改之前跑一遍，改之后再跑一遍，放在一起对比。这次他只放了作者原来的出弯画面，放宽后的版本等真正有了再比。",
+    "AI 生成的多份文件要先核对关键信息再发出。以 Copilot Projects 为例，他用一份虚构的培训材料，先找 Word 和 PPT 里的两处日期，再看谁负责发通知，最后把两份给同事看。日期不一致就先改日期，封面颜色之类以后再说，发出前还要都看一眼。文中的 Copilot 和 Teams 画面都是微软的示范。",
+    "声音和停顿也是内容的一部分。微软 Teams 逐段口译的示范里，英语说完会停一下，日语翻译才接上，他特意保留这一下，因为听到停顿才知道前一个人真正说完了。他自己的无旁白样片，第一版只放了音乐，后来补上雨声、电车声，每日奇观里则留着隧道里的摩托车声。",
+    "观众说没听懂时，他回去逐刀找原因。有人在 Sonnet Next 那期留言“不知所云”。他回看后发现两处：嘴上说的模型，画面已经从赛车换成另一个游戏；嘴上讲“电脑收了多少资料”，画面却在“发送请求”，眼睛看到发、耳朵听到收。他的做法是把说法改成对得上画面，并用手机像观众一样听一遍口播、音乐和原声：该听人说话时音乐压小，有鼓点盖住字就从那几个字重听，不用整段重做。"
+   ],
+   "points_en": [
+    "When checking a news item, he says only as much as can be confirmed. A viewer asked whether Gestalt is a certain model. He could not find an official source linking the two names, so he said it was not confirmed. He also noted that three community articles looked like three voices, but the third cited the second and the second pointed to the first, so they shared one source. He shows the original line from the ranking page, so viewers know which statements can be cited and which must wait.",
+    "He wants the picture to make the point instead of asking viewers to trust his words. In the Claude Fable 5.2 racing demo he picks one corner: run it before the change, run it after and compare the two. In this video he shows only the author's original exit from the corner. The widened version is left for a real comparison once it exists.",
+    "With several AI-made documents, he checks the key facts before sending. In the Copilot Projects example he uses an invented training course. He finds the two dates in the Word file and the slides, checks who sends the notice, and shows both files to a colleague. If the dates differ, he fixes them first and leaves things like cover colour for later. The Copilot and Teams screens are Microsoft's demos.",
+    "Sound and pauses are part of the content. In the Microsoft Teams segment-by-segment interpretation demo, the English speaker finishes and pauses before the Japanese interpretation starts. He keeps the pause because it tells you the first speaker has really finished. His silent sample clip first used only music. He later added rain and tram sounds, and in the daily wonder piece he kept the motorbike sound in a tunnel.",
+    "When a viewer does not understand, he goes back and finds the exact cut. A viewer commented \"不知所云\" on the Sonnet Next episode. On review he found two problems. His voice named a model while the picture had switched from the racing game to another game. His voice said the computer had received data while the screen showed a request being sent, so eyes saw sending and ears heard receiving. He rewrites the line to match the picture. He also listens on a phone like a viewer, with narration, music and original sound: music goes down when someone speaks, and if a drumbeat covers words, he restarts from those words and does not rebuild the whole segment."
+   ],
+   "topics": [
+    "AI workflow",
+    "Microsoft Copilot",
+    "Video editing"
+   ]
+  },
+  {
    "id": "yt-i2b1kfZ37c4",
    "kind": "video",
    "source": "Nodus Labs",
@@ -74,5 +109,5 @@
    ]
   }
  ],
- "generated_at": "2026-11-29T05:20:29.326884+00:00"
+ "generated_at": "2026-11-29T09:29:42.698522+00:00"
 }
