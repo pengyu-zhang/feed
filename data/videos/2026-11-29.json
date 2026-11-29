@@ -2,6 +2,109 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "yt-TxTvE73UWqE",
+   "kind": "video",
+   "source": "氪學家",
+   "source_url": "https://www.youtube.com/@kexue",
+   "title": "王不见王！Fable 5.2 与 6.2 Astra 巅峰对决 谁才是真智能 | Claude Fable 5.2 vs GPT 6.2 Astra vs Gemini 4 Neon 旗舰模型测评",
+   "url": "https://www.youtube.com/watch?v=TxTvE73UWqE",
+   "published": "2026-11-29T12:00:19+00:00",
+   "basis": "transcript",
+   "brief_zh": "同样的5米掉蛋吸管挑战，Claude Fable 5.2 的3D游戏做得最好，但在10分钟开放式解题中是 GPT 6.2 Astra 胜出：它测试了3万多种方案，找到16根吸管的三星方案。",
+   "background_zh": "UP主不想看官方跑分，想用更直观的方式比较三个旗舰模型：Claude Fable 5.2（开中等档）、GPT 6.2 Astra（开高档）和 Google Gemini 4 Neon（开极高档，视频字幕里写作\"Nio/Nim\"，名称按标题与简介为准）。测试分两轮，一轮是从零写3D掉蛋游戏，一轮是解一道用吸管保护鸡蛋的开放式题目。",
+   "conclusion_zh": "UP主原本预期 Fable 5.2 会碾压，结果它写游戏最好，闯关却输给 Astra 6.2，方案数量差了一个数量级以上。他认为 Gemini 4 Neon 面对强对手并没有落太大下风，比之前的 3.8 进步很大，也更耐用。他强调测试只是特定模型、档位和条件下的结果，模型迭代很快，不能当作永久结论。",
+   "brief_en": "In the same 5-metre egg-drop straw challenge, Claude Fable 5.2 built the best 3D game, but GPT 6.2 Astra won the 10-minute open-ended problem by testing over 30,000 designs and finding a 16-straw three-star solution.",
+   "background_en": "The creator did not want to use official benchmark scores. He compared three flagship models: Claude Fable 5.2 (medium setting), GPT 6.2 Astra (high) and Google Gemini 4 Neon (extra high; the subtitles spell it \"Nio\" or \"Nim\"). The test had two rounds: writing a 3D egg-drop game from scratch, then solving an open-ended straw-protection problem.",
+   "conclusion_en": "The creator expected Fable 5.2 to win clearly. It made the best game but lost the challenge to Astra 6.2 by more than an order of magnitude in designs tested. He thinks Gemini 4 Neon did not fall far behind strong rivals, improved a lot over 3.8 and is durable in use. He says the results hold only for these models, settings and conditions, and models change fast, so they are not a lasting verdict.",
+   "points_zh": [
+    "第一轮写游戏，Fable 5.2 最好，Gemini 4 Neon 居中，GPT 6.2 Astra 最差。UP主打分：Fable 90分，Gemini 75分，Astra 不及格。Fable 用了约半个小时，做了10关，有风和草地、橡胶、木地板、水泥等不同地面，可以对称批量粘吸管，能调角度，穿模会提示，剪刀操作直观，剪下的吸管还能继续用。Gemini 用时最长，约50分钟写游戏，再加十多分钟调试，共9关，也有风和地面设定，但界面辅助线多，胶带只能贴在固定连接点，剪开后还要手动移除，并且有吸管穿进鸡蛋的穿模问题。Astra 最快，约18分钟，共4关，场景最简单，操作不直观，加吸管时也会穿模。",
+    "第二轮的题目由另一个不相关的网页版 GPT 出题：鸡蛋从5米落下，最多24根吸管，鸡蛋不碎，峰值受力不超过极限的60%（约17牛）才算三星，每个模型限时10分钟，吸管越少越好。出题 GPT 自己给的参考方案用了24根吸管。三个模型都基于 Fable 做的游戏版本去跑。",
+    "Astra 在这一轮胜出。10分钟内它给出三个方案：15根的实测会碎，16根的拿到三星（峰值受力15.1牛，上方6根管用来控制平衡，下方两层缓冲各5根），另有一个只用3根吸管的两星方案（蛋壳未碎，峰值24.6牛）。追问后得知它至少测试了31,466种方案，日志记录34,721次有结果的测试，保留1362个过关方案，其中94个三星、1268个两星。UP主把它的胜出归因于试得多，即\"大力出奇迹\"。",
+    "Fable 5.2 和 Gemini 4 Neon 都没有拿到三星，只有两星方案。Fable 找到18个两星方案（10根吸管的有13种，13根、14根各2种，20根1种），峰值基本在23牛以上，最低约24牛。它10分钟内模拟了8740种方案，用了五种方法，但所有过关方案都是多层吸管接吸管的结构。Gemini 跑了1498种方案，试了三个方向，得到4个两星方案，最好的峰值约19到20牛，用了22根吸管。另有一个18根的方案，实测峰值20.79牛。",
+    "两个模型自己解释了为什么试得少：Fable 说前6分钟算力用错了方向，Gemini 说把90%的算力花在了无效动画上。",
+    "UP主补充了一个说法，并强调是\"据说\"：写游戏在11月23日，闯关测试在11月27日，期间有传闻称 OpenAI 最初放出的 Astra 6.2 并不是真正的 6.2，所以游戏做得差可能与此有关。他也提到 OpenAI 模型用一段时间后会变弱的感觉。他说这些只是听到的消息，不是定论。"
+   ],
+   "points_en": [
+    "In round one, Fable 5.2 made the best game, Gemini 4 Neon was in the middle and GPT 6.2 Astra was the weakest. The creator gave Fable 90, Gemini 75 and Astra a failing grade. Fable took about 30 minutes and made 10 levels with wind and different grounds (grass, rubber, wood, concrete). It can attach several straws symmetrically, adjust angles, warn about clipping and let the user reuse cut straws. Gemini took the longest, about 50 minutes plus over 10 minutes of debugging. It has 9 levels with wind and ground types, but the interface has many guide lines, tape can only go on fixed joints, cut straws must be removed by hand and straws clip into the egg. Astra was the fastest at about 18 minutes. It has 4 levels, the plainest scene and unintuitive controls, and straws also clip.",
+    "The round-two problem was set by a separate web-based GPT. The egg falls 5 metres, at most 24 straws may be used, the egg must not break and peak force must stay under 60% of the limit (about 17 N) for three stars. Each model had 10 minutes and should use as few straws as possible. The setter's own reference answer used 24 straws. All three models ran the problem on the game version built by Fable.",
+    "Astra won this round. Within 10 minutes it gave three designs. The 15-straw design broke the egg in the creator's test. The 16-straw design earned three stars with a peak force of 15.1 N: six straws on top for balance and two buffer layers of five straws below. The third used only 3 straws and earned two stars, with an intact shell but a 24.6 N peak. When asked, Astra said it had tested at least 31,466 designs. Its log held 34,721 results and kept 1,362 passing designs, of which 94 were three-star and 1,268 were two-star. The creator attributes the win to brute force at scale.",
+    "Fable 5.2 and Gemini 4 Neon found only two-star designs. Fable found 18 (13 with 10 straws, 2 with 13, 2 with 14 and 1 with 20), mostly above 23 N, and its lowest-force design reached about 24 N. It simulated 8,740 designs with five methods, and all passing designs were multi-layer straw-on-straw frames. Gemini ran 1,498 designs in three directions and found 4 two-star designs. Its best was about 19 to 20 N with 22 straws, and an 18-straw design measured 20.79 N.",
+    "The two models gave their own reasons for testing fewer designs. Fable said it spent the first 6 minutes on the wrong direction. Gemini said it put 90% of its compute into useless animation.",
+    "The creator added a rumour, which he stressed was hearsay. He had the games written on 23 November and ran the challenge on 27 November. He heard that the Astra 6.2 OpenAI first released was not the real 6.2, which might explain the weak game. He also said OpenAI models seem to get weaker after some time of use. He presented this only as something he heard, not as fact."
+   ],
+   "topics": [
+    "LLM evaluation",
+    "AI coding",
+    "Model comparison"
+   ]
+  },
+  {
+   "id": "yt-cjNXBptVW1o",
+   "kind": "video",
+   "source": "大雷早上好",
+   "source_url": "https://www.youtube.com/@dalei2025",
+   "title": "Claude Code × Codex｜窗外萬物在動：雨夜車窗、鳥群與會開花的墨｜每日奇觀 02・原聲",
+   "url": "https://www.youtube.com/watch?v=cjNXBptVW1o",
+   "published": "2026-11-29T10:50:42+00:00",
+   "basis": "transcript",
+   "brief_zh": "这支视频是无旁白的原声集锦，把写实 AI 场景和程序动画剪在一起，配上各作品自带的音乐与音效；文字稿内容与画面无关，看不出实际的讲解。",
+   "background_zh": "频道“大雷早上好”的“每日奇观”系列第 2 期，用 Claude Code 和 Codex 做出的作品为主题。简介列出雨夜车窗、鸟群、水面墨滴和“让光倒流”四个段落，并标明全片无旁白。",
+   "conclusion_zh": "视频没有给出结论或观点，只是展示这些作品。简介里另附了第一期原声集锦的链接。",
+   "brief_en": "This video is a narration-free sound compilation that cuts realistic AI scenes together with programmatic animations, set to each work's own music and sound. The transcript does not match the visuals, so it shows no actual explanation.",
+   "background_en": "It is episode 2 of the \"Daily Wonders\" series on the channel 大雷早上好, built around works made with Claude Code and Codex. The description lists four segments (a rainy night window, a flock of birds, an ink drop on water, and \"Let the light run backward\") and states that the video has no narration.",
+   "conclusion_en": "The video states no conclusion or argument. It only presents the works. The description links to the first sound compilation episode.",
+   "points_zh": [
+    "视频按简介分为五段：开场高光（00:00）、窗外入夜（00:20）、一群鸟，一道浪（01:08）、一滴墨开花（01:56）、让光倒流（02:43）。内容依次是夜车窗外的雨和烟火，鸟群在空中聚成浪形，水面一滴墨慢慢开成花。",
+    "画面把写实的 AI 生成场景与程序动画剪在一起，并保留雨刷、骨牌、浪声和作品自己的配器。简介说明场景是虚构的 AI 生成画面，素材和声音均为剪辑节选。",
+    "作品来自几位作者：Lemomo 的 Lemo-Opuscar（Twenty Thousand Dominoes）、Vincent Wei 的 Liquid Motion、Seven Eves 的 Window Seat、Roost、Nonpareil，以及 Nicolas Chapuis 与 Codex 的 Aftertouch。窗景、海浪、灯船、云海和星空等 AI 生成画面来自 CreateThat。简介还逐项列出了各自的授权，包括 MIT、CC BY 4.0、CC BY 3.0 和 CC0。",
+    "提供的文字稿是自动识别出的英文，内容是零散的对话和重复的句子，与简介描述的画面和音乐对不上，应该是把配乐或音效误识别成了语音。因此文字稿不能用来判断视频内容，以上都依据标题和简介。"
+   ],
+   "points_en": [
+    "The video has five segments, according to the description: a highlight opening (00:00), night falling outside the window (00:20), a flock of birds forming a wave (01:08), an ink drop blooming (01:56) and making light run backward (02:43). The scenes are rain and fireworks outside a night train window, birds gathering into a wave shape in the air, and one drop of ink slowly opening into a flower on water.",
+    "The visuals combine realistic AI-generated scenes with programmatic animation. They keep the wipers, dominoes, wave sounds and each work's own instrumentation. The description says the scenes are fictional AI-generated footage and that the materials and sounds are excerpts.",
+    "The works come from several authors: Lemo-Opuscar (Twenty Thousand Dominoes) by Lemomo, Liquid Motion by Vincent Wei, Window Seat, Roost and Nonpareil by Seven Eves, and Aftertouch by Nicolas Chapuis with Codex. The AI-generated window views, waves, lightship, sea of clouds and starry sky come from CreateThat. The description lists each licence, including MIT, CC BY 4.0, CC BY 3.0 and CC0.",
+    "The supplied transcript is auto-generated English made of scattered dialogue and repeated sentences. It does not match the scenes and music in the description, so it was probably produced by misrecognising the music or sound effects as speech. It cannot be used to judge the video's content, and the points above rely on the title and description."
+   ],
+   "topics": [
+    "AI video",
+    "Claude Code",
+    "Codex"
+   ]
+  },
+  {
+   "id": "yt-ONVs_n1lfbU",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "How Hungarian-Ukrainian Relations Are On the Mend",
+   "url": "https://www.youtube.com/watch?v=ONVs_n1lfbU",
+   "published": "2026-11-29T10:30:30+00:00",
+   "basis": "transcript",
+   "brief_zh": "在 Péter Magyar 取代 Orbán 之后，匈牙利与乌克兰关系明显回暖：少数民族权利、能源合作和乌克兰入欧三个方面都有进展。",
+   "background_zh": "2022 年起，Viktor Orbán 政府作为普京的盟友，一再阻挠、拖延欧盟对乌克兰的援助，并反对制裁俄罗斯。今年选举中 Orbán 落败，11 月 24 日（周二）匈牙利新总理 Magyar 与泽连斯基在乌克兰外喀尔巴阡地区会面，讨论贸易与安全。",
+   "conclusion_zh": "视频认为新的关系对双方都有利：乌克兰获得更清晰的入欧路径；Magyar 通过谈判拿到了 Orbán 多年没拿到的少数民族权利协议，还获得能源和交通方面的实际好处，同时保留了对乌克兰施压的能力。",
+   "brief_en": "After Péter Magyar replaced Viktor Orbán, Hungarian-Ukrainian relations have clearly improved in three areas: minority rights, energy cooperation and Ukraine's EU accession.",
+   "background_en": "From 2022, Orbán's government, an ally of Putin, repeatedly blocked and delayed EU support for Ukraine and opposed sanctions on Russia. Orbán lost this year's election. On Tuesday, new Hungarian Prime Minister Magyar met Zelensky in Ukraine's Transcarpathia region to discuss trade and security.",
+   "conclusion_en": "The video concludes that the new relationship benefits both sides. Ukraine gets a clearer route into the EU. Magyar won through negotiation a minority rights deal that Orbán failed to secure, gained practical energy and transport benefits, and kept Hungary's ability to pressure Ukraine.",
+   "points_zh": [
+    "Orbán 时期匈牙利对乌克兰持续施压，同时加深对俄能源依赖。据 Center for the Study of Democracy 的报告，到 2025 年俄罗斯原油占匈牙利石油进口的 92% 以上，战前为 61%。今年 2 月，Orbán 和斯洛伐克总理 Fico 暂停对乌克兰出口柴油，Orbán 还否决了欧盟 900 亿欧元对乌贷款和第 20 轮对俄制裁，理由是 Druzhba 输油管道的供油没有恢复。3 月他威胁切断对乌克兰的天然气供应，4 月大选前匈牙利官媒放大了塞尔维亚发现管道附近有爆炸物的说法，专家认为这可能是俄方的假旗行动。",
+    "外交与文化关系改善，核心是少数民族权利协议。Orbán 末期匈牙利曾拘捕为乌克兰作战的本国公民、封锁乌克兰新闻网站，并对三名据称威胁 Orbán 的乌克兰人实施入境禁令。Magyar 上台后转向支持乌克兰，在议会讲话中指出俄罗斯是袭击外喀尔巴阡的责任方。两国 6 月达成加强乌克兰境内匈牙利族人权利的协议，上月乌克兰议会通过，扩大其语言、教育和文化权利。这是 Orbán 多年来一直要求、并用来作为阻挠欧盟援助理由的事项。外喀尔巴阡地区约有 8 万匈牙利族人。",
+    "能源与基础设施合作恢复。4 月下旬，也就是 Magyar 击败 Orbán 不到两周后，乌克兰宣布 Druzhba 管道修复完毕并恢复输油。视频认为这相当于证明乌克兰此前确实在拖延修复以保持对 Orbán 的筹码。本周泽连斯基表示，双方就对乌克兰的天然气和柴油供应、匈牙利企业使用乌克兰储气设施，以及改建和新建边境口岸、开通直达列车等做出了具体安排。",
+    "匈牙利放弃对乌克兰入欧谈判的否决。作为乌克兰议会通过少数民族权利法的回报，匈牙利上周五正式宣布同意开启乌克兰入盟谈判剩余的两个谈判章节群。视频称这结束了多年的阻挠，并使匈牙利外交政策十多年来首次与欧盟一致。入盟谈判仍需数年，斯洛伐克甚至匈牙利将来仍可能再次动用否决权。"
+   ],
+   "points_en": [
+    "Under Orbán, Hungary pressured Ukraine while deepening its reliance on Russian energy. A report by the Center for the Study of Democracy says Russian crude made up over 92% of Hungary's oil imports by 2025, up from 61% before the invasion. In February, Orbán and Slovakia's PM Fico suspended diesel exports to Ukraine. Orbán also vetoed the EU's 90 billion euro loan and the 20th sanctions package, citing the Druzhba pipeline dispute. In March he threatened to cut gas supplies to Ukraine. In April, before the election, Hungarian state media amplified claims about explosives found near a gas pipeline in Serbia. Experts saw this as a possible Russian false flag operation.",
+    "Diplomatic and cultural ties have improved, centred on a minority rights deal. In Orbán's last year, Hungary moved to arrest a Hungarian citizen fighting for Ukraine, blocked Ukrainian news sites and imposed travel bans on three Ukrainians who allegedly threatened Orbán. Magyar has pivoted towards Ukraine and told parliament that Russia is responsible for the attacks on Transcarpathia. The two countries agreed a deal in June to strengthen the rights of Ukraine's Hungarian minority, and Ukraine's parliament passed it last month. It expands their language, education and cultural rights. Orbán had pushed for this for years and used it to justify blocking EU aid. Transcarpathia has about 80,000 ethnic Hungarians.",
+    "Energy and infrastructure cooperation has resumed. In late April, less than two weeks after Magyar beat Orbán, Ukraine said it had finished repairing the Druzhba pipeline and would resume pumping oil. The video says this is fairly solid evidence that Ukraine had been delaying repairs to keep leverage over Orbán. This week Zelensky said the two leaders made concrete plans on gas and diesel supplies to Ukraine, use of Ukrainian gas storage by Hungarian firms, reconstruction and construction of border crossings, and direct train routes.",
+    "Hungary has dropped its veto on Ukraine's EU accession talks. In return for the minority rights law, Hungary agreed to let the two remaining negotiating clusters open, and announced this last Friday. The video says this ends years of obstruction and aligns Hungarian foreign policy with the EU's for the first time in about 16 years. Years of negotiation remain, and Slovakia or even Hungary could use a veto again."
+   ],
+   "topics": [
+    "Hungary",
+    "Ukraine",
+    "EU enlargement"
+   ]
+  },
+  {
    "id": "yt-OQ1xPKDb_Fo",
    "kind": "video",
    "source": "大雷早上好",
@@ -109,5 +212,5 @@
    ]
   }
  ],
- "generated_at": "2026-11-29T09:29:42.698522+00:00"
+ "generated_at": "2026-11-29T12:37:55.626137+00:00"
 }
