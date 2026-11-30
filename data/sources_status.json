@@ -1,104 +1,103 @@
 {
  "Lil'Log": {
   "feed": "https://lilianweng.github.io/index.xml",
-  "ok": "2026-11-29T05:14:38.567531+00:00",
+  "ok": "2026-11-30T05:14:19.452278+00:00",
   "last_post": "2026-07-04T00:00:00+00:00"
  },
  "simonwillison.net": {
   "feed": "https://simonwillison.net/atom/everything/",
-  "ok": "2026-11-29T05:14:38.685656+00:00",
-  "last_post": "2026-11-28T17:45:40+00:00"
+  "ok": "2026-11-30T05:14:19.513704+00:00",
+  "last_post": "2026-11-29T23:58:09+00:00"
  },
  "jeffgeerling.com": {
   "feed": "https://www.jeffgeerling.com/blog.xml",
-  "ok": "2026-11-29T05:14:38.578684+00:00",
+  "ok": "2026-11-30T05:14:19.527314+00:00",
   "last_post": "2026-11-17T15:00:00+00:00"
  },
  "seangoedecke.com": {
   "feed": "https://www.seangoedecke.com/rss.xml",
-  "ok": "2026-11-29T05:14:38.973986+00:00",
-  "last_post": "2026-12-01T00:00:00+00:00"
+  "ok": "2026-11-30T05:14:19.659467+00:00",
+  "last_post": "2026-11-14T00:00:00+00:00"
  },
  "krebsonsecurity.com": {
   "feed": "https://krebsonsecurity.com/feed/",
-  "ok": "2026-11-29T05:14:38.517719+00:00",
+  "ok": "2026-11-30T05:14:19.430240+00:00",
   "last_post": "2026-11-18T02:52:04+00:00"
  },
  "daringfireball.net": {
   "feed": "https://daringfireball.net/feeds/main",
-  "ok": "2026-11-29T05:14:38.773063+00:00",
-  "last_post": "2026-11-24T19:12:09+00:00"
+  "ok": "2026-11-30T05:14:19.745971+00:00",
+  "last_post": "2026-11-29T18:00:05+00:00"
  },
  "ericmigi.com": {
   "feed": "https://ericmigi.com/rss.xml",
-  "ok": "2026-11-29T05:14:38.595911+00:00",
+  "ok": "2026-11-30T05:14:19.514941+00:00",
   "last_post": "2026-09-30T00:00:00+00:00"
  },
  "antirez.com": {
   "feed": "https://antirez.com/rss",
-  "ok": "2026-11-29T05:14:41.503071+00:00",
+  "ok": "2026-11-30T05:14:22.083189+00:00",
   "last_post": "2026-07-28T09:00:11+00:00"
  },
  "idiallo.com": {
   "feed": "https://idiallo.com/feed.rss",
-  "ok": "2026-11-29T05:14:38.754426+00:00",
+  "ok": "2026-11-30T05:14:19.716424+00:00",
   "last_post": "2026-11-19T07:27:09+00:00"
  },
  "maurycyz.com": {
   "feed": "https://maurycyz.com/index.xml",
-  "ok": "2026-11-29T05:14:39.313583+00:00",
+  "ok": "2026-11-30T05:14:20.233813+00:00",
   "last_post": "2026-11-08T00:00:00+00:00"
  },
  "pluralistic.net": {
   "feed": "https://pluralistic.net/feed/",
-  "ok": "2026-11-29T05:14:42.320349+00:00",
-  "last_post": "2026-11-28T13:15:44+00:00"
+  "ok": "2026-11-30T05:14:21.905805+00:00",
+  "last_post": "2026-11-18T08:28:46+00:00"
  },
  "shkspr.mobi": {
-  "ok": "2026-11-28T05:14:18.665651+00:00",
-  "last_post": "2026-11-27T12:34:56+00:00",
   "feed": "https://shkspr.mobi/blog/feed/",
-  "error": "unparseable feed: <unknown>:94:2: mismatched tag"
+  "ok": "2026-11-30T05:14:20.321539+00:00",
+  "last_post": "2026-11-29T12:34:18+00:00"
  },
  "lcamtuf.substack.com": {
   "feed": "https://blog.coredump.cx/feed",
-  "ok": "2026-11-29T05:14:39.508602+00:00",
-  "last_post": "2026-11-14T08:36:24+00:00"
+  "ok": "2026-11-30T05:14:20.465400+00:00",
+  "last_post": "2026-11-29T23:28:54+00:00"
  },
  "mitchellh.com": {
   "feed": "https://mitchellh.com/feed.xml",
-  "ok": "2026-11-29T05:14:38.835748+00:00",
+  "ok": "2026-11-30T05:14:19.667179+00:00",
   "last_post": "2026-11-06T00:00:00+00:00"
  },
  "dynomight.net": {
   "feed": "https://dynomight.net/feed.xml",
-  "ok": "2026-11-29T05:14:40.025665+00:00",
+  "ok": "2026-11-30T05:14:20.353280+00:00",
   "last_post": "2026-11-26T00:00:00+00:00"
  },
  "utcc.utoronto.ca/~cks": {
   "feed": "https://utcc.utoronto.ca/~cks/space/blog/?atom",
-  "ok": "2026-11-29T05:14:39.729509+00:00",
+  "ok": "2026-11-30T05:14:20.187494+00:00",
   "last_post": "2026-02-15T03:54:10+00:00"
  },
  "xeiaso.net": {
   "feed": "https://xeiaso.net/blog.rss",
-  "ok": "2026-11-29T05:14:39.202143+00:00",
+  "ok": "2026-11-30T05:14:20.116046+00:00",
   "last_post": "2026-11-18T00:00:00+00:00"
  },
  "devblogs.microsoft.com/oldnewthing": {
   "feed": "https://devblogs.microsoft.com/oldnewthing/feed/",
-  "ok": "2026-11-29T05:14:38.998748+00:00",
+  "ok": "2026-11-30T05:14:19.779381+00:00",
   "last_post": "2026-11-25T15:00:00+00:00"
  },
  "righto.com": {
   "feed": "https://www.righto.com/feeds/posts/default",
-  "ok": "2026-11-29T05:14:40.755716+00:00",
+  "ok": "2026-11-30T05:14:20.955129+00:00",
   "last_post": "2026-11-08T16:12:25+00:00"
  },
  "lucumr.pocoo.org": {
   "feed": "https://lucumr.pocoo.org/feed.atom",
-  "ok": "2026-11-29T05:14:39.355332+00:00",
-  "last_post": "2026-11-09T00:00:00+00:00"
+  "ok": "2026-11-30T05:14:20.023138+00:00",
+  "last_post": "2026-11-28T00:00:00+00:00"
  },
  "garymarcus.substack.com": {
   "ok": "2026-11-28T05:14:18.736461+00:00",
@@ -112,191 +111,191 @@
  },
  "overreacted.io": {
   "feed": "https://overreacted.io/rss.xml",
-  "ok": "2026-11-29T05:14:39.371826+00:00",
+  "ok": "2026-11-30T05:14:20.365006+00:00",
   "last_post": "2026-09-18T00:00:00+00:00"
  },
  "timsh.org": {
   "feed": "https://timsh.org/rss/",
-  "ok": "2026-11-29T05:14:41.831541+00:00",
+  "ok": "2026-11-30T05:14:22.426906+00:00",
   "last_post": "2026-06-16T13:34:35+00:00"
  },
  "johndcook.com": {
   "feed": "https://www.johndcook.com/blog/feed/",
-  "ok": "2026-11-29T05:14:40.013678+00:00",
-  "last_post": "2026-11-28T22:48:04+00:00"
+  "ok": "2026-11-30T05:14:20.671167+00:00",
+  "last_post": "2026-11-30T01:57:03+00:00"
  },
  "gilesthomas.com": {
   "feed": "https://www.gilesthomas.com/feed/rss.xml",
-  "ok": "2026-11-29T05:14:42.340657+00:00",
-  "last_post": "2026-11-28T19:20:00+00:00"
+  "ok": "2026-11-30T05:14:22.095593+00:00",
+  "last_post": "2026-11-10T23:00:00+00:00"
  },
  "matklad.github.io": {
   "feed": "https://matklad.github.io/feed.xml",
-  "ok": "2026-11-29T05:14:39.854335+00:00",
+  "ok": "2026-11-30T05:14:20.656710+00:00",
   "last_post": "2026-10-29T00:00:00+00:00"
  },
  "derekthompson.org": {
   "feed": "https://www.theatlantic.com/feed/author/derek-thompson/",
-  "ok": "2026-11-29T05:14:41.104020+00:00",
+  "ok": "2026-11-30T05:14:21.323467+00:00",
   "last_post": "2026-10-01T11:00:00+00:00"
  },
  "evanhahn.com": {
   "feed": "https://evanhahn.com/feed.xml",
-  "ok": "2026-11-29T05:14:40.049663+00:00",
+  "ok": "2026-11-30T05:14:20.895364+00:00",
   "last_post": "2026-11-06T17:00:00+00:00"
  },
  "terriblesoftware.org": {
   "feed": "https://terriblesoftware.org/feed/",
-  "ok": "2026-11-29T05:14:40.242996+00:00",
+  "ok": "2026-11-30T05:14:21.296103+00:00",
   "last_post": "2026-11-11T18:23:50+00:00"
  },
  "rakhim.exotext.com": {
   "feed": "https://rakhim.exotext.com/rss.xml",
-  "ok": "2026-11-29T05:14:42.327811+00:00",
+  "ok": "2026-11-30T05:14:22.306355+00:00",
   "last_post": "2026-11-18T00:00:00+00:00"
  },
  "joanwestenberg.com": {
   "feed": "https://www.joanwestenberg.com/feed",
-  "ok": "2026-11-29T05:14:40.945755+00:00",
-  "last_post": "2026-11-18T21:42:06+00:00"
+  "ok": "2026-11-30T05:14:22.428453+00:00",
+  "last_post": "2026-11-29T22:07:58+00:00"
  },
  "xania.org": {
   "feed": "https://xania.org/feed",
-  "ok": "2026-11-29T05:14:42.079653+00:00",
+  "ok": "2026-11-30T05:14:22.405487+00:00",
   "last_post": "2026-08-30T19:40:00+00:00"
  },
  "micahflee.com": {
   "feed": "https://micahflee.com/rss/",
-  "ok": "2026-11-29T05:14:42.473681+00:00",
+  "ok": "2026-11-30T05:14:22.553790+00:00",
   "last_post": "2026-11-16T16:35:27+00:00"
  },
  "nesbitt.io": {
   "feed": "https://nesbitt.io/feed.xml",
-  "ok": "2026-11-29T05:14:42.438619+00:00",
-  "last_post": "2026-11-28T10:00:00+00:00"
+  "ok": "2026-11-30T05:14:22.498536+00:00",
+  "last_post": "2026-11-18T10:00:00+00:00"
  },
  "construction-physics.com": {
   "feed": "https://www.construction-physics.com/feed",
-  "ok": "2026-11-29T05:14:42.704856+00:00",
-  "last_post": "2026-11-28T18:16:29+00:00"
+  "ok": "2026-11-30T05:14:22.714164+00:00",
+  "last_post": "2026-11-14T16:09:38+00:00"
  },
  "tedium.co": {
   "feed": "https://feed.tedium.co/",
-  "ok": "2026-11-29T05:14:42.728711+00:00",
+  "ok": "2026-11-30T05:14:23.445303+00:00",
   "last_post": "2026-11-09T02:50:32+00:00"
  },
  "susam.net": {
   "feed": "https://susam.net/feed.xml",
-  "ok": "2026-11-29T05:14:42.750815+00:00",
+  "ok": "2026-11-30T05:14:23.147529+00:00",
   "last_post": "2026-11-23T00:00:00+00:00"
  },
  "entropicthoughts.com": {
   "feed": "https://entropicthoughts.com/feed.xml",
-  "ok": "2026-11-29T05:14:42.883538+00:00",
+  "ok": "2026-11-30T05:14:23.197702+00:00",
   "last_post": "2026-11-23T23:00:00+00:00"
  },
  "buttondown.com/hillelwayne": {
   "feed": "https://buttondown.com/hillelwayne/rss",
-  "ok": "2026-11-29T05:14:42.859718+00:00",
+  "ok": "2026-11-30T05:14:22.920345+00:00",
   "last_post": "2026-11-03T18:06:44+00:00"
  },
  "dwarkesh.com": {
   "feed": "https://www.dwarkesh.com/feed",
-  "ok": "2026-11-29T05:14:43.408116+00:00",
+  "ok": "2026-11-30T05:14:23.624011+00:00",
   "last_post": "2026-11-16T17:46:28+00:00"
  },
  "borretti.me": {
   "feed": "https://borretti.me/feed.xml",
-  "ok": "2026-11-29T05:14:42.991735+00:00",
+  "ok": "2026-11-30T05:14:22.791042+00:00",
   "last_post": "2026-11-20T13:00:00+00:00"
  },
  "wheresyoured.at": {
   "feed": "https://www.wheresyoured.at/rss/",
-  "ok": "2026-11-29T05:14:43.561186+00:00",
+  "ok": "2026-11-30T05:14:23.202082+00:00",
   "last_post": "2026-11-17T15:43:58+00:00"
  },
  "jayd.ml": {
   "feed": "https://jayd.ml/feed.xml",
-  "ok": "2026-11-29T05:14:43.373141+00:00",
-  "last_post": "2026-11-14T08:55:00+00:00"
+  "ok": "2026-11-30T05:14:22.838733+00:00",
+  "last_post": "2026-11-29T08:55:00+00:00"
  },
  "minimaxir.com": {
   "feed": "https://minimaxir.com/index.xml",
-  "ok": "2026-11-29T05:14:43.706802+00:00",
+  "ok": "2026-11-30T05:14:23.037203+00:00",
   "last_post": "2026-10-25T21:00:00+00:00"
  },
  "geohot.github.io": {
   "feed": "https://geohot.github.io/blog/feed.xml",
-  "ok": "2026-11-29T05:14:43.012245+00:00",
-  "last_post": "2026-11-17T16:00:00+00:00"
+  "ok": "2026-11-30T05:14:22.883932+00:00",
+  "last_post": "2026-11-28T21:00:00+00:00"
  },
  "paulgraham.com": {
   "feed": "http://www.aaronsw.com/2002/feeds/pgessays.rss",
-  "ok": "2026-11-29T05:14:43.492460+00:00"
+  "ok": "2026-11-30T05:14:23.284361+00:00"
  },
  "filfre.net": {
   "feed": "https://www.filfre.net/feed/",
-  "ok": "2026-11-29T05:14:43.979323+00:00",
+  "ok": "2026-11-30T05:14:24.000807+00:00",
   "last_post": "2026-11-06T15:34:48+00:00"
  },
  "blog.jim-nielsen.com": {
   "feed": "https://blog.jim-nielsen.com/feed.xml",
-  "ok": "2026-11-29T05:14:43.289752+00:00",
+  "ok": "2026-11-30T05:14:23.190423+00:00",
   "last_post": "2026-11-18T19:00:00+00:00"
  },
  "dfarq.homeip.net": {
   "feed": "https://dfarq.homeip.net/feed/",
-  "ok": "2026-11-29T05:14:43.756029+00:00",
-  "last_post": "2026-11-28T12:00:20+00:00"
+  "ok": "2026-11-30T05:14:23.457574+00:00",
+  "last_post": "2026-11-29T12:00:57+00:00"
  },
  "jyn.dev": {
   "feed": "https://jyn.dev/atom.xml",
-  "ok": "2026-11-29T05:14:46.218012+00:00",
+  "ok": "2026-11-30T05:14:25.492123+00:00",
   "last_post": "2026-11-21T00:00:00+00:00"
  },
  "geoffreylitt.com": {
   "feed": "https://www.geoffreylitt.com/feed.xml",
-  "ok": "2026-11-29T05:14:43.764288+00:00",
+  "ok": "2026-11-30T05:14:23.562306+00:00",
   "last_post": "2026-07-02T10:00:00+00:00"
  },
  "downtowndougbrown.com": {
   "feed": "https://www.downtowndougbrown.com/feed/",
-  "ok": "2026-11-29T05:14:43.814257+00:00",
+  "ok": "2026-11-30T05:14:23.605877+00:00",
   "last_post": "2026-10-03T05:50:45+00:00"
  },
  "brutecat.com": {
   "feed": "https://brutecat.com/rss.xml",
-  "ok": "2026-11-29T05:14:44.256132+00:00",
+  "ok": "2026-11-30T05:14:23.869533+00:00",
   "last_post": "2026-06-11T00:00:00+00:00"
  },
  "eli.thegreenplace.net": {
   "feed": "https://eli.thegreenplace.net/feeds/all.atom.xml",
-  "ok": "2026-11-29T05:14:44.130833+00:00",
+  "ok": "2026-11-30T05:14:23.526152+00:00",
   "last_post": "2026-11-11T03:25:00+00:00"
  },
  "abortretry.fail": {
   "feed": "https://www.abortretry.fail/feed",
-  "ok": "2026-11-29T05:14:45.955074+00:00",
+  "ok": "2026-11-30T05:14:24.747150+00:00",
   "last_post": "2026-10-04T22:09:15+00:00"
  },
  "fabiensanglard.net": {
   "feed": "https://fabiensanglard.net/rss.xml",
-  "ok": "2026-11-29T05:14:44.304789+00:00",
+  "ok": "2026-11-30T05:14:23.925771+00:00",
   "last_post": "2026-08-21T00:00:00+00:00"
  },
  "oldvcr.blogspot.com": {
   "feed": "https://oldvcr.blogspot.com/feeds/posts/default",
-  "ok": "2026-11-29T05:14:47.679515+00:00",
-  "last_post": "2026-11-10T06:23:17+00:00"
+  "ok": "2026-11-30T05:14:26.467233+00:00",
+  "last_post": "2026-11-30T04:20:45+00:00"
  },
  "bogdanthegeek.github.io": {
   "feed": "https://bogdanthegeek.github.io/blog/index.xml",
-  "ok": "2026-11-29T05:14:44.223882+00:00",
+  "ok": "2026-11-30T05:14:23.665232+00:00",
   "last_post": "2025-10-19T14:07:31+00:00"
  },
  "hugotunius.se": {
   "feed": "https://hugotunius.se/feed.xml",
-  "ok": "2026-11-29T05:14:44.710361+00:00",
+  "ok": "2026-11-30T05:14:24.041602+00:00",
   "last_post": "2026-11-14T00:00:00+00:00"
  },
  "gwern.net": {
@@ -307,26 +306,26 @@
  },
  "berthub.eu": {
   "feed": "https://berthub.eu/articles/index.xml",
-  "ok": "2026-11-29T05:14:46.164063+00:00",
-  "last_post": "2026-11-28T12:50:00+00:00"
+  "ok": "2026-11-30T05:14:25.395315+00:00",
+  "last_post": "2026-11-10T19:10:00+00:00"
  },
  "chadnauseam.com": {
   "feed": "https://chadnauseam.com/rss.xml",
-  "ok": "2026-11-29T05:14:44.491409+00:00"
+  "ok": "2026-11-30T05:14:24.076792+00:00"
  },
  "simone.org": {
   "feed": "https://simone.org/rss/",
-  "ok": "2026-11-29T05:14:44.645531+00:00",
+  "ok": "2026-11-30T05:14:24.072948+00:00",
   "last_post": "2026-10-21T16:14:51+00:00"
  },
  "it-notes.dragas.net": {
   "feed": "https://it-notes.dragas.net/feed/",
-  "ok": "2026-11-29T05:14:45.870646+00:00",
+  "ok": "2026-11-30T05:14:25.184531+00:00",
   "last_post": "2026-11-17T08:30:00+00:00"
  },
  "beej.us": {
   "feed": "https://beej.us/blog/rss.xml",
-  "ok": "2026-11-29T05:14:44.762455+00:00",
+  "ok": "2026-11-30T05:14:24.378332+00:00",
   "last_post": "2026-07-21T00:00:00+00:00"
  },
  "hey.paris": {
@@ -337,122 +336,122 @@
  },
  "danielwirtz.com": {
   "feed": "https://danielwirtz.com/rss.xml",
-  "ok": "2026-11-29T05:14:44.989049+00:00",
+  "ok": "2026-11-30T05:14:24.376332+00:00",
   "last_post": "2025-11-21T08:11:00+00:00"
  },
  "matduggan.com": {
   "feed": "https://matduggan.com/rss/",
-  "ok": "2026-11-29T05:14:46.316825+00:00",
+  "ok": "2026-11-30T05:14:25.788304+00:00",
   "last_post": "2026-11-13T14:16:16+00:00"
  },
  "refactoringenglish.com": {
   "feed": "https://refactoringenglish.com/index.xml",
-  "ok": "2026-11-29T05:14:45.630567+00:00",
+  "ok": "2026-11-30T05:14:25.194512+00:00",
   "last_post": "2026-10-07T00:00:00+00:00"
  },
  "worksonmymachine.substack.com": {
   "feed": "https://worksonmymachine.ai/feed",
-  "ok": "2026-11-29T05:14:46.650774+00:00",
+  "ok": "2026-11-30T05:14:25.986842+00:00",
   "last_post": "2026-05-24T16:12:49+00:00"
  },
  "philiplaine.com": {
   "feed": "https://philiplaine.com/index.xml",
-  "ok": "2026-11-29T05:14:45.990754+00:00",
+  "ok": "2026-11-30T05:14:25.239741+00:00",
   "last_post": "2025-04-21T00:00:00+00:00"
  },
  "steveblank.com": {
   "feed": "https://steveblank.com/feed/",
-  "ok": "2026-11-29T05:14:46.887510+00:00",
+  "ok": "2026-11-30T05:14:25.971591+00:00",
   "last_post": "2026-11-15T22:15:04+00:00"
  },
  "bernsteinbear.com": {
   "feed": "https://bernsteinbear.com/feed.xml",
-  "ok": "2026-11-29T05:14:46.677900+00:00",
+  "ok": "2026-11-30T05:14:25.793492+00:00",
   "last_post": "2026-11-21T00:00:00+00:00"
  },
  "danieldelaney.net": {
   "feed": "https://danieldelaney.net/feed",
-  "ok": "2026-11-29T05:14:46.245307+00:00",
+  "ok": "2026-11-30T05:14:25.505881+00:00",
   "last_post": "2025-10-30T00:00:00+00:00"
  },
  "troyhunt.com": {
   "feed": "https://www.troyhunt.com/rss/",
-  "ok": "2026-11-29T05:14:46.694224+00:00",
-  "last_post": "2026-11-16T07:09:38+00:00"
+  "ok": "2026-11-30T05:14:25.526232+00:00",
+  "last_post": "2026-11-30T04:14:45+00:00"
  },
  "herman.bearblog.dev": {
   "feed": "https://herman.bearblog.dev/feed/",
-  "ok": "2026-11-29T05:14:46.629658+00:00",
+  "ok": "2026-11-30T05:14:25.634056+00:00",
   "last_post": "2026-10-27T13:05:00+00:00"
  },
  "tomrenner.com": {
   "feed": "https://tomrenner.com/index.xml",
-  "ok": "2026-11-29T05:14:46.930082+00:00",
+  "ok": "2026-11-30T05:14:26.039548+00:00",
   "last_post": "2026-06-15T00:00:00+00:00"
  },
  "blog.pixelmelt.dev": {
   "feed": "https://blog.pixelmelt.dev/rss/",
-  "ok": "2026-11-29T05:14:46.984764+00:00",
+  "ok": "2026-11-30T05:14:26.510147+00:00",
   "last_post": "2026-08-15T02:50:29+00:00"
  },
  "martinalderson.com": {
   "feed": "https://martinalderson.com/feed.xml",
-  "ok": "2026-11-29T05:14:47.827730+00:00",
+  "ok": "2026-11-30T05:14:26.797694+00:00",
   "last_post": "2026-11-27T00:00:00+00:00"
  },
  "danielchasehooper.com": {
   "feed": "https://danielchasehooper.com/feed.xml",
-  "ok": "2026-11-29T05:14:46.844749+00:00",
+  "ok": "2026-11-30T05:14:25.991771+00:00",
   "last_post": "2026-01-07T00:00:00+00:00"
  },
  "chiark.greenend.org.uk/~sgtatham": {
   "feed": "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/feed.xml",
-  "ok": "2026-11-29T05:14:47.533287+00:00",
+  "ok": "2026-11-30T05:14:29.136858+00:00",
   "last_post": "2026-09-09T00:00:00+00:00"
  },
  "grantslatton.com": {
   "feed": "https://grantslatton.com/rss.xml",
-  "ok": "2026-11-29T05:14:48.543601+00:00",
+  "ok": "2026-11-30T05:14:27.303641+00:00",
   "last_post": "2026-05-25T20:01:38+00:00"
  },
  "experimental-history.com": {
   "feed": "https://www.experimental-history.com/feed",
-  "ok": "2026-11-29T05:14:48.604622+00:00",
+  "ok": "2026-11-30T05:14:27.170907+00:00",
   "last_post": "2026-11-10T17:21:43+00:00"
  },
  "anildash.com": {
   "feed": "https://www.anildash.com/feed.xml",
-  "ok": "2026-11-29T05:14:47.348688+00:00",
+  "ok": "2026-11-30T05:14:26.368070+00:00",
   "last_post": "2026-11-18T00:00:00+00:00"
  },
  "aresluna.org": {
   "feed": "https://aresluna.org/main.rss",
-  "ok": "2026-11-29T05:14:47.383412+00:00",
+  "ok": "2026-11-30T05:14:26.309512+00:00",
   "last_post": "2026-09-18T17:40:02+00:00"
  },
  "michael.stapelberg.ch": {
   "feed": "https://michael.stapelberg.ch/feed.xml",
-  "ok": "2026-11-29T05:14:49.307975+00:00",
+  "ok": "2026-11-30T05:14:28.126525+00:00",
   "last_post": "2026-09-06T07:00:00+00:00"
  },
  "miguelgrinberg.com": {
   "feed": "https://blog.miguelgrinberg.com/feed",
-  "ok": "2026-11-29T05:14:47.678506+00:00",
+  "ok": "2026-11-30T05:14:27.084623+00:00",
   "last_post": "2026-10-27T16:00:42+00:00"
  },
  "keygen.sh": {
   "feed": "https://keygen.sh/blog/feed.xml",
-  "ok": "2026-11-29T05:14:48.024108+00:00",
+  "ok": "2026-11-30T05:14:26.841692+00:00",
   "last_post": "2026-07-22T05:00:00+00:00"
  },
  "mjg59.dreamwidth.org": {
   "feed": "https://www.codon.org.uk/~mjg59/blog/index.xml",
-  "ok": "2026-11-29T05:14:48.237526+00:00",
+  "ok": "2026-11-30T05:14:27.452342+00:00",
   "last_post": "2026-10-30T18:03:47+00:00"
  },
  "computer.rip": {
   "feed": "https://computer.rip/rss.xml",
-  "ok": "2026-11-29T05:14:48.600959+00:00",
+  "ok": "2026-11-30T05:14:27.304288+00:00",
   "last_post": "2026-11-22T00:00:00+00:00"
  },
  "tedunangst.com": {

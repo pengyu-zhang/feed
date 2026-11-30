@@ -1,0 +1,433 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "id": "bd9426fa8c3c",
+   "kind": "blog",
+   "source": "oldvcr.blogspot.com",
+   "source_url": "https://oldvcr.blogspot.com",
+   "title": "Refurb weekend: Silicon Graphics Fuel ... times two",
+   "url": "https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html",
+   "published": "2026-11-30T04:20:45+00:00",
+   "basis": "full",
+   "brief_zh": "作者把自己的 SGI Fuel 工作站的损坏电源改装成标准 ATX 电源，并借此回顾了 Fuel 在 SGI 衰落期中的诞生背景。",
+   "background_zh": "作者最高配的 900MHz Fuel 又烧掉了一个库存新电源，他决定一劳永逸地改用 ATX 电源，同时检查另一台同样不能开机的 800MHz 备用机。这篇文章（已截断）先讲 Fuel 的历史，再介绍机器本身，改装步骤在被截断的部分。",
+   "conclusion_zh": "文本在介绍 VPro 显卡模块时被截断，没有出现电源改装的具体步骤和最终结果，所以作者的结论无从得知。",
+   "brief_en": "The author converts his failed Silicon Graphics Fuel power supply to a standard ATX unit, and first recounts how the Fuel came about during SGI's decline.",
+   "background_en": "The author's top-spec 900MHz Fuel has used up another new-old-stock power supply, so he wants to switch to ATX for good. He will also look at an inert 800MHz spare. The text is cut off after the history and a tour of the machine, so the repair steps are missing.",
+   "conclusion_en": "The text ends while it describes the VPro video module. It does not include the ATX conversion steps or the result, so the author's final position is not available.",
+   "points_zh": [
+    "SGI 在 1990 年代中后期接连决策失误，Fuel 是在这种背景下出现的。1992 年以 3.33 亿美元收购 MIPS，1996 年以 7.4 亿美元收购 Cray。同时 Windows NT 的 PC 和对手的 RISC 降价冲击市场，1997 年 CEO McCracken 因业绩警告和股价下跌四成被撤换。",
+    "继任者 Belluzzo 转向 Intel：1998 年宣布 x86 工作站加 Itanium 版 IRIX，1999 年推出 Visual Workstation，但硬件有缺陷且长期缺货。1999 年 7 月他与 Nvidia 达成专利互授，并转让 50 名图形工程师。8 月又宣布剥离 Cray 和 NT 部门，并逐步淘汰 IRIX。作者认为这些举动使 SGI 实际退出 GPU 市场，之后他离职去了 Microsoft。",
+    "接任的 Bishop 重新承诺 MIPS/IRIX。2000 年推出 Octane2 和 VPro 图形架构，以及 Origin 3000，2001 年推出 R14000。管理层认为不值得再做 O2+ 的低端继任者，于是基于 Origin 3000 做出代号 Asterix 的 Fuel，2002 年 1 月发布。",
+    "Fuel 采用 PC 风格的机箱和主板，有 5.25 英寸托架和 PCI 插槽，外观为红色，起价 11,495 美元。为避免冲击 Octane2，它被限制为单 CPU 和 4GB 内存，尽管硬件本身能支持更多。后来 Tezro 取代了 Octane2，支持四 CPU 和 8GB 内存。",
+    "作者介绍了自己的 Fuel：最高 900MHz 的 R16000A，由多个零件拼成。它没有板载声卡，所以装了 M-Audio Revolution 7.1。它的 PCI 插槽中下面两个是 64 位 66MHz，VPro 显卡模块用标准 DVI 接口。作者也提到 Fuel 的 CPU、SCSI、内存和总线比 Octane 系列快，但没有多处理器和内置音频。"
+   ],
+   "points_en": [
+    "SGI made a series of costly decisions in the mid and late 1990s, and the Fuel emerged from that period. It bought MIPS in 1992 for $333 million and Cray in 1996 for $740 million. Windows NT PCs and cheaper rival RISC systems then cut into sales, and CEO McCracken was removed in 1997 after a profit warning and a stock drop of over forty percent.",
+    "His successor Belluzzo turned toward Intel. He announced x86 workstations and an Itanium port of IRIX in 1998, and the Visual Workstation line shipped in 1999 with hardware flaws and long shortages. In July 1999 he agreed a patent deal with Nvidia that included a transfer of fifty graphics engineers. In August he announced spin-offs of Cray and the NT division and a phase-out of IRIX. The author says this ended SGI's practical role in the GPU market. Belluzzo then left for Microsoft.",
+    "Bishop, the next CEO, recommitted to MIPS and IRIX. SGI released the Octane2 with VPro graphics and the Origin 3000 in 2000, and the R14000 in 2001. Management saw little value in a low-end successor to the O2+, so SGI built the Fuel from the Origin 3000, under the codename Asterix. It launched in January 2002.",
+    "The Fuel used a PC-style case and logic board with 5.25-inch bays and PCI slots, in red, starting at $11,495. SGI limited it to one CPU and 4GB of RAM so that it would not take sales from the Octane2, although the hardware could do more. The Tezro later replaced the Octane2 and offered four CPUs and 8GB of RAM.",
+    "The author describes his own Fuel, which has a 900MHz R16000A assembled from several parts. It has no onboard audio, so he installed an M-Audio Revolution 7.1 card. The two lower PCI slots are 64-bit 66MHz, and the VPro module uses standard DVI ports. He notes that the Fuel has faster CPUs, SCSI, RAM and buses than the Octane, but no multiprocessor option and no built-in audio."
+   ],
+   "topics": [
+    "SGI",
+    "retrocomputing",
+    "hardware repair"
+   ]
+  },
+  {
+   "id": "62acd5eeafea",
+   "kind": "blog",
+   "source": "troyhunt.com",
+   "source_url": "https://troyhunt.com",
+   "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+   "url": "https://www.troyhunt.com/weekly-update-532/",
+   "published": "2026-11-30T04:14:45+00:00",
+   "basis": "short",
+   "brief_zh": "Troy Hunt 说，Claude 根据他自己的邮件写出的博文可读性很好，但他新的移动录制设备存在音画不同步的问题。",
+   "background_zh": "这是 Troy Hunt 第 532 期周更的简短说明（正文只有两段）。标题提到 HIBP CLI、MZK9-GH0 和 AI 泄露披露分析，但这些内容在给出的文本中没有展开。",
+   "conclusion_zh": "作者没有给出结论，只是请大家就口型不同步的原因提供想法。",
+   "brief_en": "Troy Hunt says a blog post that Claude wrote from his own emails reads very well, and that his new mobile video rig has a lip sync problem.",
+   "background_en": "This is a short note for Weekly Update 532, and the text has only two paragraphs. The title mentions the HIBP CLI, MZK9-GH0 and an AI analysis of breach disclosures, but the given text does not cover them.",
+   "conclusion_en": "He gives no conclusion. He only asks for suggestions about the lip sync problem.",
+   "points_zh": [
+    "Troy Hunt 读了一篇由 Claude 根据他自己的邮件写成的博文，觉得既熟悉又陌生。他认为 Claude 在可读性等方面做得很出色，也有很多人给出了类似评价。他还感叹 2026 年 AI 的进展有很多是他没预料到的。",
+    "他的新移动录制设备在音质和灯光上有明显改善，但口型与声音对不上。他不知道原因是在 YouTube 还是 DJI，请观众提出建议。"
+   ],
+   "points_en": [
+    "Troy Hunt found it odd to read a blog post written about his own emails, because it felt both familiar and foreign. He says Claude did an impressive job on readability and that many other people have said the same. He adds that AI progress in 2026 included much that he did not expect.",
+    "The audio quality and lighting on his new mobile rig are much better, but the lip sync is off. He does not know whether YouTube or DJI is at fault, and he asks viewers to send ideas."
+   ],
+   "topics": [
+    "AI",
+    "video production"
+   ]
+  },
+  {
+   "id": "dfabb8e02b65",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Extending the Riemann Hypothesis",
+   "url": "https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/",
+   "published": "2026-11-30T01:57:03+00:00",
+   "basis": "full",
+   "brief_zh": "Axiom Math 发表了一篇论文，用 Alpöge 证明广义黎曼猜想的方法，对扩展黎曼猜想在全实数域和 CM 域上取得了进展。",
+   "background_zh": "John D. Cook 先梳理了黎曼猜想的几个版本，再引出新进展。Levent Alpöge 曾宣布他与 Claude 合作发现了黎曼猜想的证明，并认为该方法可以推广到广义和扩展黎曼猜想。",
+   "conclusion_zh": "作者没有另下判断，只陈述了现状：新结果只覆盖全实数域和 CM 域，ERH 的一般情形没有被证明。",
+   "brief_en": "Axiom Math has posted a paper that uses Alpöge's method for the Generalized Riemann Hypothesis to make progress on the Extended Riemann Hypothesis for totally real fields and CM fields.",
+   "background_en": "John D. Cook first sets out the versions of the Riemann Hypothesis and then reports the new result. Levent Alpöge had announced that he and Claude found a proof of the Riemann Hypothesis, and he expected the method to extend to the Generalized and Extended versions.",
+   "conclusion_en": "The author gives no separate verdict. He reports that the new result covers only totally real fields and CM fields, so the general case of the Extended Riemann Hypothesis is not proved.",
+   "points_zh": [
+    "黎曼猜想（RH）说的是 ζ(s) 在临界带 0 < Re(s) < 1 内的零点都在直线 Re(s) = ½ 上。ζ 函数在每个负偶数处还有零点，叫平凡零点，所以不是所有零点的实部都是 ½。广义黎曼猜想（GRH）把级数里的分子换成狄利克雷特征 χ(n)，结论不变。",
+    "扩展黎曼猜想（ERH）把黎曼 zeta 函数换成数域 K 上的 Dedekind zeta 函数 ζK(s)，数域指有理数的有限次扩张。它猜测对所有数域 K，ζK(s) 在临界带内的零点都在 Re(s) = ½ 上。当 K = ℚ 时，它就回到黎曼 zeta 函数。ERH 蕴含 GRH。",
+    "Alpöge 在公告中说，他与 Claude 合作发现了 RH 的证明，方法容易推广到 GRH，预计时间足够时也能推广到 ERH。Axiom Math 的论文用他证明 GRH 的技巧向 ERH 推进，部分印证了这个预测。新证明不适用于所有数域，只适用于全实数域和 CM 域。"
+   ],
+   "points_en": [
+    "The Riemann Hypothesis says that all zeros of ζ(s) in the critical strip 0 < Re(s) < 1 lie on the line Re(s) = ½. The function also has zeros at every negative even integer, called trivial zeros, so not all zeros have real part ½. The Generalized Riemann Hypothesis replaces the numerators in the series with Dirichlet characters χ(n) and keeps the same conclusion.",
+    "The Extended Riemann Hypothesis replaces ζ(s) with the Dedekind zeta function ζK(s) for a number field K, which is a finite-degree extension of the rationals. It conjectures that for every number field K, all zeros of ζK(s) in the critical strip lie on Re(s) = ½. For K = ℚ it reduces to the Riemann zeta function. The Extended hypothesis implies the Generalized one.",
+    "Alpöge said in his announcement that he and Claude found a proof of the Riemann Hypothesis. He said the method extends easily to the Generalized version and, with more time, to the Extended version. The Axiom Math paper uses the techniques from his proof of the Generalized version to make progress toward the Extended one, which partly confirms his prediction. The new proof covers totally real number fields and CM fields, not all number fields."
+   ],
+   "topics": [
+    "Riemann Hypothesis",
+    "number theory",
+    "AI for math"
+   ]
+  },
+  {
+   "id": "c14e84e29b08",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "published": "2026-11-29T23:58:09+00:00",
+   "basis": "full",
+   "brief_zh": "Simon Willison 认为，编码智能体让敲代码这一项能力在淡化，但判断该做什么、如何权衡和保证质量的工程能力仍然必要。",
+   "background_zh": "Simon Willison 第二次上 Lenny Rachitsky 的播客，录制于 11 月 16 日，是四月那期的后续。他们谈了过去十二个月里编码智能体普及后软件工程的变化。这是一篇很短的链接帖，只摘录了他回答经验丰富的工程师是否还有必要这一问题的一段话。",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison says coding agents are making typing out code less important, but engineering skills such as judging what to build and weighing trade-offs are still needed.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Simon 说，了解能做什么、该做什么、各种取舍，以及如何保证性能和安全，都是工程师的职责，唯一在消退的是坐下来敲代码，而这恰恰是很多人最喜欢的部分。他说正因为自己有这些工程能力，才能那么快地驾驭这些工具，也很难想象不懂技术的人能做出不仅自己用、还适合别人用的好软件。"
+   ],
+   "points_en": [
+    "Simon says that knowing what is possible to build, what is a good idea, what the trade-offs are and how to make software performant and secure are all engineers' responsibilities. The only skill fading is typing out the code, which many people enjoy most. He says his engineering skills are why he can operate these tools so fast. He has trouble imagining a non-specialist producing software that is good for other people to use as well as for personal use."
+   ],
+   "topics": [
+    "coding agents",
+    "software engineering",
+    "podcast"
+   ]
+  },
+  {
+   "id": "a8464645b3c1",
+   "kind": "blog",
+   "source": "lcamtuf.substack.com",
+   "source_url": "https://blog.coredump.cx",
+   "title": "If it floats...",
+   "url": "https://blog.coredump.cx/p/if-it-floats",
+   "published": "2026-11-29T23:28:54+00:00",
+   "basis": "full",
+   "brief_zh": "作者用一连串短例子说明，浮点数的 NaN 和 Infinity 在 C、JavaScript 和不同 CPU 上的行为处处反直觉。",
+   "background_zh": "这是一篇半玩笑性质的文章。作者说自己喜欢浮点数，于是列出一些浮点运算和语言语义里的怪现象。",
+   "conclusion_zh": "文章没有正式结论，作者以玩笑口吻收尾，并提到自己在 Paged Out #009 第 42 页还有一篇相关文章。",
+   "brief_en": "The author uses a series of short examples to show that NaN and Infinity behave in counterintuitive ways across C, JavaScript and different CPUs.",
+   "background_en": "This is a half-joking post. The author says they like floats and lists odd cases from floating-point arithmetic and language semantics.",
+   "conclusion_en": "The post has no formal conclusion. The author ends in a joking tone and mentions a related article of theirs on page 42 of Paged Out #009.",
+   "points_zh": [
+    "NaN 和 Infinity 的相等性规则不同。NaN 永远不等于自己，比如 0 * 1e350 == 0 * 1e350 为 false；Infinity 永远等于自己，比如 1e350 == 1e350000 为 true。作者给出的理由是两者都代表多个互不相容的解。",
+    "NaN 通常会污染运算结果，但有例外。NaN * 0 得到 NaN，而 NaN ** 1e-350 却得到 1。另外 ~NaN == ~Infinity 为 true。",
+    "同一个 NaN 在 C 和 JavaScript 里的真假相反。C 把布尔表达式当数字，NaN 不是 0，所以 if (0/.0) 为真；JavaScript 里 NaN 为假。",
+    "JavaScript 的数字都是浮点数，会带来意外。start 为 1e16 时，i++ 加 1 不改变 i，循环不会结束。数组可以当稀疏哈希表用，foo[1e16] 和 foo[1e16 + 1] 指向同一个元素，NaN 也能当索引，且 NaN 和 NaN - 42 取到同一个值。",
+    "在 C 里 NaN 可以带正负号。作者给出的例子是，用 signbit(x / .0) 的结果能区分 x86 和 ARM，他称这是识别仿冒 CPU 的常见办法。"
+   ],
+   "points_en": [
+    "NaN and Infinity follow different equality rules. NaN is never equal to itself, so 0 * 1e350 == 0 * 1e350 is false. Infinity is always equal to itself, so 1e350 == 1e350000 is true. The author's reason for both is that each value stands for many incompatible solutions.",
+    "NaN usually taints the result of arithmetic, but there are exceptions. NaN * 0 gives NaN, while NaN ** 1e-350 gives 1. The post also shows that ~NaN == ~Infinity is true.",
+    "The truth value of NaN differs between C and JavaScript. C treats Boolean expressions as numbers and NaN is not 0, so if (0/.0) is true. In JavaScript NaN is false.",
+    "JavaScript numbers are all floats, which causes surprises. With start at 1e16, adding 1 does not change i, so the loop never ends. Arrays work as sparse hash tables, so foo[1e16] and foo[1e16 + 1] refer to the same element. NaN also works as an index, and NaN and NaN - 42 reach the same value.",
+    "In C, NaN can carry a sign. The author's example uses signbit(x / .0) to tell x86 from ARM, and calls this a common way to detect knock-off CPUs."
+   ],
+   "topics": [
+    "floating-point",
+    "JavaScript",
+    "C"
+   ]
+  },
+  {
+   "id": "ce156a41a2a4",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "sqlite-utils 4.2.2",
+   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "published": "2026-11-29T22:28:22+00:00",
+   "basis": "short",
+   "brief_zh": "sqlite-utils 发布了 4.2.2 版，是一次规模不小的 bug 修复版本，有十一位贡献者参与。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "sqlite-utils 4.2.2 is out. It is a fairly large bugfix release with eleven named contributors.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这个版本发布于 2026 年 11 月 29 日。Simon Willison 称它是相当大的一次 bug 修复，贡献者包括 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza、Pengyi Peng、Agustin Saiz、Yewan Moon、Zihan Dai、Tanbir Hossain Ramim、Peter Olkhovets 和 LucioLiu。原文没有列出具体修了哪些问题。"
+   ],
+   "points_en": [
+    "The release came out on 29 November 2026. Simon Willison calls it a pretty sizable bugfix release. The contributors are Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets and LucioLiu. The post does not list the specific fixes."
+   ],
+   "topics": [
+    "sqlite-utils",
+    "open source"
+   ]
+  },
+  {
+   "id": "4001b7ecad7c",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "The 5 a.m. lie: what high performers do instead of waking up early",
+   "url": "https://www.joanwestenberg.com/p/the-5-am-lie-what-high-performers",
+   "published": "2026-11-29T22:07:58+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为早上 5 点起床本身没有意义，关键是每天先做完唯一最重要的那件事，并在自己最能专注的时段去做。",
+   "background_zh": "网上的效率博主常说成功人士都 5 点起床，再配上一整套晨间仪式。作者想说明这类做法只是容易执行、容易衡量，并不等于有实质进展。",
+   "conclusion_zh": "作者的建议是每晚写下明天要先做的那件事，并在自己头脑最清醒的时段去做。如果那个时段从 5 点开始，就 5 点起床；如果从 10 点开始，就多睡一会儿。",
+   "brief_en": "The author argues that waking at 5 a.m. matters little. What counts is doing one most important task first, during the hours when you focus best.",
+   "background_en": "Productivity influencers often say successful people wake at 5 a.m. and follow a long morning routine. The author argues that such habits are easy to carry out and easy to measure, but do not by themselves mean real progress.",
+   "conclusion_en": "The author advises writing down tomorrow's first task each night and doing it in your most clear-headed hours. If those hours begin at 5 a.m., set the alarm for 5 a.m. If they begin at 10 a.m., hit snooze.",
+   "points_zh": [
+    "早起的价值在于不被打扰，不在于钟点。作者说很多成功的作者、创业者和程序员睡到 8 点，也有人 5 点起来只是查邮件。早起的创业者受益，是因为那时没有同事、客户和老板来打断，可以先做最难的任务。",
+    "每天只选一件最重要的任务，并且最先做。这件事通常是你一直在拖、没人催你做的事，比如写下一章、做定价页、给沉默的客户打电话。选两件的话，人多半只做容易的那件。其他事分为义务和日常维护，要放在它后面。",
+    "人们拖着不做它，是怕做得很差。回邮件不会出错，最重要的任务却要求你产出可能不够好的东西。早起这类技巧提供了容易衡量的输入，比如几点起床，用不着判断当天的工作有没有实质进展。",
+    "具体做法：前一晚写下明天的任务，要具体到坐下一分钟内就能开始。作者说这样第二天醒来常常已经有了初步思路。再用一周记录自己什么时候写得最好、最能解决难题，然后保护这段时间。作者说多数人每天只有大约 90 分钟到三小时能深度专注，早起不会增加这些时间，只会增加疲惫的时间。如果最佳时段恰好是 5 点，就设 5 点的闹钟，但要先保证睡够。",
+    "工作时的几条规则：开始前不看邮件、Slack、新闻和社交媒体；事先定好完成标准，达到就停；不要等状态好再开始，先写出糟糕的初稿；用纸条记下突然冒出的杂念，做完再处理；关掉无关标签页，固定音乐和座位，让开工尽量不费意志力。",
+    "做完那件事之后，其余时间可以随意。作者说判断一天成败只需问一句：我做了吗？下午 2 点在没睡好的情况下做完，就算做了；5 点起床却花四小时回邮件，就算没做。他说坚持一年，会留下章节、产品和销售方案，而不是 Instagram 帖子。"
+   ],
+   "points_en": [
+    "Early waking helps because of the lack of interruptions, not because of the hour. The author notes that many successful authors, entrepreneurs and programmers stay in bed until 8 a.m., and that some people rise at 5 a.m. only to check email. Early-rising entrepreneurs benefit because no colleague, customer or boss is asking for them yet, so they can start on the hardest task.",
+    "Pick one most important task each day and do it first. It is usually something you have been putting off and nobody is nagging you about, such as writing the next chapter, building a pricing page or calling a quiet customer. If you pick two, you will probably do the easier one. Everything else falls into obligations and maintenance, and comes after.",
+    "People avoid this task because they fear doing it badly. Answering email cannot go wrong, but the important task asks you to make something that may not be good. Habits like early waking give an easy input to measure, such as the wake-up time, so no one has to judge whether the day's work made progress.",
+    "The practical steps: write down tomorrow's task the night before, specific enough to start within a minute. The author says he often wakes with a rough idea of how to approach it. Track for a week when you write best and solve problems best, then guard those hours. The author says most people have about 90 minutes to three hours of deep focus a day. Waking earlier does not add to them and only adds tired hours. If your peak is at 5 a.m., set the alarm, but get enough sleep first.",
+    "A few rules for the work session: do not check email, Slack, news or social media first; define the finish line beforehand and stop when you reach it; do not wait for the right mood and write the poor first draft; jot stray thoughts on paper and deal with them later; close irrelevant tabs and use the same music and seat each time so that starting takes little willpower.",
+    "Once the task is done, the rest of the day can be messy. The author says the only question at day's end is whether you did it. A task finished at 2 p.m. after a bad night counts, and four hours of email after a 5 a.m. start does not. He says that doing this on most days for a year leaves you with chapters, products and sales pitches, while 5 a.m. clubbers have Instagram posts."
+   ],
+   "topics": [
+    "productivity",
+    "focus",
+    "habits"
+   ]
+  },
+  {
+   "id": "7bdce0a5fa56",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Block designs as matrices",
+   "url": "https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/",
+   "published": "2026-11-29T19:42:08+00:00",
+   "basis": "full",
+   "brief_zh": "理解量子区组设计的关键，是把区组设计看成它的关联矩阵，因为量子力学里可能不可交换的正是这类矩阵。",
+   "background_zh": "作者最近看到“量子区组设计”这个说法，读了 Gerhard Zauner 的论文《Quantum Designs》，想弄清这里面什么东西不可交换。这篇文章承接他前几周写的有限射影平面、组合设计和平衡不完全区组设计（BIBD）系列。",
+   "conclusion_zh": "作者的结论是，读完这篇关于关联矩阵的介绍，就具备了阅读 Zauner 论文的基础。",
+   "brief_en": "The author says the key to quantum block designs is to look at the matrices that represent block designs, since those are the matrices that may fail to commute.",
+   "background_en": "The author came across quantum block designs and read Gerhard Zauner's thesis \"Quantum Designs\". He wondered what fails to commute in that setting. This post follows his recent series on finite projective planes, combinatorial designs and balanced incomplete block designs (BIBD).",
+   "conclusion_en": "The author's position is that this introduction to incidence matrices prepares the reader to read Zauner's thesis.",
+   "points_zh": [
+    "区组设计可以写成矩阵。组合设计由点集 V 和区组集 B 组成，区组是 V 的子集。设 V 有 v 个点，B 有 b 个区组，就得到 v 行 b 列的关联矩阵 M：第 i 个点在第 j 个区组里，第 i 行第 j 列就是 1，否则为 0。作者认为这些矩阵与量子力学中的矩阵（更一般是线性算子）有联系，而它们相乘时可能不可交换。",
+    "Fano plane 是例子。它是 BIBD，参数为 (7, 3, 1)，每条线有 3 个点，每个点在 3 条线上，所以关联矩阵每列有三个 1，每行也有三个 1。文中举了绿线对应的列，在第 1、2、5 行为 1。",
+    "BIBD 的参数决定了矩阵的性质。BIBD 满足：V 有 v 个点，每个区组含 k 个点，每对点同在 λ 个区组中。区组数 b 和每个点所在的区组数 r 都可由这些参数算出。每列之和为区组大小，每行之和为 r。MMᵀ 的 (i, j) 项等于同时含第 i 和第 j 个点的区组数：i = j 时是 r，i ≠ j 时是 λ。",
+    "作者没有展开量子设计本身，只说读完这篇就可以去读 Zauner 的论文了。他还提到有一个范畴论框架能统一经典和量子区组设计。"
+   ],
+   "points_en": [
+    "A block design can be written as a matrix. A combinatorial design has a set of points V and a set of blocks B, where each block is a subset of V. If V has v elements and B has b elements, the incidence matrix M has v rows and b columns. Entry (i, j) is 1 if point i is in block j and 0 otherwise. The author says these matrices relate to the matrices (or linear operators) of quantum mechanics, and it is these that may not commute under multiplication.",
+    "The Fano plane is an example. It is a BIBD with parameters (7, 3, 1). Each line has three points and each point lies on three lines, so every column and every row of its incidence matrix has three 1s. The post gives the green line as an example, whose column has 1s in rows 1, 2 and 5.",
+    "The BIBD parameters fix the properties of the matrix. In a BIBD, V has v points, each block has k points, and every pair of points lies in λ blocks. The number of blocks b and the number r of blocks per point follow from these parameters. Each column sums to the block size and each row sums to r. Entry (i, j) of MMᵀ counts the blocks that contain both point i and point j. It equals r when i = j and λ when i ≠ j.",
+    "The author does not go into quantum designs themselves. He says this post prepares the reader for Zauner's thesis. He also notes that a categorical framework unifies classical and quantum block designs."
+   ],
+   "topics": [
+    "combinatorial designs",
+    "linear algebra",
+    "quantum"
+   ]
+  },
+  {
+   "id": "60fd17d3da0d",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Ladybird Is Now in Alpha",
+   "url": "https://ladybird.org/posts/alpha/",
+   "published": "2026-11-29T18:00:05+00:00",
+   "basis": "full",
+   "brief_zh": "Ladybird 浏览器发布 alpha 版，它使用完全从零开发的新引擎；Gruber 试用后认为它速度快、渲染正常，也确实独立，但作为日常浏览器还不够有吸引力。",
+   "background_zh": "Andreas Kling 宣布 Ladybird 进入 alpha 阶段，可在 macOS 和 Linux 下载。Daring Fireball 的作者 John Gruber 转载了公告并加上自己的试用感受。",
+   "conclusion_zh": "Gruber 的看法是，Ladybird 作为日常浏览器还谈不上吸引人，但网络上多一种实现是好事，尤其是它不由苹果、谷歌这类公司主导，真正独立。",
+   "brief_en": "Ladybird has entered alpha with a browser engine written from scratch. Gruber found it fast and accurate in rendering and truly independent, but not yet appealing for daily use.",
+   "background_en": "Andreas Kling announced that Ladybird is now in alpha, with downloads for macOS and Linux. John Gruber of Daring Fireball quoted the announcement and added his own impressions.",
+   "conclusion_en": "Gruber says Ladybird is not very appealing as a daily browser yet. He still thinks it is good for the web to have another implementation, especially one not led by companies like Apple and Google. He calls the project genuinely independent.",
+   "points_zh": [
+    "Ladybird 的引擎是自研的，不是任何现有引擎的分支。项目 FAQ 说明，它不使用 Blink、WebKit、Gecko 或其他浏览器引擎的代码，连 JavaScript 和 WebAssembly 引擎也是新写的。Kling 称浏览器外壳比较朴素，但能用。",
+    "这是 alpha 版，有些网站无法正常工作，也会崩溃。用户可以在浏览器内直接报告出问题的网站，崩溃后能先查看崩溃报告，再决定是否发送，隐私政策里有细节。",
+    "Gruber 试用了一小段时间：速度快，他试的网站看起来都渲染得没问题，资源占用似乎也不高。他认为现代浏览器引擎实际上只有 Gecko、WebKit 和 Blink 三个，而 Blink 在 2013 年从 WebKit 分出，WebKit 在 2003 年从 KHTML 分出，所以 Ladybird 是上世纪 90 年代以来第一个从零开始的渲染引擎。",
+    "Gruber 对实际使用体验不太满意：浏览器界面像 Chromium 系浏览器，标签页的关闭按钮在右侧，设置和关于页面是在标签页里用 HTML 渲染的，拖放似乎也不能用。"
+   ],
+   "points_en": [
+    "The engine is the project's own and is not a fork. The FAQ says it uses no code from Blink, WebKit, Gecko or any other engine, and the JavaScript and WebAssembly engines are also new. Kling calls the browser around the engine modest but functional.",
+    "This is an alpha, so some sites will not work and the browser will sometimes crash. Users can report a broken site from inside the browser. After a crash they can read the report and decide whether to send it. The privacy policy has the details.",
+    "Gruber tried it briefly. It was fast, the sites he tried seemed to render correctly, and it seemed efficient. He says there are only three modern engines (Gecko, WebKit and Blink), Blink forked from WebKit in 2013 and WebKit forked from KHTML in 2003. In his view Ladybird is the first new rendering engine from scratch since the 1990s.",
+    "Gruber is less happy with the practical experience. The browser chrome looks like a Chromium browser, with close buttons on the right of tabs and Settings and About pages rendered as HTML in tabs. Drag-and-drop does not seem to work."
+   ],
+   "topics": [
+    "browsers",
+    "Ladybird",
+    "web engines"
+   ]
+  },
+  {
+   "id": "0829d1a275d8",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Your family should have a shared two-factor authentication code",
+   "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+   "published": "2026-11-29T12:34:18+00:00",
+   "basis": "full",
+   "brief_zh": "家人之间可以共用一个 TOTP 验证码，在接到自称亲人的电话或短信时，让对方报出当前验证码来确认身份，以防“妈，我手机坏了”这类诈骗。",
+   "background_zh": "作者 Terence Eden 近来收到不少冒充子女的“Hi mum，我换了新号码”诈骗信息。他小时候家里有约定的暗号，用来防陌生人冒充接孩子，但暗号会被忘记或被偷听，所以他想用 TOTP 做更好的版本。",
+   "conclusion_zh": "作者认为这不是万无一失的办法，但它是给家庭聊天加一层防护的简单方式。要让它有用，得养成习惯，平时就先核对验证码，尤其是对老人和容易分心的孩子，不能只在紧急时才用。",
+   "brief_en": "Families can share one TOTP code and ask a caller who claims to be a relative to read out the current code. The author proposes this as a defence against \"Hi mum\" style scams.",
+   "background_en": "Author Terence Eden has recently received many \"Hi mum, this is my new number\" scam messages. His own family had a password when he was a child, to stop strangers posing as people sent to collect him. Passwords can be forgotten or overheard, so he suggests TOTP as a better version.",
+   "conclusion_en": "The author says the system is not foolproof, but it is a simple extra layer of protection for family chats. It works only as a habit. Families should check codes routinely, especially with elderly parents and easily distracted children, and not only in emergencies.",
+   "points_zh": [
+    "做法很简单：全家用同一个二维码，在各自的验证器 App 里添加，确保大家看到的数字完全一样。作者做了一个在浏览器本地运行、不向外发送数据的生成器（edent.codeberg.page 上的 Family-TOTP-QR-Generator）。接到自称家人的联系时，双方互相核对验证码即可。",
+    "核对时不必等验证码刷新。可以一个人报前半，另一个人报后半，攻击者猜中的概率约为千分之一，作者认为可以接受。骗子很容易嘴上说“对，验证码正确”却根本不知道码，所以双方都要自己报出一部分。",
+    "作者列出几种失效情形：存放验证码的设备被盗、解锁或被入侵，你验证的是码而不是人；有人被胁迫时仍会报出正确的码；中间人可以在双方之间转发验证码；全家共用一个码，成员之间可以互相冒充，给每个人单独设码又太麻烦。风险有多大取决于各人的处境。",
+    "时间同步和参数也要留意：验证码每 30 秒变一次，两部手机时间偏差大时可能对不上，接受前一个或后一个码是可以的。他的生成器提供 5 分钟或 10 分钟的码，但有些 App 不支持，注册时要确认所有设备显示一致。",
+    "声音和视频并不可靠。AI 克隆声音已经很容易，几年前还有用 AI 生成的公司高管在视频会议里骗走一名员工大笔转账的案例。如果有人真的丢了手机，还是需要别的方式去验证。"
+   ],
+   "points_en": [
+    "The method is simple. The whole family scans the same QR code into their authenticator apps and checks that every app shows the same number. The author built a generator that runs in the browser and sends no data anywhere (Family-TOTP-QR-Generator on edent.codeberg.page). When someone claims to be a relative, both sides compare codes.",
+    "The two sides do not need to wait for the code to roll over. One person can read half the code and the other the rest. An attacker has about a 1-in-1000 chance of guessing, which the author accepts. A scammer can easily say \"yes, that's correct\" without knowing the code, so each side should say part of it.",
+    "The author lists failure modes. A stolen, unlocked or hacked device means you verify the code but not the person. A threatened person may still read out the correct code. A man in the middle can relay codes between two people. One shared code lets family members impersonate each other, and a separate code for each person is a lot of work. How much each matters depends on the family's risk profile.",
+    "Timing and settings need care. Codes change every 30 seconds, so two phones may be out of sync, and accepting the previous or next code is fine. The generator offers 5 or 10 minute codes, but some apps do not support them, so all devices should show the same code at registration.",
+    "Voice and video are not reliable proof. AI voice cloning is easy, and an earlier case used AI-generated executives on a video call to persuade an employee to transfer a large sum. If someone has really lost their phone, another way to verify them is needed."
+   ],
+   "topics": [
+    "security",
+    "TOTP",
+    "scams"
+   ]
+  },
+  {
+   "id": "7510b665bb09",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Piracy on the Amiga: a memoir",
+   "url": "https://dfarq.homeip.net/piracy-on-the-amiga-a-memoir/?utm_source=rss&utm_medium=rss&utm_campaign=piracy-on-the-amiga-a-memoir",
+   "published": "2026-11-29T12:00:57+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为盗版对 Amiga 没有帮助，但不是它衰落的根本原因；真正的问题是销量始终没有达到临界规模，硬件和软件都难买到。",
+   "background_zh": "David Farquhar 之前写过 C-64 盗版的回忆，有读者说 Amiga 上的盗版更普遍。这篇文章讲他自己在 Amiga 盗版圈的经历，并讨论“盗版害死了 Amiga”这个流行说法是否成立。",
+   "conclusion_zh": "作者的结论是：盗版对 Amiga 没有好处，如果有影响也是负面的，但他不相信盗版杀死了 Amiga 或 ST。两个平台还有别的问题，包括没能讲清楚做这些机器的理由。Commodore 在 1994 年倒闭后，盗版圈也很快消散。",
+   "brief_en": "The author argues that piracy did not help the Amiga but did not kill it. In his view the real problem was that sales never reached critical mass, so hardware and software were hard to buy.",
+   "background_en": "David Farquhar earlier wrote a memoir about C-64 piracy, and a reader said piracy was even more widespread on the Amiga. This post covers his own experience in the Amiga piracy scene and asks whether piracy killed the platform.",
+   "conclusion_en": "The author concludes that piracy did not help the Amiga and may have hurt it, but he does not believe it killed the Amiga or the ST. Both platforms had other problems, including a failure to explain why they were built. The scene faded quickly after Commodore went out of business in 1994.",
+   "points_zh": [
+    "作者自己进入 Amiga 盗版圈是因为买正版变得不方便。他十几岁后期有工作，原本可以发薪日去 Babbage’s 或 Software Etc 买软件。后来离他最近的 Software Etc 关店，Babbage’s 也不再卖 Amiga 软件，邮购要麻烦父母用信用卡。同一时期他又以约 175 美元买到 9600 bps 调制解调器，价格约为市价一半，一位朋友问他为什么不去某个 BBS，他注册时被问是否要盗版权限，就答应了。",
+    "他的盗版主要通过 BBS 完成，线下接触很少。他只见过两个线下的 Amiga 盗版者，是通过高中计算机老师认识的，其中一个看起来不太诚实，他没有再多联系。他所在地区没有像 C-64 时期那样的聚会，他认为原因可能是 Amiga 用户比 C-64 少，不少 C-64 用户后来买的是 PC。很多 Amiga BBS 其实跑在 PC 上，因为二手 Turbo XT 带硬盘比单买 Amiga 硬盘还便宜。",
+    "他不认同“盗版杀死了 Amiga 和 Atari ST”的流行看法，认为盗版只是多个因素之一。C-64 当年是大众市场机器，店里好买，软件也好买但价格贵。Amiga 要找 Commodore 经销商才能买到，他所在地只有一家店卖，Atari ST 一家也没有，大型电器连锁店在 80 年代末扩张时只卖 PC 和 PC 软件。到 1992 年底，他在店里找 C-64 软件反而比找 Amiga 软件容易。",
+    "关键问题是销量。90 年代初 PC 每年卖 9 到 10 万万台（9 至 10 百万），已进入后期大众阶段，而 Amiga 始终停留在早期尝鲜者阶段，ST 的情况相近。没有商店卖硬件，卖软件就不赚钱，形成鸡生蛋蛋生鸡的困境。他认为 C-64 装机量够大，多少能从盗版中受益，而 Amiga 的装机量只有它的四分之一，做不到。他还提到，在欧洲一些国家 Amiga 和 PC 一样容易买到，销量也更好，那里的用户即使盗版也至少有购买的选项。"
+   ],
+   "points_en": [
+    "The author joined the Amiga piracy scene because buying software had become inconvenient. In his late teens he had a job and could buy software at Babbage's or Software Etc on payday. Then the nearest Software Etc closed, Babbage's stopped carrying Amiga software, and mail order meant asking his parents to use a credit card. At about the same time he found 9600 bps modems at $175, roughly half the usual price, and a BBS operator offered him pirate access when he registered.",
+    "Most of his piracy happened on bulletin boards, with little in-person contact. He met only two Amiga pirates in person, through his high school computer science teacher, and one of them seemed dishonest, so he did not seek further meetings. His area had no real Amiga meetups like the C-64 scene, which he thinks was because there were fewer Amiga users and many C-64 owners moved to PCs. At least half the Amiga boards he called ran on PCs, since a used Turbo XT with a hard drive cost less than an Amiga hard drive alone.",
+    "He disagrees with the common view that piracy killed the Amiga and the Atari ST, and calls it one of several factors. The C-64 was a mass market machine with many stores selling hardware and software. The Amiga required finding a Commodore dealer, and only one store near him carried it. No store carried the ST. Superstores in the late 1980s sold only PCs and PC software. By late 1992 he found C-64 software in stores more easily than Amiga software.",
+    "He says the central problem was sales volume. In the early 1990s PCs sold 9 to 10 million units a year and were moving toward the late stage of the market. The Amiga never left the early adopter phase, and the ST was in a similar position. Without stores selling the hardware, selling software was not profitable, which was a chicken-and-egg problem. He thinks the C-64 had a large enough installed base to benefit from piracy to a limited degree, but the Amiga had about one quarter of that base and could not. He notes that in some European countries the Amiga was as easy to buy as a PC and sold better, and owners there at least had the option to buy software."
+   ],
+   "topics": [
+    "retro computing",
+    "Amiga",
+    "software piracy"
+   ]
+  },
+  {
+   "id": "3a9c0f9ef780",
+   "kind": "blog",
+   "source": "jayd.ml",
+   "source_url": "https://jayd.ml",
+   "title": "Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser",
+   "url": "https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html",
+   "published": "2026-11-29T08:55:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者用 LLM 做出了 Laserweb：通过一个转发 SCSI 命令的后台程序，让浏览器直接解码并播放 DVD、蓝光和 4K UHD 蓝光光盘，用来支持他向美国版权局提出的 DRM 豁免申请。",
+   "background_zh": "作者在准备 Optical Endgame（向美国国会图书馆提交的、允许绕过光盘 DRM 的申请）时，想到浏览器已经具备解码播放这些光盘所需的一切。他借助 LLM 把这个想法做成了可用的原型，并用它作为向版权局提交材料的证据。",
+   "conclusion_zh": "作者认为这个原型证明浏览器本身就能播放光盘，可作为支持消费者绕过光盘 DRM 的证据；产品化还需解决安全上下文和证书问题，并希望在提交期限前征集到相关评论。",
+   "brief_en": "The author used an LLM to build Laserweb, which lets a browser decode and play DVD, Blu-ray and 4K UHD Blu-ray discs through a daemon that forwards SCSI commands. He built it as evidence for his DRM exemption filings with the Copyright Office.",
+   "background_en": "While preparing Optical Endgame, his petitions to the Library of Congress to allow circumventing DRM on optical media, the author realised that a browser has what it needs to decode and play these discs. He built a working proof of concept with an LLM and uses it as evidence in his filings.",
+   "conclusion_en": "The author presents Laserweb as a proof of concept that a browser can play discs, offered as evidence for consumers' right to bypass disc DRM. It still needs work on secure contexts and certificates, and he wants comments from affected people before the filing deadline.",
+   "points_zh": [
+    "Laserweb 的原理是：浏览器连接一个后台守护进程，由它把 SCSI 命令转发给光驱，浏览器端用 libbluray 和 libdvdread 解析光盘文件系统，再用浏览器自带的解码能力播放，不需要重新编码，画质为最高质量。作者说这两个库几乎不用改就能在网络远程环境下跑，说明库设计得好，主要的改动是去掉对 libdvdcss 和 libaacs 的支持。因此它不能播放商业压制的加密光盘，不过作者估计让一个称职的 agent 加回去大约只要 20 分钟，技术上没有障碍。",
+    "在不同设备上的测试结果不一。有一台老旧的 Android 平板带硬件 HEVC 解码器，能播 4K 光盘，但 WebCodecs 和各设备的怪问题让 LLM 花了数小时才调通。DVD 需要软件解码视频，因为浏览器不带 MPEG-2 解码器，音频编码也都需要软件解码。作者还加了软件版 H.264 和 H.265 解码器，在 Chromebook 上 H.265 软件解码只有约 0.3 帧每秒，H.264 在性能足够的机器上勉强可用。LLM 还说它发现了 Chrome WebCodecs 路径里的两个 bug 并做了绕过，作者不确定是否该上报。",
+    "作者还发现 Laserweb 已经接近能不靠后台程序、以浏览器扩展形式在 ChromeOS 上运行：ChromeOS 会把光驱当作可移动介质挂载，扩展能打开该目录，只需改成直接读文件。他也试过在 ChromeOS 的 Linux 虚拟机里通过 USB 转发使用，因为是在很低的 SCSI 层交互，稍作修改即可工作，即使虚拟机内核没有创建 /dev/sr0 的驱动。",
+    "离真正可用还差不少打磨。主要障碍是 SharedArrayBuffer、WebCodecs 和 AudioWorklet 需要安全上下文，即使在局域网内也是如此，所以测试时用了自签名 TLS 证书，对自托管用户不现实。作者的方案是改用 WebTransport，它允许凭临时自签名证书的哈希连接局域网设备，让后台程序生成证书并把哈希告知前端，这样在树莓派上装 Laserweb 时，前端用 CDN 上带受信任公共证书的副本即可。菜单尚未实现，作者觉得这样挺好，从下拉列表选片名就播放；也希望有插件系统。",
+    "作者还提到几个周边内容。他发现 Claude Code 只靠 FFMPEG 就能做视频剪辑：他用 Android 手机拍摄，Claude 通过无线 ADB 取走视频，筛选好镜头，用 FFMPEG 生成帧的缩略图、找剪切点、加画中画和计时器，做出了申请用的证据视频草稿。Laserweb 还带有跳过列表过滤工具，可以静音或跳过指定场景，作者把它作为论据，认为 2005 年的 Family Movie Act 应允许所有者为此合法目的绕过 DRM，并指出该法案没有规定该过滤什么。",
+    "作者目前最需要的是评论者：提交截止日期约在一周后，他想征集愿意提交评论的人，说明 DRM 如何妨碍了他们对自己购买的媒体的合理合法使用，有此情况的人可发邮件到 opticalendgame@jayd.ml。"
+   ],
+   "points_en": [
+    "Laserweb works through a daemon that the browser connects to. The daemon forwards SCSI commands to the drive. In the browser, libbluray and libdvdread parse the disc and the browser's own decoders play it, with no re-encoding and at maximum quality. The two libraries needed few changes to work remotely over a network, which the author takes as a sign of good design. Most patches removed support for libdvdcss and libaacs, so Laserweb cannot play commercially pressed discs. He expects a competent agent could add them back in about 20 minutes.",
+    "Results varied across devices. An old Android tablet with a hardware HEVC decoder plays 4K discs, but WebCodecs bugs and device quirks cost the LLM hours of work. DVD needs software video decoding because browsers ship no MPEG-2 codec, and audio needs software decoding everywhere. The author also included software H.264 and H.265 decoders. On a Chromebook the software H.265 decoder reaches about 0.3 FPS, and the H.264 one works on a fast enough machine. The LLM also claims to have found two bugs in Chrome's WebCodecs path and worked around them. The author is unsure whether to report them.",
+    "Laserweb is close to running without a daemon as a browser extension on ChromeOS. ChromeOS mounts the drive as removable media and lets an extension open the folder, so the code only needs to read files directly. The author also tested it in ChromeOS's Linux VM with USB forwarding. It worked with minor changes, even though the VM kernel lacks the drivers to create /dev/sr0, because the work happens at a low SCSI level.",
+    "Much polish is still needed. SharedArrayBuffer, WebCodecs and AudioWorklet require a secure context even on a local network, so the tests used self-signed TLS certificates, which is not workable for self-hosting. The author proposes WebTransport, which can connect to a local device using the hash of a temporary self-signed certificate. The local daemon generates the certificate and tells the frontend its hash, so a Raspberry Pi install can be used from the CDN copy with a trusted public certificate. Menus are not implemented, and the author prefers it that way, since selecting a title from a dropdown starts playback. A plugin system would be nice.",
+    "The author adds some side findings. Claude Code worked as a video editor using only FFMPEG. He filmed takes on an Android phone, Claude pulled them over wireless ADB, filed the good ones, made contact sheets, found cut points and added insets and timers for a draft filing video. Laserweb also has a filtering tool that takes a custom skip list to mute or skip scenes. He offers this as evidence that the Family Movie Act of 2005 should allow owners to bypass DRM for that lawful purpose, and notes the act does not define what may be filtered.",
+    "The author needs people to submit comments. The filing deadline is about a week away. He asks anyone whose reasonable and lawful use of media they paid for has been blocked by DRM to email opticalendgame@jayd.ml."
+   ],
+   "topics": [
+    "DRM",
+    "WebCodecs",
+    "LLM coding"
+   ]
+  },
+  {
+   "id": "ad0aebf3cdf7",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Theatre Review: Angels in America Part Two - Perestroika ★★★★★",
+   "url": "https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/",
+   "published": "2026-11-28T12:34:08+00:00",
+   "basis": "full",
+   "brief_zh": "作者给业余制作的《Angels in America 第二部:Perestroika》打了五星,认为它在表演、音响、灯光和服装上都胜过不少西区大剧场的演出,只是原剧本偏冗长晦涩。",
+   "background_zh": "作者在伦敦 Bridewell Theatre 看了这部由 David Gregory 执导的业余制作。他是同行者中唯一没看过 HBO 迷你剧或其他版本的人,所以一开始担心直接看下半部会跟不上。",
+   "conclusion_zh": "作者给出五星好评,称这版制作非常出色,并表示很想再来 Bridewell 看戏。",
+   "brief_en": "The author gives this amateur production of Angels in America Part Two: Perestroika five stars. He says its acting, sound, lighting and costumes beat much of the West End, and his only complaint is that the original script is long and obscure.",
+   "background_en": "The author saw the amateur production, directed by David Gregory, at the Bridewell Theatre in London. He was the only one in his group who had not seen the HBO mini-series or earlier productions, so he worried about starting with the second half.",
+   "conclusion_en": "The author gives five stars, calls the production superb and says he is eager to revisit the Bridewell.",
+   "points_zh": [
+    "这版演出整体非常出色。三个半小时的戏没有拖沓,演员表现惊人,音响把天使合唱在剧场里四处传送,灯光和布景善用空间、高度与质感,服装设计师 Shannon M. Maddox 做出了很有质感的配色,作者说他真的相信台上有一位天使。作者认为就胆识和才华而言,它轻松胜过西区的许多演出。",
+    "剧本本身有笑料,也经得起时间。Tony Kushner 几乎每几句就有一句刻薄的俏皮话,用来化解紧张气氛,避免戏滑向肥皂剧式的煽情。内容依然有冲击力,内容警告也写得很详细,其中的一些政治议题至今仍然相关。作者提到艾滋病已不再是绝症,但社会对它仍有太多羞耻和无知。",
+    "作者唯一的批评针对原剧本。它属于偏文学的戏剧,有些独白更适合感受而不是理解,语气有时沉重而含义不明。有几处本可以自然收尾,戏却还在继续,作者因此怀疑它是否需要这么长,但又反问艾滋病危机为什么不配拥有一部数小时的史诗。",
+    "Bridewell 这个场地也让作者满意。票价每座 12 到 20 英镑,折叠座椅有软垫,洗手间比很多大剧院干净,酒吧虽然有点霉味但是个不错的去处。3 英镑的报纸大小节目单里有许多介绍剧本和主题的文章,作者认为这是他很久以来见过最超值的节目单,比西区贵一倍、满是广告的小册子好得多。"
+   ],
+   "points_en": [
+    "The production is excellent overall. The three-and-a-half hour show never drags and the performances are astounding. The sound design moves the angelic choruses around the theatre, and the lighting and set make good use of space, height and texture. Costume designer Shannon M. Maddox built a richly textured palette, and the author says he truly believed an angel was on stage. He judges that it easily beats much of the West End for bravado and talent.",
+    "The script has humour and has aged well. Tony Kushner adds a bitchy aside or put-down every few lines, which cuts the tension and keeps the play from turning into soapy melodrama. Parts of it still shock, and the content warning is detailed. Some of its politics remain relevant. The author notes that HIV/AIDS is no longer the death sentence it was, but there is still too much shame and ignorance around it.",
+    "The author's only criticism is of the original text. It belongs to the literary school of drama, and some soliloquies are better experienced than understood. The tone is at times ponderous with unclear meaning. Several points could have served as a satisfying ending, yet the play continues. He asks whether it needs to be this long, then asks why the AIDS crisis should not get a multi-hour epic.",
+    "The author also likes the venue. Seats cost £12 to £20, the fold-out seats are cushioned, the toilets are cleaner than in many larger theatres, and the bar is a hidden gem though a little musty. The £3 programme is newspaper-sized and full of articles about the play and its themes. He calls it the best value programme he has seen in a long time, and compares it with West End programmes that cost twice as much and are full of adverts."
+   ],
+   "topics": [
+    "Theatre",
+    "Review",
+    "Angels in America"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-11-30T05:17:00.019276+00:00"
+}
