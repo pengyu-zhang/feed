@@ -1,0 +1,84 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "id": "yt-ptwS_o3JcRg",
+   "kind": "video",
+   "source": "硅谷101",
+   "source_url": "https://www.youtube.com/@TheValley101",
+   "title": "独家对话亚马逊CTO Werner Vogels：全球最大云计算巨头，如何建造下一个AI时代？【101视频播客】",
+   "url": "https://www.youtube.com/watch?v=ptwS_o3JcRg",
+   "published": "2026-11-29T23:30:12+00:00",
+   "basis": "transcript",
+   "brief_zh": "Werner Vogels 认为技术的意义在于解决真实的人的问题：AWS 靠客户导向和对长期需求的投入走到今天，企业做 AI 不该出于恐惧，而 AI 写代码再快，也替代不了人对系统的理解、验证和精确表达。",
+   "background_zh": "嘉宾 Werner Vogels 是亚马逊首席技术官，被称为“云计算教父”，二十多年前由分布式系统研究者加入亚马逊。硅谷101主持人陈茜在杭州西溪湿地的船上采访他。背景是亚马逊预计 2026 年资本开支约 2200 亿美元，并与 Anthropic 深化算力合作，外界在问这些投入能否换来回报，AI 时代云巨头该怎么走。",
+   "conclusion_zh": "Vogels 的立场是：技术的价值回到真实的人和值得解决的难题。企业用 AI 要先弄懂能力、成本和风险，不要因恐惧而追逐；AI 能加快写代码，但理解、验证和长期维护仍要靠人负责。他说自己既担心技术对社会的影响，也依然是技术乐观主义者，并希望预测里也带着对好未来的期待。",
+   "brief_en": "Werner Vogels says technology matters when it solves real problems for people: AWS grew from customer focus and long-term investment, companies should not adopt AI out of fear, and faster AI code generation does not replace human understanding, verification and precise specification.",
+   "background_en": "Werner Vogels is the CTO of Amazon, known as the \"godfather of cloud computing\". He joined Amazon over twenty years ago as a distributed systems researcher. Chen Xi of Silicon Valley 101 interviewed him on a boat in Hangzhou's Xixi Wetland. The context is Amazon's expected capital spending of about 220 billion dollars in 2026 and its deeper compute partnership with Anthropic, which raise the question of returns and strategy in the AI era.",
+   "conclusion_en": "Vogels's position is that the value of technology lies in real people and problems worth solving. He says companies should understand the capabilities, costs and risks of AI before adopting it and should not chase it out of fear. AI can speed up code writing, but understanding, verification and long-term maintenance remain the responsibility of people. He says he worries about technology's effect on society, remains a tech optimist, and wants his predictions to carry hope for a good future.",
+   "points_zh": [
+    "Vogels 因规模和技术挑战加入亚马逊，因能为真实的人解决问题而留下，AWS 也由此而来。他最初以为亚马逊只是网上书店，看到后台才发现一切都得自己造。2004 年 12 月 12 日购物季，Oracle 数据库的一个 bug 在高负载下触发，网站宕机 12 小时，损失数百万美元，供应商还说“你们该多测试”。这促使亚马逊自己研究数据库：实习生 Swami 查出约 70% 的用法并不需要关系型数据库，于是做出 key-value 存储 Dynamo。后来亚马逊给目录、搜索、购物车等开放 API，涌现出的创业公司成功后纷纷卡在买硬件、招人上，亚马逊才想到把自己的经验提供给外部，推出 EC2 等服务。他说 2009 年 AWS 占有 100% 的这一市场，因为当时的对手还在问书店为什么卖云服务。",
+    "在 AI 上，AWS 的做法是保留选择权、不追逐单一模型。Bedrock 提供各类模型，包括开源的中国模型，让客户试验：是否真需要最贵的模型，开源的便宜模型是否够用。他说亚马逊有最好的芯片，Graviton 同成本下性能约好 40%，Trainium 和 Inferentia 比通用 GPU 成本低得多，并且已能用 PyTorch 在 Trainium 上运行。他认为工程是在成本、性能、可靠性和可持续性之间做取舍：例如零售网站里搜索、购物车、结账必须最高可用，推荐可少一个数据中心，畅销榜可再低；性能也不必最快，可预测更重要。",
+    "对企业的 AI 焦虑，他的态度是“恐惧是糟糕的决策者”。很多公司怕不用 AI 就会倒闭，他说这是胡扯，别人用 AI 可能更有竞争力，但不会马上让你倒闭。他建议先停一下、做教育，让工程师和业务人员知道 AI 能做什么、风险是什么。他还说企业里约 90% 的工作仍不是 AI，客户依然依赖 250 多项其他服务，全球约 80% 的业务还没上云；AI 是工具，在金融、医疗等受监管行业出了问题，责任仍在企业自己。AI 应放大人的技能、创造力和判断。",
+    "对竞争，他说亚马逊不太盯着对手，因为看到对手做出东西时已经晚了，模仿对手不是以客户为中心。他引用贝佐斯 1997 年致股东信，称短期投资者不要投亚马逊，公司愿意为长期客户承诺牺牲短期。他说亚马逊做自研芯片、自动推理与形式化验证等，都是出于客户需要，而不是对手在做。他举欧洲最大时尚电商 Zalando 为例，说它完全跑在 AWS 上，因为竞争靠的是品类、价格和对客户的服务，而不是基础设施。",
+    "谈 AI 写代码，他认为速度变快，但理解和验证必须补上。他称目前 GitHub 上约 60% 的新提交代码由 AI 生成，只有一半被人审过，约 90% 的开发者并不完全信任这些代码。以前写代码的过程自带对系统的理解，现在得事后建立，因为系统仍归你负责。他的做法包括：先定好“验证预算”，决定哪些必须人看；用大量 agent（如 5 万个）检查软件，发现问题就不能部署，即用机器检查机器。软件开发可能从一年缩到三个月，但仍要运行五到十年，所以长期可维护性要靠人的判断。",
+    "他说 “vibe coding” 像赌博，拉一下杆，希望出好结果。自然语言有歧义（如 “let’s eat grammar”），不像编程语言那样精确，所以指令要接近编程语言的精确度：先写需求规格，再写架构设计，而不是一百字的提示。他举荷兰鹿特丹福利审查系统的例子：删掉了移民身份，却留下“荷兰语好坏”这一项，成了移民背景的替代变量，结果系统更常调查有移民背景的人，后来由调查记者发现输入数据有偏见。他说用 AI 招聘只会得到和现有员工相似的人。对 agent，他提到亚马逊做了一种让客户限定 agent 权限的语言，在沙箱里运行，客户没写的权限，agent 就不能做，默认锁死。",
+    "管理上，亚马逊靠“两个披萨团队”保持创业速度：团队 10 到 12 人，不需要开会就知道彼此在做什么，经理的主要工作是替团队挡掉外部干扰。他说文化靠耳濡目染，招聘时面试文化和客户敏感度，而不是技术。疫情期间大家不在同一个房间，文化受损，之后需要把人叫回办公室。他称 AWS 约 90% 的时间由客户反馈影响路线图，例如 DynamoDB 上线时功能很少，后来发现客户更想要行和列级别的安全控制。亚马逊整体有 160 万人，他称内部像成千上万个小创业公司。",
+    "贝佐斯教他关注“永远不变的需求”，而不是只做新东西。零售上是选择多、价格低、方便；云上是安全、性能、成本、可靠性，这些投入十年后依然对客户有价值。两人也有分歧：他认为公开技术有助招工程师，贝佐斯担心帮到对手，最终他公开了。他还开玩笑说，当 CTO 别去给有计算机科学学位的 CEO 干活，因为什么都糊弄不过去。",
+    "他对技术的社会影响有明确担忧，同时自称是技术乐观主义者。他做了纪录片系列 Now Go Build，走访用技术解决真实问题的创业者，例如给印尼小农户提供身份、用电动垂直起降飞机运送器官；还办了 CTO Fellowship，帮非营利机构的技术负责人用好技术。他把孤独和陪伴放在 2026 年预测的首位，认为孤独正成为流行病，提到用技术帮助老人独立生活，也提到 Kate Darling 关于人对物体拟人化的研究。他担心孩子刷屏幕、碎片化获取刺激会成瘾，并提到荷兰语的 “niksen”（什么都不做），认为发呆能让人清醒、有创造力。"
+   ],
+   "points_en": [
+    "Vogels joined Amazon for its scale and technical challenges and stayed because he could solve problems for real people. AWS grew out of this. He first thought Amazon was only an online bookstore, then saw the backend and found the company had to build everything itself. On 12 December 2004, during the holiday shopping season, a bug in the Oracle database that appeared only at high load took the site down for 12 hours and cost millions of dollars. The vendor said Amazon should have tested more. This pushed Amazon to study its own database use: an intern, Swami, found that about 70% of usage was not relational. That led to the key-value store Dynamo. Later Amazon opened APIs for the catalog, search and shopping cart. Startups built on them, but once they succeeded they were held back by the cost of hardware and hiring. Amazon then offered its own experience to outsiders and launched EC2 and other services. Vogels says AWS held 100% of this market in 2009, because competitors were still asking why a bookstore sold cloud services.",
+    "On AI, AWS keeps its options open and does not chase a single model. Bedrock offers many models, including open-source Chinese models, so customers can test whether they need the most expensive one or whether a cheaper open model is enough. He says Amazon has the best chips: Graviton gives about 40% better performance at the same cost, Trainium and Inferentia cost much less than general-purpose GPUs, and PyTorch now runs on Trainium. He describes engineering as trade-offs among cost, performance, reliability and sustainability. In retail, search, cart and checkout need the highest availability, recommendations can use one fewer data center, and bestseller lists can use fewer still. He adds that performance need not be the fastest, but it must be predictable.",
+    "On corporate anxiety about AI, he says fear is a bad decision maker. Many companies fear going out of business if they do not adopt AI. He calls that nonsense: a competitor using AI may become more competitive, but the company will not fail at once. He advises pausing to educate engineers and business staff on what AI can do and what the risks are. He also says about 90% of customers' work is still not AI, customers still rely on 250 or more other services, and about 80% of the world's workloads are not yet in the cloud. AI is a tool, and in regulated fields such as finance and health care the company stays responsible when something goes wrong. AI should amplify human skill, creativity and judgment.",
+    "On competition, he says Amazon does not watch rivals closely, because by the time a rival has built something it is too late, and imitating rivals is not customer-centric. He cites Jeff Bezos's 1997 shareholder letter, which told short-term investors not to invest in Amazon and said the company would give up short-term results for long-term customer commitment. He says Amazon's own chips, automated reasoning and formal verification come from customer needs, not from what rivals do. He gives Zalando, Europe's largest fashion e-commerce company, as an example. It runs entirely on AWS because it competes on catalog, price and customer service, not on infrastructure.",
+    "On AI-generated code, he says speed rises but understanding and verification must be added. He states that about 60% of code now checked into GitHub is AI generated, only half of that has been reviewed by a human, and about 90% of developers do not fully trust it. Writing code used to bring an understanding of the system, and now that understanding must be built afterwards, because the system is still the developer's responsibility. His methods include setting a verification budget that decides what a human must check, and using many agents (such as 50,000) to test software, with deployment blocked if they find a flaw, so that a machine checks the machine. A year of work may shrink to three months, but the software still runs for five to ten years, so long-term maintainability needs human judgment.",
+    "He compares vibe coding to gambling: pull the lever and hope for a good result. Natural language is ambiguous (his example is \"let's eat grammar\"), so instructions must be nearly as precise as a programming language. He says to write a requirements specification and then an architecture design, not a 100-word prompt. He cites a welfare-investigation system in Rotterdam in the Netherlands. The builders removed immigration status but kept how well a person speaks Dutch, which acted as a proxy. The system then investigated people with a migration background more often, and investigative journalists found the bias in the input data. He says a recruiting system trained on current staff returns people like the current staff. For agents, he describes a language Amazon built for customers to define what an agent may do. The agent runs in a sandbox and can do nothing the customer has not allowed, so it is locked down by default.",
+    "On management, he says Amazon keeps startup speed through two-pizza teams of 10 to 12 people, who know what everyone is doing without meetings. A manager's main job is to shield the team from outside interference. He says culture spreads by osmosis, and Amazon interviews for culture and customer sensitivity, not for technical skill. Covid hurt the culture because people were not in the same room, so Amazon had to bring people back together. He says about 90% of the time, customer feedback shapes the AWS roadmap. DynamoDB launched with few features, and customers then asked for row and column level security controls. Amazon has 1.6 million people in total, and he describes it as thousands of small startups inside one company.",
+    "He says Bezos taught him to look at what never changes for customers instead of only building new things. In retail these are selection, low price and convenience. In the cloud they are security, performance, cost and reliability, which stay valuable ten years on. They also disagreed once: Vogels wanted to publish Amazon's technology to help hire engineers, and Bezos worried it would help competitors. Vogels says the technology was published in the end. He also jokes that a CTO should never work for a CEO with a computer science degree, because nothing gets past them.",
+    "He voices clear concern about technology's effect on society and also calls himself a tech optimist. He made the documentary series Now Go Build, which visits entrepreneurs who solve real problems with technology, such as giving Indonesian smallholder farmers an identity and moving organs by electric vertical take-off aircraft. He also runs the CTO Fellowship, which helps technology leaders at non-profits. He put loneliness and companionship first in his 2026 predictions, calls loneliness an epidemic, and discusses technology that helps elderly people live independently. He mentions Kate Darling's research on how people treat objects as if they were alive. He worries that children who snack on screens will become prone to addiction. He cites the Dutch word niksen, meaning doing nothing, and says it clears the mind and supports creativity."
+   ],
+   "topics": [
+    "AWS",
+    "AI infrastructure",
+    "Software engineering"
+   ]
+  },
+  {
+   "id": "yt-v6C7r98D6Eo",
+   "kind": "video",
+   "source": "Stefan Mischook",
+   "source_url": "https://www.youtube.com/@StefanMischook",
+   "title": "If AI Does the Work, What Are Developers Paid For?",
+   "url": "https://www.youtube.com/watch?v=v6C7r98D6Eo",
+   "published": "2026-11-29T20:06:07+00:00",
+   "basis": "transcript",
+   "brief_zh": "Stefan Mischook 认为，AI 写代码不会让开发者失业：写代码只是工作的一部分，开发者的价值会转向技术选型、架构、需求把关和工具编排，AI 还会像当年的 web 一样催生大量新岗位。",
+   "background_zh": "Stefan Mischook 是面向开发者的频道主，视频回应一个常见担忧：既然代码都由 AI 来写，开发者还有什么用。他认为 AI 的使用成本在持续下降，这个问题会越来越突出。视频中间有一段 Abacus AI 的赞助内容，下面不再复述。",
+   "conclusion_zh": "他明确表示自己不是悲观派，不相信 AI 会毁掉工作、让大家变穷。他认为过渡期里传统岗位会消失，但会出现更多新岗位，不只在软件开发，在各行各业都是如此，所以建议现在就投入学习使用 AI，他对此非常乐观。",
+   "brief_en": "Stefan Mischook argues that AI writing code will not end developer jobs. Coding is only one part of the work, developer value shifts to technology choices, architecture, requirements and tool orchestration, and AI will create many new jobs as the web did.",
+   "background_en": "Stefan Mischook runs a channel for developers. The video answers a common worry: if AI writes the code, what are developers for? He says the cost of using AI keeps falling, so the question will keep coming up. A sponsor segment for Abacus AI sits in the middle and is not summarized here.",
+   "conclusion_en": "He says he is not a doomer and does not believe AI will destroy jobs and make people poor. He expects traditional jobs to disappear during a transition, with many more new jobs created in software and in other fields. He advises starting with AI now and says he is highly optimistic.",
+   "points_zh": [
+    "写代码一直只是开发者工作的一部分，而且它在整个应用中所占的比重在历史上一直在下降。他举例说，C、C++ 的不少用途被 JavaScript、Python、C#、Java 取代，Java 之上又出现了更高层的语言，比如 JetBrains 做的、跑在 JVM 上的 Kotlin（他当时一时想不起名字，口误说成了 Tomcat）。他把 AI 看作同一趋势的延续。",
+    "开发者的价值在于代码之外的判断和组织能力。他列出的工作包括：做技术选型和架构、核对需求、向客户提取需求、把应用组织好，同时要懂软件工程的最佳实践、面向对象、设计模式和系统层面的思考。",
+    "复杂度正从代码转移到对各种 AI 工具的编排上。模型之上现在有被市场称为 harness 的一层，用来组合不同模型和流程。开发者要挑选模型和 harness、决定部署平台、提取业务需求。他说这些工具和模型相当于 AI 领域的新语言、新框架和新库。",
+    "AI 会创造新岗位和新用例，他的依据是 web 的先例和个人观察。他说传统岗位消失是一定的，现在也有裁员，但做新式开发的人仍在被招聘。他自己做过几个 AI 助手，其中有些没有 AI 就想不出怎么做。他类比 web 在 1994、1995 年商业化后，催生了网站、网上购物、电子邮件通讯和线上社区，杂志、报纸和印刷类岗位减少，但新岗位多得多。社交媒体让营销成本大降，也让数以万计甚至百万计的公司能做营销，他认为这同样是净增岗位。这些都是他的个人经历和类比，视频没有给出数据。",
+    "他还给了一条个人经验：事情越复杂越有价值；有阻力的事往往更有价值。他说现在有一部分开发者对 AI 感到恐慌，这对愿意上手的人反而是机会。"
+   ],
+   "points_en": [
+    "Writing code has always been only one part of a developer's job, and its share of an application has shrunk over time. He gives examples: C and C++ lost many uses to JavaScript, Python, C# and Java, and higher-level languages followed on top of Java, such as the JetBrains language that runs on the JVM, Kotlin (he forgot the name and said Tomcat by mistake). He sees AI as the next step in the same trend.",
+    "Developer value lies in judgment and organization beyond code. He lists these tasks: choosing technologies and architecture, checking requirements, drawing requirements out of clients and structuring applications well. He adds that knowing best practices, object-oriented concepts, design patterns and system-level thinking makes a developer more effective.",
+    "Complexity is moving from code to orchestrating AI tools. On top of the models sits a layer the market calls a harness, which combines different models and process flows. Developers will pick models and harnesses, decide where to deploy and extract business requirements. He calls these tools and models the new languages, frameworks and libraries of the AI space.",
+    "He expects AI to create new jobs and use cases, based on the web precedent and his own experience. He says traditional jobs will disappear and layoffs are happening, but people doing new-style development are being hired. He built several AI assistants for himself, and for some of them he cannot think how he would have built them without AI. He compares this to the web after it became commercial in 1994 and 1995. Websites, online shopping, email newsletters and online communities appeared, magazine and printing jobs shrank, and many more jobs were created. He says social media made marketing cheap enough for tens of thousands or millions of companies, which he also sees as a net gain in jobs. These are his own experience and analogies, and he gives no data.",
+    "He adds a personal rule of thumb: the more complex something is, the more valuable it is, and resistance to something often signals value. He says some developers are panicking about AI, and he sees that as an opportunity for those who start now."
+   ],
+   "topics": [
+    "AI and jobs",
+    "Software development",
+    "AI agents"
+   ]
+  }
+ ],
+ "generated_at": "2026-11-30T05:21:18.384097+00:00"
+}
