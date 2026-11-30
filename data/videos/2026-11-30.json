@@ -2,6 +2,39 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "yt-QxapZhSykbo",
+   "kind": "video",
+   "source": "大雷早上好",
+   "source_url": "https://www.youtube.com/@dalei2025",
+   "title": "Seedance 2.0｜陶殼裂開，桌上長出一座城｜每日奇觀 03・原聲",
+   "url": "https://www.youtube.com/watch?v=QxapZhSykbo",
+   "published": "2026-11-30T10:22:10+00:00",
+   "basis": "transcript",
+   "brief_zh": "这是一支无旁白的 AI 生成影音剪辑，没有可供转写的口述内容，视频内容主要靠画面和声音本身呈现。",
+   "background_zh": "这是频道《每日奇观》系列的第 3 期，用 Seedance 2.0 生成的样片和程式动画剪成，保留各作品自带的声音。本次拿到的字幕是一段无效的回复，没有真实转录，所以只能依据标题和说明栏来概括。",
+   "conclusion_zh": "作者的建议是开声音观看，把它当作影像创作欣赏。因为没有转录，视频里没有更多观点可以概括。",
+   "brief_en": "This is a narration-free montage of AI-generated clips and programmatic animations, so there is no spoken content to summarize. The video relies on its images and sound.",
+   "background_en": "This is episode 3 of the channel's \"Daily Wonders\" series. It is cut from Seedance 2.0 sample clips and coded animations, and it keeps each work's own audio. The transcript supplied was an invalid reply with no real transcription, so this summary relies on the title and description only.",
+   "conclusion_en": "The author suggests watching with sound on and enjoying the video as visual creative work. Because there is no transcript, the video offers no further claims to summarize.",
+   "points_zh": [
+    "说明栏列出了画面的大致内容：陶壳在手里裂开，磁液冒出尖刺，细沙在黑盘上排成几何纹。这部分用来展示材质和声音，对应「先听材质」「再看动作」两段（00:20 和 01:12 起）。",
+    "后半段（02:12 起，「桌上长出一座城」）从烛火切到一根线，街区慢慢长起来，最后以老电视撞角的画面收尾。",
+    "素材来源有四类：Microsoft AVGen-Bench 里 Seedance 2.0 的合成影音样片，Vincent Wei 的 Soft Landing、One Line、Isopolis，柚子城的四季（Four Seasons in Pomelo Town），以及 Seven Eves 的 Standby。作者保留了各作品的内嵌声轨，只调整了音量、切点和画幅，没有加旁白和配乐。",
+    "作者说明，写实的片段和声音都是合成样片，请当作影像创作来欣赏。授权方面，各作品多为 MIT 或 CC BY 4.0，采样库为 CC0。"
+   ],
+   "points_en": [
+    "The description lists the main images: a clay shell cracks open in a hand, magnetic fluid grows spikes, and fine sand forms geometric patterns on a black plate. This part showcases texture and sound, and it matches the sections \"Listen to the material first\" and \"Then watch the motion\" (from 00:20 and 01:12).",
+    "The second half (from 02:12, \"A city grows on the table\") cuts from a candle flame to a single line, and a city district slowly grows. It ends with an old TV hitting a corner.",
+    "The sources fall into four groups: Seedance 2.0 synthetic audio-video samples from Microsoft AVGen-Bench, Soft Landing, One Line and Isopolis by Vincent Wei, Four Seasons in Pomelo Town, and Standby from Seven Eves. The author kept each work's embedded soundtrack and adjusted only the volume, cut points and aspect ratio. There is no narration and no added music.",
+    "The author states that the realistic clips and the sounds are synthetic samples and should be enjoyed as visual creative work. Most works are licensed under MIT or CC BY 4.0, and the sample libraries are CC0."
+   ],
+   "topics": [
+    "Seedance 2.0",
+    "AI video",
+    "Generative audio"
+   ]
+  },
+  {
    "id": "yt-ptwS_o3JcRg",
    "kind": "video",
    "source": "硅谷101",
@@ -80,5 +113,5 @@
    ]
   }
  ],
- "generated_at": "2026-11-30T05:21:18.384097+00:00"
+ "generated_at": "2026-11-30T10:38:51.930033+00:00"
 }
