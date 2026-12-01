@@ -2,6 +2,105 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "yt-Yw0DbUoNsgo",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "为什么 AI 让 DHH 每天工作 16 小时 | DHH | Omarchy | 智能体 | 操作系统 | Linux桌面 | AI编程 | 开放权重 | 超级智能 | Ruby on Rails",
+   "url": "https://www.youtube.com/watch?v=Yw0DbUoNsgo",
+   "published": "2026-12-01T12:00:33+00:00",
+   "basis": "transcript",
+   "brief_zh": "DHH 认为智能体时代给了 Linux 超越 macOS 和 Windows 的机会，他正用智能体从零打造 Omarchy，并因为“修到完美”的门槛消失而每天工作 16 小时。",
+   "background_zh": "DHH 是 Ruby on Rails 作者、Basecamp 创始人，写过《工作不必如此疯狂》。他因多年不满苹果抽成并厌倦其对开发者的态度，把 Mac 换成了 Linux。这期访谈讲他为何转向 Linux、为何开始用智能体造操作系统，以及他对 AI 的看法。",
+   "conclusion_zh": "DHH 的立场是不去猜几代模型之后的事，专注手头现在能做什么，不放弃这项技术，继续往前走，同时用开源和竞争防止权力集中，并把黑客精神和个性带回电脑。",
+   "brief_en": "DHH says the agent era gives Linux a chance to overtake macOS and Windows. He is building Omarchy with agents and works 16 hours a day because the barrier to polishing software to perfection has gone.",
+   "background_en": "DHH created Ruby on Rails, founded Basecamp and wrote the book on working less madly. He moved from Mac to Linux after years of anger at Apple's 30% cut and its treatment of developers. The interview covers why he switched, why he builds an operating system with agents and what he thinks about AI.",
+   "conclusion_en": "DHH's position is to avoid guessing about models several generations ahead, to focus on what he can do now and to keep using the technology. He also wants open source and competition to prevent concentration of power, and he wants to bring hacker spirit and personality back to computers.",
+   "points_zh": [
+    "macOS 和 Windows 围绕鼠标和点击设计，不适合智能体，而 Linux 过去的三大缺点恰好是智能体最需要的。比如在 macOS 里改切换工作区的快捷键，只能自己进设置一栏一栏点，没法让智能体直接做。Linux 依赖终端、配置文件难读、报错信息不明确，而智能体要的正是命令行、可编辑的配置文件和完整的报错细节。他还说，苹果有可能变成当年的美国在线，用围起来的花园换取安全，而不少人想要的是开放。他认为这是 25 年来第三种桌面操作系统的机会，上一次是 2001 年 OS X 发布。他的口号是先拿下曼哈顿再拿下柏林，即先桌面后手机。",
+    "应用生态的护城河正在瓦解。他举例说有人用两周复刻了 Lightroom，做得比花了近 15 年、数百万美元的版本还好。他自己已不用文字处理软件，让智能体起草合同，在 Markdown 里审阅，没问题就转成 PDF，智能体贴上签名后发邮件。他认为 Photoshop 这类应用也会被智能体接管。Fireworks 在大会上展示了每秒 1500 个 Token，几分钟内就从“做个俄罗斯方块”到能运行，之后还能实时改成横版射击游戏。他认为几百万行代码能保住生态的想法是自欺欺人。Omarchy 本身就是证据：他用约两个半月的业余时间做出来，已有很多人在用。",
+    "他每天工作 16 小时，是因为智能体拆掉了“想修”和“能修”之间的门槛。主持人质疑软件靠长期打磨，需要真心喜欢的人，他回应说这正是原因：几个像素不对，现在可以一直改到完美。他说自己的多巴胺在最后那 2% 到 20% 的打磨里才出现，并称以前那本书的观点是“胡说”。这种状态会上瘾，一段时间里影响了健康和睡眠。成本也不高：他的 Token 预算没有上限，实际只订了三份云服务，过去三个月只有两周用满，大多数时候一份 200 美元的订阅就够。他对大公司没兴趣，但让智能体干 6 万人的活他有兴趣。",
+    "他认为在软件开发上超级智能已经出现，但机械领域的人不这么看。他按能力覆盖面和速度判断，智能体比他认识的任何程序员都强，尽管有些高手在很窄的领域仍能胜过它。他两周前访问中国的宇树科技，对方说要 4 年、5 年甚至 10 年；另一家中国公司有人说明年就会到。他对比说，做软件的人觉得已经发生，做执行器和机械的人觉得没那么容易。他自己有个测试：给模型 2 万美元预算让它给自己造机器人，但他本人没做类似的测试。",
+    "他主张开源和开放权重必须保留，让市场有竞争，避免两家独吞。他的经历是：2000 到 2009 年互联网平台开放，不用找人批准；移动平台出现后，他得求人批准才能让应用不被下架。他举 90 年代加密之争为例，说 AI 正处在类似关口。他看到现在前沿模型竞争是计算机行业里最激烈的，除头部两家实验室外，SpaceX 的 AI 团队、谷歌也追得紧，开放权重模型大概落后六个月，有时更少。他还承认，半年前自己在推特上问为什么要买更快的电脑，现在发现年底前花几千美元就能本地跑有用的模型。他担心没有竞争时，价格会被抬到每百万 Token 500 美元，并举谷歌和 Meta 拿走在线广告价值链 99% 为例。",
+    "他不去想几代模型之后的事，只专注眼下能做什么，对程序员抱同理心但认为不会回头。他把野心定得很大：约三年后超过 macOS，甚至不排除 12 个月内。他指出全球 macOS 用户只有约 1.8 亿，市场没有想象的大。他认为推想几代模型后人类还有没有位置是最糟的思考方式，并以 1944 年的奥本海默为例，说后来核弹反而带来了 50 年冷战而没有核毁灭。他对程序员表示同理心，类比 70 年代底特律汽车工人和早期织工，但说不会回到工业化以前，除非大家变成回形针，否则没人会放弃这项技术。他还说 AI 世界里黑客文化回来了，Omarchy 里有 40 种特效的屏保，没有实用功能，只为让人觉得电脑很酷。"
+   ],
+   "points_en": [
+    "macOS and Windows are built around the mouse and clicks, so they suit agents poorly, while the three old weaknesses of Linux are what agents need. On macOS, changing the shortcut for switching workspaces means opening settings and clicking through each field, and an agent cannot do it directly. Linux relies on the terminal, has hard-to-read config files and gives cryptic errors, but agents want command lines, editable config files and full error detail. He says Apple may become like AOL, a walled garden, and many people want the open internet instead. He sees this as the first chance in 25 years for a third desktop OS, after OS X in 2001. His slogan is to take Manhattan first and then Berlin, meaning desktop first and then mobile.",
+    "The moat around app ecosystems is breaking down. He says one person rebuilt Lightroom in two weeks and made it better than a version that took almost 15 years and millions of dollars. He no longer uses a word processor. An agent drafts contracts, he reviews them in Markdown and they become PDFs, and the agent adds his signature and sends the email. He expects agents to take over apps such as Photoshop. Fireworks showed 1,500 tokens per second at its conference, going from a Tetris request to a running game in a few minutes and then changing a side-scrolling shooter live. He calls the idea that millions of lines of code protect an ecosystem self-deception. Omarchy is his evidence: he built it in about two and a half months of spare time and many people already use it.",
+    "He works 16 hours a day because agents removed the gap between wanting to fix something and being able to. The host argued that good software comes from long polishing by people who care, and he replied that this is exactly the reason: if pixels look wrong, he can now keep fixing until it is perfect. He says his dopamine comes in the last stretch of polish, and he calls the argument of his old book nonsense. The habit is addictive and has affected his health and sleep for a time. Cost is modest: his token budget has no limit, but he pays for only three cloud subscriptions, hit limits for just two weeks in three months and usually does fine with one 200-dollar plan. He has no wish to run a company of 6,000 people, but he is interested in agents doing the work of 60,000.",
+    "He believes superintelligence has already arrived in software development, but people who work on hardware disagree. He judges by breadth and speed: the agent is stronger overall than any programmer he knows, though some experts still beat it in narrow areas. Two weeks earlier he visited Unitree in China, where people said it would take 4, 5 or even 10 years. Someone at another Chinese firm said it would arrive next year. He contrasts software people, who think it is here, with actuator and machinery people, who say such things are harder than they look. He describes a test of giving a model 20,000 dollars to build itself a robot, but says he has not run a similar test.",
+    "He argues that open source and open-weight models must stay, along with competition, so that two companies do not hold all the power. In his career, the open internet of 2000 to 2009 needed no one's approval, while on mobile he had to ask for approval to keep apps from being removed. He cites the 1990s crypto fight as a parallel to AI today. He calls the current competition among frontier models the fiercest he has seen in computing. Besides the top two labs, SpaceX's AI team and Google are close behind, and open-weight models trail by about six months, sometimes less. He admits that six months ago he questioned why anyone would buy faster computers, and now he thinks a few thousand dollars can run a useful model locally by year end. He fears that without competition prices could reach 500 dollars per million tokens, and he points to Google and Meta taking 99% of the online ad value chain.",
+    "He avoids thinking about models several generations ahead and focuses on what he can do now, and he feels empathy for programmers but sees no way back. His ambition is large: to pass macOS in about three years, and he does not rule out 12 months. He notes that macOS has only about 180 million users worldwide. He calls speculation about whether humans still have a role the worst way to think, and he uses Oppenheimer in 1944 as an example: the bomb was followed by 50 years of Cold War without nuclear destruction. He compares programmers' fears to those of 1970s Detroit car workers and early weavers, and says he would not go back to a pre-industrial life. He thinks nobody will give up the technology unless everyone becomes paperclips. He also says hacker culture is returning to the AI world. Omarchy has a screensaver with 40 effects that has no practical use and exists only to make the computer feel cool."
+   ],
+   "topics": [
+    "AI agents",
+    "Linux",
+    "Open-weight models"
+   ]
+  },
+  {
+   "id": "yt-9thv_p91Kig",
+   "kind": "video",
+   "source": "大雷早上好",
+   "source_url": "https://www.youtube.com/@dalei2025",
+   "title": "Claude Opus 5.5 × Seedance 2｜從麥田飛到月球｜每日奇觀 04・原聲",
+   "url": "https://www.youtube.com/watch?v=9thv_p91Kig",
+   "published": "2026-12-01T10:23:15+00:00",
+   "basis": "transcript",
+   "brief_zh": "这期《每日奇观》第 4 集是一支没有旁白的剪辑短片，把 5 支原作的 16 个不重复片段串起来：先是蝴蝶贴着麦田飞，接着街道亮成地图，最后纸上的黑白网点放大成月面和探测器。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Episode 4 of this daily series is a narration-free edit of 16 distinct clips from 5 source works. It runs from a butterfly flying low over a wheat field, to streets lighting up as a map, to black-and-white dots on paper enlarging into the Moon's surface and a probe.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "本期只有视频简介可用，字幕是一条错误提示，所以下面只依据简介，画面和声音的细节无法核对。简介写明：全片无旁白，保留原作者的配器、拟音和动作声。写实的运动镜头是 AI 合成，月面段是用程式动画重现的。标题提到 Claude Opus 5.5 和 Seedance 2，简介中 Seedance 2 出现在 Microsoft AVGen-Bench 的合成音画素材里，Claude Opus 5.5 出现在《人类大歷史》的署名里。简介给的章节是：00:00 开场高光，00:20 贴着麦田飞，00:59 地表变成地图，01:43 从纸上落到月面，02:14 再拉遠看见轨道。素材来源有：《蝴蝶》（Crayon World 3D，Lemo-Opuscar）、《月亮的传真》（The Moon's Fax，Lemo-Opuscar）、《人类大歷史》（Civilization，导演欸不是，与 Claude Opus 5.5 合作，2026）、以及 Microsoft AVGen-Bench 里 Seedance 2 生成的 Motocross: The Whip 和 High Diving: The Rip Entry 两段。前两部和《人类大歷史》按 CC BY 4.0 授权，AVGen-Bench 素材为 MIT 授权。"
+   ],
+   "points_en": [
+    "Only the video description was available. The transcript was an error message, so the points below rely on the description and the sound and picture could not be checked. The description says the film has no narration and keeps the original authors' instrumentation, foley and action sounds. The realistic moving shots are AI-generated, and the Moon section is a programmatic animation recreation. The title mentions Claude Opus 5.5 and Seedance 2. In the description, Seedance 2 appears with the Microsoft AVGen-Bench synthesized audio-video clips, and Claude Opus 5.5 appears in the credit for Civilization. The chapters are: 00:00 opening highlight, 00:20 flying low over wheat, 00:59 the ground becomes a map, 01:43 from the paper down to the Moon, 02:14 pulling back to see the orbit. The sources are Butterfly (Crayon World 3D, Lemo-Opuscar), The Moon's Fax (Lemo-Opuscar), Civilization (directed by 欸不是 with Claude Opus 5.5, 2026), and two Seedance 2 clips from Microsoft AVGen-Bench, Motocross: The Whip and High Diving: The Rip Entry. The first two works and Civilization are credited under CC BY 4.0, and the AVGen-Bench clips under the MIT licence."
+   ],
+   "topics": [
+    "AI video",
+    "Seedance 2",
+    "Claude Opus 5.5"
+   ]
+  },
+  {
+   "id": "yt-O166gsV9wFQ",
+   "kind": "video",
+   "source": "大雷早上好",
+   "source_url": "https://www.youtube.com/@dalei2025",
+   "title": "Gemini 4 Helium 能用了嗎？｜Google Antigravity 實錄：選模型、驗交付",
+   "url": "https://www.youtube.com/watch?v=O166gsV9wFQ",
+   "published": "2026-12-01T10:23:03+00:00",
+   "basis": "transcript",
+   "brief_zh": "作者的结论是：做 AI 演示前，要先确认自己的账号能选到那个模型，也要把做好的成品关掉重开一次；分流和维护这类工作交给别人时，要附上入口和检查点，别只给一句“搞定了”。",
+   "background_zh": "作者明早要给同事做 AI 演示，所以借 Google Antigravity 的 Gemini 4 Neon 和 Hydrogen 等例子，讲怎么确认模型可用、怎么让交付物换个人也能复验。",
+   "conclusion_zh": "作者的做法是：先用自己的账号点开模型，再把成品关掉重开一次。能打开，就把入口和检查过的地方一起交给同事，明早的演示就踏实了。做得到哪一步，就把哪一步写进流程。",
+   "brief_en": "The author concludes that before an AI demo, you should check that your own account can select the model and that the finished work reopens after you close it. When you hand work over, include the entry point and the checks you made.",
+   "background_en": "The author must give an AI demo to colleagues tomorrow morning. He uses Google Antigravity examples (Gemini 4 Neon and Hydrogen) to explain how to confirm a model is available and how to make a deliverable verifiable by someone else.",
+   "conclusion_en": "The author's plan is to open the model from his own account first, then close the finished work and reopen it. If it opens, he hands the entry point and the checked items to his colleague, and the demo is safe. He writes into the process whatever step he can actually do.",
+   "points_zh": [
+    "演示前先查模型和入口，别被样片带着走。作者查到 Google 公开模型目录里还没有 Helium。Anthropic 原文只提到下一款模型的预训练，没说 Opus 5.6，也没给上线日。Step 5 正式版已经上了 Qoder，公开权重对应的是 Step 5 Preview。蓝色样片的作者说是 Opus Next，官方没确认是哪一版。所以看到好看的样片，先问用的是哪一版、在哪里能开。",
+    "Antigravity 里模型有分工，但账号不同，看到的选项可能不同。Google AI Pro 和 Ultra 的 Orchestrator 菜单里可以选 Neon 做规划，再让 Hydrogen 改动并跑检查，Hydrogen 卡住时可以请 Neon 重新处理。Enterprise 文档里的组合是 Carbon 配 Hydrogen，免费版和 Plus 的列表里能看到 Hydrogen。给同事发教程前，要先看对方用的是什么账号。",
+    "第一段实录是问题分流。Google 演示用 Antigravity 的开发工具包处理开源项目里的新问题：先看对方在说什么，要不要补信息，再决定是否动代码。Hydrogen 可以做分流、查代码和按评论做小改动，大范围重构和新功能分给 Carbon。作者想看到的是交接时说清改了哪一处、哪一步已查过，让接手的人打开对应的问题和改动就能核对，不用从整段聊天里猜。",
+    "第二段实录是 Hydrogen 的例行维护，三类任务要分开验收。升级依赖要看锁定的版本和测试。改了公用代码，要找两个旧入口，看原来能用的地方还能不能用。给图片补替代文字，要回到图片上看，确认看不到图片的人也能听明白。作者说，验收写成一句“搞定了”，接手的人照样要重查。要说省了几分钟、少问了几次，得让两套方法各做一遍，记下用时、缺项和返工。验收单可以很短：一行记交回来的是哪个改动，一行记自己实际看了哪一处，有缺项就写清楚，下一轮只改那一处。",
+    "对“AI 提速研发”这类说法，要追问哪一步被加速、评价标准是什么。Pichai 在 Alphabet 第三季度财报会上说，AI 已在帮助提升训练和推出的速度，并预期递归自我改进会让速度继续加快。作者指出，前一句讲现状，后一句是预期，AI 具体帮了哪一步、最后谁拍板，财报会没有交代。他以 AlphaEvolve 为例：Gemini 提出多个候选，由自动评估器按事先定好的标准去跑，符合要求的才保留。如果只看速度，一个直接跳过计算的候选会显得最快，但用户要的结果已经没了，所以评价里要把正确性等要求一起写进去。"
+   ],
+   "points_en": [
+    "Check the model and the entry point first, and do not be led by a sample clip. The author found that Google's public model catalog does not list Helium. The Anthropic post mentions pre-training of the next model but names no Opus 5.6 and gives no launch date. The Step 5 release is on Qoder, while the public weights are Step 5 Preview. The author of the blue sample clip says it is Opus Next, but the vendor has not confirmed which version it is. So for any impressive clip, ask which version was used and where it can be opened.",
+    "Antigravity splits work between models, but the options depend on the account. In the Orchestrator menu for Google AI Pro and Ultra, Neon can plan, Hydrogen can make the changes and run checks, and Neon can take over again if Hydrogen gets stuck. The Enterprise documentation pairs Carbon with Hydrogen, and Hydrogen appears in the Free and Plus lists. Before sending a tutorial to colleagues, check which account they use.",
+    "The first recording is about issue triage. Google shows the Antigravity SDK handling a new issue in an open-source project: read what the reporter says, decide whether more information is needed, and only then decide whether to touch code. Hydrogen can triage, inspect code and make small changes that follow comments, while large refactors and new features go to Carbon. The author wants a handover to state what was changed and what was checked, so the next person can open the issue and the change and verify them without guessing from the chat.",
+    "The second recording is routine maintenance by Hydrogen, and the three kinds of task need separate checks. For a dependency upgrade, check the locked versions and the tests. For a change to shared code, find two old entry points and see whether what worked before still works. For alt text on images, look at the image and confirm that someone who cannot see it would understand it. The author says that a sign-off of just 'done' still forces the next person to recheck. To claim a method saves minutes or reduces questions, run both methods and record time, missing items and rework. A checklist can be short: one line for which change came back, one line for what you actually looked at, and any gap written out so the next round fixes only that.",
+    "For claims that AI speeds up R&D, ask which step was sped up and what the criteria are. At Alphabet's Q3 earnings call, Pichai said AI is already helping speed up training and release, and he expects recursive self-improvement to speed this up further. The author notes that the first part describes the present and the second is an expectation, and the call did not say which step AI helped or who made the final decision. He uses AlphaEvolve as an example: Gemini proposes several candidates, an automatic evaluator runs them against criteria set beforehand, and only candidates that meet them are kept. If only speed is scored, a candidate that skips the computation looks fastest but loses the result the user wanted, so correctness and other requirements must be in the evaluation."
+   ],
+   "topics": [
+    "Gemini",
+    "Google Antigravity",
+    "AI agents"
+   ]
+  },
+  {
    "id": "yt-NfdY56uW6mw",
    "kind": "video",
    "source": "Best Partners TV",
@@ -150,5 +249,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-01T05:22:37.594181+00:00"
+ "generated_at": "2026-12-01T18:13:15.489045+00:00"
 }
