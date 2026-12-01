@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "id": "57ba245322b4",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "The Talk Show: ‘Lick Fewer Things’",
+   "url": "https://daringfireball.net/thetalkshow/2026/11/30/ep-458",
+   "published": "2026-12-01T03:30:38+00:00",
+   "basis": "short",
+   "brief_zh": "这一期《The Talk Show》里，John Gruber 请来 David Pierce，聊 X 到底是不是社交媒体的新去处，还聊了 Nvidia 内部的持续风波。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "In this Talk Show episode, John Gruber and David Pierce discuss whether X is worth going to as a social platform, and the ongoing drama at Nvidia.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "节目简介只说了两个话题：一是 X 是真正值得去的地方，还是社交媒体上的一块污渍；二是 Nvidia 内部仍在上演的“肥皂剧”。简介没有给出双方的具体观点，节目正文和文字稿没有包含在这段内容里。"
+   ],
+   "points_en": [
+    "The episode description names two topics: whether X is a real destination or just a stain on social media, and the continuing soap opera at Nvidia. The description does not give either speaker's views, and the episode itself and its transcript are not part of the text provided."
+   ],
+   "topics": [
+    "podcast",
+    "social media",
+    "Nvidia"
+   ]
+  },
+  {
+   "id": "588d5149bfbe",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "A Closer Look at Claude’s Mac ‘Apps’",
+   "url": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/",
+   "published": "2026-11-30T22:29:19+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 推荐 Federico Viticci 对 Claude 新 Mac“应用”的拆解：这些应用其实是套着 Electron 外壳的 HTML 页面，依赖主 Claude 应用运行，Viticci 不满的是它们假装成原生应用。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Gruber points to Federico Viticci's breakdown of Claude's new Mac apps: they are HTML pages in an Electron shell that depend on the main Claude app, and Viticci objects to how they imitate native apps.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Viticci 在 MacStories 的文章指出，这些应用必须先安装并登录主 Claude 应用，所有操作（包括 Full Disk Access 之类的权限）都由后台的 Claude 进程代为执行。它们不是用 Swift 或 SwiftUI 写的原生应用，而是 HTML 应用，外面包一层 Electron 外壳，由 Claude 的 Chromium 进程管理；Liquid Glass 的效果是用 CSS 模拟的。Viticci 不介意它们依赖完整的 Claude 应用，但不喜欢它们模仿原生外观，认为要么生成小型原生 Mac 应用，要么就让它们看起来像网页应用。Gruber 说自己一直好奇这个功能，这篇文章基本回答了他所有的问题。"
+   ],
+   "points_en": [
+    "Viticci writes at MacStories that the apps need the main Claude app to be installed, logged in and running, because it performs every action and holds permissions such as Full Disk Access. They are not native Swift or SwiftUI apps. They are HTML apps in an Electron shim managed by Claude's Chromium process, and the Liquid Glass look is faked with CSS. Viticci does not mind the dependency, but he dislikes that the apps imitate native ones. He says they should either be small native Mac apps or look like web apps. Gruber says the article answered nearly all his questions about the feature."
+   ],
+   "topics": [
+    "Claude",
+    "Electron",
+    "Mac apps"
+   ]
+  },
+  {
+   "id": "bd77688545dc",
+   "kind": "blog",
+   "source": "lcamtuf.substack.com",
+   "source_url": "https://blog.coredump.cx",
+   "title": "Not all frontiers are worth pacing",
+   "url": "https://blog.coredump.cx/p/not-all-frontiers-are-worth-pacing",
+   "published": "2026-11-30T22:02:22+00:00",
+   "basis": "full",
+   "brief_zh": "lcamtuf 认为，美国头部 AI 实验室的做法是在推动对人类创作的全面替代，并默认这种替代理所当然，他希望这个方案失败。",
+   "background_zh": "作者平时尽量不写 AI 评论，这次是为了回应 Sam Altman 和 Dario Amodei 最近发表的文章。两篇文章都呼吁制定新规则，让技术符合人类价值并处于人类控制之下。",
+   "conclusion_zh": "作者认为，实验室的行动，包括默许 slop 文化迅速成形，是在把世界推向人类表达不再比 LLM 输出有内在价值的状态。他认识并尊重不少在这些公司工作的人，但仍然希望这个方案失败。",
+   "brief_en": "lcamtuf argues that the leading US AI labs are pursuing total replacement of human creative work as an unexamined axiom, and he hopes that program fails.",
+   "background_en": "The author usually avoids AI punditry. He is responding to recent essays by Sam Altman and Dario Amodei, which both call for new rules so that AI stays aligned with human values and under human control.",
+   "conclusion_en": "The author concludes that the labs, including through their tacit acceptance of an emerging slop culture, are steering toward a world where human expression has no inherent value over LLM output. He knows and respects many people at these firms, but he hopes the program fails.",
+   "points_zh": [
+    "作者认为两篇文章字面上谈安全，实际上的诉求是巩固头部美国实验室的市场地位，并打压被认为不可信的后来者。他说自己不打算争论安全问题，对失控的超级 AI 也没有他们那么担心；他更担心的是，即使对齐和控制都成功，这些实验室带来的未来是什么样。",
+    "他的核心判断是：这些公司的行动是在推进经济和文化上的“全面替代”，而且是为替代而替代，没有哪种人类手艺因为经济上微不足道就被认为值得保留。他举的例子是，模型被训练去逐一侵入各种创作活动，比如水彩画、爵士乐、儿童百科和电影；亚马逊上许多非虚构类图书品类已被生成式 AI 内容淹没，却没有高管对此表示惋惜，尽管这些内容会威胁到实验室赖以训练的作者的生计。",
+    "纯数学是他举的另一个例子：这个小而有声望的学科被实验室当作高成本的竞赛基准，却没有考虑数百名潜在学生对“已被解决”的领域的担忧；机器生成的证明是否能让人看懂似乎也无所谓，先占一个猜想再继续往前。",
+    "他说自己并不反对技术，也认为 AI 能帮到人类。他的担忧是，替代人类智力活动被当作公理，没有人论证充满“slop”书籍、音乐和数学的未来为什么比没有这些的未来更好；回应只是含糊地承诺将来会出现想象不到的新工作，或者用政府发放的全民基本收入兜底。除经济影响外，文化信号也很清楚：输出的 token 就是 token，实验室并不想认可人类（“会思考的肉”）产出的 token 更有价值。"
+   ],
+   "points_en": [
+    "The author reads between the lines of the two essays and sees a call for regulation that would cement the position of the leading US labs and restrict newcomers seen as untrustworthy. He does not debate the safety argument and is less worried than they are about runaway superhuman AI. His concern is the future the labs would produce even if alignment and control succeed.",
+    "His main claim is that the labs' actions amount to a program of total economic and cultural replacement, pursued for its own sake. He says no human craft, however economically small, is treated as worth preserving. He points to models trained to take over watercolors, jazz, children's encyclopedias and films. He notes that many nonfiction book categories on Amazon are now flooded with generative AI content, and that no senior executives lament this, although it threatens the authors the labs depend on.",
+    "He gives pure mathematics as a second example. The labs have turned this small, prestigious field into a costly competitive benchmark. They show no regard for the effect on prospective students who now worry about a field that looks solved. Making machine-generated proofs readable by humans also seems optional, and the labs simply claim a conjecture and move on.",
+    "The author says he does not oppose technology and thinks AI can help people. His worry is that replacing human intellectual work is taken as an axiom, with no argument that a future of slop books, music or math is better. The answers offered are vague promises of new jobs or government-run Universal Basic Income. Apart from the economics, he sees a cultural message: an output token is an output token, and the labs do not want to endorse the idea that human-made tokens could be worth more."
+   ],
+   "topics": [
+    "AI policy",
+    "generative AI",
+    "culture"
+   ]
+  },
+  {
+   "id": "1896c9221e1d",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Week Progress",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "published": "2026-11-30T19:57:27+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 做了一个小工具，把一周已过去的时间显示成百分比，方便和 Claude Code 报告的订阅额度用量对照。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison built a small tool that shows how far through the week it is as a percentage, so he can compare it with his Claude Code quota usage.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "他的 Anthropic 订阅额度每周三上午 11 点重置，而 Claude Code 以百分比显示已用额度。他写这条时已用 72%，当时是周一下午 2:30，所以做了这个工具，把本周的进度也显示为百分比，用来和额度用量比较。他称这是“又一个非常具体的工具”。"
+   ],
+   "points_en": [
+    "His Anthropic subscription limits reset every Wednesday at 11am, and Claude Code reports quota use as a percentage. When he wrote the post he had used 72% of his allowance, and it was Monday at 2:30pm. He built the tool to show progress through the week as a percentage that he can compare with the allowance. He calls it another extremely specific tool."
+   ],
+   "topics": [
+    "Claude Code",
+    "tools"
+   ]
+  },
+  {
+   "id": "320b7401e18a",
+   "kind": "blog",
+   "source": "blog.jim-nielsen.com",
+   "source_url": "https://blog.jim-nielsen.com",
+   "title": "Little Blog Updates",
+   "url": "https://blog.jim-nielsen.com/2026/lil-blog-updates/",
+   "published": "2026-11-30T19:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Jim Nielsen 把博客上分散的菜单、订阅、搜索页面都合并到了首页，并把主题设置收成一个控件，还改成了类似手机应用的页面过渡。",
+   "background_zh": "他一直想用很多小的 HTML 页面搭建博客，所以菜单、订阅和搜索各占一个独立页面。后来他总觉得这些内容可以直接放在首页，于是动手改了。",
+   "conclusion_zh": "他说这些都是小改动，花的时间也多了些，但做这类事能让他进入专注状态，暂时不理会外面的事。",
+   "brief_en": "Jim Nielsen merged his separate menu, subscribe and search pages into the homepage, reduced theme settings to a single control and changed the page transitions to work like a mobile app.",
+   "background_en": "He builds his blog from many small HTML pages, so menu, subscribe and search each had their own page. He kept thinking that all of it could go on the homepage, so he made the change.",
+   "conclusion_en": "He calls these small changes that took more time than they deserved. He says the work puts him in a state of focus where he can tune out the world for a while.",
+   "points_zh": [
+    "他把 /menu/、/subscribe/、/search/ 三个独立页面的内容都挪到了首页。这样做要重新考虑页面链接、搜索和主题控制放在哪里，以及在每个页面是否都能用，还要兼顾手机端。他试了很多种布局，最后把搜索、页面列表和主题设置摆到了满意的位置。",
+    "主题设置收进首页上的一个控件里。他早期试过把颜色选择器做成循环切换的单个控件，但效果不好。读了 Lea Verou 的文章后，他也把原来三态的深色模式控件改成了单个控件。",
+    "页面过渡改成手机应用的风格。每个内页只有一个回到首页的链接，这个链接会过渡成页面的标题栏，标题在所有页面都叫“Jim’s Blog”。"
+   ],
+   "points_en": [
+    "He moved the content of /menu/, /subscribe/ and /search/ onto the homepage. This meant rethinking where page links, search and theme controls go, whether they are reachable on every page, and how it all works on mobile. He tried many layouts and settled on one with search, the page list and theme settings where he wanted them.",
+    "Theme settings now sit behind one control on the homepage. Early on he tried turning the color picker into a single control that cycles through options, but it did not work. After reading an article by Lea Verou, he also changed his tri-state dark mode control into a single control.",
+    "Page transitions now follow a mobile style. Each inner page has one link back to the homepage, and that link transitions into the page header, which reads “Jim’s Blog” on every page."
+   ],
+   "topics": [
+    "Web Design",
+    "Personal Blog"
+   ]
+  },
+  {
+   "id": "5283080a0507",
+   "kind": "blog",
+   "source": "devblogs.microsoft.com/oldnewthing",
+   "source_url": "https://devblogs.microsoft.com/oldnewthing",
+   "title": "Version control is not the same as version numbers",
+   "url": "https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/",
+   "published": "2026-11-30T15:00:05+00:00",
+   "basis": "full",
+   "brief_zh": "Raymond Chen 指出版本控制和版本号是两回事：Comic Chat 两个版本内部版本号相同，是发布管理漏了一步，不是版本控制系统的错。",
+   "background_zh": "Microsoft Comic Chat 是一个把 IRC 对话渲染成漫画风格的客户端，几个月前开源。仓库 README 提到 v1.0-pre 和 v1.0 的内部版本号相同，有人因此质疑微软用没用版本控制。",
+   "conclusion_zh": "内部版本号在公开发布前没有递增，责任在发布管理，不在版本控制系统。",
+   "brief_en": "Raymond Chen argues that version control and version numbering are different things. The repeated internal version number in Comic Chat comes from a missed release management step, not from the version control system.",
+   "background_en": "Microsoft Comic Chat, an IRC client that renders conversations as comics, was released as open source a few months ago. Its README says v1.0-pre and v1.0 share one internal version number, and someone asked how Microsoft could get this wrong if it uses version control.",
+   "conclusion_en": "The internal version number was not incremented before the public release. He says the fault lies with release management, not with the version control system.",
+   "points_zh": [
+    "版本控制和版本号解决的是不同的问题。版本控制用来准确记录源代码的历史，并让开发者协调地修改代码；版本号是把一个数字写进构建过程能读到的地方（如版本资源或 manifest），声明“这是 1.0 版”，通常靠手动改源码里的某个值来更新，所以属于发布管理问题。",
+    "Comic Chat 的情况是发布时漏掉了“更新内部版本号”这一步。Raymond 说，这个项目出自 Research 部门，据他了解那里的项目很少需要面向大众市场软件的发布管理标准，主要用户是其他研究人员，“版本号”往往就是上次发给对方的那份代码。他认为该怪发布管理的人，而在 Research 项目里，这多半就是写代码的那些人。",
+    "脚注里他补充说，也可以让构建过程自己推断版本号，但各有问题：只用分支名会让同一分支的所有提交版本号相同；用 git describe 要处理本地未提交的改动，因为它们不会体现出来，而且它也无法判断 v1.2-15-g314159 和 v1.2-15.g271828 谁新谁旧。"
+   ],
+   "points_en": [
+    "Version control and version numbering solve different problems. Version control records an accurate history of the source code and lets developers change it in a coordinated way. Version numbering stamps a number into a place the build can read, such as a version resource or manifest, to declare “this is version 1.0”. It is usually updated by editing a value in the source, so it is a release management problem.",
+    "In Comic Chat, the step “update the internal version number” was missed at release. Raymond says the project came from the Research division, where, as he understands it, projects rarely need release management at the level of mass-market software. The audience is other researchers, and the “version number” is often just the most recent code drop sent to someone. He says the blame belongs to release management, which in a Research project is probably the same people who wrote the code.",
+    "In a footnote he notes that a build can try to infer the version number instead, but each way has limits. The branch name alone gives every commit on a branch the same number. git describe does not show uncommitted local changes. It also cannot tell whether v1.2-15-g314159 is older or newer than v1.2-15.g271828."
+   ],
+   "topics": [
+    "Version Control",
+    "Release Management"
+   ]
+  },
+  {
+   "id": "331b685ea013",
+   "kind": "blog",
+   "source": "berthub.eu",
+   "source_url": "https://berthub.eu",
+   "title": "DNA identificatie met het Y-chromosoom",
+   "url": "https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/",
+   "published": "2026-11-30T12:35:00+00:00",
+   "basis": "full",
+   "brief_zh": "Bert Hubert 解释说，DNA 鉴定靠的是基因组非关键区域里重复片段的次数差异；Y 染色体只能匹配到整条男性家系，常染色体则能指向个人（同卵双胞胎除外）。",
+   "background_zh": "Bert Hubert 在 nu.nl 一篇关于荷兰 DNA 数据库的文章里被称为“DNA 专家”，他自己有两篇与 DNA 有关的 Nature 系列论文，不过研究的是细菌 DNA。他借此写了一篇科普：既然人人 DNA 几乎一样，为什么法医还能用它准确识别人。",
+   "conclusion_zh": "DNA 复制通常很精确，但在不太关键的区域里重复片段的次数会有差异，并由父母传给孩子。Y 染色体只匹配到男性家系，其他染色体因为混合了父母双方的重复次数，在样本良好时可以匹配到个人。",
+   "brief_en": "Bert Hubert explains that DNA identification relies on differences in the number of repeated segments in non-critical regions of the genome. The Y chromosome matches a whole male line, while other chromosomes can point to an individual (identical twins excepted).",
+   "background_en": "Bert Hubert was quoted as a “DNA expert” in a nu.nl article about the Dutch DNA database. He has two Nature-journal papers that involve DNA, though about bacterial DNA. He wrote this post to explain how people can be identified so well when everyone has nearly the same DNA.",
+   "conclusion_en": "DNA is usually copied very carefully, but repeat counts vary in less critical regions and pass from parents to children. The Y chromosome gives a match to a male line only. Other chromosomes combine repeat counts from both parents, so a good trace can match an individual.",
+   "points_zh": [
+    "识别靠的是短串联重复（Short Tandem Repeats）。DNA 复制偶尔会出错，多出或少掉几个字母，关键基因里这很少发生，因为后果大；但基因之间和基因内部的非关键区域容忍度高，所以重复片段的次数在人群中差异很大。他把这叫作“banana problem”：写 banana 时会拿不准“na”写了几次。",
+    "以 Y 染色体上的 DYS439 为例，常见版本是 11 个 AGAT 重复，也有人是 13 个。多数男性是 11 或 12 个，人群中出现的范围是 5 到 19 个。单看一个位点，11 个已能排除一半以上的人；再叠加 DYS19、DYS389I 等多个位点，匹配就足够显著，可以算出是巧合的概率。",
+    "Y 染色体只来自父亲，所以匹配到的是一整条男性家系（父亲、儿子、兄弟、叔伯等），而不是个人。因为姓氏通常也是父系遗传，这种匹配仍然可以为调查指出方向。",
+    "常规 DNA 鉴定已有至少 40 年，原理相同，但用的是人人都有的常染色体。每个人有两份，一份来自父亲、一份来自母亲，所以每个位点会有两个重复次数。这种组合足够独特，在样本良好时能锁定个人，同卵双胞胎除外（另有其他方法）；也能用来证明或排除亲缘关系。他举的例子是 Wikimedia 用户 Sekiyu 的自身 DNA 图谱，其中 TPOX 位点只有一个重复次数 11，说明父母双方都有 11 次的版本。"
+   ],
+   "points_en": [
+    "Identification rests on short tandem repeats. DNA copying sometimes adds or drops letters. This is rare in important genes because the effects would be large. Non-critical regions tolerate it, so the number of repeats varies a lot between people. He calls this the “banana problem”: when writing banana, one can doubt how many “na” units went in.",
+    "He takes DYS439 on the Y chromosome as an example. The usual version has 11 AGAT repeats, and some men have 13. Most men have 11 or 12, and the range in the population is 5 to 19. At this one locus, 11 repeats already rules out more than half of the possible matches. Adding loci such as DYS19 and DYS389I makes the match meaningful, and the chance of coincidence can be calculated.",
+    "The Y chromosome comes from the father only, so a match points to a whole male line (father, son, brother, uncles and so on) and not to one person. Surnames are often inherited in the male line too, so such a match can still point an investigation in a useful direction.",
+    "Regular DNA matching has been used for at least 40 years. The principle is the same, but it uses chromosomes that everyone has. Each person carries two copies, one from each parent, so each locus has two repeat counts. This mix is unique enough to identify an individual from a good DNA trace, except identical twins, for whom other methods exist. It can also prove or disprove family ties. His example is the DNA profile of Wikimedia user Sekiyu, where TPOX shows only 11 repeats, which means both parents had a version with 11."
+   ],
+   "topics": [
+    "DNA",
+    "Forensics",
+    "Genetics"
+   ]
+  },
+  {
+   "id": "ffdf6715cf96",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
+   "url": "https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/",
+   "published": "2026-11-30T12:34:22+00:00",
+   "basis": "full",
+   "brief_zh": "作者给在 Cutty Sark 船体下演出的“in the dark”音乐会 PULSE 打了五星，认为它的声音沉浸感出色，只是场地工作人员的入场安排欠妥。",
+   "background_zh": "作者在伦敦 Cutty Sark 号帆船的船体下观看了 in the dark 的音乐会 PULSE，并写了这篇评论。他起初以为蒙眼聆听只是噱头，类似 Dans Le Noir。",
+   "conclusion_zh": "他认为 in the dark 带来的体验很棒，只是被场地工作人员的刻板做法拖了后腿。他还提到 in the dark 的演出会在伦敦各处和英国巡演。",
+   "brief_en": "The author gives the in the dark concert PULSE under the Cutty Sark five stars for its sonic immersion. He faults only the venue staff for a poor entry process.",
+   "background_en": "The author attended in the dark's PULSE under the hull of the Cutty Sark in London and wrote this review. He first expected the blindfolded listening to be a gimmick, like Dans Le Noir.",
+   "conclusion_en": "He calls the experience from in the dark brilliant, let down only by officious venue staff. He adds that in the dark concerts run across London and on tour in the UK.",
+   "points_zh": [
+    "演出本身让他很惊喜。观众戴上眼罩，乐器和歌手不固定在台上，而是在观众席间走动：歌手的声音从一只耳边出现再飘远，小号声在过道里游走，最后在座位后面响起。他说自己从开场就一直笑，不停转头找声源，称这场演出复杂、有创意，是完美的一场。他不确定这种效果来自合唱在船体上的回声，还是不经扩音的现场音乐。",
+    "他认为场地的入场环节没做好。下雨天开场前不久到场，门没开，人们被要求在雨中排队等候；女性的手提包被逐个检查，而他口袋很大的外套没被查，队伍因此更慢。他认为这是场地本可以轻易改善的问题。",
+    "演出的其他安排他觉得不错。座位对 70 分钟的演出足够舒适；指挥开场时讲了一段话，解释将要体验的内容、为什么要戴眼罩和何时鼓掌；演出后乐队和合唱团边唱边送观众离场，还和孩子们跳舞、合影；节目单是免费的传单，列出曲目并附有反馈表。"
+   ],
+   "points_en": [
+    "The performance itself surprised him. The audience wears eye masks, and the instruments and singers move through the audience instead of staying on a stage. A singer appears in one ear and drifts away, and a trumpet moves along the aisles until it sounds right behind a seat. He grinned from the start, kept turning his head to find each sound, and calls the show complex, inventive, magical and perfect. He is not sure whether the effect comes from the choir echoing off the ship or from live, unamplified music.",
+    "He says the venue handled entry badly. It was raining when he arrived shortly before opening, the doors were shut and people were made to queue in the rain. Women's handbags were searched one by one while his large coat pockets were not, which slowed the queue. He thinks the venue could fix this easily.",
+    "He liked the other arrangements. The seats were comfortable enough for the 70 minute concert. The conductor gave a talk at the start about what to expect, why to wear the masks and when to applaud. After the show the orchestra and choir sang the audience out, danced with children and posed for photos. The programme was a free leaflet listing the songs, with a feedback form.",
+    "He notes that in the dark concerts run across London and tour the UK."
+   ],
+   "topics": [
+    "Concert Review",
+    "Immersive Audio"
+   ]
+  },
+  {
+   "id": "b29098c10af7",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: Personal computing (30 Nov 2026)",
+   "url": "https://pluralistic.net/2026/11/30/rainbows-end/",
+   "published": "2026-11-30T12:19:31+00:00",
+   "basis": "full",
+   "brief_zh": "Doctorow 认为，Vinge 在《Rainbows End》里设想的“自我定制”电脑，正通过本地开源模型加 vibe coding 变得可行：他自己已经用 Qwen3-Coder 改好了日常用的一批软件，让“人人都能改开源软件”更近了一步。",
+   "background_zh": "Cory Doctorow 在悼念并推荐 Vernor Vinge 的小说《Rainbows End》（2007 年雨果奖）时，谈到书里一个他最近一直在想的细节：电脑会根据用户自行定制，结果别人完全看不懂你的电脑。他把这个设定和自己这几周在笔记本上用本地 AI 改软件的经历联系起来。（原文在结尾处被截断。）",
+   "conclusion_zh": "Doctorow 的立场是：用本地开源模型按自己的需要改造软件是值得的，也不该因为技术来源而拒绝；他把它看作让“任何人可以改开源代码”走向“每个人都可以改”的一步。原文在讨论 AI 的“原罪”时被截断，后面的论述无法得知。",
+   "brief_en": "Doctorow argues that the self-customizing computers in Vinge's Rainbows End are becoming real through local open models and vibe coding, and says he has used Qwen3-Coder to fix many of the programs he uses every day.",
+   "background_en": "Cory Doctorow writes about Vernor Vinge's novel Rainbows End (Hugo Award 2007) and one detail he keeps thinking about: computers that customize themselves to each user so that no one else can understand them. He links this to his own recent weeks of changing software with a local AI model. The text is cut off near the end.",
+   "conclusion_en": "Doctorow's position is that changing software with a local open model is worthwhile and should not be refused because of where the technology came from. He sees it as moving \"anyone can modify\" open source code closer to \"everyone can modify\" it. The text ends mid-argument on the ethics of AI, so the rest is not known.",
+   "points_zh": [
+    "书里的电脑是自我定制的，每个人的界面都只有自己看得懂，一旦定制丢失，人连简单的事都做不了。Doctorow 说这是 Vinge 把自己的生活经验推远了一步：Vinge 本人是计算机科学家，也是爱折腾配置的老用户。Doctorow 自己也一样，很多长期积累的修改靠肌肉记忆在用，并不真正理解。",
+    "自我定制本身是对的，但现在多数由第三方掌控，带来了坏处。浏览器记住表单、手机输入法联想词都是例子。“算法”推荐则是暗中监视用户得出设置，由动机不透明、与用户利益相反的一方调校，为 enshittification 铺路。他认为理想状态是让每个用户都有能力按自己的需要定制。",
+    "自由/开源软件原则上任何人都能改，但这里的“任何人”其实只是懂编程或雇得起工程师的人。Doctorow 认为 vibe coding 正在改变这一点：普通人已经能做到一年前只有高手才能做的修改，比如给智能电视做一个去掉监控的定制系统。他说这些应用并非从零写成，类似的开源项目早就存在，只是受反规避法律（anticircumvention）所限，停留在资深爱好者圈子里，没人能像 Slack 对 IRC 那样把它们做成一键可用的产品。AI 在这里的作用更多是调校软件、手把手帮用户装好并调到顺手，而不是写软件。",
+    "他自己的实践：他用 Framework 笔记本，升级到带独立 GPU 的机器后，装了开源开放权重的 Qwen3-Coder。他写了 Firefox 的 Stylus 脚本来屏蔽 Amex 的调查弹窗，写了 Firefox 插件（Tumblr 的 HTML/富文本切换按钮、修复 Tumblr 输入框的 bug、只改自己重命名过的标签页、追踪重定向并查 Wayback Machine 最早的记录），调整了右键菜单顺序。他还做了两个发 Bluesky 和 Mastodon 串的 GTK 应用，以及一些 Python 命令行工具。他还给 Rhythmbox（空格键暂停/播放）和 Geany（三击选行不再带上换行符）打了补丁，并用每日 cron 在软件更新后重新拉取、打补丁、编译。最费力的是改 The Gimp：因为低对比度视力问题，他让 Qwen 写了一个分支，按住 F8 时把套索线和“蚂蚁线”变成 3 像素宽的纯白线并加光晕。他说这些都是他个人的使用经历。",
+    "他对这件事的感受是自主，不是效率：每天几十次被电脑惹恼，变成几十次的满足，因为是自己在指挥电脑。他说这依赖于他只用自由/开源软件，代码都在公共 git 仓库里。他也承认自己的电脑越来越像《Rainbows End》里的系统，别人看不懂，如果丢了这些定制他会不知所措。",
+    "关于在本地跑开源 AI 模型是否有道德问题，他不认同“它源自坏人出于坏目的创造的技术，所以用它有罪”。他说自由/开源传统的做法是把这类技术夺过来，重建为开放自由的版本，去掉坏的部分，保留好的部分。他认为 AI 的问题不在于分析所有作品（他举互联网档案馆、搜索引擎和牛津英语词典为例，说这是好事），而在于为运行它而“烧掉地球”，这一点不适用于在自己电脑上跑模型。原文在这之后的一句被截断。"
+   ],
+   "points_en": [
+    "In the book, computers adapt themselves to each user. No one else can read another person's interface, and a user who loses the customizations can barely do simple things. Doctorow says this extends Vinge's own life as a computer scientist who tinkered with his setup. Doctorow says he has the same habit and relies on many old tweaks that he only dimly understands.",
+    "Doctorow says self-customization is good in itself, but most of it today is controlled by third parties and has a dark side. Browser form memory and phone autocomplete are benign examples. \"The algorithm\" is built by spying on users and tuned by parties whose motives are opaque and opposed to the user's, which sets the stage for enshittification. He would like every user to have the skill to customize their own computing.",
+    "Free and open source software lets \"anyone\" modify it, but in practice that means people who can code or can pay engineers. Doctorow says vibe coding is changing this. Ordinary people now make modifications that only skilled programmers could make a year ago, such as a custom OS for a smart TV with the surveillance removed. He says these are not written from scratch: similar open source projects exist, but anticircumvention laws keep them with advanced hobbyists, and no one can do for them what Slack did for IRC. He sees the AI's role as tuning software and guiding the user, not writing it.",
+    "He describes his own use. He runs a Framework laptop, upgraded this year to a model with a dedicated GPU, and installed the open weight Qwen3-Coder. He made Stylus scripts to block Amex survey pop-ups, and Firefox plug-ins for Tumblr (an HTML and rich text toggle, and a fix for pasting unstyled text), for renaming only the tabs he has renamed, and for tracing redirects back to the earliest Wayback Machine capture. He made two GTK apps for posting threads to Bluesky and Mastodon, and several Python utilities. He patched Rhythmbox (spacebar pause and play) and Geany (triple-click no longer selects the line break), each with a cron job that re-pulls, patches and recompiles after updates. His largest project was a Gimp fork for his low-contrast vision: when he holds F8, selection lines become 3 pixels wide and white with a glow. These are his own experiences.",
+    "He says the result is about autonomy more than efficiency: he tells the computer what to do and it does it. This works because he uses only free and open source software whose code is in public git repositories. He adds that his computer now resembles the systems in Rainbows End, and he would be at sea if he lost his customizations.",
+    "He rejects the view that running an open source model is a wrong because the technology came from bad people with bad motives. He says the free and open source tradition takes such technology and rebuilds it as something open and free. In his view, analyzing all existing works is not the sin, and he cites the Internet Archive, search engines and the Oxford English Dictionary as examples. The sin, he says, is burning the planet to run AI, which does not apply to a model on his own computer. The text is cut off after this."
+   ],
+   "topics": [
+    "vibe coding",
+    "open source",
+    "local LLMs"
+   ]
+  },
+  {
+   "id": "c9f096242b78",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Pong introduced November 29, 1972",
+   "url": "https://dfarq.homeip.net/pong-introduced-november-29-1972/?utm_source=rss&utm_medium=rss&utm_campaign=pong-introduced-november-29-1972",
+   "published": "2026-11-30T12:00:48+00:00",
+   "basis": "full",
+   "brief_zh": "Pong 于 1972 年 11 月 29 日推出，并不是第一个电子游戏，但因为简单好玩又有街机形态，成为人们记住的、第一个商业上成功的电子游戏。",
+   "background_zh": "David Farquhar 是一位写复古电脑和游戏的博主，借 Pong 发布 54 周年写了这篇短文，澄清它与 Magnavox Odyssey 的先后关系。",
+   "conclusion_zh": "作者的结论是：Pong 虽不是第一个电子游戏，但被广泛认为是第一个，更准确地说是第一个商业上成功的电子游戏。",
+   "brief_en": "Pong, introduced on November 29, 1972, was not the first video game, but it was the first commercially successful one and the one people remember.",
+   "background_en": "David Farquhar writes about retro computers and games. He wrote this short post for the 54th anniversary of Pong and explains how it relates to the Magnavox Odyssey.",
+   "conclusion_en": "The author concludes that Pong was not the first video game, but it is widely credited as the first, or more correctly as the first commercially successful one.",
+   "points_zh": [
+    "Pong 不是第一个电子游戏，但常被当作第一个，更准确的说法是第一个商业上成功的电子游戏。Magnavox 的 Odyssey 家用机在 1972 年 9 月就有类似的乒乓游戏，比 Pong 早两个月。Atari 的版本之所以被记住，部分原因是它是街机游戏，让人清楚不必拥有 Magnavox 电视也能玩，而 Magnavox 早期一直在克服这种印象。作者还说，Atari 迷常说 Al Alcorn 的实现比 Magnavox 的更好玩。",
+    "Pong 比 Magnavox 多做的一点是球拍侧边击球可以控制球的角度，而不是只打中心，这让游戏更难预测、也更有挑战。作者说 Pong 既有街机版也有接电视的家用版。",
+    "简单正是它的吸引力。Atari 之前的 Computer Space 更复杂，但难学、玩起来令人沮丧；Pong 容易上手，玩得越多越能控制球。新鲜感大约 3 到 4 年后消退，Atari 在 1977 年转向卡带式的 2600 主机，而 Pong 的仿制品卖到 1980 年代初，作者记得自己大约 1981 年圣诞节收到过一台 Coleco 仿制机。"
+   ],
+   "points_en": [
+    "Pong was not the first video game, although it is often named as such. It is more correct to call it the first commercially successful one. The Magnavox Odyssey home console had a similar table tennis game two months earlier, in September 1972. Pong is remembered partly because it was an arcade game, so it was clear that a player did not need a Magnavox TV. Magnavox struggled with that perception early on. The author adds that Atari fans say Al Alcorn's version was more fun.",
+    "Atari added one change: the player controls the ball's angle by hitting it with the side of the paddle instead of the middle. This made the game less predictable and more challenging. Pong existed as both an arcade game and a home game that plugged into a television.",
+    "The simplicity was the appeal. Atari's earlier game Computer Space was more complex, but it was hard to learn and frustrating. Pong was easy to learn and players improved with practice. The novelty wore off after 3 or 4 years. Atari moved to the cartridge-based 2600 in 1977, but Pong clones were sold into the early 1980s. The author remembers receiving a Coleco clone around Christmas 1981."
+   ],
+   "topics": [
+    "Pong",
+    "Atari",
+    "video game history"
+   ]
+  },
+  {
+   "id": "6b96e1e01bc1",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "The Contributor Pledge",
+   "url": "https://nesbitt.io/2026/11/30/the-contributor-pledge.html",
+   "published": "2026-11-30T11:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Andrew Nesbitt 和合作者推出了 Contributor Pledge，一份贡献者公开签署的承诺，约定尊重开源维护者的时间和精力，维护者可以要求或查询贡献者是否已签。",
+   "background_zh": "Nesbitt 正在筹备 2012 年起每年 12 月举办的 24 Pull Requests，这个活动会让很多人向开源项目发 PR，而维护者并没有报名。现在生成 PR 很快，审查依然很慢，所以他想先为这件事设定规则，后来发现这些规则全年都适用。",
+   "conclusion_zh": "Contributor Pledge 已在 contributorpledge.com 上线，网站和承诺文本都是开源的，仓库在 GitHub 的 stewardshiplab/contributorpledge。违反承诺后的处理办法还没定，作者请维护者到仓库提 issue 说说想法。",
+   "brief_en": "Andrew Nesbitt and his collaborators have launched the Contributor Pledge, a public commitment that contributors sign to respect open source maintainers' time. Maintainers can ask for it or check whether someone has signed.",
+   "background_en": "Nesbitt is preparing 24 Pull Requests, which since 2012 has sent pull requests to open source projects each December, and the maintainers never signed up for it. A pull request is now quick to generate and as slow as ever to review. He first wrote rules for the event and then saw that they applied all year.",
+   "conclusion_en": "The pledge is live at contributorpledge.com. The site and the pledge text are open source in stewardshiplab/contributorpledge on GitHub. How to handle signers who break it is undecided, and Nesbitt asks maintainers to open an issue with ideas.",
+   "points_zh": [
+    "这个承诺由 Nesbitt 的一个 PR 演变而来。他先给 24 Pull Requests 站点提了一个 PR，加入关于维护者时间和注意力的准则，比如先读项目的贡献规则、只提交测试过的改动，并要求每个登录用户先同意。同事 Vlad Miricioiu 指出自己 7 月在 Open Source Pledge 上发表的文章 How to Respectfully Contribute to Open Source 已经有大部分相同观点。两人于是把两者合并成一份可公开签署的承诺，作为 Open Source Pledge（成员公司承诺每位开发者每年至少付给维护者 2000 美元）的个人版，承诺的是时间而不是钱。",
+    "Contributor Pledge 今天上线，任何人都可以阅读和签署，由 Software Stewardship Lab、ecosyste.ms 和 Open Source Pledge 共同发起。1.0.0 版有八条承诺，每条一两句话，其中提到要遵守 CONTRIBUTING.md、SECURITY.md 和 CODE_OF_CONDUCT.md。只有一条涉及 LLM，内容只是遵守项目自己的政策。作者说另外七条在 2012 年就可以告诉 24 Pull Requests 的参与者；生成式 PR 今年让数量成倍增加，但认领 issue 后失联、为贡献图而提交错别字修复，更早就有了。",
+    "它和今年一些维护者试用的“担保”（vouching，需要项目内的人先背书）不同：新人不必先找担保人，第一次提 PR 的人也能签，项目也可以两者并用。当签署者违反承诺时，维护者可以回复一个链接，指向对方同意过的内容。",
+    "技术和使用方式：可以用 GitHub 或邮件链接登录，并通过在公开资料里放一次性代码来添加 GitLab、Codeberg 和 Gitea.com 账号。签名公开，邮箱不公开，匿名贡献者可只用代码托管平台的用户名签署。任何人都可以在查询页面粘贴资料链接，或调用 JSON API 查看某人是否签过。承诺文本有版本号，保存在仓库中，修改通过 PR 提议。维护者在贡献指南里加一段链接并标明“鼓励”或“必须”签署即可采用；GitHub 仓库还可选装一个 GitHub App，在每个 PR 上显示作者是否已签。",
+    "24 Pull Requests 保留了作者那个 PR 里的准则，今年所有参与者都必须同意。对一般贡献者来说，签署是自愿的，除非他们想贡献的项目要求。尚未解决的是审核机制：有人签了又不遵守该怎么办。作者邀请维护者提出想法。"
+   ],
+   "points_en": [
+    "The pledge grew out of a pull request. Nesbitt first opened a PR on the 24 Pull Requests site that adds guidelines about maintainers' time and attention, such as reading a project's contributing rules and sending only tested changes, and requires every signed-in user to agree. His colleague Vlad Miricioiu pointed to his July post How to Respectfully Contribute to Open Source, which makes most of the same points. They combined the two into a pledge that people sign publicly. It is the individual version of the Open Source Pledge, whose member companies pay maintainers at least $2,000 a year per developer, and it commits time instead of money.",
+    "The Contributor Pledge launches today and anyone can read and sign it. It is an initiative of the Software Stewardship Lab, ecosyste.ms and the Open Source Pledge. Version 1.0.0 has eight commitments of a sentence or two each, and one of them refers to CONTRIBUTING.md, SECURITY.md and CODE_OF_CONDUCT.md. Only one commitment is about LLMs, and it only asks signers to follow the project's own policy. Nesbitt says he could have told a 24 Pull Requests participant the other seven in 2012. Generated PRs raised the volume this year, but claiming issues and going silent, or sending typo fixes for the contribution graph, happened long before.",
+    "The pledge differs from vouching, which some maintainers tried this year and which requires someone inside the project to endorse you. A newcomer must first find an endorser. Anyone can sign the pledge, including a person about to open a first pull request, and a project can use both. When a signer breaks a commitment, the maintainer can reply with a link to what the person agreed to.",
+    "Users can sign in with GitHub or an email link, and add GitLab, Codeberg and Gitea.com profiles with a one-time code in the public profile. Signatures are public and email addresses are private, so a pseudonymous contributor can sign under a forge handle alone. Anyone can look up a profile URL or call the JSON API to see whether someone has signed. The pledge text is versioned in the repository and changes are proposed by pull request. Maintainers adopt it by adding a paragraph to their contributing guide that links to it and marks signing as encouraged or required. For GitHub repositories an optional GitHub App adds a check to each pull request showing whether the author has signed.",
+    "24 Pull Requests keeps the guidelines from Nesbitt's pull request and will require every participant to agree this year. For other contributors, signing is opt-in unless a project requires it. Moderation is not yet solved: it is unclear what happens when someone signs and then does not follow the pledge. Nesbitt asks maintainers with ideas to open an issue."
+   ],
+   "topics": [
+    "open source",
+    "maintainers",
+    "pull requests"
+   ]
+  },
+  {
+   "id": "aa843faf47a1",
+   "kind": "blog",
+   "source": "evanhahn.com",
+   "source_url": "https://evanhahn.com",
+   "title": "Notes from November 2026",
+   "url": "https://evanhahn.com/notes-from-november-2026/",
+   "published": "2026-11-30T06:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Evan Hahn 的 2026 年 11 月笔记：列出自己这个月的写作、工作和玩的游戏，并摘录了一批关于 AI、监控、版权和软件的文章引文。",
+   "background_zh": "这是 Evan Hahn 每月一篇的个人笔记，汇总当月写的东西、做的事和读到的链接。",
+   "conclusion_zh": "这是一篇没有统一论点的月度笔记，作者以“希望你 11 月过得愉快”收尾。",
+   "brief_en": "Evan Hahn's notes for November 2026 list his writing, work and games for the month, along with quotes from articles about AI, surveillance, copyright and software.",
+   "background_en": "This is Evan Hahn's monthly personal post. It collects what he wrote, what he worked on and the links he read that month.",
+   "conclusion_en": "The post has no single argument. It ends with the author hoping the reader had a good November.",
+   "points_zh": [
+    "他自己这个月的事：写了文章“Static site generators are weird”；他有一个每隔几小时发帖的 Mastodon 机器人，以前跑在服务器上，现在改用手机上的 iOS Shortcut；在 Ghost 继续做 Automations 测试版，新增了一个帮助出版方增长和留住受众的触发器；他的开源库 HumanizeDuration.js 本月被“AI swarm”盯上，他发了三个只含少量小修复的版本；他玩了 Ocarina of Time 的重制版，并像每月一样为 Zelda Dungeon 写了几篇文章。",
+    "他摘录的关于 AI 和互联网的内容：他有一个收集“生成式 AI 为什么不好”的书签列表，本月加入了“Why No AI?”；他写道“Mastodon, The Only Good Choice”是他 2025 年预测“Mastodon 会比 Bluesky 活得久”的更好版本；他引用了一篇关于本月 Anthropic IPO 的观点文章，质疑把多少社会、文化、土地、水和电力投入语言预测设备；Check My Ads 的报告称 Google 形成了一个循环，迫使出版方把新闻“捐”给一个要取代它们的系统。",
+    "他摘录的关于监控和权力的内容：互联网档案馆员工的工会化，他表示祝贺；《卫报》报道称以色列在使用 AWS，作者称之为用于种族灭绝；404 Media 称 ICE 向 AT&T 付费获取“原始数据和分析服务”，专家和议员称这是可能涉及数万亿条记录的大规模监控项目。这些是他转述或引用他人报道，他自己没有额外调查。",
+    "他摘录的关于软件和媒体保存：UC Berkeley 教授 Abigail De Kosnik 在 The Verge 关于私人 torrent tracker 的文章中说，今天发布的大量媒体会靠私人服务器保存下来，就像不少无声电影是在阁楼里的胶卷中找到的；一份游戏逆向工程通讯认为，软件公司会推行更激进的 DRM，或转向总在线设计来阻碍重编译；他还推荐了他读过的最好的 Jujutsu 概览，介绍了 Slopstrap（让网站看起来像仓促 vibe coding 出来的），并赞同 Alex Kladov 的话：不该 mock 方法，该 mock IO。"
+   ],
+   "points_en": [
+    "His own month: he wrote the post \"Static site generators are weird\". His Mastodon bot posts every few hours, and he moved it from a server to an iOS Shortcut on his phone. At Ghost he kept working on the Automations beta and added a trigger that helps publishers grow and retain audiences. His open source library HumanizeDuration.js was hit by the \"AI swarm\" and he released three versions with minor bugfixes. He played the remake of Ocarina of Time and wrote a few articles for Zelda Dungeon, as he does each month.",
+    "On AI and the internet, he keeps a bookmark list of why generative AI is bad and added \"Why No AI?\". He says \"Mastodon, The Only Good Choice\" is a better version of his 2025 prediction that Mastodon will outlive Bluesky. He quotes an opinion piece on this month's Anthropic IPO that asks how much of society, culture, land, water and electricity should go to language-prediction devices. He quotes a Check My Ads report saying Google created a cycle that forces publishers to donate their journalism to a system built to replace them.",
+    "On surveillance and power, he congratulates the Internet Archive staff on their unionization effort. He cites The Guardian as saying Israel is using AWS for what he calls genocide. He quotes 404 Media on an internal ICE document showing that ICE pays AT&T for \"raw data and analytical services\", which experts and lawmakers call a mass surveillance program that may affect trillions of records. These are quotes and reports from others.",
+    "On software and media preservation, he quotes UC Berkeley professor Abigail De Kosnik in The Verge, who says much of today's media will persist on private servers, like silent films found in attics. He quotes a newsletter on reverse engineering games that expects software companies to push more invasive DRM or always-online designs. He also calls one article the best overview of Jujutsu he has read, mentions Slopstrap (a joke tool to make a site look hastily vibecoded) and agrees with Alex Kladov that one should mock IO, not methods."
+   ],
+   "topics": [
+    "monthly notes",
+    "AI",
+    "open source"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-01T05:17:17.929823+00:00"
+}
