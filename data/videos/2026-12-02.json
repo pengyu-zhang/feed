@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "id": "yt-X1chTdTHC2s",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "AI找到后量子密码破绽？Anthropic四篇论文的真相 | 密码学 | 格密码| Anthropic | Claude | ML-KEM | ML-DSA | NIST | 量子算法 | Lean4",
+   "url": "https://www.youtube.com/watch?v=X1chTdTHC2s",
+   "published": "2026-12-02T00:00:01+00:00",
+   "basis": "transcript",
+   "brief_zh": "Anthropic 开源了四篇共 541 页的格密码论文，其中一篇给出针对结构化格的准多项式时间量子算法，但所需量子操作远超 2 的 1000 次方，现实中的 ML-KEM 与 ML-DSA 不受影响，另外三篇反而加固了非结构化格的安全基础。",
+   "background_zh": "11 月最后一个周末，传言称 AI 已攻破互联网加密，马斯克也在留言中提到听过此事。11 月 30 日，Anthropic 公布了四篇论文，核心数学成果由未发布的研究版 Claude 完成，真相才浮出水面。",
+   "conclusion_zh": "今天的银行、聊天和加密钱包没有受到影响，ML-KEM 与 ML-DSA 仍是目前最强的两种公钥算法，迁移应继续。视频最后指出，变化的是节奏：人类花了约 30 年才完成从 Shor 算法到首批后量子标准的过程，而 AI 已经开始挑战新标准的数学基础。当 AI 发现漏洞的速度超过人类验证和修复的速度，该用什么机制判断何时恐慌，目前还没有答案。",
+   "brief_en": "Anthropic released four lattice cryptography papers (541 pages). One gives a quasi-polynomial-time quantum algorithm against structured lattices, but it needs far more than 2^1000 quantum operations, so ML-KEM and ML-DSA are not affected in practice. The other three strengthen the security basis of unstructured lattices.",
+   "background_en": "Over the last weekend of November, rumors said that AI had broken internet encryption, and Elon Musk commented that he had heard the same from several people. On 30 November Anthropic published the four papers, whose core mathematics came from an unreleased research version of Claude.",
+   "conclusion_en": "Banks, chats and crypto wallets are not affected today. ML-KEM and ML-DSA remain the strongest public-key algorithms available, and migration should continue. The video ends on the change in pace. Humans took about 30 years to go from Shor's algorithm to the first post-quantum standards, and AI has already begun to test the mathematics under the new standards. If AI finds weaknesses faster than humans can verify and fix them, there is no answer yet on what mechanism should decide when to worry.",
+   "points_zh": [
+    "四篇论文中只有一篇是攻击性的：它给出准多项式时间的量子算法，利用模块格内部的代数对称结构，在特定条件下求解最短向量、最短独立向量和最近向量问题，比此前已知方法都快。ML-KEM 和 ML-DSA 用的正是模块格，所以这等于说结构化格的“花纹”本身可能成为破绽。该算法也能处理短密钥条件下的模上带误差学习问题和一类 NTRU 格。",
+    "这个算法属于“银河系算法”，现实中不构成威胁。密码学事件审查小组给出的数字是：即使针对最低安全级别的 ML-KEM512 和 ML-DSA44，也需要远超 2 的 1000 次方次量子操作，而可观测宇宙的原子只有约 10 的 80 次方个。它还要在容错的大规模量子计算机上运行，最朴素的方案需要几十亿个逻辑量子比特，现有机器只有几千个物理量子比特。另外，标准把单个分量的度数固定为 256，靠增加分量数提高安全等级，而该算法的优势来自度数变大，所以恰好被绕开。在现实参数下，它甚至比现有经典攻击慢好几个数量级。",
+    "业界仍然紧张，是因为攻击只会变强，不会变弱。审查小组预期这个攻击不久后还会改进，关键是改进能否把成本压到现实可用的水平。Aaronson 说常数可以改进，他在 2022 年 NIST 选定结构化格时就问过为什么不用没有规律的通用格，当时的回答是密钥太大、系统太慢。如果对结构化格的信任持续流失，行业可能退回非结构化格，带来更大的密钥和更高的带宽开销。",
+    "另外三篇论文加固了非结构化格的安全性。一篇放宽条件，把短整数解、最短独立向量、子空间规避等问题归约到搜索版最短向量问题。一篇证明了对偶攻击的逆定理，给出小噪声下最短独立向量问题与带误差学习的量子双向等价，并证明经典 Regev 公钥加密方案是 IND-CPA 安全的。还有一篇只用纯经典的自适应归约，证明破解相关公钥加密至少和严格近似因子下的最短向量判定一样难。审查小组评价这为主流非结构化格系统的后量子安全提供了强有力的证据。",
+    "证明全部写成 Lean 4 代码，规矩是不假设未证明的猜想，也不直接引用已发表的定理。他们用约 1000 行代码从零定义了一台 64 位量子随机存取机，库覆盖 132 条主要定理和 190 条中间命题，底层只用到三条公理，在 12 核 12GB 的机器上完整构建要一个多小时。局限是：Lean 只能检查证明是否严密，不能检查形式化的定理是否对应论文里的自然语言表述，这一步主要靠 AI 比对；到发布时还没有人类数学家完整核对过这 541 页。",
+    "这不是 Claude 第一次在密码学上出手。今年 7 月 Anthropic 公布过两项成果：对后量子签名候选方案 HAWK 的密钥恢复攻击，用 60 小时把 HAWK256 的破解成本从 2 的 64 次方压到 2 的 38 次方，该方案后来被开发者撤回；以及对 7 轮 AES 的攻击，比此前最佳方法快 200 到 800 倍。每项的 API 成本约 10 万美元。此外还有对轻量级算法 LEA 的攻击。这些都不影响实际部署的完整版本。",
+    "审查小组的建议按对象区分：正在迁移的机构不应停止迁移，因为推迟只会让系统继续暴露在 RSA 和椭圆曲线之下，而攻破它们所需的量子资源比这个新算法少得多。部署时在业务能承受的范围内选最高安全等级，采用混合加密，并做到密码敏捷性。标准机构应优先纳入更多基于不同数学路线的方案，哪怕牺牲效率，例如基于哈希的 SLH-DSA 和基于纠错码的 HQC。前沿实验室应与密码学界长期合作，不仅公开成功的攻击，也公开试过哪些方向、哪些方案扛住了。"
+   ],
+   "points_en": [
+    "Only one of the four papers is an attack. It gives a quasi-polynomial-time quantum algorithm that uses the algebraic symmetry inside module lattices. Under certain conditions it solves the shortest vector, shortest independent vectors and closest vector problems faster than any earlier method. ML-KEM and ML-DSA use module lattices, so the structure that makes them efficient also becomes an opening. The algorithm also handles module learning with errors with short secrets and a class of NTRU lattices.",
+    "The algorithm is a \"galactic algorithm\" and poses no practical threat. The Cryptographic Incident Review panel says that even for the weakest parameter sets, ML-KEM512 and ML-DSA44, it needs far more than 2^1000 quantum operations. The observable universe has only about 10^80 atoms. It must also run on a large fault-tolerant quantum computer. The simplest approach needs billions of logical qubits, while current machines have a few thousand physical qubits. The standards fix the degree of each component at 256 and raise security by adding components. The algorithm gains its advantage from growing degree, so the standards avoid it. At realistic parameters it is slower than existing classical attacks by several orders of magnitude.",
+    "The field is still tense because attacks only get better with time. The panel expects the attack to be improved soon, and the open question is whether improvements can bring the cost into a practical range. Aaronson says constants can be improved. In 2022, when NIST chose structured lattices, he asked why not use general lattices without structure. The practical answer then was that keys would be too large and systems too slow. If trust in structured lattices keeps falling, the industry may have to return to unstructured lattices, with larger keys and more bandwidth.",
+    "The other three papers strengthen unstructured lattices. One relaxes the conditions of worst-case to average-case reductions and reduces problems such as short integer solution, shortest independent vectors and subspace avoidance to search shortest vector problem. One proves a converse to the dual attack, gives a quantum equivalence between the shortest independent vectors problem and learning with errors at small noise, and shows that the classical Regev public-key scheme is IND-CPA secure. One uses only classical adaptive reductions to show that breaking a related public-key scheme is at least as hard as the decision shortest vector problem under strict approximation factors. The panel says these results give strong evidence for the post-quantum security of mainstream unstructured lattice systems.",
+    "All proofs are written in Lean 4 under a strict rule: no unproven conjectures and no direct citation of published theorems. The team defined a 64-bit quantum random access machine from scratch in about 1,000 lines. The library covers 132 main theorems and 190 intermediate propositions and uses only three axioms at the bottom. A full build takes over an hour on a 12-core machine with 12GB of memory. One limit is that Lean checks whether a proof is sound, but not whether the formal theorem matches the natural-language statement in the paper. That match is checked mainly by AI. No human mathematician had checked all 541 pages when the papers were released.",
+    "This is not Claude's first cryptography result. In July Anthropic published two others. One is a key-recovery attack on the post-quantum signature candidate HAWK, which cut the cost of breaking HAWK256 from 2^64 to 2^38 in 60 hours, and the developers later withdrew the scheme. The other is an attack on 7-round AES that is 200 to 800 times faster than the best earlier method. Each cost about 100,000 US dollars in API fees. There was also an attack on the lightweight cipher LEA. None of these affect the full versions used in practice.",
+    "The panel gives advice by audience. Organizations that are migrating should not stop, because delay leaves systems exposed under RSA and elliptic curves, which need fewer quantum resources to break than this new algorithm. For deployment, choose the highest security level the business can bear, use hybrid encryption and keep cryptographic agility. Standards bodies should add more schemes built on different mathematics, even at some cost in efficiency. Examples are the hash-based SLH-DSA and the code-based HQC. Frontier labs should work with cryptographers over the long term and publish not only successful attacks but also which directions they tried and which schemes held up."
+   ],
+   "topics": [
+    "Cryptography",
+    "Post-quantum",
+    "Lattice"
+   ]
+  },
+  {
+   "id": "yt-QRxyPqCjYDE",
+   "kind": "video",
+   "source": "Stefan Mischook",
+   "source_url": "https://www.youtube.com/@StefanMischook",
+   "title": "The Programming Language Delusion of 2027",
+   "url": "https://www.youtube.com/watch?v=QRxyPqCjYDE",
+   "published": "2026-12-01T22:09:33+00:00",
+   "basis": "transcript",
+   "brief_zh": "Stefan Mischook 认为编程语言本身并不重要，真正决定工作机会的是市场供需；在 AI 时代，开发者应转向 AI 技能，而不是死守某一门语言或技术。",
+   "background_zh": "Stefan Mischook 是有三十年经验的开发者和培训者，推广自己的开发者辅导项目。他在回应 2027 年仍有人坚持语言之争，以及“AI 写的代码很烂、工作都会消失”的说法。",
+   "conclusion_zh": "他的建议是学习 AI，保持适应力，既不被唱衰者吓住，也不抱着五年前的做法不放；他也顺带推荐了自己的辅导项目，教人学会用 AI 工作。",
+   "brief_en": "Stefan Mischook argues that programming languages matter little and that supply and demand drive jobs. In the AI age, he says, developers should build AI skills and not cling to one language or technology.",
+   "background_en": "Stefan Mischook is a developer and trainer with about three decades of experience, and he promotes his own mentoring program. He responds to people who still argue about languages in 2027 and to claims that AI writes bad code and will remove jobs.",
+   "conclusion_en": "He advises learning AI and staying adaptable, without being frightened by doomers or holding on to practices from five years ago. He also mentions his own mentoring program, which teaches how to work with AI.",
+   "points_zh": [
+    "语言只是按任务选择的工具，不该和某一门语言或技术“结婚”。他自己的经历是，做不同项目时分别用过 PHP、Java、C#、JavaScript 等。C++ 有时最合适，有时不是。他说 AI 让日常手写代码越来越不重要，这一点在 AI 时代更明显。",
+    "每次技术更替，说法和结果都是同一套。他回忆 1998 年网页兴起时，VB6 和 Windows 桌面客户端程序员也说新技术很烂、工作要消失。VB6 和 Delphi 的岗位确实没了，但被 Web 开发岗位取代。他还举了农业为例：他曾祖母 1900 年出生时，北美约 80% 的人口务农（他说“我想是 80%”），现在只有 2% 到 3%。",
+    "工作机会由供需决定，而不是技术本身。他说 React 开发者曾经好找工作，不是因为 React 特别，而是当时需求巨大。现在抱怨 React 不再是敲门砖的人，是把供需和技术混为一谈。",
+    "AI 能写出糟糕的代码，但用法得当时效果好得多。他说去年的 AI 更差，今年的好很多，前提是配置和结构得当。他用电锯作比：外行用会出事，专业伐木工用得好。AI 能把数月的工作压缩到几天，但他认为结果是旧岗位消失、新岗位出现，不是岗位总量减少。",
+    "他认为 AI 最大的威胁不是个人开发者、自由职业者或小企业，而是结构臃肿、行动缓慢的大企业。会用 AI 的人能获得规模效应，企业结构因此必须改变。写 React 样板代码的岗位会消失，但搭建和编排 AI 系统的岗位很多。他说自己接触的一些业务人士，已把 AI 技能看作首要技能，就像当年 Office 和 Excel 成为求职必备一样。"
+   ],
+   "points_en": [
+    "Languages are tools chosen by task, and a developer should not marry one. He says he has used PHP, Java, C#, JavaScript and others depending on the job. C++ was sometimes the best choice and sometimes not. He says AI makes writing code by hand less important day to day, so this holds even more now.",
+    "Each technology shift has followed the same pattern. He recalls that when the web took off around 1998, VB6 and Windows thick client programmers said the new technology was bad and the jobs would vanish. VB6 and Delphi jobs did disappear, but web jobs replaced them. He also gives farming as an example. When his great grandmother was born in 1900, he thinks about 80% of people in North America lived on farms, and now it is 2 to 3%.",
+    "Supply and demand drive jobs, not the technology itself. He says React jobs were plentiful because demand for React developers was huge, not because React was special. People who complain that React is no longer the key to a job confuse demand with the technology.",
+    "AI can write bad code, but it does much better when set up and structured properly. He says last year's AI was worse and this year's is much better. He compares it to a chainsaw, which does damage in untrained hands and good work in a professional's. AI can shrink months of work to days, but he expects old jobs to disappear and new ones to appear, not jobs to vanish overall.",
+    "He says the biggest threat from AI is not to individual developers, freelancers or small businesses. It is to large, slow companies with heavy structures. People who use AI well get economies of scale, so business structures must change. Jobs writing React boilerplate are gone, but he says there are many jobs setting up and orchestrating AI systems. He says some business people he has talked to now see AI skills as a primary requirement, as Office and Excel once were."
+   ],
+   "topics": [
+    "AI and jobs",
+    "Programming languages",
+    "Developer careers"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-02T00:22:25.005227+00:00"
+}
