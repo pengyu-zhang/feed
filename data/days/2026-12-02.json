@@ -91,6 +91,35 @@
    ]
   },
   {
+   "id": "6b603d60703f",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette 1.0a46",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+   "published": "2026-12-01T23:08:10+00:00",
+   "basis": "short",
+   "brief_zh": "Datasette 1.0a46 的主要新功能是支持导入大型 CSV 文件，同时行页面现在会列出指向该行的多对一外键记录。",
+   "background_zh": "Simon Willison 发布了 Datasette 的 1.0a46 alpha 版本。他还计划做一个持续到圣诞节的 advent calendar 视频系列，这次的 CSV 导入演示是系列的第一个视频。",
+   "conclusion_zh": "",
+   "brief_en": "Datasette 1.0a46 adds large CSV imports, and row pages now list incoming many-to-one foreign key rows.",
+   "background_en": "Simon Willison released the 1.0a46 alpha of Datasette. He plans an advent calendar video series running up to Christmas, and the CSV import demo is the first video.",
+   "conclusion_en": "",
+   "points_zh": [
+    "这个版本最大的新功能是大型 CSV 导入。作者在新开的 advent calendar 系列的第一个视频里做了演示。",
+    "行页面现在会列出传入的多对一外键行（incoming many-to-one foreign key rows），格式和新增的多对多功能类似。作者以 legislators 数据库中 Alexandria Ocasio-Cortez 的页面底部为例。"
+   ],
+   "points_en": [
+    "The main new feature is large CSV imports. The author demonstrates it in the first video of a new advent calendar series.",
+    "Row pages now list incoming many-to-one foreign key rows, in a format similar to the new many-to-many feature. The author gives the bottom of the Alexandria Ocasio-Cortez page in a legislators database as an example."
+   ],
+   "topics": [
+    "Datasette",
+    "CSV",
+    "Release"
+   ]
+  },
+  {
    "id": "d68e7d4c9a49",
    "kind": "blog",
    "source": "joanwestenberg.com",
@@ -390,5 +419,5 @@
   "important": [],
   "liked": []
  },
- "generated_at": "2026-12-02T00:06:48.352792+00:00"
+ "generated_at": "2026-12-02T05:14:27.497211+00:00"
 }
