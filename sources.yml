@@ -1,6 +1,9 @@
 # 博客来源。第一条是 Lil'Log，其余来自 Karpathy 推荐的 HN 热门博客 OPML：
 # https://gist.githubusercontent.com/emschwartz/e6d2bf860ccc367fe37ff953ba6de66b/raw/hn-popular-blogs-2025.opml
 # skyfall.dev 已下线（2026-11 网站整站 404），已删。
+# 2026-12-02 删了：rachelbythebay.com、tedunangst.com、hey.paris、gwern.net、utcc.utoronto.ca/~cks
+# （从 GitHub 服务器打不开或只拿到占位 feed），philiplaine.com、bogdanthegeek.github.io、danieldelaney.net、
+# danielwirtz.com（一年以上没更新）；YouTube 王木头学科学（@wkaing）。
 # 加一个来源就加三行：name 是页面上显示的名字，feed 是 RSS 地址，site 是网站首页。
 
 blogs:
@@ -49,9 +52,6 @@ blogs:
   - name: "dynomight.net"
     feed: "https://dynomight.net/feed.xml"
     site: "https://dynomight.net"
-  - name: "utcc.utoronto.ca/~cks"
-    feed: "https://utcc.utoronto.ca/~cks/space/blog/?atom"
-    site: "https://utcc.utoronto.ca/~cks"
   - name: "xeiaso.net"
     feed: "https://xeiaso.net/blog.rss"
     site: "https://xeiaso.net"
@@ -67,9 +67,6 @@ blogs:
   - name: "garymarcus.substack.com"
     feed: "https://garymarcus.substack.com/feed"
     site: "https://garymarcus.substack.com"
-  - name: "rachelbythebay.com"
-    feed: "https://rachelbythebay.com/w/atom.xml"
-    site: "https://rachelbythebay.com"
   - name: "overreacted.io"
     feed: "https://overreacted.io/rss.xml"
     site: "https://overreacted.io"
@@ -178,15 +175,9 @@ blogs:
   - name: "oldvcr.blogspot.com"
     feed: "https://oldvcr.blogspot.com/feeds/posts/default"
     site: "https://oldvcr.blogspot.com"
-  - name: "bogdanthegeek.github.io"
-    feed: "https://bogdanthegeek.github.io/blog/index.xml"
-    site: "https://bogdanthegeek.github.io"
   - name: "hugotunius.se"
     feed: "https://hugotunius.se/feed.xml"
     site: "https://hugotunius.se"
-  - name: "gwern.net"
-    feed: "https://gwern.substack.com/feed"
-    site: "https://gwern.net"
   - name: "berthub.eu"
     feed: "https://berthub.eu/articles/index.xml"
     site: "https://berthub.eu"
@@ -202,12 +193,6 @@ blogs:
   - name: "beej.us"
     feed: "https://beej.us/blog/rss.xml"
     site: "https://beej.us"
-  - name: "hey.paris"
-    feed: "https://hey.paris/index.xml"
-    site: "https://hey.paris"
-  - name: "danielwirtz.com"
-    feed: "https://danielwirtz.com/rss.xml"
-    site: "https://danielwirtz.com"
   - name: "matduggan.com"
     feed: "https://matduggan.com/rss/"
     site: "https://matduggan.com"
@@ -217,18 +202,12 @@ blogs:
   - name: "worksonmymachine.substack.com"
     feed: "https://worksonmymachine.ai/feed"
     site: "https://worksonmymachine.ai"
-  - name: "philiplaine.com"
-    feed: "https://philiplaine.com/index.xml"
-    site: "https://philiplaine.com"
   - name: "steveblank.com"
     feed: "https://steveblank.com/feed/"
     site: "https://steveblank.com"
   - name: "bernsteinbear.com"
     feed: "https://bernsteinbear.com/feed.xml"
     site: "https://bernsteinbear.com"
-  - name: "danieldelaney.net"
-    feed: "https://danieldelaney.net/feed"
-    site: "https://danieldelaney.net"
   - name: "troyhunt.com"
     feed: "https://www.troyhunt.com/rss/"
     site: "https://troyhunt.com"
@@ -277,9 +256,6 @@ blogs:
   - name: "computer.rip"
     feed: "https://computer.rip/rss.xml"
     site: "https://computer.rip"
-  - name: "tedunangst.com"
-    feed: "https://www.tedunangst.com/flak/rss"
-    site: "https://tedunangst.com"
 
 # YouTube：GitHub 上的 youtube.yml 处理（scripts/youtube.py 列出新视频，youtube_online.py 用 Gemini 取文字稿、Claude 写摘要）。
 # feed 是 YouTube 官方的频道订阅源（只列出最新 15 个视频）：
@@ -313,9 +289,6 @@ youtube:
   - name: "氪學家"
     site: "https://www.youtube.com/@kexue"
     feed: "https://www.youtube.com/feeds/videos.xml?channel_id=UCIhvITDKK9AoRHLg1Kn-0Dw"
-  - name: "王木头学科学"
-    site: "https://www.youtube.com/@wkaing"
-    feed: "https://www.youtube.com/feeds/videos.xml?channel_id=UCerVFCqfEpTMTtRFwLuC_xQ"
   - name: "Lex Fridman"
     site: "https://www.youtube.com/@lexfridman"
     feed: "https://www.youtube.com/feeds/videos.xml?channel_id=UCSHZKyawb77ixDdsGog4iWA"
