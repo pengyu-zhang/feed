@@ -26,11 +26,14 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.15"
       - run: pip install -r requirements.txt
+      - name: Run log, start
+        working-directory: scripts
+        run: python runlog.py run_start --gate none --reason "not gated"
       - run: npm install -g @anthropic-ai/claude-code
       - name: Rewrite summaries
         working-directory: scripts
@@ -40,6 +43,9 @@ jobs:
       - name: Build site
         working-directory: scripts
         run: python build.py
+      - name: Run log, end
+        working-directory: scripts
+        run: python runlog.py run_end --status success
       - name: Commit data
         run: |
           git config user.name "feed-bot"
@@ -47,9 +53,9 @@ jobs:
           git add data
           git diff --cached --quiet || git commit -m "Rewrite summaries with the current prompt"
           git pull --rebase && git push
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

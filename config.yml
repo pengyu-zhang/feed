@@ -19,6 +19,7 @@ models:
 youtube:
   max_videos_per_run: 10  # 一次最多写几个视频的摘要，多出来的留到下次
   max_tries: 3            # 拿不到文字稿的视频，最多试几次运行，之后放弃
+  max_per_channel_per_day: 2  # 同一个频道一天最多收几个（按阿姆斯特丹日期），超出的不收，也不留到第二天
 
 summary_batch_size: 4
 # 每篇喂给模型的正文最多多少字符

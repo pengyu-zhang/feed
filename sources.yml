@@ -281,7 +281,7 @@ blogs:
     feed: "https://www.tedunangst.com/flak/rss"
     site: "https://tedunangst.com"
 
-# YouTube：不在 GitHub 上抓，由你电脑上 Claude 桌面版的定时任务每天早上处理（scripts/youtube.py）。
+# YouTube：GitHub 上的 youtube.yml 处理（scripts/youtube.py 列出新视频，youtube_online.py 用 Gemini 取文字稿、Claude 写摘要）。
 # feed 是 YouTube 官方的频道订阅源（只列出最新 15 个视频）：
 #   频道：https://www.youtube.com/feeds/videos.xml?channel_id=<UC 开头的频道 ID>
 #   播放列表：https://www.youtube.com/feeds/videos.xml?playlist_id=<列表 ID>
@@ -349,9 +349,6 @@ youtube:
   - name: "程序员老王"
     site: "https://www.youtube.com/@programmer-wang"
     feed: "https://www.youtube.com/feeds/videos.xml?channel_id=UCL7SP6Q4VLVPv_zvzuZ_mwQ"
-  - name: "大雷早上好"
-    site: "https://www.youtube.com/@dalei2025"
-    feed: "https://www.youtube.com/feeds/videos.xml?channel_id=UCk9tu0mFtXj_rOEfIncxuJQ"
   - name: "凱文大叔AI程式設計教室"
     site: "https://www.youtube.com/@pg-kt"
     feed: "https://www.youtube.com/feeds/videos.xml?channel_id=UClPN2rjY4im2LC9vG3Y8vkg"

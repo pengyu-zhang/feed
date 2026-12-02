@@ -1,15 +1,15 @@
 name: youtube
 
 # YouTube videos on GitHub: Gemini reads each new video's transcript, Claude Sonnet writes the
-# summary (scripts/youtube_online.py). The free Gemini tier often answers 503 at busy hours, and
-# GitHub starts scheduled runs late, so three tries a night; a video that failed stays on the
-# waiting list for the next run. Each run only does what is new or still waiting.
-# 01:43, 03:43, 05:43 UTC = 02:43, 04:43, 06:43 in Amsterdam in winter.
+# summary (scripts/youtube_online.py). A video Gemini could not do because it was busy stays on
+# the waiting list for the next run. Each run only does what is new or still waiting.
+# The day's run is started from the owner's account (workflow_dispatch) in the morning. The
+# schedule is only a fallback for a day without that run; GitHub starts scheduled runs late,
+# sometimes by many hours, and the gate below stops it if the day has already been done.
+# 13:43 UTC = 14:43 in Amsterdam in winter, 15:43 in summer (GitHub cron is always UTC).
 on:
   schedule:
-    - cron: "43 1 * * *"
-    - cron: "43 3 * * *"
-    - cron: "43 5 * * *"
+    - cron: "43 13 * * *"
   workflow_dispatch:
     inputs:
       since_hours:
@@ -31,25 +31,91 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  # Scheduled runs only: has today (Amsterdam date) already been done? A run by hand always goes
+  # ahead. data/youtube_state.json is pushed by the run's "Save data" step, so a run that
+  # failed before saving does not count as done.
+  gate:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+      reason: ${{ steps.check.outputs.reason }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            data/youtube_state.json
+            data/run_log/
+            .gitattributes
+          sparse-checkout-cone-mode: false
+      - id: check
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"; echo "reason=not scheduled" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          tz = ZoneInfo("Europe/Amsterdam")
+          try:
+              last = json.load(open("data/youtube_state.json"))["last_run"]
+              done = datetime.fromisoformat(last).astimezone(tz).date() == datetime.now(tz).date()
+          except (FileNotFoundError, KeyError):
+              done = False
+          print("go=" + ("false" if done else "true"))
+          print("reason=" + ("already done today" if done else "not done today"))
+          EOF
+      # A skipped run is written to the run log here, since the build job does not run
+      - name: Run log, skipped
+        if: steps.check.outputs.go == 'false'
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+          date = datetime.now(ZoneInfo("Europe/Amsterdam")).date().isoformat()
+          line = {"ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                  "workflow": os.environ["GITHUB_WORKFLOW"], "run": os.environ["GITHUB_RUN_ID"],
+                  "attempt": os.environ["GITHUB_RUN_ATTEMPT"], "kind": "run_skipped",
+                  "trigger": os.environ["GITHUB_EVENT_NAME"], "gate": "skip", "gate_reason": "already done today"}
+          os.makedirs("data/run_log", exist_ok=True)
+          with open(f"data/run_log/{date}.jsonl", "a", encoding="utf-8") as f:
+              f.write(json.dumps(line) + "\n")
+          EOF
+          git config user.name "feed-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/run_log
+          git commit -m "run log $(TZ=Europe/Amsterdam date +%F)"
+          git pull --rebase && git push || echo "the run log of this skipped run was not pushed"
+
+  build:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    # 35 minutes of transcripts (TIME_BUDGET in youtube_online.py), a Gemini call already under
+    # way when that is reached (up to 10 minutes), the last summary, saving and deploying
+    timeout-minutes: 60
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.15"
           cache: pip
 
       - run: pip install -r requirements.txt
 
-      - uses: actions/setup-node@v4
+      - name: Run log, start
+        working-directory: scripts
+        run: python runlog.py run_start --gate go --reason "${{ needs.gate.outputs.reason }}"
+
+      - uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: "26"
 
       - run: npm install -g @anthropic-ai/claude-code
 
@@ -71,6 +137,10 @@ jobs:
         working-directory: scripts
         run: python youtube.py save
 
+      - name: Run log, end
+        working-directory: scripts
+        run: python runlog.py run_end --status success
+
       # Save first, build after: the pull brings in what the other run (blog or YouTube) pushed
       # meanwhile, so the site built next holds both
       - name: Save data
@@ -81,20 +151,34 @@ jobs:
           git diff --cached --quiet || git commit -m "youtube $(TZ=Europe/Amsterdam date +%F)"
           # the blog run may have pushed meanwhile; it writes other files, so this rebases cleanly
           git pull --rebase && git push
+          echo "SAVED=1" >> "$GITHUB_ENV"
 
       - name: Build site
         working-directory: scripts
         run: python build.py
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         continue-on-error: true
       # GitHub's Pages API fails now and then ("Fetching artifact metadata failed"): wait, try once more
       - if: steps.deploy.outcome == 'failure'
         run: sleep 60
       - if: steps.deploy.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+
+      # A run that failed or was cancelled (its time limit) before its data was saved: commit its
+      # run log, and nothing else of data/, so that failed runs can be analysed too. A failed
+      # deploy is not logged here: the data is saved by then, and GitHub's run log shows it.
+      - name: Run log of a failed run
+        if: (failure() || cancelled()) && env.SAVED != '1'
+        run: |
+          (cd scripts && python runlog.py run_end --status ${{ job.status }}) || true
+          git config user.name "feed-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/run_log || true
+          git diff --cached --quiet || git commit -m "run log $(TZ=Europe/Amsterdam date +%F) (failed run)"
+          git pull --rebase --autostash && git push
