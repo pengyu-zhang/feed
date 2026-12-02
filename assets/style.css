@@ -586,8 +586,9 @@ ol.points li { margin: 0 0 0.45em; font-size: 0.97em; line-height: 1.8; }
 }
 
 /* Sources: the name column takes the room that is left; a long name breaks after a dot or a
-   slash (build.py puts <wbr> there), the date never breaks, the status and the headings
-   break only between words.
+   slash (build.py puts <wbr> there), the date and the count never break, the status and the
+   headings break only between words. The count of the last 30 days is right-aligned, in
+   figures of one width.
    Narrow cards get narrower gaps, so the table fits a 320 px phone without scrolling sideways
    (the wrapper still scrolls if it ever has to). The header row has no top line: the tab
    row's line is right above it. */
@@ -595,10 +596,13 @@ table.sources { width: 100%; border-collapse: collapse; font-size: 0.92em; margi
 table.sources th, table.sources td { text-align: start; padding-block: 0.55em; padding-inline: 0 1em; border-block-start: 1px solid var(--border); vertical-align: top; }
 table.sources th:last-child, table.sources td:last-child { padding-inline-end: 0; }
 table.sources thead th { border-block-start: 0; }
-table.sources td:first-child { width: 100%; }
-table.sources td:nth-child(2) { white-space: nowrap; }
+/* a name breaks after a dot or a slash first (<wbr>); only a part that still does not fit may
+   break inside a word, so that the table needs no sideways scroll on a phone */
+table.sources td:first-child { width: 100%; overflow-wrap: anywhere; }
+table.sources td.date, table.sources td.num { white-space: nowrap; }
+table.sources .num { text-align: end; font-variant-numeric: tabular-nums; }
 /* the headings and the status break between words only, never between two Chinese characters */
-table.sources th, table.sources td:nth-child(3) { word-break: keep-all; }
+table.sources th, table.sources .status { word-break: keep-all; }
 @container (max-width: 30em) {
   table.sources th, table.sources td { padding-inline-end: 0.6em; }
 }

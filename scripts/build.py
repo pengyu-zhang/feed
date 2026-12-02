@@ -14,7 +14,7 @@ from datetime import datetime
 from html import escape
 from zoneinfo import ZoneInfo
 
-from common import DAYS, ROOT, SITE, STATUS_FILE, VIDEO_STATUS_FILE, VIDEOS, load_json, load_yaml
+from common import DAYS, ROOT, SITE, STATUS_FILE, VIDEO_STATUS_FILE, VIDEOS, load_json, load_yaml, local_date
 
 WEEKDAY_ZH = "一二三四五六日"
 MOON = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
@@ -279,7 +279,9 @@ def item_html(it, compact=False, detail=True):
     brief_zh = it.get("brief_zh") or it.get("summary_zh") or ""
     brief_en = it.get("brief_en") or it.get("summary_en") or ""
     structured = bool(it.get("points_zh") or it.get("points_en"))
-    if brief_zh or brief_en:
+    if it.get("basis") == "no_transcript":  # a video whose transcript was too short to summarise
+        brief = bi("没有拿到可用的文字稿", "No usable transcript")
+    elif brief_zh or brief_en:
         brief = bi_any(brief_zh, brief_en)
         if structured:
             brief = f'<b class="tag">{bi("一句话：", "In one line: ")}</b>{brief}'
@@ -367,24 +369,42 @@ def archive_body(days):
             f'<ul class="days" role="list">{rows}</ul></section>')
 
 
-def source_rows(sources, status, connected=True):
+RECENT_DAYS = 30  # the Sources page counts each source's items over this many days
+
+
+def recent_counts(days, today):
+    """{(kind, source name): items} over the last RECENT_DAYS days up to `today` (the
+    Amsterdam date of the build), kind "blog" or "video", from data/days and data/videos."""
+    first = Date.fromordinal(Date.fromisoformat(today).toordinal() - RECENT_DAYS + 1).isoformat()
+    counts = {}
+    for d in days:
+        if first <= d["date"] <= today:
+            for it in d["items"]:
+                key = ("video" if it.get("kind") == "video" else "blog", it["source"])
+                counts[key] = counts.get(key, 0) + 1
+    return counts
+
+
+def source_rows(sources, status, counts, connected=True):
     rows = []
     for s in sources:
         st = status.get(s["name"], {})
         last = st.get("last_post", "")[:10]
         if not connected:
-            ok, cls = bi("还没接入", "not connected"), ' class="muted"'
+            ok, cls = bi("还没接入", "not connected"), "status muted"
         elif "error" in st:
-            ok, cls = bi("抓取失败", "failed"), ' class="bad"'
+            ok, cls = bi("抓取失败", "failed"), "status bad"
         elif st.get("ok"):
-            ok, cls = bi("正常", "ok"), ""
+            ok, cls = bi("正常", "ok"), "status"
         else:
-            ok, cls = bi("还没抓过", "not fetched yet"), ' class="muted"'
+            ok, cls = bi("还没抓过", "not fetched yet"), "status muted"
+        n = counts.get(s["name"], 0)
         href = s.get("site") or s.get("feed")
         # a long name may break after a dot or a slash on a phone, never inside a word
         name = re.sub(r"[./]", lambda m: m.group(0) + "<wbr>", escape(s["name"]))
         rows.append(f'<tr><td><a href="{escape(href)}" target="_blank" rel="noopener"{lang_attr(s["name"], s["name"])}>'
-                    f'{name}</a></td><td class="muted">{escape(last)}</td><td{cls}>{ok}</td></tr>')
+                    f'{name}</a></td><td class="date muted">{escape(last)}</td>'
+                    f'<td class="num{" muted" if not n else ""}">{n}</td><td class="{cls}">{ok}</td></tr>')
     return "".join(rows)
 
 
@@ -393,21 +413,25 @@ def source_table(key, rows):
     # scrolled with the keyboard, named by the heading of its panel.
     return (f'<div class="table-scroll" role="region" tabindex="0" aria-labelledby="title-{key}">'
             f'<table class="sources"><thead><tr><th scope="col">{bi("名字", "Name")}</th>'
-            f'<th scope="col">{bi("最近一篇", "Latest post")}</th><th scope="col">{bi("状态", "Status")}</th></tr></thead>'
+            f'<th scope="col">{bi("最近一篇", "Latest post")}</th>'
+            f'<th scope="col" class="num">{bi(f"近 {RECENT_DAYS} 天收录", f"Last {RECENT_DAYS} days")}</th>'
+            f'<th scope="col">{bi("状态", "Status")}</th></tr></thead>'
             f'<tbody>{rows}</tbody></table></div>')
 
 
-def sources_body(groups, status, video_status):
+def sources_body(groups, status, video_status, counts):
     blogs, videos = groups.get("blogs", []), groups.get("youtube", [])
+    of = lambda kind: {name: n for (k, name), n in counts.items() if k == kind}
 
     def content(key, rows, empty):
         return source_table(key, rows) if rows else f'<p class="empty">{bi(*empty)}</p>'
 
     return tab_card("feed-sources-tab", [
         ("src-blog", bi("博客", "Blogs"), len(blogs),
-         content("src-blog", source_rows(blogs, status), ("还没有博客来源。", "No blog sources yet."))),
+         content("src-blog", source_rows(blogs, status, of("blog")), ("还没有博客来源。", "No blog sources yet."))),
         ("src-video", "YouTube", len(videos),
-         content("src-video", source_rows(videos, video_status), ("还没有 YouTube 来源。", "No YouTube sources yet."))),
+         content("src-video", source_rows(videos, video_status, of("video")),
+                 ("还没有 YouTube 来源。", "No YouTube sources yet."))),
     ])
 
 
@@ -439,7 +463,8 @@ def main():
     load_sc_faces()
 
     days = load_days()
-    picks_on = load_yaml("config.yml").get("picks_enabled", True)
+    cfg = load_yaml("config.yml")
+    picks_on = cfg.get("picks_enabled", True)
     groups = load_yaml("sources.yml")
     RECENT[:] = [d["date"] for d in days]
     SOURCE_LANG.update({s["name"]: s["lang"] for g in groups.values() for s in (g or []) if s.get("lang")})
@@ -459,7 +484,8 @@ def main():
     (SITE / "archive.html").write_text(page("Feed, all days", "archive.html", archive_body(days)), encoding="utf-8")
     (SITE / "sources.html").write_text(
         page("Feed, sources", "sources.html",
-             sources_body(groups, load_json(STATUS_FILE, {}), load_json(VIDEO_STATUS_FILE, {}))), encoding="utf-8")
+             sources_body(groups, load_json(STATUS_FILE, {}), load_json(VIDEO_STATUS_FILE, {}),
+                          recent_counts(days, local_date(cfg)))), encoding="utf-8")
     (SITE / ".nojekyll").write_text("")
     print(f"built {len(days)} day pages into {SITE}")
     return 0
