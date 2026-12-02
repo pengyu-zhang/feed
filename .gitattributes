@@ -1,0 +1,3 @@
+# The run log (data/run_log/<date>.jsonl) is appended to by more than one workflow, sometimes at
+# the same time: keep the lines of both sides when their pushes are rebased.
+data/run_log/*.jsonl merge=union

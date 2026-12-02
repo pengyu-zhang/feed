@@ -14,6 +14,7 @@ from datetime import timedelta
 
 from common import (DAYS, ITEMS_FILE, ROOT, STATE_FILE, load_json, load_yaml, local_date,
                     now_utc, save_json)
+from runlog import Clock, err, log
 
 FAKE = os.environ.get("FEED_FAKE_LLM") == "1"
 
@@ -56,21 +57,51 @@ Reply with ONLY JSON: {{"important": ["id", ...], "liked": ["id", ...]}}, best f
 """
 
 
-def ask_claude(prompt, model):
-    """Send one prompt through the Claude Code CLI and return the parsed JSON reply."""
+# what the run log keeps of the CLI's JSON output: token use and cost, never the reply itself
+CLI_FIELDS = ("usage", "total_cost_usd", "modelUsage", "duration_ms", "duration_api_ms", "num_turns",
+              "is_error", "subtype")
+
+
+def ask_claude(prompt, model, tag=""):
+    """Send one prompt through the Claude Code CLI and return the parsed JSON reply.
+    Logs one claude_call event (run log): every attempt with its time, token use and cost.
+    `tag` says what the call was for (a batch, a video id). ask_claude.last holds that event."""
     cmd = ["claude", "-p", "--model", model, "--output-format", "json",
            "--disallowedTools", "Bash,Edit,Write,Read,Glob,Grep,WebFetch,WebSearch,Task",
            "Follow the instructions in the input exactly and reply with JSON only."]
-    last_err = None
+    last_err, attempts, total = None, [], Clock()
     for _ in range(2):
+        clock, info = Clock(), {}
         try:
-            out = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
-                                 timeout=600, check=True).stdout
-            reply = json.loads(out).get("result", "")
-            return parse_json(reply)
+            proc = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=600)
+            try:
+                cli = json.loads(proc.stdout)
+                info = {k: cli[k] for k in CLI_FIELDS if k in cli}
+            except ValueError:
+                cli = None
+            if proc.returncode:
+                raise subprocess.CalledProcessError(proc.returncode, "claude", proc.stdout, proc.stderr)
+            if not isinstance(cli, dict):
+                raise ValueError("the CLI output is not a JSON object")
+            reply = parse_json(cli.get("result", ""))
+            attempts.append({"seconds": clock(), "ok": True, **info})
+            ask_claude.last = {"model": model, "tag": tag, "ok": True, "seconds": total(),
+                               "retries": len(attempts) - 1, "attempts": attempts}
+            log("claude_call", **ask_claude.last)
+            return reply
         except Exception as e:
             last_err = e
+            detail = e
+            if isinstance(e, subprocess.CalledProcessError):  # the CLI says why on stderr, or in its JSON
+                detail = (e.stderr or "").strip() or info.get("subtype") or str(e)
+            attempts.append({"seconds": clock(), "ok": False, "error": err(detail), **info})
+    ask_claude.last = {"model": model, "tag": tag, "ok": False, "seconds": total(),
+                       "retries": len(attempts) - 1, "attempts": attempts}
+    log("claude_call", **ask_claude.last)
     raise RuntimeError(f"claude failed: {last_err}")
+
+
+ask_claude.last = {}
 
 
 def parse_json(text):
@@ -103,14 +134,20 @@ def summarize(items, cfg):
         posts = "\n\n".join(
             f"### id: {it['id']}\nsource: {it['source']}\ntitle: {it['title']}\n"
             f"text:\n{it['text'][:limit]}" for it in batch)
+        clock, ask_claude.last = Clock(), {}
+        event = {"batch": i // size, "posts": len(batch), "ids": [it["id"] for it in batch],
+                 "chars": [min(len(it["text"]), limit) for it in batch], "model": model}
         try:
             prompt = load_prompt("blog").replace("$N", str(len(batch))).replace("$POSTS", posts)
-            reply = ask_claude(prompt, model)
+            reply = ask_claude(prompt, model, tag=f"blog batch {i // size}")
             by_id = {r.get("id"): r for r in reply if isinstance(r, dict)}
             for it in batch:
                 apply_summary(it, by_id.get(it["id"], {}))
+            event.update(ok=True, missing=[it["id"] for it in batch if not it.get("brief_zh")])
         except Exception as e:
             print(f"summary batch {i // size} failed: {e}", file=sys.stderr)
+            event.update(ok=False, error=err(e))
+        log("blog_batch", **event, seconds=clock(), retries=ask_claude.last.get("retries"))
 
 
 def pick(items, cfg):
@@ -127,7 +164,7 @@ def pick(items, cfg):
     interests = "\n".join(f"- {x}" for x in cfg.get("interests", []))
     try:
         reply = ask_claude(PICKS_PROMPT.format(posts=posts, k=k, interests=interests),
-                           cfg["models"]["picks"])
+                           cfg["models"]["picks"], tag="picks")
     except Exception as e:
         print(f"picks failed: {e}", file=sys.stderr)
         return {"important": [], "liked": []}
@@ -182,6 +219,8 @@ def main():
     state["last_run"] = work["run_at"]
     save_json(STATE_FILE, state)
     done = sum(1 for it in new if it.get("brief_zh"))
+    log("blog_summary", new=len(new), summarised=done, failed=[it["id"] for it in new if not it.get("brief_zh")],
+        day=date, day_items=len(day["items"]))
     print(f"{date}: {done}/{len(new)} summarised, day now has {len(day['items'])} posts")
     return 0
 

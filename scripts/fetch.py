@@ -17,6 +17,7 @@ import trafilatura
 
 from common import (ITEMS_FILE, STATE_FILE, STATUS_FILE, load_json, load_yaml,
                     now_utc, save_json)
+from runlog import code, err, log
 
 UA = "pengyu-zhang-feed/1.0 (+https://pengyu-zhang.github.io/feed/)"
 TIMEOUT = 25
@@ -44,32 +45,47 @@ def entry_time(entry):
     return None
 
 
-def page_text(url):
+def page_fetch(url):
+    """(text of the article page, HTTP status or error code): for the run log."""
     try:
         r = requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT)
         r.raise_for_status()
-        return trafilatura.extract(r.text, include_comments=False) or ""
-    except Exception:
-        return ""
+        return trafilatura.extract(r.text, include_comments=False) or "", r.status_code
+    except Exception as e:
+        return "", code(e)
+
+
+def page_text(url):
+    return page_fetch(url)[0]
 
 
 def fetch_source(src, since, seen, cap, baselined):
-    """Return (new items, status, undated urls to remember without publishing)."""
+    """Return (new items, status, undated urls to remember without publishing, trace for the run
+    log). The trace holds counts and lengths only, never the text."""
     status = {"feed": src["feed"]}
+    trace = {"source": src["name"], "since": since.isoformat(timespec="seconds"), "retried": False}
+    r = None
     try:
         try:
             r = requests.get(src["feed"], headers={"User-Agent": UA}, timeout=TIMEOUT)
             r.raise_for_status()
-        except requests.RequestException:  # one retry for flaky hosts
+        except requests.RequestException as first:  # one retry for flaky hosts
+            trace.update(retried=True, first_error=code(first))
             time.sleep(5)
             r = requests.get(src["feed"], headers={"User-Agent": UA}, timeout=TIMEOUT)
             r.raise_for_status()
+        trace["http"] = r.status_code
         parsed = feedparser.parse(r.content)
         if parsed.bozo and not parsed.entries:
             raise ValueError(f"unparseable feed: {parsed.bozo_exception}")
     except Exception as e:  # one broken feed must not stop the others
         status["error"] = str(e)[:200]
-        return [], status, []
+        trace.update(ok=False, code=code(e), error=err(e))
+        if r is not None and "http" not in trace:
+            trace["http"] = r.status_code
+        return [], status, [], trace
+    trace.update(ok=True, entries=len(parsed.entries), bozo=bool(parsed.bozo))
+    counts = {"no_link_or_seen": 0, "old": 0, "undated_first_seen": 0, "sponsor": 0}
 
     now = now_utc()
     status["ok"] = now.isoformat()
@@ -78,6 +94,7 @@ def fetch_source(src, since, seen, cap, baselined):
     for entry in parsed.entries:
         url = entry.get("link")
         if not url or url in seen:
+            counts["no_link_or_seen"] += 1
             continue
         when = entry_time(entry)
         undated = when is None
@@ -86,21 +103,25 @@ def fetch_source(src, since, seen, cap, baselined):
             # remember everything in it; after that, any unseen link is new
             if src["name"] not in baselined:
                 quiet.append(url)
+                counts["undated_first_seen"] += 1
                 continue
             when = now
         else:
             if latest is None or when > latest:
                 latest = when
             if when <= since:
+                counts["old"] += 1
                 continue
         if re.match(r"\s*\[sponsor", entry.get("title", ""), re.I):
+            counts["sponsor"] += 1
             continue  # paid posts (Daring Fireball's "[Sponsor] ..."): the writing rules skip ads
         content = ""
         if entry.get("content"):
             content = entry.content[0].get("value", "")
         text = html_to_text(content or entry.get("summary", ""))
+        feed_chars, page = len(text), None
         if len(text) < 600:  # feed only has a teaser: read the page itself
-            full = page_text(url)
+            full, page = page_fetch(url)
             if len(full) > len(text):
                 text = full
         items.append({
@@ -114,14 +135,21 @@ def fetch_source(src, since, seen, cap, baselined):
             "basis": "full" if len(text) >= 1500 else "short",
             "text": text,
             "undated": undated,
+            "_trace": {"url": url, "chars": len(text), "feed_chars": feed_chars, "page": page,
+                       "basis": "full" if len(text) >= 1500 else "short", "undated": undated},
         })
     if latest:
         status["last_post"] = latest.isoformat()
     items.sort(key=lambda x: x["published"], reverse=True)
+    trace.update(counts, new_before_cap=len(items))
     if len(items) > cap:
         status["capped"] = len(items) - cap
+        trace["dropped_cap"] = [it["url"] for it in items[cap:]]
         items = items[:cap]
-    return items, status, quiet
+    trace["dropped_cap_count"] = len(trace.get("dropped_cap", []))
+    trace["new"] = len(items)
+    trace["items"] = [it.pop("_trace") for it in items]
+    return items, status, quiet, trace
 
 
 def main():
@@ -149,7 +177,8 @@ def main():
         results = list(pool.map(lambda s: fetch_source(s, since_for(s), seen, cap, baselined), sources))
 
     status, items, quiet = {}, [], []
-    for src, (got, st, q) in zip(sources, results):
+    for src, (got, st, q, trace) in zip(sources, results):
+        log("blog_source", **trace)
         prev = old_status.get(src["name"], {})
         if "error" in st:  # keep the last good facts next to the new error
             st = {**{k: v for k, v in prev.items() if k in ("ok", "last_post")}, **st}
@@ -168,6 +197,8 @@ def main():
     save_json(ITEMS_FILE, {"run_at": now.isoformat(), "items": items,
                            "quiet_urls": quiet, "baselined": ok_sources})
     errors = len(sources) - len(ok_sources)
+    log("blog_fetch", sources=len(sources), failed=errors, new_posts=len(items),
+        failed_sources=[s["name"] for s in sources if "error" in status[s["name"]]])
     print(f"{len(items)} new posts, {errors}/{len(sources)} feeds failed")
     return 0
 
