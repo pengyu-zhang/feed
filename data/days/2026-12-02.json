@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "id": "1360d817f8b4",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Michael Caine Dies at 93",
+   "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl",
+   "published": "2026-12-01T23:59:38+00:00",
+   "basis": "full",
+   "brief_zh": "《纽约时报》报道，英国演员迈克尔·凯恩去世，享年93岁；Gruber 转引该文，称赞他的表演看似毫不费力，一生留下大量佳作。",
+   "background_zh": "凯恩周二在伦敦家中去世。Gruber 转引《纽约时报》Robert Berkvist 撰写的讣告，并加了几句个人评论。",
+   "conclusion_zh": "Gruber 最后说，这不是个好日子：又一位到九十多岁仍然创作不断的人走了。",
+   "brief_en": "The New York Times reports that the British actor Michael Caine has died at 93. Gruber quotes the obituary and praises how effortless his acting looked across a long career.",
+   "background_en": "Caine died on Tuesday at his home in London. Gruber links the obituary by Robert Berkvist in The New York Times and adds a few comments of his own.",
+   "conclusion_en": "Gruber ends by saying it is not a good day for nonagenarians who stayed productive until the very end.",
+   "points_zh": [
+    "凯恩出身战后贫困家庭，后来以冷幽默、克制的表演风格成为同时代最成功的英国演员之一，拍过一百多部电影。代表角色有《风流阿飞》（Alfie）里的花花公子、《汉娜姐妹》（Hannah and Her Sisters）里不忠的丈夫，以及三部蝙蝠侠电影里的阿尔弗雷德。Gruber 说 NYT 把阿尔弗雷德译作 manservant，他会用 butler。",
+    "讣告说，凯恩靠开拍前的大量准备，以及不夸张的投入来让表演显得轻松。Roger Ebert 评价他在《文静的美国人》（The Quiet American，2002）里的表演像是“完整地降临”，没有雕琢和多余的力气。凯恩自己也说过，电影表演的难处和乐趣在于做很小的动作就能产生效果，好的表演让人看不出里面发生了什么。",
+    "Gruber 个人的看法：《汉娜姐妹》是一部很好的伍迪·艾伦电影，凯恩在里面把一个混蛋演得很出色，它也算一部经典的感恩节电影。他说只要有凯恩出演，任何电影他都想看。"
+   ],
+   "points_en": [
+    "Caine rose from postwar poverty and became one of the most successful British actors of his time, known for a dry, understated style. He made well over 100 films. His roles included the title character in Alfie, a philandering husband in Hannah and Her Sisters and Alfred in three Batman films. Gruber says he would have written \"butler\" where the Times wrote \"manservant\".",
+    "The obituary says Caine made his work look easy by preparing hard before filming and then playing the role without histrionics. Roger Ebert wrote that his performance in The Quiet American (2002) seemed to \"descend perfectly formed\", with no artifice or wasted effort. Caine himself said the joy and difficulty of film acting is to do something very small and get an effect from it, and that in a great performance you cannot see what is going on.",
+    "Gruber adds his own view. He calls Hannah and Her Sisters a really good Woody Allen film in which Caine is very good as a bastard, and a classic Thanksgiving movie. He says Caine's presence alone would make him want to see any film."
+   ],
+   "topics": [
+    "obituary",
+    "film"
+   ]
+  },
+  {
+   "id": "950eee3f42c8",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "published": "2026-12-01T23:59:01+00:00",
+   "basis": "short",
+   "brief_zh": "Datasette 1.0a46 新增大 CSV 导入功能：可在浏览器里上传任意大小的 CSV 或 TSV 文件，分批写入数据表。",
+   "background_zh": "Simon Willison 今年给 Datasette 加了很多新功能，但没怎么好好讲解。他决定在 12 月做一个降临节日历，每天发布一个短视频演示一项功能，这是第一天。",
+   "conclusion_zh": "这是系列的第一天，之后到圣诞节每天都会发一个演示 Datasette 或其插件生态新功能的短视频。",
+   "brief_en": "Datasette 1.0a46 adds large CSV imports. Users can upload CSV or TSV files of any size in the browser and the data is inserted into a table in batches.",
+   "background_en": "Simon Willison says Datasette gained many features this year that he has not explained well. He will publish one short demo video each day until Christmas as an advent calendar, and this is Day 1.",
+   "conclusion_en": "This is the first of a daily series. Each video until Christmas will demonstrate a new feature of Datasette or its plugin ecosystem.",
+   "points_zh": [
+    "新功能是用浏览器上传工具导入任意大小的 CSV 或 TSV。文件在浏览器中以流的方式读取和解析，再分批发送给 Datasette 的插入 API。这个功能在几小时前刚合入 Datasette 1.0a46。",
+    "视频里的演示：导入 26,000 行 iNaturalist 观测数据，只用了几秒。之后还演示了用分面（faceting）分析数据，以及一个新的界面，可以选择并重新排列表格的列。"
+   ],
+   "points_en": [
+    "The new feature lets users import CSV or TSV files of any size through the browser upload tool. The browser streams and parses the file and sends it to the Datasette insert API in batches. It landed in Datasette 1.0a46 a few hours before the post.",
+    "In the video he imports 26,000 rows of iNaturalist observation data in a few seconds. He then shows faceting for analyzing data and a new interface for selecting and reordering table columns."
+   ],
+   "topics": [
+    "Datasette",
+    "CSV",
+    "open source"
+   ]
+  },
+  {
+   "id": "ae3dd363171f",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Warren Buffett Dies at Age 96",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166",
+   "published": "2026-12-01T23:29:50+00:00",
+   "basis": "short",
+   "brief_zh": "CNBC 报道，沃伦·巴菲特去世，享年96岁；Gruber 转引该报道，称他是史上最好的投资者。",
+   "background_zh": "伯克希尔·哈撒韦（Berkshire Hathaway）宣布了巴菲特的死讯。Gruber 转引 CNBC 的报道和继任 CEO Greg Abel 的悼文，并加了几句评论。",
+   "conclusion_zh": "文章没有另外提出结论，以 Abel 的悼文收尾，强调巴菲特终身学习、教学的形象。",
+   "brief_en": "CNBC reports that Warren Buffett has died at 96. Gruber quotes the report and calls him the best investor of all time.",
+   "background_en": "Berkshire Hathaway announced Buffett's death. Gruber quotes the CNBC report and a remembrance by his successor as CEO, Greg Abel, and adds a few comments.",
+   "conclusion_en": "The post gives no separate conclusion. It ends with Abel's remembrance, which stresses Buffett's lifelong learning and teaching.",
+   "points_zh": [
+    "据 CNBC，巴菲特执掌伯克希尔六十年，年复合回报接近 20%，差不多是标普500的两倍。2024年8月，伯克希尔成为第一家市值超过 1 万亿美元的非科技公司，周二收盘市值为 1.2 万亿美元。他到去年（95岁）才卸任 CEO。",
+    "Gruber 认为巴菲特的理念简单纯粹：找到由好人经营、产品和服务都好的好公司，投资它们，有可能的话就整个买下。他还说巴菲特文笔出色，伯克希尔的年报由他本人撰写，不管有没有持股都值得读。",
+    "继任 CEO Greg Abel 在伯克希尔网站上发文悼念。他写道，历史会记住巴菲特是最伟大的投资者，而认识他的人，无论当面还是通过股东信，会记得一个更少见的特点：他一直在学习，也一直在教人。Abel 称这是一个典型的美国故事。"
+   ],
+   "points_en": [
+    "CNBC says Buffett led Berkshire for six decades with a compounded annual return of nearly 20%, almost double the S&P 500. In August 2024 Berkshire became the first nontechnology company to top $1 trillion in market capitalization, and it closed Tuesday at $1.2 trillion. He remained CEO until last year, at age 95.",
+    "Gruber says Buffett's philosophy was simple: find good companies with good products and services run by good people, then invest in them or buy the whole company if possible. He also calls Buffett a terrific writer. Buffett wrote Berkshire's annual reports, which Gruber says were worth reading even for people who owned no shares.",
+    "Greg Abel wrote a remembrance on Berkshire's website. He says history will record Buffett as the greatest investor of all time, and that those who knew him in person or through his letters will remember a man who never stopped learning and teaching. He calls it a distinctly American story."
+   ],
+   "topics": [
+    "obituary",
+    "investing"
+   ]
+  },
+  {
+   "id": "d68e7d4c9a49",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "How to think like Leonardo da Vinci",
+   "url": "https://www.joanwestenberg.com/p/how-to-think-like-leonardo-da-vinci",
+   "published": "2026-12-01T22:48:22+00:00",
+   "basis": "short",
+   "brief_zh": "Joan Westenberg 的这篇文章题为《如何像达·芬奇一样思考》，副标题称专才时代已经结束，达·芬奇式人物的时代到来，但可见的正文只有开头。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Joan Westenberg's post is titled \"How to think like Leonardo da Vinci\". Its subtitle says the specialist is dead and the Age of Da Vinci is here. Only the opening is visible.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "可见的文字只有开头：达·芬奇的父亲是公证人 Ser Piero，母亲 Caterina 是未婚的乡下女孩，他出生在佛罗伦萨附近的小村庄芬奇（Vinci）。后面的内容需要订阅才能阅读，因此文章如何论证“怎样像他一样思考”无法从文本得知。"
+   ],
+   "points_en": [
+    "The visible text covers only the opening. Leonardo's father was a notary named Ser Piero and his mother was an unmarried country girl named Caterina. He was born in the village of Vinci near Florence. The rest is behind a subscription wall, so the post's argument about how to think like him cannot be known from the text."
+   ],
+   "topics": [
+    "creativity",
+    "polymath"
+   ]
+  },
+  {
+   "id": "65d50cc0e29f",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "ty 1.0",
+   "url": "https://simonwillison.net/2026/Dec/1/ty/",
+   "published": "2026-12-01T21:53:09+00:00",
+   "basis": "short",
+   "brief_zh": "Astral 的 Python 类型检查器 ty 发布了 1.0，官方现在推荐用于生产环境，OpenAI 内部已把它作为默认的类型检查器。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Astral's Python type checker ty has reached 1.0, Astral now recommends it for production use, and OpenAI uses it as its default type checker.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "ty 1.0 已可用于生产，并在 OpenAI 大规模落地。文中说 ty 现在是 OpenAI 默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码；OpenAI 内部迁移到 ty 后，速度中位数提升 24 倍，峰值内存下降 73%。另外，ty 内置支持 Django，但需要同时安装 django-types 包。"
+   ],
+   "points_en": [
+    "ty 1.0 is ready for production and is deployed at scale at OpenAI. The post says ty is now OpenAI's default and most widely deployed type checker, covering many millions of lines of critical Python. OpenAI's internal migration to ty gave a median 24x speedup and a 73% drop in peak memory use. ty also has built-in Django support, but the django-types package must be installed too."
+   ],
+   "topics": [
+    "Python",
+    "type checking",
+    "developer tools"
+   ]
+  },
+  {
+   "id": "a72faa6ecb7a",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "AT Protocol: The Spaces Public Beta is Now Live",
+   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+   "published": "2026-12-01T20:48:54+00:00",
+   "basis": "short",
+   "brief_zh": "AT Protocol（Bluesky 使用的开放协议）推出 Spaces 公测版，首次支持私有、可选择性共享的数据；Simon Willison 认为这是一个供人构建应用的平台，而不是面向终端用户的功能。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "AT Protocol, the open protocol behind Bluesky, has opened a public beta of Spaces, which adds private and selectively shared data. Simon Willison sees it as a platform for developers more than a feature for end users.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Spaces 让 AT Protocol 上的数据不再只能完全公开。此前在 AT Protocol 上发布的一切内容都是公开的，并且在网络中被大量镜像。Spaces 引入了一种模型，让应用可以让任何人与任意一群人共享数据，而不是公开给整个互联网；一个 space 小到个人日记，大到数百万人的社区都可以。数据仍然存放在用户自己的 PDS（Personal Data Server）上，其中免费的 bsky.social 是目前最常用的。新模型下，可以在 PDS 里存放挂在某个 space 下的私有数据，space 相当于一个群组，其他用户成为成员后就有权从你的 PDS 读取这些数据。Willison 表示，这更像是一个构建平台，他期待看到大家用它做出什么。"
+   ],
+   "points_en": [
+    "Spaces ends the rule that everything on AT Protocol is public. Until now, all published content was public and widely mirrored across the network. Spaces lets applications share data with any group of people instead of the whole internet, and a space can range from a personal journal to a community of millions. Data still lives on the user's own PDS (Personal Data Server), and the free Bluesky-hosted bsky.social is the most popular one. Under the new model, a PDS can hold private data attached to a space, which works as a group. Users who join the group can read that data from the PDS. Willison calls it more a platform to build on than an end-user feature, and says he is interested to see what people build."
+   ],
+   "topics": [
+    "AT Protocol",
+    "Bluesky",
+    "decentralized social"
+   ]
+  },
+  {
+   "id": "07ea559a02a9",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump",
+   "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo",
+   "published": "2026-12-01T20:44:46+00:00",
+   "basis": "short",
+   "brief_zh": "据《纽约时报》报道，FIFA 正考虑取消或改名去年颁给特朗普的首届和平奖；Gruber 认为这个奖从一开始就是迎合特朗普自尊心的一时之举。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "The New York Times reports that FIFA may cancel or rebrand the peace prize it gave Trump last year. Gruber says the prize looked like a one-off gesture to flatter Trump from the start.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "《纽约时报》的 Tariq Panja 报道称，FIFA 已成立委员会，审查设立这个奖的原因以及它是否还该存在。三位匿名的足坛高层称，FIFA 倾向于取消该奖或改名。去年 12 月，FIFA 主席 Gianni Infantino 把首届和平奖颁给了特朗普。重新审视该奖的原因，是外界对 Infantino 与特朗普关系过近的普遍担忧，以及此后谁来领这个奖的疑问。Gruber 自己的看法是：这个奖从头到尾像是为了讨好特朗普、安抚他对诺贝尔和平奖的执念而设的一次性噱头。他还指出，领奖后一个月内美国入侵委内瑞拉并抓走其总统，八周后又发动了仍在进行的对伊朗战争，他称这场战争似乎违宪且极不受欢迎。"
+   ],
+   "points_en": [
+    "The Times reporter Tariq Panja says FIFA has set up a committee to review why the prize was created and whether it should exist. Three senior soccer officials, speaking anonymously, say FIFA leans toward canceling or rebranding it. FIFA president Gianni Infantino gave Trump the inaugural prize last December. The reasons for the review are broad concern about the close ties between Infantino and Trump, and questions about who would accept any later prize. Gruber's own view is that the prize looked like a one-off lark to please Trump's ego and soothe his wish for a Nobel Peace Prize. He adds that within a month of the award the U.S. invaded Venezuela and seized its president. Eight weeks later it began the ongoing war with Iran, which he calls seemingly unconstitutional and undeniably unpopular."
+   ],
+   "topics": [
+    "FIFA",
+    "politics"
+   ]
+  },
+  {
+   "id": "95cf22081fc6",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?",
+   "url": "https://www.youtube.com/watch?v=2TFjTjwoOdc",
+   "published": "2026-12-01T16:41:38+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 用了七年的 HomePod 立体声组合效果令他满意，看完 Caleb Denison 的评测后，他倾向于再加一对 HomePod mini 2，组成环绕声。",
+   "background_zh": "Caleb Denison 做了一期 20 分钟的 YouTube 评测，测试由两个全尺寸 HomePod、两个 HomePod mini 和 Apple TV 4K 组成的四喇叭系统（约 1000 至 1300 美元），并与 Samsung Q990F、Sonos Beam、JBL Bar 1300XMK2、Klipsch The Fives II 等回音壁和音箱比较。Gruber 转引了这期评测，并讲了自己的使用经历。",
+   "conclusion_zh": "自 10 月 Apple 宣布 HomePod mini 2 以来，Gruber 一直在犹豫要不要买一对加进客厅做环绕声。Denison 热情的评测让他倾向于买，不过要先跟家里“通过审批”。",
+   "brief_en": "Gruber has been happy with his HomePod stereo pair for seven years. After watching Caleb Denison's review, he is leaning toward adding two HomePod mini 2 units for surround sound.",
+   "background_en": "Caleb Denison made a 20-minute YouTube review of a four-speaker setup. It uses two full-size HomePods, two HomePod minis and an Apple TV 4K, costs about $1,000 to $1,300, and is compared with soundbars and speakers such as the Samsung Q990F, Sonos Beam, JBL Bar 1300XMK2 and Klipsch The Fives II. Gruber links the review and describes his own experience.",
+   "conclusion_en": "Since Apple announced the HomePod mini 2 in October, Gruber has been undecided about buying a pair for surround sound. Denison's enthusiastic review makes him lean toward buying, after he clears it with the household.",
+   "points_zh": [
+    "一对 HomePod 做客厅音响，Gruber 觉得够用。他不是一个人住，所以要在音质和外观之间取平衡，不想放大音箱或地上的低音炮。他在 2019 年底翻新客厅时先买了一对 HomePod 立体声组合，打算不满意再换方案，结果一直没换：声音丰润清晰，低音够用，音量足以填满挑高的大客厅，外观也不显眼（家里选了白色）。他原本担心用左右两个音箱虚拟出的中置声道听不清对白，实际上觉得效果很好。他有时会幻想加个真正的低音炮，但从没想过需要真的中置音箱。",
+    "唯一的不满是可靠性。七年里，HomePod 1 偶尔会忘记自己属于立体声组合，有时拔插电源就能解决，有时要在 iOS 的家庭 App 和 Apple TV 设置里反复乱试才能重新配对。他认为 HomePod 没有电源键是 Apple 的一个恼人选择：既然不设电源键，就该把可靠性做到几乎不需要重启，而 HomePod 做不到。2023 年他换成 HomePod 2，觉得音质更好，需要重启的情况少得多，而且最多只是拔插一下电源，现在已接近“开箱即用”的理想。"
+   ],
+   "points_en": [
+    "A HomePod pair has been enough for Gruber's living room. He does not live alone, so he needs a balance between sound and looks, with no big speakers or floor subwoofer. When the room was renovated at the end of 2019, he tried a HomePod stereo pair first and kept Plan B in reserve. He never needed it. The sound is rich and clear, the bass is good enough, the volume fills a large room with high ceilings, and the speakers look unobtrusive (the household chose white). He had worried that two speakers could not make a good virtual center channel for dialogue, but he finds they do it very well. He sometimes imagines having a real subwoofer, but never wishes for a real center speaker.",
+    "His only complaint is reliability. Over seven years, one HomePod 1 would sometimes forget it was part of the pair. Unplugging it sometimes fixed this. At other times he had to try many options in the iOS Home app and the Apple TV settings to pair them again. He finds the lack of a power button irritating, because a device without one should be reliable enough that it almost never needs a power cycle, and HomePods are not. He replaced the HomePod 1 units with HomePod 2 units after they came out in 2023. He thinks they sound better. They need a restart much less often, and only a simple power cycle, so the system is now close to \"it just works\"."
+   ],
+   "topics": [
+    "Apple HomePod",
+    "home audio",
+    "Apple TV"
+   ]
+  },
+  {
+   "id": "84c55c0383d4",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Josh Dunsterville",
+   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+   "published": "2026-12-01T16:10:18+00:00",
+   "basis": "short",
+   "brief_zh": "Josh Dunsterville 用一长串带括号的改名和归属关系，调侃 Cursor 现在改叫 Grok Build 之后名称有多混乱。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Josh Dunsterville jokes about how confusing the names have become now that Cursor is called Grok Build, by listing the renames and ownership links in one long sentence.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "他在回应「Cursor is now Grok Build」一文，把名称一层层写出来：Grok Build（之前是 Cursor，别和之前的 Grok Build 搞混，后者现在叫 Grok Build terminal）属于 SpaceXSI（之前叫 SpaceXAI，更早是 xAI，也叫 XAI Corp，是 X Corp 旗下 X（之前的 Twitter）的所有者），而 SpaceXSI 又属于 SpaceX。"
+   ],
+   "points_en": [
+    "He is replying to the post \"Cursor is now Grok Build\". He writes out the chain: Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) belongs to SpaceXSI. SpaceXSI was previously SpaceXAI and xAI, also called XAI Corp, and it owns X (previously Twitter) through X Corp. SpaceXSI in turn belongs to SpaceX."
+   ],
+   "topics": [
+    "AI industry",
+    "naming"
+   ]
+  },
+  {
+   "id": "d49a0d33bf21",
+   "kind": "blog",
+   "source": "wheresyoured.at",
+   "source_url": "https://wheresyoured.at",
+   "title": "The Rot-Bomb Bubble",
+   "url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+   "published": "2026-12-01T15:25:58+00:00",
+   "basis": "full",
+   "brief_zh": "Ed Zitron 认为，大型科技公司和 AI 实验室背着约 4.6 万亿美元、多数不透明的合同义务，而支撑它们的收入、融资和估值都不牢靠，AI 只是科技行业增长见顶后的一个症状。",
+   "background_zh": "Ed Zitron 长期写文章批评 AI 泡沫。这篇文章借美联储 11 月金融稳定报告、Anthropic 的 S-1 和各家财报，把这些承诺的规模和资金来源摊开来看。原文在中途截断，后半部分没有收录。",
+   "conclusion_zh": "作者的立场是：这些公司都押在永不停歇的增长上，他相信它们最终都会受损；他还主张监管 PIK（实物支付）贷款，除非相关贷款按违约计提减值。原文在这之后被截断，后面的论述没有收录。",
+   "brief_en": "Ed Zitron argues that big tech firms and AI labs carry about $4.6 trillion in mostly opaque obligations, that the revenue, financing and valuations behind them are weak, and that AI is only a symptom of a tech industry whose growth has run out.",
+   "background_en": "Zitron has written about an AI bubble for a long time. Here he draws on the Federal Reserve's November Financial Stability Report, Anthropic's S-1 and company earnings to lay out the size and funding of these commitments. The text is cut off partway through, so the rest of the post is not covered.",
+   "conclusion_en": "The author's position is that these companies all depend on endless growth and that he believes they will all be hurt. He also argues that payment-in-kind (PIK) loans should be regulated away unless lenders mark them down as defaults. The text is cut off after this point, so the remaining argument is not covered.",
+   "points_zh": [
+    "各家公司的表外和合同承诺加起来约 4.6 万亿美元，而外界对付款安排和对手方几乎一无所知。美联储 11 月报告称，几家超大规模云厂商的表外安排超过 3 万亿美元，其中约 1 万亿是尚未开始的租约，约 2 万亿是 take-or-pay 合同和残值担保。Anthropic 的 S-1 披露承诺超过 8950 亿美元，其中 4350 亿以上不可取消。The Information 称，Microsoft、Amazon 和 Oracle 的剩余履约义务里，OpenAI 占 7180 亿以上。Google 的未来采购承诺约 9240 亿美元，其中 2130 亿在 12 个月内到期。NVIDIA 在 2027 和 2028 财年还有约 2720 亿美元的承诺。",
+    "收入撑不起这些投入。据 Bloomberg 的数字，Microsoft 2026 财年 AI 收入约 340 亿美元，其中 241 亿来自 OpenAI（约占总营收的 7.26%），同期资本开支约 1150 亿美元。最近一个季度 OpenAI 约占其营收的 11%（100 亿美元），资本开支超过 450 亿美元。作者还提到，各家手里有超过 2000 亿美元的 AI 芯片因为施工延误和电力不足而尚未安装。",
+    "这些承诺主要押在两家实验室身上，而两家的状况都不稳。Anthropic 的 IPO 反响平平，手上约有 2000 亿美元现金但仍在亏损，作者称它的流通股到 2027 年 2 月 3 日会近乎翻倍，估值很可能下调。Ramp 称 Anthropic 四季度环比增速为 15% 到 25%，而二到三季度是 47%（作者补充说 Ramp 之前高估过三季度）。OpenAI 据 WSJ 报道 2026 年三季度亏损近 110 亿美元，刚艰难融到 110 亿美元，估值 1.25 万亿美元，比 Anthropic 现在的稀释后估值低约 2500 亿。Oracle 则取决于能否建成 7.1GW 的容量，以及 OpenAI 能否在 5 年内付给它 3000 亿美元。作者认为，Oracle 一周前主动发出含糊的否认声明，只会引来更多疑问。",
+    "SoftBank 的处境最危险，作者认为除非 OpenAI 以万亿美元以上估值上市，否则它很难脱身。SoftBank 持有 OpenAI 约 13% 的股份，2025 年投了 400 亿美元，2026 年又投了 300 亿美元。为此它发行了 110 亿美元垃圾债，借了 400 亿美元过桥贷款，卖掉了 NVIDIA 全部持股、大部分 TSMC 持股和 T-Mobile 持股，还用 ARM 和 Intel 股票做保证金贷款，并向 Apollo 借了超过 90 亿美元。它最新一季度的利息约 29 亿美元，一年内近乎翻了三倍。ARM 股价今年涨了 56.8%，而这轮上涨来自 AI 数据中心建设，所以 SoftBank 的 ARM 持仓同样绑在 AI 资本开支上。",
+    "作者认为 AI 只是症状，根子是科技行业在 2022 年前后失去了新的增长引擎。他在 2024 年 6 月就提出过「Rot-Com Bubble」的说法：科技行业多年没有拿出像 Google 搜索、AWS 那样的新增长点，增速放缓，于是争相押注 AI。他还指出，VC 和 PE 内部也有一个泡沫。Apollo 的 John Zito 估计，2018 到 2022 年的 PE 收购里有 30% 到 40% 是软件公司。Pitchbook 数据显示，2017 年以来募集的风投基金，截至 2026 年一季度中位 TVPI 在 0.92x 到最好 1.71x 之间。PE 持有超过 3300 家自 2021 年以来没有任何交易的「僵尸公司」，超过 4500 家家企业（约 8600 亿美元）所在基金已超过七年。风投的 venture debt 在 2024 年为 530 亿美元，2025 年为 690 亿美元。作者还援引投资人 Nikunj Kothari 的说法：买了过多算力的 AI 初创公司把算力转售并计为「收入」。"
+   ],
+   "points_en": [
+    "The commitments add up to about $4.6 trillion, and outsiders know little about payment schedules or counterparties. The Fed report says the listed hyperscalers have over $3 trillion in off-balance-sheet arrangements. About $1 trillion is leases that have not started and about $2 trillion is take-or-pay contracts and residual value guarantees. Anthropic's S-1 lists over $895 billion in commitments, with over $435 billion not cancellable. The Information reports that OpenAI accounts for over $718 billion of the remaining performance obligations of Microsoft, Amazon and Oracle. Google has about $924 billion in purchase commitments, with $213.4 billion due within 12 months. NVIDIA has about $272 billion in commitments for fiscal years 2027 and 2028.",
+    "Revenue does not match the spending. Per Bloomberg, Microsoft's fiscal 2026 AI revenue was about $34 billion, of which $24.1 billion (about 7.26% of total revenue) came from OpenAI. Capital expenditure in the same year was about $115 billion. In the latest quarter OpenAI made up about 11% of Microsoft's revenue ($10 billion), against capex of over $45 billion. The author adds that over $200 billion of AI chips sit uninstalled because of construction delays and a lack of power.",
+    "Most of these commitments depend on two labs, and neither looks secure. Anthropic had a lukewarm IPO and holds about $200 billion in cash while losing billions. The author says its share float will nearly double by 3 February 2027, which makes a lower valuation likely. Ramp reported Q4 growth of 15% to 25% quarter over quarter, against 47% from Q2 to Q3, and the author notes Ramp overestimated Q3. Per the WSJ, OpenAI lost nearly $11 billion in Q3 2026. It struggled to raise $11 billion at a $1.25 trillion valuation, about $250 billion below Anthropic's current diluted valuation. Oracle depends on finishing over 7.1GW of capacity and on OpenAI paying it $300 billion over five years. The author reads Oracle's vague pre-emptive denial of negative reports as a bad sign.",
+    "SoftBank is the most exposed, and the author says it needs an OpenAI IPO above $1 trillion. It owns about 13% of OpenAI, after investing $40 billion in 2025 and $30 billion in 2026. To fund this it sold $11 billion of junk bonds, took a $40 billion bridge loan, sold its NVIDIA stake and most of its TSMC and T-Mobile stakes, borrowed against ARM and Intel shares, and took over $9 billion from Apollo. Its quarterly interest is about $2.9 billion, nearly triple a year ago. ARM stock is up 56.8% in 2026, but that rise comes from AI data center building, so SoftBank's ARM holding also depends on AI capex.",
+    "The author says AI is a symptom of a larger problem: tech ran out of new growth engines. He first described this in June 2024 as the \"Rot-Com Bubble\". Venture capital and private equity have a bubble of their own. Apollo's John Zito estimated that 30% to 40% of private equity buyouts from 2018 to 2022 were software companies. Per Pitchbook, venture funds raised since 2017 had a median TVPI between 0.92x and at best 1.71x as of Q1 2026. Private equity holds over 3,300 \"zombie firms\" with no deal since 2021, and over 4,500 backed companies worth about $860 billion sit in funds older than seven years. Venture debt was $53 billion in 2024 and $69 billion in 2025. He also cites investor Nikunj Kothari, who says AI startups that bought too much compute resell it and count it as revenue."
+   ],
+   "topics": [
+    "AI bubble",
+    "AI financing",
+    "venture capital"
+   ]
+  },
+  {
+   "id": "4775bbb02789",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Chipping away at the Extended Riemann Hypothesis",
+   "url": "https://www.johndcook.com/blog/2026/12/01/quasi-erh/",
+   "published": "2026-12-01T13:50:34+00:00",
+   "basis": "full",
+   "brief_zh": "John D. Cook 指出，Extended Riemann Hypothesis 的「拟」版本最近有了进展：一篇 10 月 20 日发布的论文声称证明了 ε = 0.12511… 的 quasi-ERH，优于 10 月 12 日证明的 ε = 1/32。",
+   "background_zh": "这是他上一篇文章的续篇，上一篇讲的是对部分数域证明 ERH。这篇换了一条路：证明 ζK(s) 在临界带内某条直线右侧没有零点。",
+   "conclusion_zh": "文章没有给出明确的结论，只是指出 quasi-ERH 的 ε 值从 1/32 推到了约 0.125，并且结果覆盖了更广的函数类。",
+   "brief_en": "John D. Cook reports progress on a quasi version of the Extended Riemann Hypothesis: a paper first posted on October 20 claims quasi-ERH for ε = 0.12511…, up from ε = 1/32 proved on October 12.",
+   "background_en": "This continues his previous post, which looked at proving the ERH for some number fields. This post takes another route: showing that ζK(s) has no zeros to the right of a line inside the critical strip.",
+   "conclusion_en": "The post gives no explicit conclusion. It notes that the ε for quasi-ERH has moved from 1/32 to about 0.125 and that the result covers a wider class of functions.",
+   "points_zh": [
+    "ERH 是 RH 之后的更一般的猜想：对任意数域 K（即 ℚ 的有限次扩张），ζK(s) 在临界带 0 < Re(s) < 1 内的零点都在直线 Re(s) = ½ 上。已知 ζK(s) 在 Re(s) ≥ 1 时不为零，在 Re(s) ≤ 0 处有「平凡」零点。临界带内的零点都在中线上，等价于 Re(s) > ½ 时 ζK(s) ≠ 0。他在脚注里说明，如果中线右侧没有零点，左侧也没有。",
+    "「拟」版本是把这个无零点区域缩小到 Re(s) > 1 − ε。对 Riemann zeta 函数，quasi-RH 说的是 Re(s) > 1 − ε 时 ζ(s) ≠ 0，最早证明的是 ε = ⅛，而 RH 相当于 ε = ½ 的 quasi-RH。",
+    "ERH 的对应版本 quasi-ERH 在 10 月 12 日被证明，ε = 1/32。10 月 20 日首次发布的另一篇论文声称证明了 ε = 0.12511…。这篇论文适用于更广的一类函数，其中包含 ζK，所以它同时也推进了把 RH 推广到更大函数类的下一级猜想。"
+   ],
+   "points_en": [
+    "The ERH is a more general conjecture than the RH. For any number field K, meaning any finite-degree extension of ℚ, all zeros of ζK(s) in the critical strip 0 < Re(s) < 1 lie on the line Re(s) = ½. The function ζK(s) is never zero for Re(s) ≥ 1 and has \"trivial\" zeros for some values with Re(s) ≤ 0. Having all zeros in the strip on the center line is equivalent to ζK(s) ≠ 0 for Re(s) > ½. In a footnote he notes that if there are no zeros to the right of the center line, there are none to the left either.",
+    "The quasi version shrinks the zero-free region to Re(s) > 1 − ε. For the Riemann zeta function, quasi-RH says ζ(s) ≠ 0 for Re(s) > 1 − ε. The first proof was for ε = ⅛, and the RH is equivalent to quasi-RH with ε = ½.",
+    "The ERH analog, quasi-ERH, was proved on October 12 for ε = 1/32. A paper first posted on October 20 claims ε = 0.12511…. It applies to a wider class of functions that includes ζK, so it also advances the next rung, which generalizes the RH to wider classes of functions."
+   ],
+   "topics": [
+    "number theory",
+    "Riemann Hypothesis"
+   ]
+  },
+  {
+   "id": "bf98ff6d45f6",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Gadget Review: Meross MS700 and MS220 - paired with MSH450P ★⯪☆☆☆",
+   "url": "https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/",
+   "published": "2026-12-01T12:34:53+00:00",
+   "basis": "full",
+   "brief_zh": "作者评测了 Meross 的 MSH450P 网关和两款配件，结论是不推荐：设计差、用起来不舒服，和 Home Assistant 配合也不好。",
+   "background_zh": "作者几年来一直在评测 Meross 的智能家居产品，这次 Meross 寄来了新网关和两件小设备请他评测。评测基于他自己的使用，包括 Android 应用、Alexa 和 Home Assistant。",
+   "conclusion_zh": "作者不推荐这些产品。如果已经用了 Meross 生态又需要新网关，也许还合适，但他建议即便如此也换成与厂商无关的技术。",
+   "brief_en": "The author reviews Meross's MSH450P hub and two accessories and does not recommend them. He finds the design poor, the devices unpleasant to use and the Home Assistant support weak.",
+   "background_en": "The author has reviewed Meross smart home products for a few years, and Meross sent him its new hub and two gadgets to test. The review rests on his own use, including the Android app, Alexa and Home Assistant.",
+   "conclusion_en": "The author does not recommend the products. They might suit someone already in the Meross ecosystem who needs a new hub, but even then he would replace everything with vendor-neutral technology.",
+   "points_zh": [
+    "网关 MSH450P 只支持蓝牙和 433MHz，作者认为这个设备本身就不该存在。蓝牙无法组成 mesh 来扩大距离，433MHz 只能单向通信，只能收不能发，他也不清楚它的安全性。做工方面也有优点：有网线口，用 USB-C 供电，扬声器音量够用，还能作为 Matter Hub，他折腾一番后让 Alexa 看到了大部分设备。但内置的英文语音听起来怪、话没说完就被截断，音调和声音都不能改，还把 Meross 读成「Morose」。它没有电池。",
+    "门铃式设备只适合室内，作者对它的设计和防盗功能都不满意。它外形凹凸不平，背面有一大块空隙和一个半透明的凸起，按键区域很小，图案也模糊，提示音听起来廉价。内置的磁性传感器和震动传感器灵敏度可调，也能通过 Meross 的 Android 应用很快推送提醒。但它用 CR123A 电池，不能用 USB-C 充电；磁铁必须装在门铃同一侧，别人撬门时用一块小磁铁就能让报警失灵；背面的凸起也让它很容易被撬下来。",
+    "另一款带小屏幕的设备像遥控器，也有不少问题。它盒状、凸起、握起来不舒服，屏幕很小，信息很少；拿起来总显示「Screen 1 Button 1」，没办法修改。按钮在官方应用里只能触发其他 Meross 设备。温湿度传感器读数看起来准确，也能据此触发风扇之类的动作，但不能发出播报或向应用发提醒。许多设置要先按一下设备上的按钮才能改，他只好在各房间之间来回跑。",
+    "集成情况参差不齐。通过 Alexa 可以在按下按钮时执行特定动作，比官方应用好一些，但他没能让湿度读数工作。Home Assistant 只有一个非官方的 Meross 集成，很久没更新，对这些设备只能显示电量；他想通过 Alexa 共享网关的 Matter 让 Home Assistant 识别，没有成功，不排除是他自己的环境问题。此外 Meross 设备不能分享：想给别人访问传感器的权限，只能给完整的管理员权限。",
+    "价格不是优势。每件约 20 英镑，和网关一起买有折扣，但同样价格或更便宜就能买到 ZigBee 设备。作者说他看不出这些设备是给谁用的：蓝牙和 433MHz 设备不多见，网关又只支持 Meross 自家产品，用户会被锁在其生态里。"
+   ],
+   "points_en": [
+    "The MSH450P hub speaks only Bluetooth and 433MHz, and the author thinks it should not exist. Bluetooth cannot join a mesh to extend range, and 433MHz is one-way, so it can receive but not send. He does not know how secure it is. The hub has some good points: an Ethernet port, USB-C power, a speaker with decent volume and Matter Hub support, which let his Alexa see most of the devices after some fiddling. But the built-in English voice sounds odd, cuts off before it finishes, cannot be changed and says \"Meross\" like \"Morose\". The hub has no battery.",
+    "The doorbell-style device is for indoor use only, and the author is unhappy with its design and its security. It is lumpy, with a large gap and a translucent nodule on the back, a very small pressable area, an indistinct bell picture and cheap-sounding chimes. Its magnetic and vibration sensors work fairly well, with adjustable sensitivity and quick alerts in the Meross Android app. But it uses a CR123A battery and cannot charge over USB-C. The magnet must go on the same side of the door as the device, so a burglar can stop the alarm by holding a small magnet to it. The lump on the back also makes the device easy to pry off.",
+    "The other gadget has a small screen and looks like a remote control. It is boxy and lumpy and does not sit well in the hand. The screen is clear but shows little, and it displays \"Screen 1 Button 1\" whenever he picks the device up, with no way to change it. In the official app its buttons can only trigger other Meross devices. The temperature and humidity sensor seems accurate and can trigger a fan, but it cannot make an announcement or send an alert to the app. Many settings can only be changed after pressing a button on the device, so he went from room to room to wake the sensors.",
+    "Integration is mixed. Alexa can run specific actions when buttons are pressed, which is better than the official app, but he could not get the humidity readout to work. Home Assistant has only an unofficial Meross integration that has not been updated for a while and shows only battery level for these devices. He tried sharing the hub over Matter from Alexa so that Home Assistant could find it, without success, and says his setup may be the cause. Meross devices also cannot be shared with limited rights, so anyone given access gets full admin access.",
+    "The price is not an advantage. Each device costs about £20, with a discount when bought with the hub, but ZigBee devices cost the same or less. The author says he struggles to see who these devices are for. Bluetooth and 433MHz devices are rare, and the hub works only with Meross products, so users are locked into its ecosystem."
+   ],
+   "topics": [
+    "smart home",
+    "product review"
+   ]
+  },
+  {
+   "id": "4252fc626c35",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Magnavox Odyssey 2: 1978-1984",
+   "url": "https://dfarq.homeip.net/magnavox-odyssey-2-overlooked-game-console/?utm_source=rss&utm_medium=rss&utm_campaign=magnavox-odyssey-2-overlooked-game-console",
+   "published": "2026-12-01T12:00:40+00:00",
+   "basis": "full",
+   "brief_zh": "Magnavox Odyssey 2 靠差异化(键盘、语音合成、面向青少年的游戏)在第二代主机中稳居第三,直到 Colecovision 出现,后来因第三方游戏太晚才出现而没能翻身。",
+   "background_zh": "作者小时候几乎没听说过、也没见过 Odyssey 2,却知道它卖出了约 200 万台,于是借它 1978 年 12 月 1 日发售的纪念日回头看看这台主机。",
+   "conclusion_zh": "作者的看法是,Odyssey 2 在美国被忽视,一部分是因为它瞄准青少年,一部分是因为第三方游戏来得太晚。它值得回头看,也值得收藏,尤其在欧洲。",
+   "brief_en": "The Magnavox Odyssey 2 held third place among second generation consoles by differentiating itself with a keyboard, speech synthesis and games for teenagers. It lost ground when Colecovision arrived, and third-party games came too late to save it.",
+   "background_en": "The author rarely heard of or saw the Odyssey 2 as a child, yet it sold about 2 million units. He looks back at it on the anniversary of its launch on December 1, 1978.",
+   "conclusion_en": "The author's view is that the Odyssey 2 was overlooked in the United States partly because it targeted teenagers and partly because third-party games came too late. He considers it worth a second look and worth collecting, especially in Europe.",
+   "points_zh": [
+    "Odyssey 2 靠差异化守住了第二代主机的第三名。它 1978 年 12 月 1 日发售,售价 179 美元,到 1982 年夏天一直排第三。除了和 Atari 一样的一对摇杆,它还带薄膜键盘,是第一台带键盘的家用主机,也是第一台有语音合成的主机。它还做了视频加桌游的混合游戏,瞄准青少年。作者把这个思路比作任天堂从 PlayStation 2 起对付索尼的做法。Colecovision 进入市场后,它在美国很快被超过。作者小时候没接触到它,是因为当时年纪太小,不是它的目标人群。",
+    "Magnavox 这个牌子有利也有弊。当时成年人担心把游戏机接电视会损坏电视,电视厂商的牌子能缓解这种顾虑,Magnavox 又是知名电视品牌。但人们也容易以为 Magnavox 的主机只能配 Magnavox 的电视,实际上并非如此。",
+    "最出名的游戏是 K.C. Munchkin,一个明显模仿吃豆人的作品。它有三个追击者而不是四个幽灵,豆子会移动,画面也不同,目的是改得足够多以免被告,又足够像以便赚吃豆人热潮的钱。1981 年 Atari 拥有吃豆人在美国的独家授权,起诉要求它下架。作者认为它说明 Odyssey 2 能跑出可信的吃豆人,可以说比 Atari 后来在 2600 上发行的家用版更好。",
+    "第三方游戏来得太晚。大部分时间里几乎没有第三方作品,直到 1983 年 Imagic 和 Parker Brothers 注意到它有近 200 万台的装机量。Parker Brothers 移植了 Popeye、Frogger、Q*bert 和 Super Cobra,Imagic 推出了 Atlantis 和 Demon Attack。作者认为,如果早一两年开始,或许能起作用,因为 Odyssey 2 在欧洲和巴西是最受欢迎的主机,那里没有 1983 年的游戏业崩盘。但事实是为时已晚:Magnavox 在 1984 年 3 月 20 日停产,Parker Brothers 同年底停掉所有游戏业务,Imagic 撑到 1986 年倒闭。Magnavox 此后不再做游戏主机,作者认为考虑到 Atari 在第三代的激进定价,这大概是明智的。",
+    "作为收藏对象,它有一定难度。它比 Atari、Coleco 或 Mattel 的主机少见,但比 Vectrex、APF、Fairchild 或 Emerson 的主机好找。卡带共 81 款,而且并非每个地区都有全部游戏。在欧洲它更受欢迎,怀旧情怀会带来额外的关注。"
+   ],
+   "points_en": [
+    "The Odyssey 2 kept third place by differentiating. It launched on December 1, 1978 at $179 and held third place until the summer of 1982. Besides two joysticks like Atari, it had a membrane keyboard, the first on a home console, and it was the first with speech synthesis. It also offered hybrid video and board games aimed at teenagers. The author compares this to how Nintendo dealt with Sony from the PlayStation 2 onward. Colecovision overtook it in the United States. The author did not know it as a child because he was too young to be its audience.",
+    "The Magnavox name helped and hurt. Adults at the time feared that connecting a console to a TV could damage it, and a TV maker's name eased that worry. Magnavox was a leading TV brand. But people could also assume the console worked only with Magnavox TVs, which was not true.",
+    "The best known game was K.C. Munchkin, a clear Pac-Man clone. It had three munchers instead of four ghosts, moving dots and different sprites, and was changed enough to avoid a lawsuit while staying close enough to profit from the Pac-Man craze. Atari held the exclusive US rights to Pac-Man and sued in 1981 to have it removed. The author says the game suggests the Odyssey 2 could run a credible Pac-Man, arguably better than Atari's own 2600 version.",
+    "Third-party games came too late. For most of its life the console had almost none. In 1983 Imagic and Parker Brothers noticed its installed base of nearly 2 million. Parker Brothers released Popeye, Frogger, Q*bert and Super Cobra, and Imagic released Atlantis and Demon Attack. The author says an earlier start by a year or two might have helped, since the console was the most popular in Europe and Brazil, where there was no 1983 crash. Instead Magnavox discontinued it on March 20, 1984, Parker Brothers dropped its video games by the end of 1984, and Imagic went out of business in 1986. Magnavox left the console market afterward, which the author calls probably wise given Atari's aggressive pricing in the third generation.",
+    "The console makes an interesting challenge for collectors. It is rarer than Atari, Coleco or Mattel consoles but easier to find than Vectrex, APF, Fairchild or Emerson. It has 81 cartridges, and not all were sold in every region. In Europe, where it was more popular, nostalgia adds to the interest."
+   ],
+   "topics": [
+    "retro gaming",
+    "game consoles",
+    "Magnavox Odyssey 2"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-02T00:06:48.352792+00:00"
+}
