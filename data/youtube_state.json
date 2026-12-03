@@ -1,18 +1,6 @@
 {
- "last_run": "2026-12-02T08:02:03.076572+00:00",
- "waiting": {
-  "RuQ8vJmWt18": {
-   "video_id": "RuQ8vJmWt18",
-   "title": "随便聊聊20261202",
-   "url": "https://www.youtube.com/watch?v=RuQ8vJmWt18",
-   "published": "2026-12-02T07:08:37+00:00",
-   "description": "",
-   "channel": "Best Partners TV",
-   "channel_url": "https://www.youtube.com/@bestpartners",
-   "short": false,
-   "tries": 1
-  }
- },
+ "last_run": "2026-12-03T05:20:01.011547+00:00",
+ "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
   "jP9yjEDlc4k": "2026-11-24",
@@ -76,12 +64,27 @@
   "jI25v3pp5aY": "2026-12-01",
   "69lmLakvDdE": "2026-12-01",
   "X1chTdTHC2s": "2026-12-02",
-  "QRxyPqCjYDE": "2026-12-02"
+  "QRxyPqCjYDE": "2026-12-02",
+  "RuQ8vJmWt18": "2026-12-03",
+  "owh1lyvfFRk": "2026-12-03",
+  "wOa3CNPiysI": "2026-12-03",
+  "wQCpnbkqmgs": "2026-12-03",
+  "z8jyVpI-bQ0": "2026-12-03",
+  "qDpU-JsDfz4": "2026-12-03",
+  "_uakNjlJ718": "2026-12-03",
+  "0t30zuP9nIc": "2026-12-03",
+  "YRm4UuK-_tY": "2026-12-03"
  },
  "taken": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "channels": {
-   "Best Partners TV": 1
+   "Best Partners TV": 2,
+   "TLDR News EU": 1,
+   "Stefan Mischook": 1,
+   "Two Minute Papers": 1,
+   "Fireship": 1,
+   "The Knowledge Graph Conference": 1,
+   "硅谷101": 1
   }
  }
 }
