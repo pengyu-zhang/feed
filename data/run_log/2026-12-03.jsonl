@@ -156,3 +156,4 @@
 {"ts": "2026-12-03T05:31:12+00:00", "workflow": "youtube", "run": "47041724439", "attempt": "1", "kind": "yt_saved", "video_id": "YRm4UuK-_tY", "channel": "硅谷101", "title": "“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会", "max_tries": 3, "outcome": "added"}
 {"ts": "2026-12-03T05:31:12+00:00", "workflow": "youtube", "run": "47041724439", "attempt": "1", "kind": "run_end", "trigger": "workflow_dispatch", "status": "success", "started": "2026-12-03T05:19:52+00:00", "seconds": 680}
 {"ts": "2026-12-03T15:56:47+00:00", "workflow": "daily", "run": "47144643450", "attempt": "1", "kind": "run_skipped", "trigger": "schedule", "gate": "skip", "gate_reason": "already done today"}
+{"ts": "2026-12-03T16:04:57+00:00", "workflow": "youtube", "run": "47146290932", "attempt": "1", "kind": "run_skipped", "trigger": "schedule", "gate": "skip", "gate_reason": "already done today"}
