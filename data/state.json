@@ -182,7 +182,24 @@
   "https://www.johndcook.com/blog/2026/12/01/quasi-erh/": "2026-12-02",
   "https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/": "2026-12-02",
   "https://dfarq.homeip.net/magnavox-odyssey-2-overlooked-game-console/?utm_source=rss&utm_medium=rss&utm_campaign=magnavox-odyssey-2-overlooked-game-console": "2026-12-02",
-  "https://simonwillison.net/2026/Dec/1/datasette-2/": "2026-12-02"
+  "https://simonwillison.net/2026/Dec/1/datasette-2/": "2026-12-02",
+  "https://simonwillison.net/2026/Dec/3/matthew-prince/": "2026-12-03",
+  "https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/": "2026-12-03",
+  "https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/": "2026-12-03",
+  "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers": "2026-12-03",
+  "https://simonwillison.net/2026/Dec/2/datasette-charts/": "2026-12-03",
+  "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee": "2026-12-03",
+  "https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/": "2026-12-03",
+  "https://simonwillison.net/2026/Dec/2/datasette/": "2026-12-03",
+  "https://www.dwarkesh.com/p/no-internal-external-gap": "2026-12-03",
+  "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/": "2026-12-03",
+  "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/": "2026-12-03",
+  "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/": "2026-12-03",
+  "https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/": "2026-12-03",
+  "https://shkspr.mobi/blog/2026/12/invisible-blog-posts/": "2026-12-03",
+  "https://dfarq.homeip.net/fairchild-channel-f-first-of-its-kind/?utm_source=rss&utm_medium=rss&utm_campaign=fairchild-channel-f-first-of-its-kind": "2026-12-03",
+  "https://pluralistic.net/2026/12/02/too-busy-writing/": "2026-12-03",
+  "https://nesbitt.io/2026/12/02/this-week-in-source-control.html": "2026-12-03"
  },
  "seen_undated": [
   "http://www.paulgraham.com/13sentences.html",
@@ -540,5 +557,5 @@
   "xania.org",
   "xeiaso.net"
  ],
- "last_run": "2026-12-02T08:00:26.829986+00:00"
+ "last_run": "2026-12-03T05:14:57.675019+00:00"
 }
