@@ -1,0 +1,757 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "14801dcea69b",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "November sponsors-only newsletter",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "published": "2026-12-04T18:48:52+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 发出了 11 月份的赞助者专属月度通讯，内容涉及 LLM 的几个转折点、LLM 对工程工作的影响、外部沙箱和 11 月的模型发布等。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison sent his November sponsors-only newsletter, which covers LLM inflection points, the engineering impact of LLMs, external sandboxing and the month's model releases.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是一篇通知式的短文，只列出了通讯的目录：在 AIE Code Summit 上谈 LLM 的转折点、在 Lenny's Podcast 上谈 LLM 对工程的影响、他用 Claude Fable 5.2 的一个月、给编程 agent 用的外部沙箱、标题为「Claude 帮助解决了黎曼猜想」的一节，以及 11 月的模型发布。通讯正文只对赞助者开放，文中没有给出这些条目的具体内容。他还放出了 10 月那期作为预览，页面末尾列了他近期的几篇文章。"
+   ],
+   "points_en": [
+    "This is a short announcement that lists only the contents. The items are: LLM inflection points at AIE Code Summit, the engineering impact of LLMs on Lenny's Podcast, his month with Claude Fable 5.2, external sandboxing for coding agents, a section titled \"Claude helped solve the Riemann hypothesis\" and the model releases of November. The full text is for sponsors, so the post gives no detail on these items. He also made the October issue public as a preview and lists a few recent articles."
+   ],
+   "topics": [
+    "LLMs",
+    "Newsletter"
+   ]
+  },
+  {
+   "id": "4ad0973f2577",
+   "kind": "blog",
+   "source": "gilesthomas.com",
+   "source_url": "https://gilesthomas.com",
+   "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+   "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+   "published": "2026-12-04T18:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "PyTorch 的 GradScaler 跳过非有限梯度只是动态调节缩放因子的副作用；一旦缩放因子被连续回退到接近零，它反而会把正常的有限梯度除成 NaN 并写进权重，作者在自己的训练中亲眼看到了这一点。",
+   "background_zh": "作者在训练一个 weight-tied 模型（为后面研究 logit lens 做准备）时发现，所有权重都变成了 NaN。他原以为 AMP 的 GradScaler 会把 NaN 梯度过滤掉，权重不该变成这样，于是去查它的真实工作方式。",
+   "conclusion_zh": "作者认为这不太算 bug：只有模型已经坏到连续出现 NaN 的程度才会触发，而设计良好的训练在此之前就应该报错中止。他的收获是弄清了 GradScaler 跳过非有限梯度并非刻意设计的功能，而是检测溢出的副产品。",
+   "brief_en": "PyTorch's GradScaler skips non-finite gradients only as a side effect of adjusting its scale factor. If the scale is pushed down to near zero, it turns finite gradients into NaN and writes them into the weights, as the author saw in his own run.",
+   "background_en": "While training a weight-tied model as a step towards studying the logit lens, the author found that all the weights had become NaN. He had believed that GradScaler in AMP filtered out NaN gradients, so he investigated how it really works.",
+   "conclusion_en": "The author does not call this a bug. It is likely only when the model is already in a broken state, and a well-designed training run should have stopped with an error before then. He concludes that skipping non-finite gradients is not a deliberate feature of GradScaler. It follows from how the tool detects overflows.",
+   "points_zh": [
+    "GradScaler 的本职是防止 FP16 反向传播中梯度下溢，跳过 NaN 梯度只是顺带的结果。FP16 的范围是 ±65,504，最小正规数约 6.1e-05，远小于 FP32，所以小梯度容易下溢成零。做法是先把 loss 乘以缩放因子 S（初始 65536.0）再反向传播，得到梯度后检查是否有 NaN 或 inf：有就跳过优化器这一步，没有就把梯度除以 S 再更新。数学上缩放再还原不改变结果。官方文档几乎没讲这些，作者是从源码里的 docstring 和两篇 ApX Machine Learning 的页面弄明白的。",
+    "缩放因子靠两条规则自动调节。出现 NaN 或 inf 就认为 S 太大，乘以 backoff_factor（0.5）；连续 growth_interval（2000）步都正常，就乘以 growth_factor（2.0）试一个更大的值。下溢对 scaler 不可见，因为梯度变成 0 是合法值，所以只能靠这种定期试探。作者推测初始值设得很高，是因为从过高开始每步减半很快就能到位，从过低开始则要等 2000 步才升一次。",
+    "这套机制有一个失效路径：S 被连续回退到 0 或极小值时，有限梯度会被除成 NaN 并写入权重。NaN 检查发生在除以 S 之前，所以此时检查通过。源码是先在 FP64 下取 S 的倒数再转回 FP32。作者用 4096.0 作起点做了测试：连续减半 140 次后倒数变成 inf（S 约 2.9e-39），162 次后 S 变成 0。这些 NaN 步骤不必连续，只要相邻两次之间的正常步骤少于 2000 步，S 就会一路下降。",
+    "作者的训练记录与这个机制完全吻合。他先记录每个参数的 L2 范数，发现范数在第 17,186 步之前都是有限的，然后在同一步全部变成 NaN；其中从第 15,369 步到 17,185 步（共 1,817 步）范数完全不变。再记录 loss 和 scaler 的缩放因子后看到：S 在第 15,509 步降到使倒数为 inf 的水平，在第 15,531 步降到 0，分别正好是第 15,369 步之后的 140 步和 162 步，和上面用 4096.0 的测试一致。文章在解释为什么起点正好是 4096.0 之前被截断了。"
+   ],
+   "points_en": [
+    "GradScaler exists to stop gradients from underflowing in FP16, and skipping NaN gradients is a by-product. FP16 covers only ±65,504, with a smallest normal value near 6.1e-05, so small gradients can underflow to zero. The scaler multiplies the loss by a factor S (initially 65536.0) before the backward pass. It then checks the gradients for NaN or inf. If it finds any, it skips the optimiser step. If not, it divides the gradients by S and steps. Scaling and unscaling give the same result mathematically. The PyTorch docs say little about this, so the author worked it out from a docstring in the source and two pages on ApX Machine Learning.",
+    "The scale adjusts itself by two rules. After a NaN or inf, update multiplies S by backoff_factor (0.5). After growth_interval (2000) good steps in a row, it multiplies S by growth_factor (2.0) to test a higher value. Underflows are invisible to the scaler, because a zero gradient is a valid value, so periodic growth is its only response. The author guesses the initial value is high because starting too high fixes itself by halving each step, while starting too low needs 2,000 steps per doubling.",
+    "This design has a failure path. If S is backed off to zero or a tiny value, finite gradients become NaN after division and reach the weights. The NaN check runs before the division, so it passes. The code takes the reciprocal of S in FP64 and casts it back to FP32. In the author's test from 4096.0, the reciprocal becomes inf after 140 halvings (S near 2.9e-39) and S reaches zero after 162. The bad steps need not be consecutive. If fewer than 2,000 good steps separate them, S keeps falling.",
+    "The author's training logs match this mechanism. The parameter norms were finite until step 17,186 and then all became NaN on the same step. From step 15,369 to 17,185 (1,817 steps) the norms did not change at all. After he also logged losses and the scale, S reached the level where its reciprocal is inf at step 15,509 and reached zero at step 15,531. These are exactly 140 and 162 steps after step 15,369, which matches the test from 4096.0. The post is cut off before it explains why the starting value was 4096.0."
+   ],
+   "topics": [
+    "PyTorch",
+    "Mixed precision",
+    "Training"
+   ]
+  },
+  {
+   "id": "783244f6f097",
+   "kind": "blog",
+   "source": "filfre.net",
+   "source_url": "https://filfre.net",
+   "title": "Icewind Dale",
+   "url": "https://www.filfre.net/2026/12/icewind-dale/",
+   "published": "2026-12-04T16:54:37+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为 Icewind Dale 是他最喜欢的 Infinity Engine 游戏：它只用 10 个月、靠扁平的团队结构做成，专注于战斗与冰原氛围，没有同类游戏常见的冗长拖沓。",
+   "background_zh": "这是作者对经典 CRPG 的系列回顾。1998 年底 Interplay 财务困难，1998 年亏损 2800 万美元，1999 年法国的 Titus Interactive 先后入股，最终持有 50.6%，Brian Fargo 仍任 CEO。Icewind Dale 就是在这个时期、1999 年 8 月立项的。",
+   "conclusion_zh": "原文在讲到难度调节选项时被截断，所以没有看到完整的收尾。就现有内容，作者的立场很明确：他从头到尾玩得很享受，认为这是 Infinity Engine 游戏里他玩得最集中、最开心的一款，但并不称它为最好或最重要的一款。",
+   "brief_en": "The author calls Icewind Dale his favorite Infinity Engine game. He says it was made in ten months by a flat team, and that it stays focused on combat and a cold atmosphere without the long sprawl common in the genre.",
+   "background_en": "This post belongs to the author's series on classic CRPGs. At the end of 1998 Interplay was in financial trouble, with a loss of $28 million that year. In 1999 the French publisher Titus Interactive invested and ended up with 50.6 percent, while Brian Fargo stayed as CEO. The Icewind Dale project began in August 1999, during this period.",
+   "conclusion_en": "The text is cut off while it discusses difficulty options, so the ending is missing. Up to that point the author's position is clear. He enjoyed the game from start to finish and says it gave him the most concentrated and satisfying fun of the Infinity Engine games. He does not call it the best or the most important one.",
+   "points_zh": [
+    "这款游戏有意与 Planescape: Torment 走相反的路线，做成偏战斗的地下城探索。制作人 Chris Parker 说，一开始就想做「更像 dungeon crawl」的体验，重点是战斗、多样的敌人和战术。背景设在 Forgotten Realms 的北方冰原，时间在 R.A. Salvatore 的 Drizzt 小说之前几个世纪。剧情是 Parker 一个周末写出来的，基本是线性的：以 Kuldahar 为据点，一次次出去探索，找出让城镇出事的根源。开局就要创建最多六个角色，不围绕角色的情感线展开。",
+    "开发速度快、团队结构扁平。游戏 2000 年 6 月发行，正式开发只有 10 个月。Parker 之下没有任何组长，每位设计师负责自己的区域，然后被信任去完成。作者说 Black Isle 的 Fallout 2 用过类似做法，但那款游戏的基调摇摆不定，而 Icewind Dale 的氛围和目的高度统一。他说他不清楚团队是怎么做到的。文中还提到 Josh Sawyer（从网站岗位转来做初级设计师，负责 Kresslack's Tomb 等区域）和 Chris Avellone（写或改了许多对白）的贡献。",
+    "作者本人玩下来的感受很正面，但这是他个人的体验。他认为地下城是游戏的核心，里面有陷阱、谜题和种类丰富的怪物，从白狼、雪人到霜巨人、白龙，还有大量亡灵（他建议队里带两个牧师）。他在玩了令他失望的 Diablo II 之后，觉得这些人工精心设计的关卡很解渴。游戏不算简单，他有时会对同一群怪死十几次，但从不觉得不可能，战斗需要动脑筋，而不是反复打同样的杂兵。他还承认有些战斗只能靠「风筝」之类不符合桌面规则的打法，但仍觉得好玩。",
+    "Icewind Dale 也改变了他对引擎的看法。他原本觉得 Infinity Engine 不适合高度战术化的场景，因为他最不喜欢 Baldur's Gate 资料片里的 Durlag's Tower。玩过这款游戏后，他认为 Durlag's Tower 的问题更多出在设计，而不是技术。他还说视听效果很好地传达出冰原的荒凉，适合在寒冷的冬夜玩。"
+   ],
+   "points_en": [
+    "The game was meant to be the opposite of Planescape: Torment, a combat-heavy dungeon crawl. The producer Chris Parker says the team wanted a more dungeon-crawly experience, with an emphasis on fighting, varied creatures and tactics. It is set in the frozen north of the Forgotten Realms, some centuries before R.A. Salvatore's Drizzt novels. Parker wrote the story in one weekend. It is mostly linear: Kuldahar is the home base, and the party goes out on expeditions to find the cause of the town's troubles. The player creates up to six characters at the start, and the game does not centre on their personal stories.",
+    "Development was fast and the team structure was flat. The game shipped in June 2000 after ten months of official development. No one below Parker was a lead. Each designer was given his own parts of the game and trusted to finish them. The author says Black Isle used a similar method on Fallout 2, but that game swings in tone, while Icewind Dale has a strong unity of atmosphere and purpose. He says he does not know how the team did it. The post also credits Josh Sawyer, who moved from website work to junior designer and made areas such as Kresslack's Tomb, and Chris Avellone, who wrote or edited much of the dialog.",
+    "The author's own experience was positive, though it is his personal view. He sees the dungeons as the core of the game. They hold traps, puzzles and a wide range of monsters, from white wolves and yetis to frost giants and white dragons, plus many undead. He advises having two clerics. After some disappointing hours with Diablo II, he found these hand-built levels a relief. The game is not easy, and he sometimes died a dozen times to one group. It never felt impossible, and the fights asked for thought rather than repeated waves of the same monsters. He admits that some fights could only be won by kiting, which would not work on the tabletop, but he still found it fun.",
+    "The game also changed his view of the engine. He had disliked Durlag's Tower in a Baldur's Gate expansion and thought the Infinity Engine was weak at intense tactical play. After Icewind Dale, he thinks the problems of Durlag's Tower were more about design than technology. He adds that the audio and visuals convey the bleak cold of the setting well, and that the game suits a cold winter night."
+   ],
+   "topics": [
+    "CRPG",
+    "Game history",
+    "Interplay"
+   ]
+  },
+  {
+   "id": "84c411ae038b",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Visualizing post-quantum key sizes",
+   "url": "https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/",
+   "published": "2026-12-04T15:44:07+00:00",
+   "basis": "short",
+   "brief_zh": "John D. Cook 把当前密钥和后量子密钥各生成一对，用 base64 编码后做成二维码来直观比较大小，其中 ML-KEM-768 的私钥超过单个二维码的上限，只能拆成两个。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "John D. Cook compared current and post-quantum key sizes by saving a pair of base64-encoded keys as QR codes. The ML-KEM-768 private key exceeds the largest QR code and needs two.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是一篇转贴的短文：他前一天在 X 上发的图获得了很多浏览，所以在博客上再发一遍。他想直观比较现有密钥和后量子密钥的大小，于是生成了一对密钥并存成二维码，密钥经过 base64 编码。ML-KEM-768 的私钥比二维码允许的最大容量还大，所以被拆成了两个二维码。文中没有给出具体的字节数。"
+   ],
+   "points_en": [
+    "This is a short repost. His image on X the day before drew many views, so he posted it again on his blog. He wanted a visual comparison of current and post-quantum key sizes, so he generated a pair of keys and saved them as QR codes after base64 encoding. The ML-KEM-768 private key is larger than the maximum QR code, so it splits into two codes. The post gives no byte counts."
+   ],
+   "topics": [
+    "Post-quantum cryptography",
+    "ML-KEM"
+   ]
+  },
+  {
+   "id": "ea5e07af02d6",
+   "kind": "blog",
+   "source": "wheresyoured.at",
+   "source_url": "https://wheresyoured.at",
+   "title": "Premium: The Applied Digital Files",
+   "url": "https://www.wheresyoured.at/premium-the-applied-digital-files/",
+   "published": "2026-12-04T15:20:06+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，Applied Digital 分拆出来的 AI 云业务 ChronoScale 数字存疑、客户单一、背景复杂，而母公司需要在半年内融到 100 亿美元以上，一旦失败还会拖垮 CoreWeave。",
+   "background_zh": "2026 年 5 月，数据中心托管公司 Applied Digital 把自己的 AI 云业务（Sai）通过并购 EKSO Bionics Holdings 分拆成 ChronoScale。作者翻查了它过去三年的财报、诉讼文件和新闻报道，梳理这家公司的来龙去脉。",
+   "conclusion_zh": "作者没有给出明确建议，只说 ChronoScale 是他见过最奇怪的公司之一，而它的母公司更奇怪，并暗示 Applied Digital 一旦失败会连带 CoreWeave。",
+   "brief_en": "The author argues that ChronoScale, the AI cloud business spun out of Applied Digital, has doubtful numbers, a single customer and a tangled background, and that Applied Digital must raise $10 billion or more within six months or risk dragging CoreWeave down.",
+   "background_en": "In May 2026 the data center company Applied Digital spun off its AI cloud business (Sai) as ChronoScale through a merger with EKSO Bionics Holdings. The author reviewed three years of earnings, a lawsuit and news reports to piece together the story.",
+   "conclusion_en": "The author gives no explicit advice. He calls ChronoScale one of the strangest companies he has seen, says its parent is stranger still, and suggests that a failure at Applied Digital would pull CoreWeave down with it.",
+   "points_zh": [
+    "Applied Digital 云业务的实际收入远低于它对投资者的说法。2023 年它宣布了两份大合同：一份最高 1.8 亿美元（24 个月），另一份最高 4.6 亿美元（36 个月）。但财年 2024 云收入只有 2900 万美元，财年 2025 为 8440 万美元，包括分拆后的部分在内，云业务总收入只有 1.849 亿美元，不到承诺的三分之一。2026 年 7 月，Applied Digital 起诉 Character.ai，称对方在被 Google 收购后基本不再使用算力，拒付款项；诉状里的两期款项合计 6260 万美元，比当初对投资者说的少约 1.2 亿美元，预付款约 3000 万美元。第二个客户身份不明，2024 年 3 月公布的 Together 合同只有 7500 万美元。",
+    "算力规模也没有兑现。公司说 2024 年 4 月前会上线 26000 块 GPU，实际到 2024 年 5 月只收到 6144 块 H100，其中只有 4096 块在产生收入。到 2026 年 8 月 31 日，ChronoScale 仍然只有 6144 块 H100。",
+    "ChronoScale 的财务状况和它的承诺不相称。首个财年（截至 2026 年 5 月 31 日）收入 7160 万美元，亏损 4930 万美元，收入 100% 来自 Together AI。10-Q 显示，它有 4140 万美元收入、952 万美元 EBITDA 亏损、约 1520 万美元现金，却承诺了 20 亿美元的 AI 基础设施采购和 23 亿美元资本支出，并注明这些取决于融资能力。2026 年 11 月 19 日它又与 STN 成立合资公司，在德州 Odessa 为一家前沿 AI 实验室提供算力，ChronoScale 承诺出资 3.9 亿美元，作者不确定它出得起。",
+    "ChronoScale 的 CEO Cenly Chen 与 Supermicro 和 NVIDIA 的关联引人注意。她原是 Supermicro 的高管，在 2023 年投资者日上为双方合作讲过话，2026 年 5 月出任 ChronoScale CEO。据《华尔街日报》，她 2026 年 3 月与 NVIDIA 前高管 Jay Puri 结婚；十天后美国司法部公开起诉三名 Supermicro 员工（含联合创始人 Wally Liaw），指控他们试图通过前台客户把受制裁的 NVIDIA GPU 运往中国。11 月，做空机构 Muddy Waters 宣布做空 NVIDIA，引用的集体诉讼称 Chen 负责 Supermicro 的 NVIDIA 芯片采购与分配。作者明确说，没有证据直接把 Chen 和 GPU 走私联系起来。",
+    "母公司的处境更紧。作者称 Applied Digital 曾是土豆农场、人力公司、航空技术公司、国防制造商和加密货币矿工，如今是 AI 数据中心托管商，能否在未来六个月内融到 100 亿美元以上关系到它的生存。作者还说，如果它失败，CoreWeave 及其与 Meta 的大合同也会受到冲击。"
+   ],
+   "points_en": [
+    "Applied Digital's cloud revenue fell far short of what it told investors. In 2023 it announced two large contracts, one worth up to $180 million over 24 months and one worth up to $460 million over 36 months. Cloud revenue was only $29 million in fiscal 2024 and $84.4 million in fiscal 2025. The cloud business, including the spinoff, made $184.9 million in total, less than a third of the promised amount. In July 2026 Applied Digital sued Character.ai, saying it had stopped using the computing assets after its acquisition by Google and had not paid. The suit lists two payments of $35.7 million and $26.9 million, which total $62.6 million, about $120 million less than investors were told. It puts the prepayment at about $30 million. The second customer is unclear, and a $75 million Together contract announced in March 2024 is much smaller than $460 million.",
+    "The GPU build-out also fell short. The company said it would bring 26,000 GPUs online by April 2024, but by May 2024 it had received only 6,144 H100 GPUs, and only 4,096 were producing revenue. As of August 31, 2026, ChronoScale still had 6,144 H100 GPUs.",
+    "ChronoScale's finances do not match its commitments. In its first fiscal year, ending May 31, 2026, it made $71.6 million, lost $49.3 million and took all of its revenue from Together AI. Its 10-Q shows $41.4 million in revenue, a $9.52 million EBITDA loss and about $15.2 million in cash. It still commits to $2 billion in AI infrastructure purchases and $2.3 billion in capital expenditures, subject in part to financing. In November 2026 it formed a joint venture with STN for a frontier AI lab in Odessa, Texas, and promised to contribute $390 million. The author is not sure it can afford this.",
+    "The CEO's connections draw attention. Cenly Chen was a senior executive at Supermicro and spoke at Applied Digital's 2023 investor day. She became ChronoScale's CEO in May 2026. According to the Wall Street Journal, she married Jay Puri, NVIDIA's former executive vice president of worldwide field operations, in March 2026. Ten days later the Department of Justice unsealed an indictment against three Supermicro employees, including co-founder Wally Liaw, over trying to ship sanctioned NVIDIA GPUs to China. In November, Muddy Waters said it was short NVIDIA and cited a class action that said Chen managed Supermicro's GPU purchases and distribution. The author states that there is no smoking gun linking Chen directly to GPU smuggling.",
+    "The parent company is in a tight spot. The author describes Applied Digital as a former potato farm, staffing firm, aerospace tech firm, defense manufacturer and crypto miner, now an AI data center firm that must raise $10 billion or more in the next six months. He says that if it fails, CoreWeave and its large deal with Meta would be hit as well."
+   ],
+   "topics": [
+    "AI infrastructure",
+    "Data centers",
+    "Corporate finance"
+   ]
+  },
+  {
+   "id": "e99f138488e9",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Conjugacy class sizes",
+   "url": "https://www.johndcook.com/blog/2026/12/04/markel-s3/",
+   "published": "2026-12-04T15:08:36+00:00",
+   "basis": "short",
+   "brief_zh": "只有平凡群 {e} 和对称群 S3 这两个有限群，其所有共轭类的大小互不相同；Marco Damele 昨天发布了这个定理（原称 Markel 的 S3 猜想）的证明。",
+   "background_zh": "文章先解释共轭的定义，再用四元数群和 S3 举例，引出“所有共轭类大小互不相同”这个性质，以及刚发布的相关证明。",
+   "conclusion_zh": "文章没有进一步展开证明，只是指出这个猜想已有人给出证明，因此现在称为定理。",
+   "brief_en": "Only the trivial group {e} and the symmetric group S3 are finite groups whose conjugacy classes all have different sizes, and Marco Damele posted a proof of this theorem, formerly Markel's S3 conjecture.",
+   "background_en": "The post defines conjugacy, gives two examples with the quaternion group and S3, and then states a property of S3 for which a proof has just been posted.",
+   "conclusion_en": "The post does not give the proof. It notes that a proof now exists, so the conjecture is a theorem.",
+   "points_zh": [
+    "共轭类的基本情况：如果存在群元素 g 使 a = g⁻¹bg，则 a 与 b 共轭，互相共轭的元素构成一个共轭类。阿贝尔群里每个元素自成一类，因为 g⁻¹bg = b。非阿贝尔群里元素不一定可交换，情况才更有意思。",
+    "两个例子：四元数群 Q = {±1, ±i, ±j, ±k} 有五个共轭类：{1}、{−1}、{±i}、{±j}、{±k}，其中两个类有 1 个元素，三个类有 2 个元素。S3 有三个共轭类：恒等元 {e}、三个对换 {(1 2), (1 3), (2 3)}、两个轮换 {(1 2 3), (1 3 2)}，大小分别为 1、3、2，互不相同。",
+    "定理：有限群里，所有共轭类大小都不同的只有平凡群 {e} 和 S3。Marco Damele 昨天发布了证明，这个命题此前叫 Markel 的 S3 猜想。"
+   ],
+   "points_en": [
+    "Basics of conjugacy: a and b are conjugate if some element g gives a = g⁻¹bg, and elements that are all conjugate to each other form a conjugacy class. In an Abelian group every element is in a class of its own, because g⁻¹bg = b. Non-Abelian groups are more interesting because not all elements commute.",
+    "Two examples: the quaternion group Q = {±1, ±i, ±j, ±k} has five classes, {1}, {−1}, {±i}, {±j} and {±k}. Two classes have one element and three have two. S3 has three classes: the identity {e}, the three transpositions and the two rotations. Their sizes are 1, 3 and 2, so all are different.",
+    "The theorem: the trivial group {e} and S3 are the only finite groups in which every conjugacy class has a different size. Marco Damele posted a proof yesterday. The statement was previously known as Markel's S3 conjecture."
+   ],
+   "topics": [
+    "Group theory",
+    "Mathematics"
+   ]
+  },
+  {
+   "id": "51b7f9854c38",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: Regulating, fast and slow (04 Dec 2026)",
+   "url": "https://pluralistic.net/2026/12/04/quick-fixes/",
+   "published": "2026-12-04T13:05:24+00:00",
+   "basis": "full",
+   "brief_zh": "Cory Doctorow 认为，监管和市场竞争是互相依赖的两种约束企业的力量，所以要让监管见效，就应该同时放开逆向工程，让竞争者能做隐私屏蔽工具这类“快反应”手段。",
+   "background_zh": "Doctorow 一直在写企业“enshittification”（平台变糟）的问题。这篇文章讨论为什么企业如今几乎不受约束，以及隐私等领域的监管该怎么设计才会有效。",
+   "conclusion_zh": "作者的立场是，有时与其纠结隐私法的不足，不如争取废除反规避法并执行反垄断法。隐私屏蔽这类自助措施不能取代隐私法，但有了技术上的第一道防线，隐私法会更容易通过和执行。",
+   "brief_en": "Cory Doctorow argues that regulation and market competition depend on each other to discipline companies, so legalizing reverse-engineering, which lets competitors build tools such as privacy blockers, would make regulation easier to pass and enforce.",
+   "background_en": "Doctorow has written about enshittification for some time. This post asks why corporations are now so poorly constrained, and how regulation, for example on privacy, could be designed to work.",
+   "conclusion_en": "The author's position is that it can make sense to fight to abolish anti-circumvention law and enforce anti-monopoly law, rather than focus only on gaps in privacy law. Self-help tools such as privacy blockers do not replace privacy laws, but those laws are easier to pass and enforce when a technical first line of defense works while the courts move slowly.",
+   "points_zh": [
+    "企业失控是因为外部约束被拆掉，内部约束也随之消失。外部约束有两种：监管者和竞争者。监管者能调查、传唤记录、追究刑责，罚款可以高到企业全部资产，也能做结构性改变，但只能在法定权限内行动，而且企业用尽上诉之前拿不到一分钱。竞争者一旦抢走客户和员工就能立即削减利润，没有上诉程序，但只能做快速而浅层的改变。企业不怕失去客户和员工时，正直的人在内部争论中就赢不了，最赚钱的往往是最坏的主意。",
+    "两种约束互相依赖。监管者如果不执行竞争法，大公司就会收购对手、用排他协议和掠夺性定价把对手挤出去。反过来，没有竞争者，大公司会积累巨额资金，雇的律师比美国政府请得起的还多，把官司拖过几届政府，也能用钱买到想要的法规，因为卡特尔数量少，容易就法规达成一致。",
+    "隐私监管就是例子。美国国会最后一部联邦消费者隐私法是 1988 年关于 VHS 租借记录的法律。欧盟有 GDPR，但大型美国公司把总部设在爱尔兰，爱尔兰不愿失去它们，就不执行。大公司面对规则有两个选择，守规矩损失大量利润，或违规并在爱尔兰法院拖 10 到 15 年，省下数十亿，所以都选择违规。同时用户其实想要隐私：96% 的 iPhone 用户选择退出 Facebook 的追踪，多数网民使用广告屏蔽。",
+    "作者提出的办法是让隐私屏蔽工具合法。现在逆向工程应用属于违法（反规避法），所以无法给应用加上缺失的隐私保护。如果合法，竞争者就能融资、雇工程师、做营销，靠卖防监控工具赚钱，削弱大公司的监控利润，使它们游说和打官司的资源变少，监管者则多了盟友，监控的预期收益下降、罚款风险上升。同样，能逆向工程应用，就能发现并屏蔽监控定价和算法工资歧视。",
+    "评估一项政策好不好执行时，要把其他政策允许或阻止的“快”手段算进去。作者借用《思考，快与慢》打比方：监管是慢思考，从根源解决问题；市场和自助工具是快思考，当下自保。快思考让人活到做慢思考，慢思考则减少对快思考的需要。"
+   ],
+   "points_en": [
+    "Companies run out of control because their external discipline has been removed, which also removes their internal discipline. There are two external sources, regulators and competitors. Regulators can investigate, subpoena records, bring criminal sanctions and fine a company up to all its money. They can also make structural changes. But they act only within their statutory authority and get nothing until appeals are exhausted. Competitors can cut profits at once by winning customers and workers, with no appeals, but they can make only fast, shallow changes. When a company no longer fears losing customers or staff, its more honorable people lose internal arguments and the most profitable ideas win, even if they are the worst.",
+    "The two forces depend on each other. If regulators do not enforce competition law, dominant firms buy rivals and fence them out with exclusivity deals and predatory pricing. Without competitors, large firms build war chests, hire more lawyers than the US government can afford and outlast several administrations in court. A few cartel members can also agree easily on the regulations they want and pay for them.",
+    "Privacy regulation shows this. The last US federal consumer privacy law is a 1988 statute on VHS rental records. The EU has the GDPR, but large US firms claim to be based in Ireland, which does not enforce the rules against them. A big tech firm can obey the rules and lose profits, or break them and spend 10 to 15 years in Irish courts while saving billions. The firms all choose to break them. People do want privacy: 96% of iPhone owners opted out of Facebook tracking and most web users block ads.",
+    "The author's proposal is to make privacy blockers legal for any device. Today anti-circumvention law makes it illegal to reverse-engineer apps to add missing protections. If it were legal, competitors could raise money, hire engineers and make billions selling tools that block surveillance. That would cut the profits of Facebook and Google and leave them less money to fight privacy laws. Regulators would gain allies, and spying would have a lower expected gain and a higher expected fine. Reverse-engineering would also allow detection of surveillance pricing and algorithmic wage discrimination.",
+    "When judging how hard a policy is to enforce, the fast responses that other policies enable or block must be counted. The author uses the idea of thinking fast and slow. Regulation is slow thinking that deals with root causes. Markets and self-help tools are fast thinking that protects people in the moment. Fast thinking keeps people alive to do slow thinking, and slow thinking reduces the need for fast defenses."
+   ],
+   "topics": [
+    "Regulation",
+    "Competition policy",
+    "Privacy"
+   ]
+  },
+  {
+   "id": "38d6830eb3f3",
+   "kind": "blog",
+   "source": "construction-physics.com",
+   "source_url": "https://construction-physics.com",
+   "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+   "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+   "published": "2026-12-04T13:02:09+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，大型制药公司放弃抗生素研发有三个相互强化的原因，即科学上越来越难发现新药、经济上市场小且不确定、监管上要求更严；文章在讲到经济原因时被截断。",
+   "background_zh": "抗生素让感染死亡率大幅下降，但细菌不断产生耐药性，需要持续开发新药。可是 18 家最大的制药公司里有 15 家已经完全退出这个市场，文章要解释这是为什么。",
+   "conclusion_zh": "文章在讲完科学原因、刚开始讲经济原因时被截断，没有给出最终结论或建议；就已有文字看，作者认为科学上的困难是药企退出的重要原因之一，三个原因共同压低了新抗生素的预期回报。",
+   "brief_en": "The author argues that large pharmaceutical companies left antibiotics for three mutually reinforcing reasons, scientific, economic and regulatory. The text is cut off while the economic reason is being explained.",
+   "background_en": "Antibiotics sharply cut deaths from infection, but bacteria keep evolving resistance, so new drugs are needed. Yet 15 of the 18 largest pharmaceutical companies have left the field, and the post asks why.",
+   "conclusion_en": "The text ends before the author reaches a conclusion. From what is given, the scientific difficulty is a main reason firms left, and the three reasons together lowered the expected return on new antibiotics.",
+   "points_zh": [
+    "抗生素有持续的需求，研发却在萎缩。1938 到 1952 年美国传染病死亡率平均每年下降 8.2%，此前 1900 到 1937 年是每年 2.8%。但耐药性在增加：WHO 称 2023 年全球约六分之一的实验室确诊细菌感染对抗生素耐药，2018 到 2023 年超过 40% 的病原体与药物组合的耐药性上升，每年增加 5% 到 15%；2021 年约 470 万人的死亡与耐药性有关。可是 1999 年 Roche 退出，2002 年前 BMS、Abbott、Lilly、Aventis、Wyeth 都终止或大幅缩减，2011 年 Pfizer 关闭主要研究中心，如今 18 家最大药企有 15 家完全退出。研发中的产品 95% 以上由小公司研究，其中七成以上还没有任何上市产品（Pew 2021 年简报）。",
+    "黄金时代靠“Waksman 平台”：从土壤里培养放线菌，看它们是否产生抗菌物质。Waksman 在 1943 年发现链霉素后，各家药企都大量收集土壤，1943 到 1960 年发现的 14 类天然抗生素中有 10 类来自土壤筛选。当时利润极高，广谱抗生素利润率可达 35% 到 50%，1953 年抗生素占 Pfizer 销售额的 55%。现有 38 类抗生素中大约三分之二在 1940 年代初到 1960 年代初发现。之后药企还靠改造已有分子得到衍生物，1960 到 1990 年间 Wikipedia 时间线上的 85 种抗生素里，67 种是衍生物。",
+    "科学原因：容易的都被发现了。Waksman 本人 1967 年就说土壤筛选收益递减；1940 到 2000 年开发成药的 52 种天然抗生素里只有两种发现于 1970 年代之后，到 1990 年代中期几乎所有大药企放弃了土壤筛选。早期抗生素如链霉素由相当大比例的链霉菌产生，后来的达托霉素只有极少数菌株产生。Kim Lewis 认为广谱抗生素对放线菌很有用，在菌株间容易传播，所以早就被发现了，后来发现的大环内酯类、糖肽类和达托霉素都是窄谱，只对革兰氏阳性菌起作用。重复发现已知抗生素的“去重”（dereplication）也占去大部分筛选工作，一个菌株库可能要约十年才能建成。",
+    "转向合成化合物库筛选也没有成功。GlaxoSmithKline 在 1995 到 2001 年用 70 种抗菌筛选测试了 50 万种合成物质，没找到有用的抗生素；AstraZeneca 在 2001 到 2010 年做了 65 次筛选，同样没有产出新药。合成抗生素 1940 到 1970 年发现了 8 类，1970 年以后只有 4 类。一个原因是“drugs into bugs”问题：化合物要穿过细菌细胞壁、到达细胞内正确位置而且不被泵出，非常困难。到 2000 年代末只剩四五家大公司还在做，现在前 20 大药企只有三家有活跃的抗生素研发项目。",
+    "经济原因：作者说，尽管需求迫切，新抗生素的销量常常平淡。2023 年全球人用抗生素销售额约 310 亿美元，市场不小，但竞争激烈。原文在此处被截断，后面关于经济和监管原因的内容没有包含在文本里。"
+   ],
+   "points_en": [
+    "Need continues while research has shrunk. US infectious disease mortality fell by 8.2% a year on average from 1938 to 1952, against 2.8% a year from 1900 to 1937. Resistance is rising. The WHO says one in six confirmed bacterial infections worldwide in 2023 was resistant, resistance rose in over 40% of monitored pathogen-drug pairs between 2018 and 2023, and it was associated with 4.7 million deaths in 2021. Roche left in 1999. By 2002 BMS, Abbott, Lilly, Aventis and Wyeth had ended or cut their programs, and Pfizer closed its main center in 2011. Today 15 of the 18 largest firms are out. A 2021 Pew brief says over 95% of products in development are studied by small companies, and more than 70% of those companies have no product on the market.",
+    "The Golden Age relied on the Waksman platform, which cultures soil bacteria called actinomycetes and tests them for antibacterial substances. After Waksman found streptomycin in 1943, every major firm collected soil. Of the 14 classes of natural antibiotic found between 1943 and 1960, 10 came from soil screening. Profits were high: margins on broad-spectrum antibiotics reached 35% to 50%, and antibiotics were 55% of Pfizer's sales in 1953. About two-thirds of the 38 classes in use were found from the early 1940s to the early 1960s. Companies also modified existing molecules. Of 85 antibiotics introduced from 1960 to 1990 on Wikipedia's timeline, 67 were derivatives.",
+    "The scientific reason is that the easy finds were made first. Waksman himself noted diminishing returns in 1967. Of 52 natural antibiotics developed into drugs from 1940 to 2000, only two were found after the 1970s, and by the mid-1990s nearly every major firm had dropped soil screening. Early antibiotics such as streptomycin come from many strains, while daptomycin comes from very few. Kim Lewis argues that broad-spectrum antibiotics spread easily among actinomycetes and were found early, while later discoveries were narrow-spectrum. Removing already known antibiotics, called dereplication, takes most of the effort, and building a strain collection takes about 10 years.",
+    "Screening synthetic compounds also failed. GlaxoSmithKline tested 500,000 compounds in 70 screens from 1995 to 2001 and found no useful antibiotic. AstraZeneca ran 65 screens from 2001 to 2010 with no new drug. Eight classes of synthetic antibiotic were found from 1940 to 1970 and only four since. One reason is the drugs-into-bugs problem: a compound must cross the cell wall, reach the right part of the cell and avoid being pumped out. By the late 2000s only four or five large firms were active, and today only three of the top 20 have active programs.",
+    "On economics, the author says sales of new antibiotics were often weak despite the need. Global sales of human antibiotics were about $31 billion in 2023 and competition is fierce. The text is cut off here, so the rest of the economic argument and the regulatory reason are not covered."
+   ],
+   "topics": [
+    "Antibiotics",
+    "Pharmaceutical industry",
+    "History of medicine"
+   ]
+  },
+  {
+   "id": "df6ffc998551",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆",
+   "url": "https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/",
+   "published": "2026-12-04T12:34:11+00:00",
+   "basis": "full",
+   "brief_zh": "作者花约 40 英镑从 AliExpress 买了 DAB376BT 应急收音机，认为它功能齐全、价格合理，适合放在架子上备用，但有几处使用限制。",
+   "background_zh": "英国政府的口号是“做好准备”，作者便买了这台集太阳能板、手摇、电池、DAB/FM 收音机、手电和警报器于一体的应急收音机，并写了这篇测评（评分 3.5/5 星）。",
+   "conclusion_zh": "作者认为 40 英镑对这些配置来说是合理的价格，界面有些简陋，但屏幕够亮。他对不能用 USB-C 给其他设备充电有些不满，但说这是自己没看清说明。这台机器适合放在架子上，希望永远用不上；想要收音机、灯和电池合一的东西，它就够用。",
+   "brief_en": "The author bought a DAB376BT emergency radio for about £40 from AliExpress and found it decent and fairly priced. It suits keeping on a shelf as a backup, but it has several usage limits.",
+   "background_en": "The UK Government's message is \"Be Prepared!\", so the author bought this radio. It combines a solar panel, hand crank, battery, DAB and FM radio, torch and siren. He rates it 3.5 out of 5 stars.",
+   "conclusion_en": "The author calls £40 a fair price for the features. The interface is limited, but the screen is bright enough. He is annoyed that it cannot charge other devices over USB-C, but says that is his fault for not reading the description. He sees it as something to keep on a shelf and hope never to use. If you want a combined radio, light and battery with an optional hand charger, he says it will do.",
+   "points_zh": [
+    "供电方式多，但太阳能和手摇只能算备用。收音机内置 5000 mAh 电池，到货时没电，摇几分钟就够开机并搜索 FM 台。太阳能板标称用于维持电量或涓流充电，但机器没有详细电量显示，作者说不清效果。机器还能装 3 节 AAA 电池，USB-C 接受 PD 充电，几小时就能充满。",
+    "收音和声音表现够用。FM 能搜到周围所有电台，但作者没找到 Radio Text，也不确定英国是否有。DAB/DAB+ 搜到一百五十多个台，设置收藏台要用小塑料按键，操作繁琐。天线伸缩部分显得单薄，DAB 接收“还行”，作者没有可比较的机器。喇叭是单声道，音量可大可小，作者觉得听起来够好。",
+    "USB 接口限制多。USB-C 口只能给收音机充电，如果把手机接上去，是手机给收音机供电。USB-A 口可以输出，作者用功率计测到约 4.6V、1A，不到 5W，不适合快充，也不能同时给多台设备充电。充电时不能听收音机，给手机充电时也不能听收音机。USB 口没有数据功能。",
+    "照明、警报和连接功能。机身前面有两盏灯，可单开也可双开，很亮。掀起太阳能板后，有 5 颗 LED 当阅读灯。长按 SOS 键会响起很大的警报声，前灯随之闪烁。蓝牙只能把音频送到机器自带的喇叭，不能配对耳机，另有 3.5mm 耳机孔。没有 WiFi、5G、NFC、红外和 Zigbee。"
+   ],
+   "points_en": [
+    "The power options are many, but solar and the crank are only backups. The 5,000 mAh battery was flat on arrival, and a few minutes of cranking gave enough power to switch on and scan FM. The solar panel is meant for maintaining charge or trickle charging. The radio has no detailed battery display, so the author cannot judge how well it works. It also takes 3 AAA batteries and accepted a USB-C PD charge, filling up in a few hours.",
+    "Radio reception and sound are adequate. FM found all the local stations, but the author found no Radio Text and is unsure it exists in the UK. DAB and DAB+ found over 150 stations. Saving favourites is laborious with the small plastic buttons. The extendable antenna feels fragile, and DAB reception was OK, though he has nothing to compare it with. The speaker is mono. The volume range is wide, and he found the sound good enough.",
+    "The USB ports have many limits. The USB-C socket only charges the radio. If a phone is plugged in, the phone sends power to the radio. The USB-A port does output power. His meter showed about 4.6V and 1A, under 5W, so it is no rapid charger and cannot charge several devices at once. The radio cannot play while charging by USB-C, and it cannot charge a phone while playing. The USB port carries no data.",
+    "The radio has lights, a siren and limited connectivity. Two front lights can be used singly or together and are quite bright. Lifting the solar panel turns on five LEDs as a reading lamp. Holding the SOS button sounds a very loud siren, and the front lights pulse. Bluetooth only sends audio to the radio's own speaker, with no pairing for headphones. There is a 3.5mm headphone socket. It has no WiFi, 5G, NFC, infrared or Zigbee.",
+    "The price is fair for what the radio offers."
+   ],
+   "topics": [
+    "gadget review",
+    "emergency radio",
+    "hardware"
+   ]
+  },
+  {
+   "id": "198a1163ef40",
+   "kind": "blog",
+   "source": "miguelgrinberg.com",
+   "source_url": "https://miguelgrinberg.com",
+   "title": "I Have Post-Quantum Depression",
+   "url": "https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression",
+   "published": "2026-12-04T12:07:37+00:00",
+   "basis": "short",
+   "brief_zh": "作者认为，最近网上关于“量子计算让加密和网络安全彻底完蛋”的说法大多是不负责任的炒作，而 Anthropic 在其中主导了舆论，帮它做宣传的人里有许多原本可信的人。",
+   "background_zh": "作者近几天在科技新闻网站和社交媒体上，看到大量关于加密和密码学的夸张说法。这篇文章的开头部分带着不满的语气，准备先概述这几天发生了什么。（原文在此处截断，后面的事件概述没有给出。）",
+   "conclusion_zh": "提供的文本被截断，没有给出明确结论。作者目前的立场是，这些关于加密被攻破的说法是噪音和炒作。",
+   "brief_en": "The author argues that the recent online claims of a total collapse of encryption and online security are mostly nonsense. He says Anthropic has shaped the story and that many formerly credible people are helping its marketing.",
+   "background_en": "In recent days the author has seen extreme claims about encryption and cryptography on tech news sites and in his social media timelines. The text given here is only the opening, where he says he will summarise the events. It is cut off before that summary.",
+   "conclusion_en": "The text is cut off and gives no explicit conclusion. So far the author's position is that the claims of broken encryption are noise and hype.",
+   "points_zh": [
+    "作者的核心批评是，业界跟着传言走。他说，按网上的说法，加密和在线安全几乎已经“游戏结束”，而 Anthropic 似乎掌握了如何引导舆论，让整个行业跟着它走。",
+    "他为那些原本可信、现在把传言当事实发帖的人感到难过，认为这些人在替 Anthropic 做营销。",
+    "作者说接下来会概述这几天的事件，并把主要事件标在 Anthropic 股价图上。提供的文本到此为止，具体事件和他的技术判断都没有出现。"
+   ],
+   "points_en": [
+    "The author's main criticism is that the industry follows rumours. He says that, going by what people write, it is nearly game over for encryption and online security, and that Anthropic seems to have found a way to control the narrative so the whole industry follows it.",
+    "He is sad that many people who used to be credible now post rumours as if they were facts. In his view they are doing Anthropic's marketing work.",
+    "He says he will give a brief summary of the last few days and plot the main events on an Anthropic stock price chart. The text ends there, so it contains neither the events nor any technical argument."
+   ],
+   "topics": [
+    "post-quantum cryptography",
+    "Anthropic",
+    "tech media"
+   ]
+  },
+  {
+   "id": "4b2daa418703",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "The death star that blew up IBM’s hard drive business",
+   "url": "https://dfarq.homeip.net/the-death-star-that-killed-ibms-hard-drive-business/?utm_source=rss&utm_medium=rss&utm_campaign=the-death-star-that-killed-ibms-hard-drive-business",
+   "published": "2026-12-04T12:00:06+00:00",
+   "basis": "full",
+   "brief_zh": "IBM 在 2002 年退出硬盘业务，主要是因为 Deskstar 75GXP 的可靠性问题毁了品牌名声，但作者认为 75GXP 之前的 IBM 硬盘仍然很出色。",
+   "background_zh": "2002 年 12 月 6 日，IBM 悄然退出硬盘业务。作者 David Farquhar 回顾了 IBM Deskstar 被称为“death star”的原因，以及它之后的变化。",
+   "conclusion_zh": "作者认为，不是所有 IBM 硬盘都那么差。60GXP 之前的 IBM 硬盘很出色，他对那个时期 IBM 硬盘的信任超过 Seagate 或 Western Digital。不过任何二三十年的旧硬盘现在都是在“借来的时间”里运转，而 75GXP 毁掉了 Deskstar 品牌的整体名声。",
+   "brief_en": "IBM left the hard drive business in 2002 mainly because reliability problems with the Deskstar 75GXP ruined its reputation. The author says IBM drives from before the 60GXP were still excellent.",
+   "background_en": "On December 6, 2002, IBM left the hard drive business. The author, David Farquhar, looks back at why Deskstar drives came to be called \"death stars\" and what happened afterwards.",
+   "conclusion_en": "The author says not all IBM drives were that bad. Drives from before the 60GXP were excellent, and he would trust them more than Seagate or Western Digital drives of that era. Any 20 or 30-year-old drive is running on borrowed time now. The 75GXP ruined the reputation of nearly every Deskstar-branded 3.5-inch drive.",
+   "points_zh": [
+    "问题出在 75GXP，60GXP 受到的影响较小。在当时那一代产品里，75GXP 的故障率是业内最高的。它的盘片磁性介质容易剥落，碎屑卡进磁头就会造成严重的磁头损坏。硬盘会发出一声“咔嗒”声，然后再也不能用。60GXP 也有传言说品质不如以往，直到停产都没有消失。使用同样盘片但转速只有 5400 RPM 的 IBM 40GV 则很可靠。",
+    "IBM 的硬盘原本一直很受欢迎。它们速度快、可靠、价格有竞争力，除了自家电脑，也卖给竞争对手。1999 年 Western Digital 授权使用 Deskstar 技术，作者说这救了 Western Digital。作者自己在 2001 年初问题出现前，也曾因为它便宜又是最快的而推荐 75GXP。",
+    "IBM 收场的经过是：2001 年 10 月 16 日有人提起集体诉讼，IBM 在 2005 年和解，没有承认责任，同意向每位 75GXP 故障用户支付 100 美元。IBM 后来推出可靠的 120GXP，但名声已受损，硬盘利润率也在下滑。于是 IBM 以 20.5 亿美元把硬盘业务卖给 Hitachi。",
+    "之后的归属变化。作者说，Hitachi 接手后的硬盘是业内最好的，不逊于早期 IBM 产品，甚至可能更好。Hitachi 后来也退出，把业务卖给 Western Digital。监管机构要求 Western Digital 把它作为子公司运营，品牌名为 HGST，口碑好于 Western Digital 本身，直到 2020 年被停用。"
+   ],
+   "points_en": [
+    "The problem was the 75GXP, and to a lesser degree the 60GXP. The 75GXP had the worst failure rate in the industry for its generation. Its magnetic media flaked off the platters, and debris caught in the heads caused massive head crashes. The drive made an audible click and never worked again. Rumours that the 60GXP was also below IBM's standard lasted until it was obsolete. The IBM 40GV used the same platters at a slower 5400 RPM and was reliable.",
+    "IBM drives had been popular before this. They were fast, reliable and competitively priced, and IBM sold them to competitors as well as using them in its own computers. Licensing Deskstar technology in 1999 saved Western Digital, the author says. He also recommended the 75GXP in early 2001, before the problems appeared, because it was cheap and the fastest drive on the market.",
+    "The end for IBM came in steps. A class action lawsuit was filed on October 16, 2001. IBM settled in 2005 without admitting responsibility and agreed to pay $100 to every user whose 75GXP had failed. IBM then released the reliable 120GXP, but the reputational damage was done and hard drive margins were falling. IBM sold the business to Hitachi for $2.05 billion.",
+    "Ownership changed again after that. The author says Hitachi drives were the best in the industry, as good as earlier IBM drives or better. Hitachi later sold the business to Western Digital. Regulators required Western Digital to run it as a subsidiary, sold under the HGST brand. HGST kept an excellent reputation, better than Western Digital's own, until the brand was wound down in 2020."
+   ],
+   "topics": [
+    "hard drives",
+    "IBM",
+    "retro computing"
+   ]
+  },
+  {
+   "id": "00923fb6c5b2",
+   "kind": "blog",
+   "source": "seangoedecke.com",
+   "source_url": "https://seangoedecke.com",
+   "title": "AI mathematics does not rely on brute force",
+   "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+   "published": "2026-12-04T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，AI 做数学并不是靠暴力：大量海量生成候选证明再用 Lean 碰运气验证，现有证据显示，AI 是先用类似人类的自然语言推理找到证明，之后才用 Lean 形式化。",
+   "background_zh": "有一种常见看法认为 AI 的“创造力”靠暴力，也就是生成数百万个候选想法，再交给非 AI 的验证器检查。有人用它来解释最近 AI 数学成果的激增，作者写这篇文章来反驳。",
+   "conclusion_zh": "作者的结论是，AI 数学成果并非来自暴力搜索，而是像人类数学家一样组合已有的数学想法，Lean 只是事后的验证。",
+   "brief_en": "The author argues that AI mathematics does not rely on brute force. The available evidence says models find proofs through human-like natural-language reasoning and formalize them in Lean afterwards.",
+   "background_en": "A common view holds that AI creativity relies on brute force. On this view, models generate millions of candidate ideas and a non-AI verifier such as Lean checks them. Some people use this to explain the recent flood of AI results in mathematics. The author writes to rebut it.",
+   "conclusion_en": "The author concludes that AI mathematics results do not come from brute-force search. Models combine existing mathematical ideas as human mathematicians do, and Lean is a check applied afterwards.",
+   "points_zh": [
+    "公开证据都显示，证明先被找到，Lean 在后面。作者承认证据有限，因为大部分工作在实验室内部完成。OpenAI 8 月公布的证明是先找到、经人工协助整理成稿，之后才用 Lean 形式化。OpenAI 10 月称 ETH 的反例证明是 10 月 16 日用自然语言发现、17 日形式化，局部平滑猜想的证明也是发现后第二天形式化。Kevin Buzzard 说，OpenAI 告诉他 5 月对 Unit Distance 猜想的否证没有用 Lean，形式化是另一个小组一周后做的。他还转述同事 Akhil Mathew 的经历：用 Sol 得到一个重要反例，再换到 Fable 去生成 Lean 形式化。",
+    "Anthropic 的例子也一样。作者说，Anthropic 对黎曼猜想下界的工作据称是非正式产生的，在 Claude 用人类语言写出结果后才用 Lean 形式化。Anthropic 还公开了一份子 agent 记录，里面没有“Lean”、“形式化”字样或任何 Lean 代码，但有大量自然语言推理。",
+    "确实有人走暴力路线，但不是主流。作者举 DeepMind 的 AlphaProof 采用形式化方法并有一定成果，Harmonic 的 Aristotle 同时做形式化搜索和自然语言工作。作者认为这不是 AI 数学的主流思路，也不是登上头条的那些成果背后的方法。",
+    "若把“试很多种类人推理”也算暴力，这种说法也解释不了什么。作者说，到目前为止 AI 的证明似乎还没有产生全新的数学思想，这支持“暴力”的说法。但他认为，即使 LLM 只是把已有的数学想法组合成证明，这也像人类数学家，而不像暴力求解器，不能用来解释 LLM 为什么突然会做数学。",
+    "作者推测人们偏爱暴力解释的原因。他承认这是诊断而非论证：它能帮人保住“AI 原则上不可能有创造性洞察”的旧看法。作者说，这类人会认为 Claude 偷了别人的想法，或者证明本身是胡扯，最后一招就是靠海量候选碰运气通过 Lean 检查。他认为对 Lean 的误解是这类说法的来源，只要从标准公理出发、针对已有的问题定义，证明出错的概率可以忽略。"
+   ],
+   "points_en": [
+    "The public evidence shows that proofs were found first and checked in Lean later. The author admits the evidence is limited, because most of the work happens inside the labs. OpenAI's August proofs were found and prepared into manuscripts with human help before formalization in Lean. OpenAI's October post says the ETH disproof was found in natural language on October 16 and formalized on October 17. It says the local smoothing conjecture proof was formalized the day after discovery. Kevin Buzzard says OpenAI told him its May disproof of the Unit Distance conjecture was not formalized in Lean, and a separate group did that a week later. He also relays that his colleague Akhil Mathew generated an important counterexample with Sol and then used Fable to produce the Lean formalization.",
+    "Anthropic's case follows the same pattern. Its lower-bound work on the Riemann Hypothesis was supposedly produced informally and formalized in Lean after Claude wrote it up in human language. Anthropic released a subagent transcript for it. The transcript contains no mention of Lean or formalization and no Lean code, but it contains a great deal of natural-language reasoning.",
+    "Some people do use brute force, but it is not the dominant approach. The author names DeepMind's AlphaProof, which uses a formalized approach with some success, and Harmonic's Aristotle, which does formal search and natural-language work at the same time. He says this is not the main idea in AI mathematics and is not behind the results making headlines.",
+    "Calling natural-language proofs brute force does not explain much. The author notes that AI proofs have not yet produced brand new mathematical ideas, which supports the brute force view in a loose sense. He says that if LLMs combine existing ideas, they do so like human mathematicians and not like brute-force solvers. So the label does not explain why LLMs can suddenly do mathematics.",
+    "The author offers a guess about why people like the brute force explanation. He says this is diagnosis and not argument. In his view it helps people keep the belief that AI cannot have creative insight. Such people say Claude stole other mathematicians' ideas, or the proof is nonsense, or as a last resort it got lucky among millions of candidates that passed Lean. He adds that many of these takes seem to misunderstand Lean. If a proof starts from the standard axioms and targets the existing problem definition, the chance that it is wrong is vanishingly small."
+   ],
+   "topics": [
+    "AI mathematics",
+    "Lean",
+    "LLM reasoning"
+   ]
+  },
+  {
+   "id": "f15f71e32aec",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "published": "2026-12-03T23:59:21+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 的 Datasette Advent 第 3 天视频演示了如何在 Datasette 里建表、录入和修改数据，并设置外键与多对多关系，还用到了 1.0a47 新增的“label column”设置。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Day 3 of Simon Willison's Datasette Advent video shows how to create tables, enter and edit data, and set up foreign key and many-to-many relationships, using the new label column setting from Datasette 1.0a47.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "视频涵盖建表、插入和更新数据、修改表结构，以及设置外键和多对多关系。Datasette 1.0a47 新增了为表指定“label column”的功能，这样这张表出现在关系里时，Datasette 就知道用哪些列来概括它。演示时用的命令是 uvx --pre datasette sightings.db --create --root：--pre 取最新的 Datasette alpha 版，--create 在 sightings.db 不存在时创建它，--root 会在终端里给出一个以 root 身份登录的 URL，这样就有建表、改表和写入数据所需的权限，而且不用事先安装 Datasette。"
+   ],
+   "points_en": [
+    "The video covers creating tables, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. Datasette 1.0a47 adds a setting for a table's label column, so Datasette knows which columns summarize that table when it appears in a relationship. The video launches Datasette with uvx --pre datasette sightings.db --create --root. The --pre option gets the latest alpha, --create makes sightings.db if it does not exist, and --root prints a URL for signing in as root, which gives the permissions needed to create and alter tables and insert data. No prior install is needed."
+   ],
+   "topics": [
+    "Datasette",
+    "SQLite",
+    "Tutorial"
+   ]
+  },
+  {
+   "id": "63a15405048f",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-graphql 3.1a0",
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+   "published": "2026-12-03T19:04:57+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-graphql 3.1a0 让 GraphQL 查询以已登录用户的身份执行，并把 GraphiQL 升级到 4.1.2，因此现在可以在 Datasette Lite 里放出可直接访问的在线示例。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "datasette-graphql 3.1a0 runs GraphQL queries as the signed-in actor and upgrades GraphiQL to 4.1.2, which allows live demos in Datasette Lite.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这个版本有四项主要变化：GraphQL 查询现在以已登录的 actor 身份运行，所以需要认证的实例和表也能用，无论是 cookie 登录还是 API token（#97）；内置的 GraphiQL 从 1.5.1 升到 4.1.2；Datasette 设置了 base_url 时，包括在 Datasette Lite 里，GraphiQL 现在会把查询发到正确的端点（#106）；新版要求 Datasette 1.0a47 或更高。作者说，让 GraphiQL 能在 Datasette Lite 中工作很值得，因为这样不用专门跑一台服务器，就能链接到各种查询的在线演示，README 里已有多处这样的链接。作者只升级到 4.1.2，没有再往上，原因是 GraphiQL 5 和 6 把 CodeMirror 换成了 Monaco，而作者说 Monaco 在手机上的运行效果仍然不好。"
+   ],
+   "points_en": [
+    "The release has four main changes. GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication, with either a cookie or an API token (#97). The bundled GraphiQL goes from 1.5.1 to 4.1.2. GraphiQL now sends queries to the correct endpoint when Datasette runs with a base_url, including in Datasette Lite (#106). The plugin now requires Datasette 1.0a47 or later. The author says the Datasette Lite fix was worthwhile because it lets him link to live demos of queries without a dedicated server, and the README now has such links. He stopped at GraphiQL 4.1.2 because versions 5 and 6 replace CodeMirror with Monaco, which he says still does not work well on a mobile phone."
+   ],
+   "topics": [
+    "Datasette",
+    "GraphQL",
+    "Release"
+   ]
+  },
+  {
+   "id": "276e5717eafe",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Joint Statement on Transition to Post-Quantum Cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "published": "2026-12-03T15:47:14+00:00",
+   "basis": "short",
+   "brief_zh": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 发表联合声明，支持美国政府的指引，呼吁尽快迁移到 NIST 的后量子密码标准算法。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement supporting the U.S. government's guidance to move to NIST's post-quantum cryptography algorithms as soon as possible.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "八家公司在声明中说，它们强烈支持美国政府的指引，即各组织应改用 NIST Post-Quantum Cryptography（PQC）标准中的算法，并尽快加快迁移，同时表示正在帮助各组织和政府在整个互联网上落实这一变化。文中还链接了 NSA 的 “Immediate Actions to Push Toward Post-Quantum”。另一篇被引用的文章（只有开头可见）说，NSA 这份文件的含义不太好解读，尤其是不了解 NSA 一贯建议的人；该文作者想在一篇仓促写成的文章里帮读者解读，并认为字里行间的信息很清楚，既重要又紧迫。这篇文章主要写给密码学工程师和安全从业者，对其他人的建议是确保自己的系统能够更新。"
+   ],
+   "points_en": [
+    "The eight companies say they strongly support the U.S. government guidance that organizations should move to the algorithms in the NIST Post-Quantum Cryptography (PQC) standards and accelerate the migration. They say they are working to help organizations and governments make this change across the internet. The post also links the NSA document \"Immediate Actions to Push Toward Post-Quantum\". A second quoted post, of which only the opening is visible, says the NSA's implications are hard to interpret without background on its standing recommendations. Its author tries to explain them in a hastily drafted post and says the message is clear, important and urgent. The audience is mostly cryptography engineers and security practitioners. For everyone else, the advice is to make sure they can update things."
+   ],
+   "topics": [
+    "Post-quantum cryptography",
+    "Security",
+    "NIST"
+   ]
+  },
+  {
+   "id": "e0d52de81cc9",
+   "kind": "blog",
+   "source": "devblogs.microsoft.com/oldnewthing",
+   "source_url": "https://devblogs.microsoft.com/oldnewthing",
+   "title": "What does Windows “posix-style delete” mean, and how do I get it?",
+   "url": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/",
+   "published": "2026-12-03T15:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Windows 的“posix-style delete”只改变删除工作发生的时机：关闭发出删除的句柄时，文件名立刻消失，磁盘空间则要等所有句柄关闭后才会被回收。",
+   "background_zh": "Windows 新增了一种删除文件的方式，叫 posix-style delete。作者 Raymond Chen 解释它的具体含义，以及怎么调用它。",
+   "conclusion_zh": "posix 语义的删除不改变权限和共享方面的任何规则，只改变删除工作的执行时间：目录项在删除句柄关闭时消失，磁盘空间在所有句柄关闭之后才会被安排回收。",
+   "brief_en": "Windows posix-style delete changes only when the deletion work happens: the file name disappears when the deleting handle closes, and disk space is reclaimed only after all handles close.",
+   "background_en": "Windows added a new way to delete files, called posix-style delete. Raymond Chen explains what it means and how to use it.",
+   "conclusion_en": "Posix-style delete leaves the access and sharing rules unchanged and changes only the timing. The directory entry goes when the deleting handle closes, and the disk space is scheduled for reclamation after all handles close.",
+   "points_zh": [
+    "调用方法是：用 DELETE 访问权限打开文件，再调用 SetFileInformationByHandle，传入 FileDispositionInfoEx 和 FILE_DISPOSITION_INFO_EX 结构，其中 Flags 除了 FILE_DISPOSITION_FLAG_DELETE，还要加上 FILE_DISPOSITION_FLAG_POSIX_SEMANTICS。文中给了一段 C++ 示例，用 CreateFileW 打开文件，共享模式包含 FILE_SHARE_DELETE。",
+    "它的含义要从删除的三个步骤说起：删掉目录项（最明显）、释放磁盘空间，以及内部的其他记账工作。普通删除时，三步都等到最后一个打开的句柄关闭才发生，所以文件虽已删除，只要还有句柄开着，目录里仍能看到它；这时再去打开，会返回 STATUS_DELETE_PENDING。posix 语义的删除把“删目录项”单独拆出来：发出删除的那个句柄一关闭，目录项就立刻消失，其余工作推迟到最后一个句柄关闭时再做。",
+    "磁盘空间的回收比较慢。最后一个句柄关闭时，系统并不当场回收，而是把“回收空间并清理元数据”放进后台工作队列，所以空间肯定要等所有句柄关闭后才会回收，之后还可能再等一会儿，时间长短取决于系统有多忙。作者提到，如果删除文件的目的就是腾出磁盘空间，这种延迟会让人烦。",
+    "其他删除规则都没变：仍然需要 DELETE 访问权限，其他所有已打开的句柄也都必须带 FILE_SHARE_DELETE 共享模式。文中的对照表显示，两种删除只有两处不同：文件名消失的时间（所有句柄关闭时，对比删除句柄关闭时），以及磁盘空间回收的时间（所有句柄关闭时，对比所有句柄关闭之后）。",
+    "文末有两条补充。一是如果在系统处理完延迟删除之前卸载卷，卸载仍会立即完成，因为不想拖慢卸载；未完成的延迟删除会在卷重新挂载后继续处理。二是对 posix 方式删除的文件的句柄查询最终路径名，会得到类似 \\\\?\\C:\\$Extend\\$Deleted\\005200000007D9D9412284ED 的结果。作者认为这暗示了实现方式：文件被移到一个隐藏目录，换成唯一的名字，所以文件仍有名字，只是和打开时用的不同。"
+   ],
+   "points_en": [
+    "To use it, open the file with DELETE access. Then call SetFileInformationByHandle with FileDispositionInfoEx and a FILE_DISPOSITION_INFO_EX structure. The Flags field must hold FILE_DISPOSITION_FLAG_POSIX_SEMANTICS in addition to FILE_DISPOSITION_FLAG_DELETE. The post gives a C++ example that opens the file with CreateFileW and a share mode that includes FILE_SHARE_DELETE.",
+    "The meaning follows from the three steps of deletion: removing the directory entry, freeing disk space, and internal bookkeeping. In a normal deletion, all three happen when the last open handle closes. Until then the file stays visible in the directory, and trying to open it returns STATUS_DELETE_PENDING. Posix semantics separates out the first step. The directory entry is removed as soon as the handle that issued the deletion closes, and the rest is deferred until the last handle closes.",
+    "Reclaiming disk space is slow. When the last handle closes, the system does not reclaim the space at once. It puts the reclamation and metadata cleanup on a background work queue. So the space is not reclaimed until all handles are closed, and it may take longer after that, depending on how busy the system is. The author notes that this delay is an annoyance if the goal of the deletion was to free space.",
+    "The other rules do not change. DELETE access is still required, and all other open handles must use FILE_SHARE_DELETE. The comparison table in the post shows two differences. The file name disappears when all handles close in a normal delete, but when the deleting handle closes in a posix delete. Disk space is reclaimed when all handles close in a normal delete, but after all handles close in a posix delete.",
+    "The post adds two notes. If a volume is unmounted before the system finishes the deferred deletions, the unmount still happens at once, and the deferred work resumes when the volume is mounted again. Also, asking for the final path name of a handle to a posix-deleted file returns something like \\\\?\\C:\\$Extend\\$Deleted\\005200000007D9D9412284ED. The author reads this as a clue to the implementation: the file is moved to a hidden directory under a unique name, so it still has a name, but not the one it was opened with."
+   ],
+   "topics": [
+    "Windows",
+    "File systems",
+    "Win32 API"
+   ]
+  },
+  {
+   "id": "dd41d39188bc",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "The rehabilitation of a curve",
+   "url": "https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/",
+   "published": "2026-12-03T13:01:50+00:00",
+   "basis": "full",
+   "brief_zh": "NSA 建议所有密级都用 P-384 曲线，而这条曲线此前因种子来源说不清而被怀疑有后门，作者称 Anthropic 研究人员还原了种子的生成过程，等于为它洗清了嫌疑。",
+   "background_zh": "NSA 最近发出公告，要求尽快改用后量子加密，其中有一句“所有密级都使用 P-384 曲线”。作者想说明这条曲线背后的来历。",
+   "conclusion_zh": "作者的看法是，NSA 并没有在推荐一条带后门的曲线。在椭圆曲线被其他方法取代之前，P-384 是 NSA 要大家用的曲线。作者还说，AI 一方面让人担心椭圆曲线被削弱，另一方面也洗清了这条曲线。",
+   "brief_en": "The NSA tells everyone to use Curve P-384, and the author says Anthropic researchers cleared the curve of backdoor suspicion by reverse engineering how its seeds were chosen.",
+   "background_en": "The NSA recently urged a fast move to post-quantum encryption. One line said to use Curve P-384 for all classification levels, and the author explains the story behind that choice.",
+   "conclusion_en": "The author concludes that the NSA is not recommending a curve with a backdoor. P-384 is the curve the NSA wants used until elliptic curves are replaced by other methods. He adds that AI raises the worry about weaker elliptic curves and also cleared this one.",
+   "points_zh": [
+    "P-384 是 NIST 设计的椭圆曲线，密钥长 384 位，比常见的 256 位更长。NSA 现在是在劝大家改用更长密钥的曲线。",
+    "这条曲线曾被怀疑有后门。NIST 标准化的几条椭圆曲线是 NSA 设计的，斯诺登事件后研究者起了疑心，Dual_EC_DRBG 的先例也让这种怀疑不是空穴来风。负责指定种子的 Jerry Solinas 被问到种子怎么选的，说自己记不清了。",
+    "几周前，Anthropic 的研究人员逆向还原了 NIST 曲线的种子生成过程。作者据此说，AI 为 NSA 推荐的这条曲线洗清了嫌疑。",
+    "推动加速迁移的原因也和 AI 有关。作者在脚注里说，NSA 在 AI 兴起之前就建议迁移到 P-384。现在更急，不是因为量子计算机迫近，而是 AI 可能找到办法，用现有计算机攻击椭圆曲线密码。"
+   ],
+   "points_en": [
+    "P-384 is an elliptic curve designed by NIST, with 384-bit keys. Elliptic curve cryptography commonly uses 256-bit keys, so the NSA is urging longer ones.",
+    "The curve had been under suspicion. NIST standardized several curves that the NSA designed. After the Snowden revelations, researchers worried about backdoors, and the Dual_EC_DRBG case gave them reason. Jerry Solinas, who specified the seeds, said he could not remember exactly how he chose them.",
+    "A few weeks ago, researchers from Anthropic reverse engineered the process used to seed the NIST curves. The author says this exonerated the curve the NSA now recommends.",
+    "AI also explains the push for speed. In a footnote the author says the NSA recommended P-384 before AI rose. The move is now more urgent, not because of imminent quantum computing but because AI might find ways to attack elliptic curve cryptography on existing computers."
+   ],
+   "topics": [
+    "cryptography",
+    "elliptic curves",
+    "NSA"
+   ]
+  },
+  {
+   "id": "3c83b479b190",
+   "kind": "blog",
+   "source": "borretti.me",
+   "source_url": "https://borretti.me",
+   "title": "The LessWrong House Style",
+   "url": "https://borretti.me/article/the-lesswrong-house-style",
+   "published": "2026-12-03T13:00:00+00:00",
+   "basis": "short",
+   "brief_zh": "作者以仿照写作指南的口吻列出一串“如何写 LessWrong 文章”的规则，内容是拉长篇幅、造新词、只引圈内资料、让概念含混等做法。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "The author lists tongue-in-cheek rules for writing a LessWrong post, such as stretching text, inventing new terms, citing only the ingroup and keeping vague concepts vague.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这些规则大致分几类。篇幅上，能写成段落就不写句子，能写成整篇就不写段落，每 500 字至少造一个不必要的新词。概念上，清楚的概念要多加本体论和区分，模糊的概念则保持模糊。引用上，只引圈内的东西，例如 Jaynes、von Neumann/Morgenstern 和 the Sequences，圈外的文字被认为“认知卫生”差。用词上，能说 “crux” 就不说 “premise”，能说 “motte and bailey” 就不说 “bait and switch”，而且还要把 motte 和 bailey 搞混，能说 “akrasia” 就不说 “ADHD”（只给老人看）。此外还有一条：要在宽泛概念的不同定义之间来回切换，例子是 ASI 既指 Anthropic 明年可能造出的东西，也指一个戴森球规模的算力，RSI 既指 24 小时内的 FOOM，也指递归式的技术改进（例子来自 Theia Vogel）。最后一条只有一句：“By default”。"
+   ],
+   "points_en": [
+    "The rules fall into a few groups. On length, never write a sentence when a paragraph will do, and never write a paragraph when a post will do. Add at least one unnecessary neologism every 500 words. On concepts, add needless ontology where concepts are clear and keep vague concepts vague. On citation, cite only the ingroup, such as Jaynes, von Neumann/Morgenstern and the Sequences, because outside writing is said to have low epistemic hygiene. On word choice, say \"crux\" instead of \"premise\", say \"motte and bailey\" instead of \"bait and switch\" and then mix them up, and say \"akrasia\" instead of \"ADHD\" (for oldheads only). Another rule says to shift between different definitions of broad concepts. The examples are ASI, which covers both something Anthropic might build next year and a Dyson sphere's worth of compute, and RSI, which covers both FOOM in under 24 hours and recursive technology improvement (an example from Theia Vogel). The last item is only the phrase \"By default\"."
+   ],
+   "topics": [
+    "LessWrong",
+    "writing",
+    "satire"
+   ]
+  },
+  {
+   "id": "da1a9741e50f",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "The Internet of Letterboxes - ZG-102ZM review ★★★☆☆",
+   "url": "https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/",
+   "published": "2026-12-03T12:34:08+00:00",
+   "basis": "full",
+   "brief_zh": "作者给约 3 英镑的 Hobeian ZG-102ZM 震动传感器打了三星（满分五星）：装在信箱上很容易接入 HomeAssistant，但灵敏度不好调，门被摔上时也会误报。",
+   "background_zh": "作者在持续评测各种超便宜的 Zigbee 设备。这次他想在快递员把信或包裹塞进信箱时收到提醒，就买了这个传感器装在自己的信箱上。",
+   "conclusion_zh": "作者给出三星评价（满分五星）。设备便宜、好装，能做到信箱提醒，但灵敏度和摔门误报的问题没解决，他还在考虑磁性开关传感器是不是更合适。",
+   "brief_en": "The author gives the roughly £3 Hobeian ZG-102ZM vibration sensor three stars out of five. It pairs easily with HomeAssistant on a letterbox, but its sensitivity is hard to tune and it still triggers when a door slams.",
+   "background_en": "The author is reviewing ultra-cheap Zigbee devices one by one. Here he wanted an alert when a courier puts a letter or package through his letterbox, so he stuck this sensor on it.",
+   "conclusion_en": "The author rates it three stars out of five. It is cheap, easy to set up and does give a letterbox alert. The sensitivity problem and the false triggers from slammed doors remain, and he thinks a magnetic sensor might have suited better.",
+   "points_zh": [
+    "安装和接入很简单。传感器很小，比两节 AAA 电池大不了多少，自带双面胶垫，作者贴在了信箱上。装上电池后，用附带的回形针按住凹进去的复位键，就立刻和 HomeAssistant 配对成功。HomeAssistant 的图形界面做自动化也很方便。",
+    "功能上有几处不足。灵敏度可调，但提示只有“检测到震动”这一种二元状态，不显示强度。商品页写的细节与实际不符，它没有专门的倾斜传感器，不能按信箱盖打开的具体角度来触发。它和另一款带磁传感器（检测门开关）的型号用同一个设备 ID，会多出一个不可用的实体，可在 HomeAssistant 里禁用。",
+    "实际使用中最难的是调灵敏度，要既能检测到信箱盖晃动，又不被路过的货车震到。作者说即使调到最低，门被摔上时仍会触发。他因此怀疑，换成普通的磁性开关传感器可能更合适。",
+    "其他方面，作者希望它能用 USB-C 充电电池，而不是 AAA，不过电池寿命应该超过一年。可拆的后盖有几个螺丝孔，想装得更牢可以用螺丝。价格是 3.13 英镑，原价 8 英镑，作者为了凑 AliExpress 的优惠多买了 25 英镑的东西。"
+   ],
+   "points_en": [
+    "Setup is easy. The sensor is small, barely bigger than its two AAA batteries, and comes with a double-sided sticky pad. The author stuck it on his letterbox. After he put in the batteries and held the recessed reset button with the included paperclip, it paired with HomeAssistant at once. HomeAssistant also has a good GUI for building automations.",
+    "The features have gaps. Sensitivity is adjustable, but the alert is only a binary \"vibration detected\" with no intensity. Despite the product listing, there is no tilt sensor, so it cannot react to the flap opening by a set angle. It shares a device ID with a similar model that has a magnetic door sensor, which leaves an unavailable entity that can be disabled in HomeAssistant.",
+    "The hardest part in use is the sensitivity. It must detect the flap moving but ignore lorries passing. Even at the lowest setting it triggers when the door is slammed. The author wonders whether a regular magnetic open/closed sensor would have been better.",
+    "On other points, he wishes it used USB-C rechargeable batteries instead of AAA, although battery life should be more than a year. The removable backplate has screw-holes for a more permanent mount. The total cost was £3.13, discounted from £8, and he bought £25 of other items on AliExpress to unlock the discount."
+   ],
+   "topics": [
+    "Zigbee",
+    "HomeAssistant",
+    "hardware review"
+   ]
+  },
+  {
+   "id": "bcaabb3e7318",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
+   "url": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
+   "published": "2026-12-03T12:00:59+00:00",
+   "basis": "full",
+   "brief_zh": "Cory Doctorow 说，为 Pluralistic 做拼贴插图已成为他近年最满足的工作，因为在写作上他几乎学不到新东西，而视觉艺术每天都有大进步，2026 年他在图层蒙版、图库检索和给 Gimp 打补丁上都有突破。",
+   "background_zh": "Doctorow 是 Pluralistic 博客的作者，前一天刚写了自己 2026 年读书太少的遗憾，这篇回头谈这一年花大量时间做拼贴插图的收获。文章后半部分是他挑选的年度拼贴作品，原文在这里被截断。",
+   "conclusion_zh": "Doctorow 的结论是，没想到自己五十多岁还能学一种新的艺术形式，这是他近年最满足的工作。他打算继续学调整图层和 Path 工具，也希望 2027 年有机会再做一本年度作品集。",
+   "brief_en": "Cory Doctorow says making collage illustrations for Pluralistic is now the most satisfying part of his work, because he learns something big almost daily in visual art while his writing skill has plateaued. In 2026 he made progress with layer masks, archive search and patching Gimp.",
+   "background_en": "Doctorow writes the Pluralistic blog. The day before, he wrote about how little he read in 2026, and here he writes about the year he spent making collages. The second half presents his favorite collages of the year, and the text is cut off there.",
+   "conclusion_en": "Doctorow says he never expected to take up a new art form in his fifties, and that this is some of the most satisfying work of his life. He plans to keep learning adjustment layers and the Path tool, and he hopes to make another book of favorite art in 2027.",
+   "points_zh": [
+    "他说自己天生不擅长视觉，视力和空间感都差，但从离开 Boing Boing、创办 Pluralistic 起，他发现自己喜欢做拼贴，到 2022 年已几乎每天都在做。他今年 55 岁，17 岁起就靠写作赚钱，写作技巧已到很高水平，每写完一部长篇也只有很小的进步。相比之下，做视觉艺术这五年左右，几乎每天都能学到新的艺术技巧、新的图库角落或新的 Gimp 工具。",
+    "做法上有几条限制。文章为抽象、技术性强的内容配图，要先想出视觉上的点子。Pluralistic 采用 CC BY 4.0 授权，图片也包括在内，所以他的素材主要限于授权最宽松的 CC 作品、公有领域的照片和画作扫描，再加少量明确属于合理使用的元素。他用免费开源的 The Gimp 制作，每张最多花一小时，因为写 Pluralistic 对他更像是为写书和演讲做准备的爱好。",
+    "2026 年的技术突破有两项。一是终于搞懂了图层蒙版，这对拼贴特别有用，他说还没精通，但几乎每天都有新用法。二是用上了 Arkivism 这个搜索引擎，他猜测它用 AI 视觉解析在多个图库间推荐相似图片，能找到很多 100MB 以上、宽达一两万像素的大图，抠图的小误差缩小后就看不出来。受它影响，他今年更多用公有领域素材，少用 CC 素材。明年想学调整图层和用 Path 工具做矢量选区。",
+    "素材来源方面，他会从 Public Domain Review 这类整理者的文章出发，到 Internet Archive 等处找原始书籍，把里面的图存进素材文件夹。今年重点推荐 Agostino Ramelli 的《Theatre of Machines》，约 200 幅 16 世纪机械雕版，每幅由 Getty Research Institute 扫描，宽度超过 3500 像素。他还说，十五年来他一直翻看各种 Tumblr 博客，把有意思的视觉素材拼成帖子，这既是想象力练习，也能找到素材。",
+    "今年他第一次给自己的工具打补丁。他有低对比度的视觉障碍，看不清 Gimp 里的选区线，于是用笔记本上本地运行的 LLM 写补丁，做了一个增粗选区线并提高对比度的个人分支，他说帮助很大。",
+    "这些图在演讲中也派上用场。他今年在路上约 200 天，做了几十场演讲，把拼贴整理成一套目前有 355 张以上幻灯片的素材，在身后循环播放。有一场活动的法务很保守，要求逐张列出 300 多张图的版权状态，而且不接受合理使用，他没法做到，只好什么都不放。因为总在路上，他也没时间再做一本年度最爱作品集，去年的是限量版 Canny Valley，希望 2027 年有机会再做。",
+    "后半部分是他挑选的年度拼贴，每张配有制作心得，例如用 Ramelli 的机器做背景，用 Color Balance 做双色调，用 3D Transform 摆平地毯，把渐变当作纹理再用 Color Balance 调色，还有 Dore 的版画因为有网纹，用克隆工具修复会产生摩尔纹。这部分在谈 “Bonta sold us out to Trump's oligarchs” 一张时被截断，后面的内容原文没有给出。"
+   ],
+   "points_en": [
+    "He says he is not a visual person, with poor eyesight and spatial sense. After he started Pluralistic he found he liked making collages, and by 2022 he was making them almost daily. He is 55 and has sold his writing since he was 17. His writing skill is high, and even a whole novel brings only small gains. In visual art, over about five years, he learns a new technique, a new archive corner or a new Gimp tool almost every day.",
+    "His work has several constraints. He must find a visual idea for abstract, technical essays. Pluralistic is licensed CC BY 4.0, including the art, so he mostly uses the most generously licensed CC works, public domain photos and scans, and a few clear fair use elements. He works in the free and open source Gimp and spends at most an hour on each piece, because he treats Pluralistic as a hobby that prepares him for books and speeches.",
+    "Two technical gains marked 2026. First, he finally understood layer masks, which suit collage well. He says he has not mastered them but finds new uses almost daily. Second, he began using the search engine Arkivism, which he suspects uses AI visual parsing to suggest similar images across archives. It leads him to very large scans, 100MB or more and 10,000 to 15,000 pixels wide, where small cutting errors vanish when the image is shrunk. It also pushed him toward public domain sources over CC ones. Next year he wants to learn adjustment layers and vector selections with the Path tool.",
+    "On sources, he follows posts from curators such as the Public Domain Review, then goes to the original books on sites like the Internet Archive and saves the images. He especially recommends Agostino Ramelli's Theatre of Machines, with about 200 engravings of 16th century machines, each scanned by the Getty Research Institute at more than 3500px wide. He also says he has trawled Tumblr blogs for 15 years and assembled the images into social media threads, which is an imaginative exercise and a way to find source material.",
+    "This year he patched his tools for the first time. He has a low-contrast visual deficit and could not see Gimp's selection lines well. He used local LLMs on his laptop to write patches and made a personal fork with thicker, higher-contrast selection lines, which he says has helped a great deal.",
+    "The collages also support his talks. He spent about 200 days on the road in 2026 and gave dozens of talks, with the images in a deck of 355 slides and counting that runs behind him. One event's conservative legal counsel demanded a copyright manifest for every image with no allowance for fair use. That was impossible for more than 300 images, so he spoke with no visuals. Travel also left no time for a book of his favorite art of the year, like last year's limited-edition Canny Valley. He hopes to do one in 2027.",
+    "The second half lists his favorite collages of the year, each with notes on technique. Examples include using Ramelli's machines as backgrounds, making duotones with Color Balance, using the 3D Transform tool for a rug, and treating a gradient as a texture and fixing the colors later. He also notes that Dore's engravings produce Moire patterns when the Clone tool is used. The text is cut off at the entry for \"Bonta sold us out to Trump's oligarchs\", so the rest is not available."
+   ],
+   "topics": [
+    "digital art",
+    "collage",
+    "public domain"
+   ]
+  },
+  {
+   "id": "ec133c0dd15d",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Apple IIGS discontinued December 1992",
+   "url": "https://dfarq.homeip.net/apple-iigs-released-september-1986/?utm_source=rss&utm_medium=rss&utm_campaign=apple-iigs-released-september-1986",
+   "published": "2026-12-03T12:00:48+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为 Apple IIGS 的图形和声音很出色，但 Apple 故意压低了它的 CPU 速度，再加上涨价和软件支持不足，它最终在 1992 年停产；他能理解 Apple 把精力放在 Mac 上，只是想不通为什么没把 Ensoniq 5503 声音芯片用到 Mac 里。",
+   "background_zh": "Apple IIGS 于 1986 年 9 月发布，1992 年 12 月 4 日停产，是 Apple II 系列的最后一款电脑。复古电脑爱好者至今还在争论它的得失，当年的评论界对它也意见不一。",
+   "conclusion_zh": "作者说自己很少放过批评 Apple 的机会，但这次理解 Apple 不让 IIGS 太有竞争力的做法。他唯一想不通的是，Apple 为什么没有把 IIGS 的 Ensoniq 5503 声音芯片用在 Mac 上。",
+   "brief_en": "The author argues that the Apple IIGS had strong graphics and sound, but Apple deliberately held back its CPU speed, and a price rise and weak software support led to its end in 1992. He accepts Apple's focus on the Mac but does not understand why the Ensoniq 5503 sound chip never went into a Mac.",
+   "background_en": "The Apple IIGS was released in September 1986 and discontinued on December 4, 1992. It was the last computer in the Apple II line. Retro computer fans still argue about it, and critics also disagreed about it when it was new.",
+   "conclusion_en": "The author says he rarely passes up a chance to criticize Apple, but here he understands why Apple did not make the IIGS too competitive. The one thing he does not understand is why Apple never used the IIGS Ensoniq 5503 sound chip in a Mac.",
+   "points_zh": [
+    "IIGS 是一台基本向下兼容的 16 位 Apple II，硬件规格在当时有亮点。它用 WDC 65C816 处理器，主频 2.8 MHz，内存 256 KB 或 1 MB，可扩展到 8 MB。图形和色彩与 Amiga、Atari ST 同档次，还有一块由 Bob Yannes 设计的 32 通道 Ensoniq 波表合成芯片。它随机附带鼠标，是 Apple 第一台带彩色图形界面和 Apple Desktop Bus 的电脑，发售价 999 美元（不含显示器）。累计销量约 125 万台。作者认为它的声音比同时期的 ST 和 Amiga 都好，拖后腿的是只有 2.8 MHz 的 CPU。",
+    "评论界的看法分成两派。Nibble 在 1986 年 10 月大加赞赏，称之为 Wozniak 的梦想机器，但也承认它明显比 Mac 慢。Compute! 说它可能成为 Amiga 和 ST 的有力对手，并称其音频“自成一类”。Byte 在 1987 年 1 月则认为它该早几年发布，是落后而非领先的产品，Amiga 和 ST 更快、软件更多、价格更低。Compute! 在 1988 年 11 月又说，无论怎么看 IIGS 都慢。",
+    "慢是 Apple 的有意选择。65816 的额定频率是 4 MHz，Apple 却只跑 2.8 MHz，这样它最多只有 Mac 一半的速度。Wozniak 曾说 8 MHz 的 65816 会胜过 8 MHz 的 68000。后来出现了把 IIGS 提到 14 MHz 以上的第三方加速卡，但会让本来就贵的机器更贵。",
+    "涨价和软件不足让它更难卖。1988 年 9 月涨价后，配彩色显示器、两个软驱和打印机的 IIGS 超过 3000 美元，同配置的 Amiga 500 约 1700 美元，而涨价只换来内存增加到 512 KB。同期 Amiga、ST 和 PC 兼容机都在降价或加功能。软件方面，多数程序只把它当成更快的 Apple IIe 或 IIc，AppleWorks 的 IIGS 版 1988 年才出，而且有 bug。想让旧软件跑得更快，买一块更便宜的加速卡就行。",
+    "关于 Apple 该不该主推 Mac 而不是 IIGS，作者站在 Apple 一边。1980 年代中后期 68020、68030 的主频可达 33 MHz，Apple 必须用它们做产品，也需要低端 68000 机型。便宜的 68000 Mac 配 Aldus PageMaker，帮 Apple 把 10000 美元的 Mac II 和 3500 美元的 LaserWriter 卖给了企业。IIGS 也影响了 Mac：六个月后发布的 Macintosh II 采用了它的彩色图形界面、Apple Desktop Bus 和扩展能力。"
+   ],
+   "points_en": [
+    "The IIGS was a mostly backward compatible 16-bit Apple II with some strong hardware. It had a WDC 65C816 CPU at 2.8 MHz and 256 KB or 1 MB of RAM, expandable to 8 MB. Its graphics and color were similar to the Amiga and Atari ST, and it had a 32-channel Ensoniq wavetable chip designed by Bob Yannes. It shipped with a mouse, was Apple's first computer with a color graphical interface and Apple Desktop Bus, and cost $999 without a monitor. About 1.25 million units were sold. The author says its sound beat the ST and Amiga, and the slow CPU was what held it back.",
+    "Critics were split. Nibble praised it in October 1986 as Wozniak's dream machine, though it admitted the IIGS was much slower than a Mac. Compute! said it could be serious competition for the Amiga and ST and called its audio a class by itself. Byte in January 1987 said it should have come years earlier and was trailing-edge, with the Amiga and ST faster, better supplied with software and cheaper. In November 1988 Compute! said the IIGS was slow however one looked at it.",
+    "The slow speed was Apple's own choice. The 65816 was rated for 4 MHz, but Apple ran it at 2.8 MHz, which kept it at no more than half the speed of a Mac. Wozniak had said an 8 MHz 65816 would beat an 8 MHz 68000. Third-party accelerators later took the IIGS to 14 MHz and beyond, but they raised the price of an already costly machine.",
+    "A price rise and thin software made it harder to sell. After the September 1988 increase, a IIGS with a color monitor, two drives and a printer cost over $3,000, against about $1,700 for a comparable Amiga 500. The only gain was RAM raised to 512 KB. Over the same period the Amiga, ST and PC clones cut prices or added features. Most software treated the IIGS as a faster IIe or IIc, and the IIGS version of AppleWorks arrived in 1988 and was buggy. A cheaper accelerator card for an older Apple II gave the same speed-up for existing software.",
+    "On whether Apple should have promoted the IIGS over the Mac, the author sides with Apple. 68020 and 68030 CPUs of up to 33 MHz were available, so Apple had to build on them, and it also needed low-end 68000 Macs. Cheap 68000 Macs running Aldus PageMaker helped sell $10,000 Mac IIs and $3,500 LaserWriters to businesses. The IIGS also influenced the Mac: the Macintosh II, released about six months later, took its color GUI, Apple Desktop Bus and expandability."
+   ],
+   "topics": [
+    "Retro computing",
+    "Apple II",
+    "Computer history"
+   ]
+  },
+  {
+   "id": "1ca6afd02d45",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Regular primes",
+   "url": "https://www.johndcook.com/blog/2026/12/03/regular-primes/",
+   "published": "2026-12-03T11:29:40+00:00",
+   "basis": "full",
+   "brief_zh": "正则素数是和费马大定理有关的一类素数：Kummer 在 1850 年对正则素数证明了该定理，而 37 是第一个非正则素数。",
+   "background_zh": "作者想说明 Bernoulli 数这个看似随意的概念，如何通过正则素数与费马大定理联系起来。",
+   "conclusion_zh": "文章没有给出单独的结论，结尾停在正则素数的定义和 37 是第一个非正则素数这一点上。",
+   "brief_en": "Regular primes are a class of primes tied to Fermat's last theorem. Kummer proved the theorem for them in 1850, and 37 is the first prime that is not regular.",
+   "background_en": "The author wants to show how Bernoulli numbers, which can look arbitrary, connect to Fermat's last theorem through regular primes.",
+   "conclusion_en": "The post has no separate conclusion. It ends with the definition of regular primes and the fact that 37 is the first prime that is not regular.",
+   "points_zh": [
+    "Bernoulli 数并不随意。它们让 tan 的泰勒级数有了通项公式，也出现在许多幂级数、积分和组合问题里。",
+    "Kummer 在 1850 年对正则素数证明了费马大定理。费马约在 1637 年提出猜想，Wiles 在 1994 年证明。如果定理对素数 p 成立，对 p 的所有倍数也成立。因此 Kummer 的结果覆盖 2 < n < 37，以及 37 以上的许多 n。",
+    "正则素数的具体定义是：奇素数 p 不整除 B_(p−3) 及以下各非零 Bernoulli 数的分子。抽象定义是 p 不整除 p 次分圆域 ℚ(ζp) 的类数。",
+    "正则素数还有不少未解之处。Siegel 猜想它们的自然密度是 1/√e，约 0.6065，但至今没有证明，连正则素数是否有无穷多个也没有证明。"
+   ],
+   "points_en": [
+    "Bernoulli numbers are not arbitrary. They give the Taylor series of tangent a general term, and they also appear in many power series, integrals and combinatorial problems.",
+    "Kummer proved Fermat's last theorem for regular primes in 1850. Fermat conjectured it around 1637 and Wiles proved it in 1994. If the theorem holds for a prime p, it holds for all multiples of p. So Kummer's result covers 2 < n < 37 and many values of n above 37.",
+    "The concrete definition says an odd prime p is regular if it does not divide the numerator of any non-zero Bernoulli number up to B_(p−3). The abstract definition says p does not divide the class number of the pth cyclotomic field ℚ(ζp).",
+    "Much about regular primes is still open. Siegel conjectured that their natural density is 1/√e, about 0.6065, but this is unproven. It is not even proven that there are infinitely many regular primes."
+   ],
+   "topics": [
+    "Number theory",
+    "Fermat's last theorem",
+    "Bernoulli numbers"
+   ]
+  },
+  {
+   "id": "b14f005487e1",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "PURL and VERS in Practice",
+   "url": "https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html",
+   "published": "2026-12-03T11:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者维护 purl 和 VERS 的 Ruby 与 Go 库，他的经验是：这两个规范在 40 多种包类型上留下大量细节没定，实现稍有偏差就会返回“成功但数据错误或为空”的结果，扫描器会把空结果当成安全。",
+   "background_zh": "作者维护 Package URL（purl）和 VERS 版本范围的 Ruby、Go 库，ecosyste.ms 和 git-pkgs 在清单、锁文件、SBOM、registry 元数据和安全公告之间做关联时都在用。两个规范还在变，他把自己踩过的坑整理了出来，并附上了相关 bug 或规范讨论的链接。",
+   "conclusion_zh": "文章没有给出单独的结论或建议。作者最后列出的是两个库中尚未修好的 bug：Ruby 库读不对 RubyGems 的复合要求，Go 库序列化复合要求会得到错误范围，Ruby 库还把 Go 写法的范围读成单一下界。",
+   "brief_en": "The author maintains Ruby and Go libraries for purl and VERS. He reports that the two specs leave many details open across more than forty package types, so small errors often return a successful response with wrong or empty data, which a scanner reads as clean.",
+   "background_en": "The author maintains Ruby and Go libraries for Package URL (purl) and VERS version ranges. ecosyste.ms and git-pkgs use them to join manifests, lockfiles, SBOMs, registry metadata and advisories. Both specs are still changing, so he collected the problems he hit and linked the bugs or spec threads where each one happened.",
+   "conclusion_en": "The post gives no separate conclusion or advice. It ends with a list of bugs still open in the two libraries: the Ruby library misreads compound RubyGems requirements, the Go library serializes them into a wrong range, and the Ruby library reads a Go-style range as a single lower bound.",
+   "points_zh": [
+    "这些 bug 大多不报错，而是返回成功响应加上错误或缺失的数据，危害因此更大。例如有公告的包返回空公告列表，或缓存了另一个包的条目，扫描器会把空列表读成“干净”。具体例子：OSV 对 SwiftPM 写的 registry 形式 purl（pkg:swift/apple/swift-argument-parser）返回空列表；ecosyste.ms 公告服务对缺失的 Debian 构建返回空列表，这个问题仍未解决。",
+    "百分号编码是新实现最先出问题的地方，规范文字本身也改过。冒号在规范里有七年自相矛盾，2025 年的调查发现十个实现写 :，四个写 %3A。作者的 Ruby 库 1.x 把 + 当空格解码，导致 golang 的 +incompatible 版本和 Debian 的 +deb12u1 版本查不到。重新序列化 git%2Bssh 时又丢了编码，造成另一个服务的唯一性约束失败。修复需要升大版本，在 5,650 个真实 purl 上只有 10 个有变化。@ 的处理也不统一：npm scope 要求写成 %40，但真实输入和规范测试里常有 pkg:npm/@babel/core。Homebrew 的 openssl@3 必须写成 openssl%403。",
+    "每种 purl 类型对“同一个名字”的规则不同，规则只以自由文本写在类型定义里，跳过它们会得到格式正确但查不到的字符串。PyPI 名字要小写并把 -、_、. 合并为短横线，ecosyste.ms 曾存了 typing_extensions 却生成 typing-extensions 的 purl。NuGet 大小写不敏感，ecosyste.ms 一度有四行 Newtonsoft.Json。Go 模块路径大小写敏感，git-pkgs 代理用小写 purl 做缓存键，导致 sirupsen 和 Sirupsen 两个不同的 zip 混用，校验和失败。命名空间与名字的分界也因类型而异：Maven 的 group 和 artifact 在 purl 里用斜杠，ecosyste.ms 存的是冒号，作者的一个客户端对所有 Maven 包都查出空结果。此外 Docker Hub 官方镜像有隐含的 library/ 前缀，GitHub Actions 的嵌套路径被截成同一个 purl。",
+    "purl 类型名、OSV、GitHub Advisories、packages.ecosyste.ms 各用各的生态系统名称，对照表容易出错。作者每个处理 purl 的项目里都有一份这样的表，且已经不一致，git-pkgs 代理曾把同一个包存成 gem 和 rubygems 两条。错误条目通常返回空结果和成功状态，Grype 数据库用 Syft 的名字，所以用别的名字写的表有七个生态系统返回空。OSV 批量接口遇到一个不认识的名字，整批返回 400。advisories.ecosyste.ms 的 11 个类型表缺了 packagist、hex、pub、actions、swift 五个，查 pkg:composer/symfony/http-kernel 会得到 400。人手写的 pkg:rubygems、pkg:crates、pkg:go 能解析但类型未注册，代理的黑名单因此匹配不上，放行了被屏蔽的版本，现在启动时会拒绝这类条目。",
+    "registry、发行版和容器的细节常被省略，查询因此落到错误的地方。purl 类型隐含默认 registry，其他来源要用 repository_url，但两边写法必须完全一致，Maven Central 有两个域名，Cargo 锁文件把默认索引记成 git URL。扫描器常省略该限定符，Trivy 为项目自有 Maven 仓库生成的 purl 会到 Central 查而得到 404。容器有 pkg:docker 和 pkg:oci 两种类型，各实现解析重叠部分的方式不同。发行版包的 distro 限定符只出现在示例里，Trivy 和 syft 写 debian-12，包归档用代号，对照靠手工维护，漏掉它会一次拿到所有发行版的公告。deb 的 epoch 在版本里，rpm 的在限定符里。扫描器报二进制包（libssl3），索引按源码包（openssl）建，需要 Syft 的 upstream 限定符转换。第三方 apt 源（如 PGDG）的包会拿到和 Debian 官方构建相同的 purl，被拿去匹配 Debian 的公告。",
+    "从锁文件和清单生成 purl 时，很多条目其实不该有 purl。本地路径、URL、git checkout 如果也生成 purl，就会被送去 registry 和公告查询：deno.json 的本地导入变成了 pkg:deno/.%2Fsrc%2Futils%2F，renv.lock 里的每个包都被当成 pkg:cran。file:../local-lib 依赖会得到指向 npmjs.org 上同名包的 purl，别名安装的 lodash 变成 pkg:npm/my-lodash。Cargo [patch]、npm overrides、go.mod 的 replace 会换掉实际安装的代码，而锁文件仍记录 registry 的名字和版本。作者后来加了“无 purl”标记。",
+    "manifest 里是版本范围，purl 里是版本，两者并不等同，丢掉信息会出错。purl 的版本是不透明字符串，所以 pkg:npm/lodash@^4.17.21 是合法的，git-pkgs 的一个命令据此拼出了 lodash-^4.17.21.tgz，repos.ecosyste.ms 的 SBOM 导出把 ^7.19.6 写进 CycloneDX 的版本字段。规范为此提供了无版本 purl 加 vers 限定符的写法，但无版本 purl 本身的含义仍在讨论。为了做映射键而去掉版本，会让含 debug@2.6.9 和 debug@4.3.4 的锁文件塌成一条。一个版本也可能对应多个文件，去掉 platform 限定符后，pkg:gem/jruby-launcher@1.1.2?platform=java 会变成 ruby 平台 gem 的 URL 并返回 403。作者的 Gemfile.lock 解析器目前还会去掉 nokogiri 的平台，报告成源码 gem 的 purl。",
+    "“等价 purl”的判定在规范里仍是未解决的问题，作者的 Go 库因此分成存储形式和比较形式。规范要求等价的 purl 解析成同一个规范形式，但“等价”的定义没有定论，限定符顺序只是建议，未知限定符是否参与比较也没定。simonchrz 的 pull request 给 Go 库加了 ComparisonForm，只用于相等判断和去重，应用六条规则：PyPI 名字小写并折叠、NuGet 名字和版本小写、Composer 版本去掉开头的 v、conda channel 移入限定符、OCI 命名空间并入名字、Swift registry 标识小写。Docker 的 library/ 不在其中。存储的 purl 保持原来的规范输出，否则已作为键存下的行会失效。作者的代理原来有四套“同一个包”的实现，分别用于黑名单、缓存、冷却和镜像，合并后统一使用它，此前还写过 Django 和 django 两行。在数据库里比较形式需要独立的列和索引，packages.ecosyste.ms 的批量查询对 100 个 PyPI purl 用 OR 连接规范化名字的条件要 84 秒，按生态系统分组后只要 25 毫秒。新的 ecosyste.ms purl 查询按输入顺序为每个输入返回一条，标记 matched、missing 或 ambiguous，因为以服务端规范 purl 为键的批量响应会漏掉拼写不同的输入。",
+    "VERS 要给版本排序，而规范没有定义各生态的比较规则，作者的两个库都犯过“用类 semver 比较器处理一切”的错误，结果是返回错误答案而不是报错。VERS 类型索引只注册了 npm 和 pypi 两个方案，类型文档对 15 个生态各用一句话描述，generic 类型的算法“以后再定”，所以每个方案的顺序都要从原生工具移植。Go 库把 5.2b1 解析成 5.0.0（转换失败的错误被丢弃），使 vers:pypi/<5.2b1|>=5.1 包含了 6.0.3。同一比较器还把 RubyGems 的第四段当成预发布（1.0.0 > 1.0.0.1），把 Maven 的 1.0-sp1 排在 1.0 之下，把 Debian 的 1:2.3.4-1 解析成 0.3.4-1。Alpine 曾借用 Gentoo 的比较器，让 1.0_git 等于 1.0，后来作者移植了 apk-tools 的分词器。Go 模块版本带 v，而 OSV 和 GitHub 公告不带，这是 purl 规范里未解决的问题。Go 的 vers 库为其他方案去掉 v，但 openEuler 的 rpm 版本 v1.11.1-8.oe1 里的 v 是版本的一部分，去掉后精确范围连自己的版本都不包含。opam 里 v0.17.0 合法，且排在所有以数字开头的版本之后。",
+    "VERS 的语法容易被误读，也无法表达一些原生范围，两个库因此留有未解决的 bug。vers 字符串是按版本排序的约束平铺列表，竖线不表示“与”或“或”，包含判断是把每个下界与下一个上界配对，所以 >=1.0.0|<2.0.0|>=3.0.0|<4.0.0 是两个区间。2026 年起只有规范形式有效，未排序或重复的约束必须拒绝，vers:npm/=1.2.3 是错误，相等要写成裸版本。VERS 无法写空范围或预发布策略：npm 的 1.1.2 1.2.2（空格是 AND，匹配集为空）出现在公告数据里，作者的 Go 库一度输出 vers:npm/1.1.2|1.2.2，匹配了原范围排除的两个版本，现在改为返回哨兵值，Ruby 库则抛出异常。npm 和 Composer 的 <2.0.0 是否排除 2.0.0-rc1 取决于范围的写法，Elixir 的 ~> 0.1.5 排除 0.2.0-alpha.7，而转换成的区间 >=0.1.5|<0.2.0 却包含它。外形相似的操作符在各生态含义不同：^0.0.3 在 npm 里是精确的 0.0.3，在 Dart pub 里是 >=0.0.3 <0.1.0；裸的 1.2.3 在 npm 里是精确版本，在 Cargo 里是 ^1.2.3；逗号在 Cargo、PyPI、RubyGems 是 AND，npm 里空格才是 AND；PyPI 的 <2.0 排除 2.0rc1；RubyGems 的 ~> 1.2 排除 2.0.a，Ruby 库目前包含它；Maven POM 里裸的 1.0 是可被依赖仲裁替换的软要求。复合要求目前在两个库里仍有 bug：Ruby 库把 ~> 1.2, >= 1.2.5 当成单一版本，Go 库解析正确却序列化成 vers:gem/>=1.2|>=1.2.5|<2，重新解析后范围包含 5.0.0；Ruby 库还会把 Go 写法 >= 1.0.0 < 2.0.0 当作单一下界，使范围包含 3.0.0。"
+   ],
+   "points_en": [
+    "Most of these bugs do not fail loudly. They return a successful response with wrong or missing data, such as an empty advisory list for a package that has advisories or a cache entry for a different package. A scanner reads an empty list as clean. In one example, OSV returns an empty list for the registry form of a Swift purl (pkg:swift/apple/swift-argument-parser) that SwiftPM writes. In another, the advisories service returns an empty list for a Debian build missing from its data, and that issue is open.",
+    "Percent-encoding is the first thing to break in a new implementation, and the spec text itself changed. For seven years it contradicted itself on the colon, and a 2025 survey found ten implementations writing : and four writing %3A. Version 1.x of the author's Ruby gem decoded + as a space, so golang +incompatible versions and Debian +deb12u1 versions were not found. It also wrote qualifier values back unencoded, which caused a uniqueness failure in another service after a reindex. The fix needed a major version, and ten of 5,650 real purls changed. The @ sign is also inconsistent: npm scopes must be written %40, but real input and spec tests often use pkg:npm/@babel/core, and Homebrew's openssl@3 must be written openssl%403.",
+    "Each purl type has its own rules for what counts as the same name, written as free text, and skipping them gives well-formed strings that fail lookups. PyPI names are lowercased and runs of -, _ and . become one dash, and ecosyste.ms once stored typing_extensions but generated typing-extensions in the purl. NuGet is case-insensitive, and ecosyste.ms briefly had four rows for Newtonsoft.Json. Go module paths are case-sensitive, so when the git-pkgs proxy keyed its cache on a lowercased purl it mixed up sirupsen and Sirupsen, which are different zips, and the checksum failed. The namespace and name boundary also varies: Maven uses a slash in a purl while ecosyste.ms stores a colon, so one of the author's clients got empty results for every Maven package. Docker Hub official images have an implicit library/ prefix, and nested GitHub Actions paths were collapsed into one purl.",
+    "Purl types, OSV, GitHub Advisories and packages.ecosyste.ms each use different ecosystem names, and the mapping tables go wrong. Every project of the author's that handles purls has a copy of such a table, and the copies have diverged. The git-pkgs proxy once stored one package under both gem and rubygems. A wrong entry usually gives an empty result and a success status. The Grype database uses Syft's names, so seven ecosystems returned empty results through a table with other names. OSV's batch endpoint returned a 400 for the whole batch when one ecosystem name was unknown. advisories.ecosyste.ms stores advisories under packagist, hex, pub, actions and swift, but its table of eleven purl types omits all five, so a lookup of pkg:composer/symfony/http-kernel returns a 400. Hand-written types such as pkg:rubygems, pkg:crates and pkg:go parse but are unregistered, and denylist entries written that way did not match, so the proxy served a blocked version. It now refuses them at startup.",
+    "Registry, distro and container details are often left out, so lookups go to the wrong place. A purl type implies a default registry, and anything else needs a repository_url that both sides write identically. Maven Central has two hostnames, and Cargo's lockfile records the default index as a git URL. Scanners often omit the qualifier, so a Trivy purl for an artifact on a project's own Maven repository is looked up on Central and returns 404. Containers have two types, pkg:docker and pkg:oci, and implementations parse the overlap differently. The distro qualifier appears only in examples, Trivy and syft write debian-12 while package archives use codenames, and a consumer that skips it gets every release's advisories. The deb epoch sits in the version and the rpm epoch in a qualifier. Scanners report binary packages such as libssl3 while indexes use source packages such as openssl, which Syft bridges with an upstream qualifier. A package from a third-party apt repository such as PGDG gets the same purl as Debian's own build and is matched against Debian's advisories.",
+    "When purls are made from lockfiles and manifests, many entries should not get one. Local paths, URLs and git checkouts that receive purls are sent to registry and advisory lookups. deno.json local imports became pkg:deno/.%2Fsrc%2Futils%2F, and every package in an renv.lock was given a pkg:cran purl. A package.json dependency on file:../local-lib gets pkg:npm/local-lib, which names whatever package has that name on npmjs.org, and lodash installed as my-lodash comes out as pkg:npm/my-lodash. Cargo [patch], npm overrides and go.mod replace swap the installed code while the lockfile keeps the registry's name and version. The author added a flag to mark entries as having no purl.",
+    "Manifests declare a range where a purl has a version, and mixing them up loses information. The purl version is an opaque string, so pkg:npm/lodash@^4.17.21 is valid. One git-pkgs command built that purl and derived the tarball name lodash-^4.17.21.tgz, and the repos.ecosyste.ms SBOM export puts ^7.19.6 in the CycloneDX version field. The spec offers a vers qualifier on a versionless purl for this, but what a versionless purl means is still under discussion. Dropping the version to make a map key collapsed a lockfile with debug@2.6.9 and debug@4.3.4 into one entry. One version can also map to several files, and dropping the platform qualifier turned pkg:gem/jruby-launcher@1.1.2?platform=java into the ruby gem URL, which returns 403. His Gemfile.lock parser still strips the platform from nokogiri and reports the source gem's purl.",
+    "The definition of equivalent purls is an open spec issue, and the Go library handles it by separating a stored form from a comparison form. The standard requires equivalent purls to resolve to the same canonical form, but qualifier order is only recommended and whether unknown qualifiers count is open. A pull request from simonchrz added ComparisonForm to the Go library, used only for equality and deduplication, with six rules: PyPI names lowercased and folded, NuGet names and versions lowercased, a leading v stripped from Composer versions, conda channel moved into a qualifier, OCI namespace joined onto the name, and Swift registry identities lowercased. Docker's library/ prefix is not among them. Stored purls keep the old canonical output, because a change would orphan rows already used as keys. The proxy had four separate implementations of same package, for its denylist, cache, cooldown and mirror, and now uses this one. In a database the comparison form needs its own column and index. A bulk lookup on packages.ecosyste.ms that OR-ed a normalised-name predicate for 100 PyPI purls took 84 seconds, and 25 milliseconds once grouped by ecosystem. The newer ecosyste.ms purl lookup returns one result per input in order, marked matched, missing or ambiguous, because a response keyed by the server's canonical purl drops inputs spelled differently.",
+    "VERS must order versions, but the spec does not define the ordering for each ecosystem, and the author's two libraries returned wrong answers instead of errors. The VERS type index registers only npm and pypi, the types document describes fifteen ecosystems in a sentence each, and the generic type's algorithm will be specified later. Each scheme's ordering must therefore be ported from the native tool. The author used a semver-shaped comparator for everything. In the Go library 5.2b1 parsed as 5.0.0 because a conversion error was discarded, so vers:pypi/<5.2b1|>=5.1 contained 6.0.3. The same comparator treated a RubyGems fourth segment as a prerelease, ranked Maven's 1.0-sp1 below 1.0, and read Debian's 1:2.3.4-1 as 0.3.4-1. Alpine used the Gentoo comparator, which made 1.0_git equal 1.0, until he ported the apk-tools tokenizer. Go module versions carry a leading v that OSV and GitHub advisories omit, an open purl issue. The Go vers library strips the v for other schemes, but in openEuler's rpm version v1.11.1-8.oe1 the v is part of the version, so an exact range fails to contain its own version. In opam, v0.17.0 is valid and sorts after every version starting with a digit.",
+    "VERS syntax is easy to misread and cannot express some native ranges, so both libraries still have open bugs. A vers string is a sorted flat list of constraints, and the pipes do not mean AND or OR. Containment pairs each lower bound with the next upper bound, so >=1.0.0|<2.0.0|>=3.0.0|<4.0.0 is two intervals. Since 2026 only the canonical form is valid, so unsorted or duplicate constraints are rejected, and vers:npm/=1.2.3 is an error because equality is written as a bare version. VERS has no way to write an empty range or a prerelease policy. npm's 1.1.2 1.2.2 (space means AND, so the match set is empty) appears in advisory data. The Go library once emitted vers:npm/1.1.2|1.2.2, which matches two versions the original excludes, and now returns a sentinel, while the Ruby one raises. Whether <2.0.0 excludes 2.0.0-rc1 depends on how the range is written in npm and Composer. Elixir's ~> 0.1.5 excludes 0.2.0-alpha.7, but the interval it converts to includes it. Operators that look alike differ across ecosystems: ^0.0.3 is exactly 0.0.3 in npm and >=0.0.3 <0.1.0 in Dart's pub, a bare 1.2.3 is exact in npm and ^1.2.3 in Cargo, a comma is AND in Cargo, PyPI and RubyGems while a space is AND in npm, PyPI's <2.0 excludes 2.0rc1, RubyGems' ~> 1.2 excludes 2.0.a (the Ruby library currently includes it), and a bare 1.0 in a Maven POM is a soft requirement. Compound requirements are open bugs. The Ruby library reads ~> 1.2, >= 1.2.5 as a single version. The Go library parses it correctly but serializes it as vers:gem/>=1.2|>=1.2.5|<2, which reparses as a range containing 5.0.0. The Ruby library also reads the Go range >= 1.0.0 < 2.0.0 as one lower bound, so the range contains 3.0.0."
+   ],
+   "topics": [
+    "Package URL",
+    "Software supply chain",
+    "Version ranges"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-04T21:37:42.848233+00:00"
+}
