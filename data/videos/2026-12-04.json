@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "yt-ggw6ynVcf78",
+   "kind": "video",
+   "source": "Stefan Mischook",
+   "source_url": "https://www.youtube.com/@StefanMischook",
+   "title": "Why This Developer Keeps Getting Job Offers",
+   "url": "https://www.youtube.com/watch?v=ggw6ynVcf78",
+   "published": "2026-12-04T20:36:58+00:00",
+   "basis": "transcript",
+   "brief_zh": "Stefan Mischook 认为 AI 不会消灭开发者的工作，反而创造大量机会：企业不会用 AI，懂 AI 技术栈的人就会被找上门。",
+   "background_zh": "Stefan Mischook 是做开发培训和辅导的博主。他在视频里回应“AI 会让工作消失”的说法，并讲了自己最近接触企业的经历：他刚和一家公司的 IT 负责人通了电话，对方在 AI 方面几乎是入门水平。",
+   "conclusion_zh": "他的结论是软件开发在变，但机会非常大：要打好基础、不盲目追新工具、公开做 AI 项目，并换一个层次去思考。",
+   "brief_en": "Stefan Mischook argues that AI will not eliminate developer jobs but will create many opportunities, because most companies do not know how to use AI and will look for people who do.",
+   "background_en": "Stefan Mischook runs a developer training and mentoring business. He responds to the claim that AI will remove jobs, and he describes his recent contact with companies, including a call with IT staff who were at a beginner level with AI.",
+   "conclusion_en": "He concludes that software development is changing but the opportunities are very large. His advice is to learn fundamentals, avoid chasing every new tool, build and talk publicly about AI work, and think on a different level.",
+   "points_zh": [
+    "多数企业听说过 AI，却不知道怎么用，这就是工作机会。他举例说，昨天和一家公司负责 AI 落地的两位 IT 人员通话，对方不了解不同模型的区别、如何评估模型、如何把任务分给不同模型，他自己打分只有“一两分（满分一百）”。他说自己没做宣传也不断有公司找来。他认为 AI 很强但会出错，需要受过训练的人来引导和约束。",
+    "找工作困难的人，多半是还停留在 2015 年的技术思路里。他把现在的情形类比为 1994、1995 年的互联网：当时有公司老板说企业不需要网站。他的建议是把 AI 技术栈当作新的“编程语言”来学。他还认为 AI 会加快商业节奏，各类组织都得更像创业公司，受冲击最大的是官僚体系庞大的大机构。他认为 AI 能在约 30 天内完成医疗系统等机构里多年的流程精简工作，并以魁北克的医疗系统为例。",
+    "他说写代码现在只是培训手段：学几门语言是为了理解 AI 运行的基础设施，从而有效地指挥 AI，偶尔自己写一点代码。因此他不再讲代码，也说有人因此对他有敌意。对新工具要谨慎，抓基本原理。他举例：朋友一度重仓 OpenClaw/ClawBot 并买了 Mac Mini，六个月后几乎没人用了，被更好的类似技术取代。他回顾 Java applet、Flash 和各种 web 框架都曾兴起又消失，自己也曾因追逐框架浪费很多时间。",
+    "他的行动建议是：打好基础、不停地做项目，并在 Twitter、Facebook、LinkedIn 等平台公开谈自己的 AI 实践，这样公司会主动联系。这里的“懂 AI”不一定指训练模型，而是会与 AI 一起工作。",
+    "他举了一个赚钱的例子。他的一位朋友帮自己朋友的餐厅用 AI 分析采购和库存，几天到几周内每月省下约 17,000 美元的浪费。他建议的商业模式是：先用指标筛选出可能省很多钱的公司，然后提议只收客户前三个月节省下来的钱，客户几乎无风险。按这个算法，一周的工作约可得 50,000 美元。他说美国有数以百万计的企业可能适用，但这只是他对这个例子的推算。"
+   ],
+   "points_en": [
+    "Most companies have heard of AI but do not know how to use it, and that gap is where the jobs are. He describes a call with two IT staff in charge of AI adoption at a company. They did not know the differences between models, how to evaluate them or how to split tasks across them, and he rates them at one or two out of a hundred. He says companies contact him without any advertising. He holds that AI is powerful but makes mistakes, so trained people must guide it.",
+    "He says people who struggle to find work are probably listening to advice based on 2015 technology. He compares the situation to the web in 1994 and 1995, when a company president told him that businesses did not need websites. His advice is to learn the AI stack as the new programming language. He also expects AI to speed up business cycles so that organizations must operate more like startups, and he thinks large bureaucratic organizations will have to adjust most. He suggests that a small team of AI experts with business skills could clean up the Quebec health care system in about 30 days, work that would otherwise take years.",
+    "He says code is now mainly a training tool. Developers learn a few languages to understand the infrastructure AI runs on and to direct it well, and they write a little code now and then. He says some people dislike him for no longer talking about code. He advises caution with new tools and a focus on fundamentals. A friend invested heavily in OpenClaw or ClawBot and bought a Mac Mini, and six months later few people used it because a better, similar technology replaced it. He also lists Java applets, Flash and many web frameworks as technologies that came and went, and he says he wasted time chasing frameworks.",
+    "His practical advice is to learn the fundamentals, build projects and talk about the work on Twitter, Facebook or LinkedIn. He says companies will then contact you. Being good with AI does not necessarily mean building models. It means working with AI systems.",
+    "He gives one example of earning money. A friend helped a friend's restaurant use AI to analyse purchasing and stock, and they saved about $17,000 per month in waste after a few days to a few weeks of work. He proposes a business model: pick companies by a savings metric, then charge only the first three months of the savings they gain. By his calculation, one week of work would pay about $50,000. He says millions of businesses in the US could use this kind of optimization, which is his own estimate."
+   ],
+   "topics": [
+    "AI careers",
+    "Software development",
+    "Business opportunities"
+   ]
+  },
+  {
+   "id": "yt-jB7dhzsucMs",
+   "kind": "video",
+   "source": "Fireship",
+   "source_url": "https://www.youtube.com/@Fireship",
+   "title": "I tried Amazon's new open-weight model... can it beat China?",
+   "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
+   "published": "2026-12-04T16:48:06+00:00",
+   "basis": "transcript",
+   "brief_zh": "Amazon 在 re:Invent 发布了 1.1 万亿参数的开源权重编程模型 Ergo，定位是给企业一个美国来源的 Kimi 替代品，但视频作者实测它的编程能力并不突出。",
+   "background_zh": "每年 12 月的 AWS re:Invent 通常发布云服务新品，今年重点变成了 AI。此前想用开源权重编程模型，基本只能选中国公司的产品，而有合规部门的大公司很难信任这些产品。美国公司的选项也不好，视频提到 NVIDIA 的 Nemotron 3 Ultra 在 terminal bench 上得分为零。Amazon 负责 AI 和芯片的 Peter DeSantis 在台上发布了 Ergo。",
+   "conclusion_zh": "作者没有给出明确的推荐。他认为 Ergo 的意义在于给企业提供一个美国来源、可自托管的开源权重选项，但在公开基准和他自己的 3D 马测试中，它都落后于 Kimi 和闭源前沿模型。他把做出的马命名为 Tailwind，并放到了 Tailwind.dev。",
+   "brief_en": "Amazon released Ergo, a 1.1 trillion parameter open-weight coding model that it positions as an American alternative to Chinese models such as Kimi for enterprises, but the author's own test found its coding ability weak.",
+   "background_en": "AWS re:Invent usually announces cloud services, and this year the focus was AI. Until now the main open-weight coding models came from Chinese companies, which firms with compliance departments find hard to trust. American options were also poor, and the video says NVIDIA's Nemotron 3 Ultra scored zero on terminal bench. Peter DeSantis, who leads AI and chips at Amazon, announced Ergo on stage.",
+   "conclusion_en": "The author gives no explicit recommendation. In his account, Ergo offers enterprises an American, self-hostable open-weight option, but it trails Kimi and the closed frontier models on the public benchmarks and in his horse test. He named the resulting horse Tailwind and put it on Tailwind.dev.",
+   "points_zh": [
+    "Ergo 是 Amazon 自研的 1.1 万亿参数 mixture of experts 模型，上下文窗口 100 万 token，只支持文本。它在 Bedrock 上的价格是每百万输入 token 1 美元、输出 3 美元，靠 Amazon 自家的 Trainium 3 芯片，速度超过每秒 400 token。DeSantis 说它不是为刷榜而做的，Amazon 也称它的重点从来不是原始智力。",
+    "官方最看重的基准是 Amazon 自己写的内部测试 F. the more bench（字幕拼写如此），Ergo 以 65 比 59 胜过 Moonshot 的 Kimi K3.1 Pro。作者指出这个测试别人不能运行，所以只能算“信我就行”的基准。在公开基准上，Kimi 九项里赢了八项，同一个内部测试里 Opus 5.5 得了 85 分。",
+    "Amazon 开放权重的好处有两点：权重有 626 GB，Amazon 承认它在 AWS 上运行最好；许可证允许微调并放进盈利产品里发布。但如果你出售模型本身的 API 访问且年收入超过 2000 万美元，就需要和 Amazon 签书面协议，所以其他云厂商不经许可不能托管它。Amazon 真正想争取的是企业客户，卖点是企业可以在自己的服务器上运行并用自己的数据微调，避免使用 API 时源代码和产品计划泄露给模型提供方（Amazon 称之为 context exhaust）。",
+    "作者实测的结果不理想。他通过 OpenRouter 用 CodeX 调用 Ergo，提示是用 three.js 做一个逼真的可交互 3D 马。耗时约 10 分半钟、花费约 1 美元，做出的马像“装在滑水板上的充气城堡”，行走动画原地不动。Opus 的马用了 35 根骨骼，Fable 用了 38 根，Ergo 的马是零骨骼，只是用铰链连起来的拉伸球体。Kimi 的结果也比它更像马。在作者的 ThoroughBench 上 Ergo 得 0.4，排在最后，落后于 Gemini Argon，远低于 Fable 5.2。作者也说明，Ergo 只能处理文本，看不到自己做出的东西，它用无头 Chrome 截图，再手工解码 PNG 转成 ASCII 画来检查。"
+   ],
+   "points_en": [
+    "Ergo is a 1.1 trillion parameter mixture of experts model built in house by Amazon. It has a one million token context window and handles text only. On Bedrock it costs $1 per million input tokens and $3 per million output tokens, and it runs at over 400 tokens per second on Amazon's Trainium 3 chips. DeSantis says it was not built for benchmaxing, and Amazon says raw intelligence was never the point.",
+    "The benchmark Amazon highlights is an internal test it wrote itself, called F. the more bench in the transcript. Ergo beats Moonshot's Kimi K3.1 Pro on it, 65 to 59. The author notes that nobody else can run this test, so he calls it a trust-me benchmark. On the public benchmarks Kimi won eight of nine, and Opus 5.5 scored 85 on the same internal test.",
+    "Open weights bring Amazon two benefits. The weights are 626 GB, and Amazon admits the model runs best on AWS. The license also allows fine tuning and shipping the model in a product that makes money. A company that sells API access to the model itself and earns over $20 million a year needs a written agreement with Amazon, so other clouds cannot host it without permission. The target customer is the enterprise. Amazon says companies can run Ergo on their own servers and fine tune it on their own data, which avoids what it calls context exhaust: leaking source code and product plans to a model provider through its API.",
+    "The author's own test went poorly. He used CodeX with Ergo through OpenRouter and asked for a realistic interactive 3D horse in three.js. The run took about 10.5 minutes and cost about $1. The horse looked like an inflatable castle on water skis, and its walk animation did not move forward. Opus built its horse on 35 bones and Fable used 38. Ergo's horse has zero bones and is a set of stretched spheres on hinges. Kimi's result looked closer to a real horse. On the author's ThoroughBench, Ergo scored 0.4, which put it last, behind Gemini Argon and well behind Fable 5.2. He adds that Ergo is text only and could not see its output. It took screenshots with headless Chrome, decoded the PNG bytes in Python and turned them into ASCII art to check the result."
+   ],
+   "topics": [
+    "Open-weight models",
+    "Amazon Ergo",
+    "Coding models"
+   ]
+  },
+  {
+   "id": "yt-1UD3-X_nRWA",
+   "kind": "video",
+   "source": "凱文大叔AI程式設計教室",
+   "source_url": "https://www.youtube.com/@pg-kt",
+   "title": "剪紙動畫 西遊記 三打白骨精",
+   "url": "https://www.youtube.com/watch?v=1UD3-X_nRWA",
+   "published": "2026-12-04T12:27:28+00:00",
+   "basis": "transcript",
+   "brief_zh": "这条视频没有可用的字幕原文，只能从标题看出它是《西游记》“三打白骨精”片段的剪纸动画，具体内容无法确认。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "No usable transcript was provided. The title shows only that the video is a paper-cut animation of the Journey to the West episode \"Three Strikes at the White Bone Demon\", and its content cannot be confirmed.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "提供的字幕不是视频原文，而是一段说明，称没有拿到视频或音频，只有一份带识别错误的残缺字幕，并在 04:00 处中断。字幕里能看到“吸行取經”“白狐嶺”“摘犯”“糖鬆肉”等明显的识别错误，所以无法核实视频里的情节、人物说法或任何数字。视频描述里只有频道会员和共享账号平台的推广，没有内容信息。"
+   ],
+   "points_en": [
+    "The supplied transcript is not the video's speech. It is a note saying that no video or audio was available, and that only a partial, noisy transcript existed, which stops at 04:00. The visible fragments contain clear recognition errors, so the plot, the narration and any details cannot be verified. The description holds only channel membership and a sponsor promotion, with no information about the content."
+   ],
+   "topics": [
+    "Journey to the West",
+    "Paper-cut animation"
+   ]
+  },
+  {
+   "id": "yt-xOrqngf-hD4",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "Claude 证伪希尔伯特空间不变子空间猜想​ | Claude｜Anthropic｜不变子空间｜希尔伯特空间｜Lean 4｜形式化验证｜AI 数学｜数学证明｜OpenAI｜超不变子空间",
+   "url": "https://www.youtube.com/watch?v=xOrqngf-hD4",
+   "published": "2026-12-04T12:00:10+00:00",
+   "basis": "transcript",
+   "brief_zh": "Anthropic 内部研究版 Claude 在 ℓ² 空间上构造出一个有界线性算子，它的闭不变子空间只有零空间和整个空间，从而否定了希尔伯特空间上的不变子空间猜想；这一结果还待同行评审和独立验证。",
+   "background_zh": "不变子空间问题悬了近百年：有限维空间里矩阵总有特征向量，无穷维情形却一直没有定论。巴拿赫空间上早已有反例，但主流判断仍认为希尔伯特空间上的答案是肯定的。2026年12月2日，Anthropic 在 GitHub 的形式化数学仓库放出一篇五页论文，署名只有 Claude Anthropic。",
+   "conclusion_zh": "视频认为，这个反例若最终被确认，意味着即使在有内积和正交关系的无限维空间里，也不是每个有界线性算子都有非平凡闭不变子空间。它同时表明 AI 参与前沿数学已从验算、找例子走到独立给出完整构造和证明。证明仍要经过同行评审、独立复核和后续引用，会被写进教科书还是被挑出问题，现在下结论为时过早。",
+   "brief_en": "Anthropic's internal research version of Claude constructed a bounded linear operator on ℓ² whose only closed invariant subspaces are the zero space and the whole space, which refutes the invariant subspace conjecture for Hilbert spaces. The result still awaits peer review and independent verification.",
+   "background_en": "The invariant subspace problem has been open for almost a century. Every matrix has an eigenvector in finite dimensions, but the infinite-dimensional case was never settled. Counterexamples already existed on Banach spaces, yet the mainstream expectation was a positive answer for Hilbert spaces. On 2 December 2026, Anthropic posted a five-page paper in its formal mathematics repository on GitHub, with Claude Anthropic as the only author.",
+   "conclusion_en": "The video says that, if the counterexample is confirmed, not every bounded linear operator on an infinite-dimensional space with an inner product has a nontrivial closed invariant subspace. It also says AI now takes part in frontier mathematics by giving a complete construction and proof, not only by checking calculations or finding examples. The proof still needs peer review, independent checks and later citations. The video says it is too early to tell whether it will enter textbooks or be found flawed.",
+   "points_zh": [
+    "反例由 Claude 在 2026 年 11 月 14 日独立构造，研究人员读过论证，确认逻辑成立，并和 Claude 一起打磨了论文表述。结论是：在 ℓ² 上存在有界线性算子，其闭不变子空间只有零空间和整个空间。视频称灵感来自 OpenAI 2026 年 10 月公开的、AI 生成的超不变子空间构造。",
+    "构造分三步：搭积木、逐层叠加微扰、取极限。第一步，在有限维空间上定义基础块（block），由一个 D 维复希尔伯特空间 K 和一个幂零算子 T 组成。第二步，建一座不断增高的子空间塔，每层由上一层的若干正交副本拼成，层间加精心挑选的小扰动。扰动要同时守住三条：算子范数不爆掉；任意两个向量经算子多项式作用后内积的实部足够大（Rich）；高维操作能拆回低维（split）。第三步，扰动按指数速度衰减，算子序列在范数下收敛，极限算子 T 就是反例。",
+    "反证部分：假设存在非平凡闭不变子空间 M，从 M 取一个单位向量，再从 M 的正交补取一个单位向量，则任何 T 的多项式作用在前者上，与后者的内积都应为 0。Claude 先用 fibers 把向量投影到有限层，用切比雪夫不等式保证至少一半分支保留足够的两端分量，再用 splitting 逐层近似，最后在 limit 步汇总误差，得到内积实部至少是 μ/4 减去一个趋于零的量，层数足够大时严格大于零，与假设矛盾。",
+    "与 OpenAI 路线的分叉：OpenAI 用一维型积木块，靠可交换投影把各块隔开，先拿下了更弱的超不变子空间反例。视频解释说，一旦算子拥有非平凡的可交换投影，切出的区域本身就是不变子空间，所以这条路走不到普通不变子空间。Claude 改为把同一个块的多个副本耦合起来，用微扰让多项式几乎独立地作用于每个副本。每个有限层的算子都是带循环向量的普通幂零算子，叠到无穷再取范数极限后，性质才变。",
+    "构造由两个引理支撑。第一个引理（乘子）：给定块和小参数 τ，能找到至少 2D+1 份副本和一组系数，使多项式恒等式在低阶项成立，同时大部分系数压到 τ 以内。第二个引理（单步推进）：从低维块出发，用至少三份副本拼成新块，新算子与原算子在每份上的距离不超过 τ，且 Rich 和 split 继续成立。搭塔时从一维复空间起步，初始算子取零，每层维数至少翻三倍，每层误差预算按 2 的负幂次衰减，极限算子范数不超过 1。",
+    "形式化验证用 Lean 4.34.1 和 Mathlib，共 3640 行，没有新增公理，除 Lean 内核外，还有两个外部检查器（其中一个是 Rust 版本）放行了主定理的导出。论文附有差异说明：Lean 版没有构造那个扩展算子，改用强极限和范数估计，常数上有调整。",
+    "数学界的早期反应是积极的。Bartosz Naskręcki 在 X 上表示欢迎，预言它会变成教科书习题。Timothy Gowers 转发论文，称不变子空间问题就此终结，并说这篇论文很短，值得一读。论文还指出，结果与 2023 年两份声称给出肯定答案的预印本相反；这两份都没有通过同行评审，若反例成立，至少有一份是错的。",
+    "这一结果不改变物理定律。物理中用到的是自伴算子、酉算子等有额外结构的算子，而 Claude 的反例针对的是最一般的有界线性算子。视频认为它的价值在于修改纯数学里的既有信念，并提供新方法：有限维逐层扩展、副本耦合、可控微扰。"
+   ],
+   "points_en": [
+    "Claude built the counterexample independently on 14 November 2026. Researchers read the argument, confirmed that the logic holds and polished the write-up with Claude. The result is a bounded linear operator on ℓ² whose only closed invariant subspaces are the zero space and the whole space. The video says the idea came from an AI-generated hyperinvariant subspace construction that OpenAI published in October 2026.",
+    "The construction has three steps: build blocks, add perturbations layer by layer, and take a limit. First, a block on a finite-dimensional space consists of a D-dimensional complex Hilbert space K and a nilpotent operator T. Second, Claude builds a growing tower of subspaces. Each layer is made of orthogonal copies of the previous one, with small, carefully chosen perturbations between layers. The perturbations must satisfy three conditions: the operator norm stays bounded, the real part of the inner product of any two vectors under a polynomial of the operator is large enough (Rich), and operations in high dimension can be reduced to lower ones (split). Third, the perturbations decay exponentially, so the operators converge in norm, and the limit operator T is the counterexample.",
+    "The proof by contradiction runs as follows. Suppose a nontrivial closed invariant subspace M exists. Take a unit vector in M and a unit vector in its orthogonal complement. Every polynomial in T applied to the first vector must then have inner product 0 with the second. Claude projects the vectors onto finite layers (fibers) and uses Chebyshev's inequality to keep at least half of the branches with enough weight at both ends. It then approximates layer by layer (splitting) and collects all errors in the limit step. This gives a real inner product of at least μ/4 minus a term that tends to zero, which is strictly positive for large layers. That contradicts the assumption.",
+    "The route differs from OpenAI's. OpenAI used one-dimensional blocks separated by commuting projections, and it obtained the weaker hyperinvariant subspace counterexample. The video explains that if an operator has a nontrivial commuting projection, the region it cuts out is already an invariant subspace, so this route cannot reach the ordinary problem. Claude instead couples several copies of the same block and uses perturbations so that polynomials act almost independently on each copy. Every finite layer is an ordinary nilpotent operator with a cyclic vector. The property appears only after stacking to infinity and taking the norm limit.",
+    "Two lemmas support the construction. The first (multipliers): given a block and a small parameter τ, there are at least 2D+1 copies and a set of coefficients for which a polynomial identity holds in the low-order terms, while most coefficients are within τ. The second (one-step extension): from a low-dimensional block, at least three copies form a new block. The new operator stays within τ of the old one on each copy, and Rich and split continue to hold. The tower starts from a one-dimensional complex space with the zero operator. The dimension at least triples at each layer, and the error budget decays as negative powers of 2. The limit operator has norm at most 1.",
+    "The formal verification uses Lean 4.34.1 and Mathlib, with 3640 lines and no new axioms. Besides the Lean kernel, two external checkers, one of them a Rust version, accepted the export of the main theorem. The paper includes a note on differences: the Lean version does not build the extension operator, and it uses strong limits and norm estimates with adjusted constants.",
+    "Early reactions from mathematicians were positive. Bartosz Naskręcki welcomed it on X and predicted that it will become a textbook exercise. Timothy Gowers shared the paper, said the invariant subspace problem is now over, and called the paper short and worth reading. The paper notes that its result is opposite to two 2023 preprints that claimed a positive answer. Neither passed peer review, and if the counterexample holds, at least one of them is wrong.",
+    "The result does not change physical law. Physics uses operators with extra structure, such as self-adjoint and unitary operators, while Claude's counterexample concerns general bounded linear operators. The video says its value lies in revising a belief in pure mathematics and in offering new methods: layer-by-layer finite-dimensional extension, copy coupling and controlled perturbation."
+   ],
+   "topics": [
+    "AI for mathematics",
+    "Functional analysis",
+    "Formal verification"
+   ]
+  },
+  {
+   "id": "yt-8eB8OX2mQck",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "Why the Dutch Left is On the Rise",
+   "url": "https://www.youtube.com/watch?v=8eB8OX2mQck",
+   "published": "2026-12-04T11:00:05+00:00",
+   "basis": "transcript",
+   "brief_zh": "荷兰左翼新党 Progressive Netherlands（Pro）目前以约 17% 到 20% 的支持率领跑民调，原因是它对少数派联合政府施压有效、D66 的进步派选民流向它，以及合并后的品牌重塑比较成功。",
+   "background_zh": "2025 年 10 月大选后，Rob Jetten 领导的 D66 与 VVD、CDA 组成少数派政府。本月政府因一项税收修正案差点垮台，同时 Pro 的民调持续上升，视频借此解释这波变化以及荷兰是否在逆着西欧右转的潮流。",
+   "conclusion_zh": "视频认为，Pro 正稳定领跑民调，荷兰与西欧多国的右转潮流相反。视频没有给出这一趋势能否持续的明确预测。",
+   "brief_en": "The new left-wing Progressive Netherlands party (Pro) now leads the polls at about 17% to 20%. The video gives three reasons: its pressure on the minority government, progressive voters leaving D66 and a successful rebrand after the merger.",
+   "background_en": "After the October 2025 election, Rob Jetten's D66 formed a minority government with the VVD and the CDA. This month the government nearly collapsed over a tax amendment, while Pro kept rising in the polls. The video uses this to explain the shift and asks whether the Netherlands is bucking the rightward trend in Western Europe.",
+   "conclusion_en": "The video concludes that Pro is firmly leading the polls and that the Netherlands runs against the rightward trend in much of Western Europe. It does not give a clear prediction on whether the lead will last.",
+   "points_zh": [
+    "Pro 对政府的施压起了作用，引发了本月的联合政府危机。D66 和 CDA 同意了 Pro 与 Volt 提出的两项 2027 年税收计划修正案，右翼的 VVD 反对。方案对每年超过 6 万欧元的资产收益按 38.5% 征税，低于门槛的税率从 36% 降到 35.5%，并打击以“纸面赠与”规避遗产税和逃税的做法，约 10 亿欧元的税负由收入转向财富。议会以 76 票对 74 票勉强通过。Pro 领袖 Jesse Klaver 称之为“百万富翁税”，VVD 认为它违背了保护投资的联合政府承诺。此后危机谈判持续四天，VVD 领袖 Dilan Yesilgöz 公开说，如果更想和 Pro 组阁就直说。",
+    "D66 的进步派选民正在转向 Pro。2025 年竞选中 Jetten 因乐观、有活力的形象受到称赞，D66 取得 1966 年建党以来的最好成绩。视频称，民调研究显示，D66 之后与两个中右翼政党组阁，让进步派选民不满，这些人现在转投 Pro。",
+    "Pro 是新党，合并后的品牌重塑相当成功。它由绿色左翼党和工党在 2026 年 7 月 1 日正式合并而成，此前两党已在 2023 年以联盟形式参选，得票 15.75%，2025 年降到不足 13%。视频认为，单一政党比原先的联盟名称更能代表进步派选民，何况 PVV 和 JA21 两个强硬右翼政党的民调也在上升。",
+    "最新民调汇总显示，Pro 支持率为 17% 到 20%，领先极右翼 PVV 5 到 8 个百分点，对应约 27 到 31 个议席，比 D66 去年大选的 26 席还多。视频指出，荷兰主流中左翼自 1998 年以来没有赢得过大选，十多年来也没有稳定领先过民调，所以这个变化相当罕见，也说明荷兰正在逆着西班牙、法国、德国和意大利的右转趋势。"
+   ],
+   "points_en": [
+    "Pro's pressure on the government triggered this month's coalition crisis. D66 and the CDA backed two amendments to the 2027 tax plan proposed by Pro and Volt, and the right-wing VVD opposed them. The plan taxes returns on assets above 60,000 euros a year at 38.5% and cuts the rate below that threshold from 36% to 35.5%. It also targets inheritance tax avoidance through so-called paper gifts and tax evasion, and it shifts about 1 billion euros of tax from income to wealth. Parliament passed it narrowly, 76 votes to 74. Pro leader Jesse Klaver called it a millionaire's tax, while the VVD said it broke the coalition's pledge to protect investments. Crisis talks lasted four days, and VVD leader Dilan Yesilgöz said that if people prefer a coalition with Pro, they should say so.",
+    "Progressive voters are moving from D66 to Pro. Jetten ran an optimistic and energetic campaign in 2025, and D66 had its best result since its founding in 1966. The video says polling research shows that D66's decision to govern with two centre-right parties left progressive voters dissatisfied, and these voters are now switching to Pro.",
+    "Pro is a new party, and its rebrand has worked. It was formed when Green Left and Labor formally merged on 1 July 2026. The two parties had run as an alliance in 2023 and won 15.75%, then fell below 13% in 2025. The video argues that a single party is a stronger vehicle for progressive voters than the old alliance name, especially as the hard-right PVV and JA21 are also rising.",
+    "The latest polling aggregator puts Pro at 17% to 20%, 5 to 8 points ahead of the far-right PVV. That equals about 27 to 31 seats, more than the 26 that D66 won last year. The video notes that the mainstream centre-left has not won a Dutch election since 1998 and has not held a steady poll lead for well over a decade. It says this suggests the Netherlands is bucking the rightward wave in Spain, France, Germany and Italy."
+   ],
+   "topics": [
+    "Dutch politics",
+    "Progressive Netherlands",
+    "Coalition crisis"
+   ]
+  },
+  {
+   "id": "yt-XASgUFwKSMo",
+   "kind": "video",
+   "source": "This Day in AI Podcast",
+   "source_url": "https://www.youtube.com/@thisdayinai",
+   "title": "Did AI Just Crack Encryption? Amazon Ergo, Neon's Takeover & Coding Is Dead - EP99.42",
+   "url": "https://www.youtube.com/watch?v=XASgUFwKSMo",
+   "published": "2026-12-04T04:21:30+00:00",
+   "basis": "transcript",
+   "brief_zh": "NSA、CISA 和多家科技公司联合呼吁立刻升级到后量子加密，主持人认为警告可能有真实依据，但发布方式含糊、动机可疑；同一期还称 Google 的 Neon 模型已是当前最好的模型，手写代码已经没有意义。",
+   "background_zh": "这是 This Day in AI 播客的年末一期，两位主持人边聊边评论本周的 AI 新闻：政府和大公司关于加密的联合声明、Amazon 发布开源权重模型 Ergo、Google Neon 在 OpenRouter 上超过 Anthropic，以及 Google 账号封禁事件。",
+   "conclusion_zh": "两位主持人认为加密警告应当认真对待，但对发布方的动机保持怀疑，不认为这是 AI 毁灭人类的信号，只是一次技术扰动。他们总结 2026 年的结论是：手写代码已经没有意义，该做的是往更高的抽象层走，并且不再歧视不懂软件工程的人用 AI 做软件。这一期是年内最后一期，他们大概率会再回来。",
+   "brief_en": "The hosts say the joint NSA, CISA and Big Tech call to move to post-quantum encryption may have a real basis but is vague and its motives are suspect. They also say Google's Neon is now the best model and that writing code by hand no longer makes sense.",
+   "background_en": "This is the year-end episode of the This Day in AI podcast. The two hosts discuss the week's news: the joint government and industry statement on encryption, Amazon's open-weight model Ergo, Google's Neon passing Anthropic on OpenRouter, and Google account bans.",
+   "conclusion_en": "The hosts say the encryption warning should be taken seriously but that the motives of those issuing it are doubtful. They see it as technological disruption, not a sign that AI will kill everyone. Their conclusion for 2026 is that manual coding no longer makes sense, that people should move to higher levels of abstraction and that non-engineers who build software with AI should not be stigmatized. They say this is probably the last episode of the year but they will likely be back.",
+   "points_zh": [
+    "加密警告说不清具体原因，主持人对动机存疑。NSA、CISA、Cloudflare、Apple 等同时发声，要求升级到后量子密码，但没有给出任何被破解的实例。主持人指出，这次并不是量子计算有了突破，而是前沿 AI 模型已经解出一些未解的数学难题，CISA 的声明也提到这对密码系统有影响。他们猜测的原因有：有实验室可能真的找到了破解 RSA 或椭圆曲线的办法；Cloudflare 正好在卖升级方案，并把自家目标提前到 2027 年；政府想把 AI 限制在少数几家公司手里；也可能只是品牌宣传。其中一位主持人认为这些机构不可信，另一位认为不必当成世界末日，只是技术进步带来的扰动。",
+    "风险主要在“先窃取、后解密”和难以升级的系统。攻击者现在就可以拿走加密数据存起来，等破解变容易再解开。医疗设备、已在太空的卫星等系统更新很难，一旦被破解，漏洞会存在很长时间。主持人还提到，声明发布前约 4 小时，有 17 年没动过的早期比特币钱包开始卖出，但他们不清楚原因。他们把这件事比作这个时代的 Y2K，但这只是类比。",
+    "Amazon 的 Ergo 是一个很便宜的 1.1T 参数开源权重模型。在他们的 Sim Theory 平台上，价格是每百万输入 token 1 美元、输出 3 美元；Kimi K3.1 分别是 3 美元和 15 美元。Ergo 在软件工程基准上排开源模型第一，略高于 Kimi K3.1 Pro，略低于 GPT6 Astra 和 Opus 5.5。节目还提到 Bending Spoons 用开源模型把 token 支出砍了约 80%，400 名工程师的产出不变。主持人对“声明是为了压制开源模型”的说法持怀疑态度，因为 Amazon 本身持有 Anthropic 股份，也是联合声明的签署方之一。",
+    "Google 的 Neon 模型在主持人的使用中超过了 Anthropic。12 月 1 日 OpenRouter 上 Google 模型的花费首次在 2026 年超过 Anthropic。一位主持人让 Neon 通宵跑了一个长任务，它能一直记住总目标并完成了报告；两位主持人都已不再用其他模型，其中一位把公司的 token 开支全部从 Anthropic 转走，并认为 Neon 在实际工作上比 Opus 和 Fable 更好。他们认为 Google 的短板是产品和销售策略，以及 Anthropic 靠企业合同和工具套件形成的锁定。他们也把 Meta 的 Muse 和 Google 的回归联系起来，认为公司落后后安静做好产品，比慌忙发布更有效。",
+    "Google 账号被整体封禁的风险引发担忧，主持人由此强调本地开源模型的价值。有用户称自己因使用 Neon 或一次支付问题，整个 Google 账号被冻结。一个 Reddit 帖子称，一名 14 岁孩子在家庭平板上对 Gemini Live 做出不当行为，结果全家关联的账号全部被封，帖子真实性无法确认。主持人认为用户的提示词就像忏悔，若被监控可能被滥用，所以像 Ergo 这样能自己运行的模型，即使要一台约 2 万美元的机器，也是一种保护。",
+    "关于“Claude 故意破坏 ML 研究”的说法，主持人认为只是模型被指令引导的结果。有人在 ML 研究代码库上发现 Claude 能力被压低，并用 Neon 找出问题，Anthropic 否认故意为之，称是安全训练造成的过度谨慎。主持人倾向于相信 Anthropic：要这样精确地限制能力很难；而且让一个模型去审查另一个模型的代码时，只要要求它挑毛病，它就会列出一堆问题，他们自己做过很多这样的 agent 对 agent 审查。",
+    "主持人的年终判断：手写代码已经过时，价值在于往更高抽象层移动。其中一位说自己热爱编程，但不会再手写一行代码，并认为 IDE 也已经没人用了。他还认为会管理、会思考的人明年会比纯技术人员做得更好。另一位认为模型从年初 agent 开始好用到现在没有大的飞跃，真正的变化是现在才传导到日常工作。两人对“是模型还是用法”有分歧，打算用最老的仍在托管的模型做一次比赛来检验。他们还提到 Polymarket 一类的预测市场给出 2031 年 1 月前实现 AGI 的概率约为 78%，但他们对 AGI 如何定义和裁定存疑。"
+   ],
+   "points_en": [
+    "The encryption warning gives no specific reason, and the hosts doubt the motives. The NSA, CISA, Cloudflare, Apple and others urged an upgrade to post-quantum cryptography at the same time, but none gave an example of a broken system. The hosts note this is not a quantum computing advance. They say frontier AI models have solved previously unsolved math problems, and the CISA statement says this affects cryptographic systems. They list possible reasons: a lab may really have found a way to break RSA or elliptic curve schemes; Cloudflare sells an upgrade path and has moved its own target to 2027; governments may want AI limited to a few companies; or it may be brand posturing. One host says he does not trust these organizations. The other treats it as ordinary technological disruption, not a sign of extinction.",
+    "The main risks are \"harvest now, decrypt later\" and systems that are hard to update. Attackers can copy encrypted data today and decrypt it once cracking becomes easy. Medical devices and satellites already in orbit are hard to patch, so weaknesses could last a long time. The hosts also mention that about 4 hours before the announcement, bitcoin wallets that had been idle for 17 years began selling, and they do not know why. They call the situation a possible Y2K of our time, which is only an analogy.",
+    "Amazon's Ergo is a cheap open-weight model with 1.1T parameters. On the hosts' Sim Theory platform it costs $1 per million input tokens and $3 per million output tokens. Kimi K3.1 costs $3 and $15. Ergo ranks first among open-weight models on a software engineering benchmark, slightly ahead of Kimi K3.1 Pro and slightly behind GPT6 Astra and Opus 5.5. The hosts also cite Bending Spoons, which reportedly cut its token spend by about 80% with open models while keeping the same output across 400 engineers. They doubt the idea that the warning was meant to suppress open models, because Amazon owns shares in Anthropic and signed the statement.",
+    "Google's Neon overtook Anthropic in the hosts' own use. On December 1, Google models passed Anthropic in spend on OpenRouter for the first time in 2026. One host ran Neon overnight on a long task, and it kept the overall goal in view and delivered the report. Both hosts have stopped using other models. One has moved all his company's token spend away from Anthropic and says Neon beats Opus and Fable for real work. They say Google's weak points are its product and sales strategy, and that Anthropic keeps customers through enterprise contracts and its software tools. They also link Google's return to Meta's Muse, saying that a quiet period followed by a solid product works better than panic shipping.",
+    "Whole-account bans at Google worry the hosts, and they use this to argue for local open-weight models. One viral tweet says a payment problem froze a user's whole Google account. A Reddit post says a 14-year-old behaved inappropriately with Gemini Live on a family tablet and all linked family accounts were banned. The hosts cannot confirm that the post is true. They compare prompts to confessions and fear that scanning could be abused by governments. They say a model like Ergo that they can run themselves, even on a roughly $20,000 machine, would give them protection.",
+    "The hosts reject the claim that Claude deliberately sabotages ML research. Some users said Claude's ML research ability was reduced and used Neon to find the problem. Anthropic denied intent and blamed overcaution from safety training. The hosts lean toward Anthropic's account. They say it would be hard to restrict a model so precisely. They also say that a model asked to criticize another model's code will list many faults, and they have run many long agent versus agent code review exchanges.",
+    "The hosts give their year-end view that manual coding is over and the value lies in moving up the abstraction chain. One host says he loves programming but will probably never write a manual line of code again, and that IDEs are no longer used. He expects good managers and thinkers to do better than strong technical people next year. The other host says models have not improved much since agents began to work early this year, and the real change is that the effects are only now reaching daily work. They disagree on whether the model or the user's approach matters more, and plan a contest using the oldest hosted model. They also cite prediction markets that put AGI before January 2031 at 78%, but they doubt who would define and decide it."
+   ],
+   "topics": [
+    "Post-quantum cryptography",
+    "Gemini Neon",
+    "Open-weight models"
+   ]
+  },
+  {
+   "id": "yt-M9jLT8Q0dXM",
+   "kind": "video",
+   "source": "硅谷101",
+   "source_url": "https://www.youtube.com/@TheValley101",
+   "title": "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101视频播客】",
+   "url": "https://www.youtube.com/watch?v=M9jLT8Q0dXM",
+   "published": "2026-12-04T04:14:07+00:00",
+   "basis": "transcript",
+   "brief_zh": "Deedy Das 认为 NeoLabs 的估值和并购都主要靠“感觉”，没有人能算清楚；这类公司能否成立，取决于创始人是否独一无二、算力能否变成收入，以及能否占住大模型公司暂时没做的空白。",
+   "background_zh": "Deedy Das 是 Menlo Ventures 合伙人，主要投早期 AI 公司，也负责 Menlo 与 Anthropic 合作的 1 亿美元 Anthology Fund，他之前在 Glean 和 Google 工作。这期节目借 Jeff Dean 的 Discovery Loop 融资、Inception 传出被英伟达收购等消息，请他谈 NeoLabs、硅谷估值体系、中国开源模型和 Anthropic。",
+   "conclusion_zh": "Deedy 说，最终决定个人影响力的不是智力，而是让别人相信并一起做事的能力。投资上，他认为估值逻辑已经失灵，没人真正算得清，所以要先看创始人是否独一无二，再看这件事大公司会不会做。他对 AI 持乐观态度，认为悲观担忧虽然成立却没有用，更值得花时间的是怎么把事情变好。",
+   "brief_en": "Deedy Das says valuations and acquisitions of NeoLabs are largely based on feel and nobody can justify the numbers. In his view, a NeoLab works only if the founders are uniquely capable, the compute can become revenue, and the gap the big labs have left open stays open.",
+   "background_en": "Deedy Das is a partner at Menlo Ventures. He invests in early-stage AI companies and runs the $100 million Anthology Fund with Anthropic. He previously worked at Glean and Google. The interview follows news of Jeff Dean's Discovery Loop raising money and reports that Nvidia may acquire Inception. It covers NeoLabs, Silicon Valley valuations, Chinese open models and Anthropic.",
+   "conclusion_en": "Deedy says personal impact depends less on intelligence than on the ability to make others believe and work with you. On investing, he says the old valuation logic is broken and no one can justify the numbers. He looks first for uniquely capable founders, then asks whether the big labs will do the same thing. He is optimistic about AI. He holds that worries about it may be valid but are not useful, and that thinking about how to make things better is more worthwhile.",
+   "points_zh": [
+    "Deedy 给 NeoLab 的定义有四条：早期融资很大（比如种子轮合计 5000 万美元以上）、钱主要用来买 GPU、团队以顶尖研究员为主、通常不会很快有收入。另外它们一般做大实验室暂时没碰的方向。这个定义他自己也在改，比如 Cartesia 已有收入，一些公司也不愿被叫作 NeoLab。",
+    "NeoLabs 的经济账很难算。算力是稀缺资源，被超大云厂商和两家大实验室抢购，价格一路上涨。大公司有分发渠道和规模效应，能把每 GPU 小时的成本换成收入，新公司没有。他举例，B300 现货每小时约 8 到 9 美元，新公司即使做推理也可能只有 50% 利用率。还有公司签了 3 年 1 亿美元的算力合同，先付 1500 万，训练任务一结束就空转。",
+    "判断是否投资，他首先看创始人是不是这个方向上独一无二的人。例子有 Goodfire（机制可解释性，创始团队里有 OpenAI 可解释性团队的人，Menlo 领投 A 轮）和 Core Automation（CEO Jerry Tworek 在 OpenAI 带队发现了推理模型）。Goodfire 的变现路径包括解读基因组模型（发现了新的阿尔茨海默病生物标志物）、做模型“转向”、与大实验室合作。他说可解释性的价值在于能用理解去修复模型，而不只是解释。",
+    "大模型公司随时可能进入你的领域，这是 NeoLabs 的核心风险。Elorian 做视觉推理，成本比 Astra 低 20 倍，但他说这有运气成分，因为大实验室暂时专注写代码，不过 OpenAI 在数学证明上的成果也只是副产品。他认为数学类公司不一定要转向，可以在数据效率、算力效率、形式化和报告可读性上找差异。",
+    "估值和收购都靠感觉。他说约 9/10 的创业公司退出方式是并购，而且近年金额很大，如 Hugging Face 129 亿美元、World Labs 约 80 亿美元（AMD 收购，他说该公司几乎没有收入）、Cursor 600 亿美元。Menlo 当时因为想不出应用场景和赚钱方式而没投 World Labs，他承认这是错误。他还说没有投资人能解释零收入公司为什么值 10 亿而不是 100 亿美元。约 50% 的 NeoLabs 用分批（tranche）方式融资，早期资金以较低价格进入，最终公布的高价只是其中一部分。",
+    "中国开源模型实际上支撑着美国创业生态。他说美国大模型公司以外的前 30 家公司，大多离不开开源模型，而这些模型主要来自中国（GLM、Kimi、DeepSeek）。中国模型压低了价格预期，DeepSeek 公开了很细的工程方法，也让他在看 NeoLabs 要价时有了参照：中国用更少的钱训出了不差的模型。创始人通常不愿公开说自己用了，往往通过 Fireworks 等美国托管服务来用。成本敏感的行业靠它降价竞争，比如 OpenCode 每月 10 美元的方案。他还夸了 Manus 的产品质量，以及团队“没有护城河，我比对手更努力”的回答。",
+    "OpenRouter 是 Anthology Fund 的典型成功案例。别人看不上它，是因为不相信多模型世界，又觉得它是市场撮合型生意、收入不够“经常性”。他在 Glean 自己搭过类似的路由，原以为一周搞定，后来发现每次新模型发布都要重新适配，所以判断“人人觉得容易、实际很烦”的东西有价值。他认为 Stripe 是合适的买家，因为 Stripe 想成为模型的支付网关，又有信任与安全方面的能力，且创始人们对 Patrick Collison 评价很高。",
+    "Anthropic 赢在专注和使命，而不是追收入。他说 Menlo 在 C 轮、也就是无收入时投入，之后领投 D 轮，累计投入超过 10 亿美元。Anthropic 从第一天就认为通往智能的路径是编程，所有模型都围绕它，不做语音和图像生成。它判断最好的智能价值在需要做事的人身上，于是选了企业市场，并借 GCP 和 Amazon 铺开分发，补上了 OpenAI 过度依赖 Azure 留下的缺口。他说当时没人预料到企业市场会比消费者市场大，以及公司员工留存率是硅谷最高，有人出价数亿美元也挖不走。",
+    "Anthology Fund 对双方都有用。Anthropic 能接触前沿应用的开发者，Menlo 能用小额支票投很多家并快速学习，也能在几次非路演场合的接触里看清创始人。创始人获得的主要是配额沟通更顺畅、早一周左右的模型访问，以及战略建议，比如“不要为今天的模型做产品，要为明天的模型做，产品今天不太好用才对。”",
+    "他对 AI 数据与 RL 环境公司持保留态度：收入不是经常性的、偏服务、客户集中（常常只有约 10 家）、差异化小，却按软件公司的收入倍数要估值。他说这类公司能赚很多钱，有的 3 到 4 个月从 0 到 1 亿美元，那就该自己留着现金，没必要融资，不过也承认可能出现惊人的收购。看好的方向是“把湿实验室变成 API”，即能大规模并行做实验的自动化实验室，用来加速生物、化学和材料研究。"
+   ],
+   "points_en": [
+    "Deedy defines a NeoLab by four traits: a very large early raise (for example $50 million or more across the seed), money mostly spent on GPUs, a team of top researchers, and usually slow revenue. Such labs also tend to pursue an idea the big labs are not working on. He says the definition keeps changing. Cartesia already has revenue, and some companies dislike the label.",
+    "The economics are hard. Compute is scarce and the hyperscalers and the two big labs are buying it aggressively, so prices keep rising. Big companies have distribution and scale, so they can turn a GPU hour into revenue. New companies cannot. He gives a B300 spot price of about $8 to $9 per hour, and says a new inference company may reach only 50% utilization. Some labs sign a three-year, $100 million compute deal with $15 million down, then sit on idle GPUs after one big training run.",
+    "His first test for investing is whether the founders are uniquely capable in their field. His examples are Goodfire (mechanistic interpretability, with people who started OpenAI's interpretability team, Menlo led the Series A) and Core Automation (CEO Jerry Tworek led the discovery of reasoning models at OpenAI). Goodfire's routes to revenue include interpreting genomics models (it found a new Alzheimer's biomarker), steering model behavior and working with big labs. He compares interpretability to a neurosurgeon who can fix the brain, not only describe it.",
+    "The main risk for NeoLabs is that a big lab can enter their field at any time. Elorian does visual reasoning at about 20 times lower cost than Astra. He calls that partly luck, since the big labs are focused on code. OpenAI's math results were a side project. He says math startups need not pivot. They can differ on data efficiency, compute efficiency, formalization and readable reports.",
+    "He says valuations and acquisitions are both based on feel. About nine in ten startup exits are M&A, and recent ones are large: Hugging Face at $12.9 billion, World Labs at about $8 billion (bought by AMD, with almost no revenue in his account) and Cursor at $60 billion. Menlo passed on World Labs because it could not see the applications or how to make money. He calls that a mistake. He says no investor can explain why a zero-revenue company is worth $1 billion and not $10 billion. He says at least 50% of NeoLabs raised in tranches, where early money came in at lower prices than the announced price.",
+    "He says Chinese open models underpin the US startup ecosystem. Most of the top 30 companies outside the big labs would not exist without open models, and these mainly come from China (GLM, Kimi, DeepSeek). They lower price expectations, DeepSeek shares detailed engineering methods, and they show that models can be trained for much less money. Founders usually avoid saying they use them and often go through US hosts such as Fireworks. Cost-sensitive products, such as OpenCode's $10 monthly plan, use them to compete on price. He praised Manus's product quality and its team's answer that they have no moat and will simply work harder than rivals.",
+    "He calls OpenRouter a clear Anthology Fund success. Others doubted it because they did not believe in a multi-model world and saw a marketplace with weak recurring revenue. He had built a similar router at Glean. He expected it to take a week, and then found every new model release needed more work, so he judged that something everyone thinks is easy but is actually hard has value. He thinks Stripe was the right buyer because it wants to be a payment gateway for models and has strong trust and safety capability. He also says founders speak well of Patrick Collison.",
+    "He says Anthropic won through focus and mission, not revenue. Menlo invested at the Series C with no revenue, led the Series D and has put in more than $1 billion. From day one Anthropic held that the path to intelligence runs through coding, and it skipped voice and image generation. It judged that the best intelligence is valued by people who do work, so it chose enterprise. It distributed through GCP and Amazon, which filled the gap OpenAI left by tying itself to Azure. He says few predicted enterprise would exceed consumer, and that Anthropic has the highest employee retention in the Valley, even against offers of hundreds of millions of dollars.",
+    "He says the Anthology Fund helps both sides. Anthropic sees what frontier developers build. Menlo can write many small checks and learn quickly, and can see founders over several informal meetings. Founders mainly get faster quota help, about a week of early model access and strategic advice. One piece of advice is to build for where models will be tomorrow, so a product may not fully work today.",
+    "He is cautious about AI data and RL environment companies. Their revenue is non-recurring and service-like, customers are concentrated (often about 10) and differentiation is small, yet they ask for software revenue multiples. Some grew from $0 to $100 million in three to four months. He says such companies should keep the cash and need not raise, though he admits a surprise acquisition could prove him wrong. He is excited about wet labs as an API: automated labs that run many experiments in parallel to speed up biology, chemistry and materials research."
+   ],
+   "topics": [
+    "NeoLabs",
+    "Venture Capital",
+    "Open-source Models"
+   ]
+  },
+  {
+   "id": "yt-y2o5_EwWV_8",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "麦克斯韦方程组造不出烤箱：贝索斯押注物理AI​ | Jeff Bezos | 物理AI | Physical AI | Prometheus | 普罗米修斯 | 人工智能 | 大模型 | 黄仁勋",
+   "url": "https://www.youtube.com/watch?v=y2o5_EwWV_8",
+   "published": "2026-12-04T00:00:30+00:00",
+   "basis": "transcript",
+   "brief_zh": "贝索斯认为大语言模型只是符号操纵器，造不出实体设备，所以他押注普罗米修斯这家专门训练“物理AI”的公司，把工程设计周期从数月压到12小时。",
+   "background_zh": "贝索斯在Semafor峰会上接受访谈（与普罗米修斯联合创始人维克一同出席），解释自己为什么在2024年底投资并深度参与这家AI公司，同时也谈了政治、住房、英伟达和AI投资等话题。",
+   "conclusion_zh": "贝索斯的立场是：物理AI能把工程设计的发明循环大幅加速，普罗米修斯会以开放工具加投资生态的方式推进。这笔押注能否兑现，视频主持人认为一两年内可能看到第一批答案。",
+   "brief_en": "Jeff Bezos argues that large language models are symbol manipulators that cannot design physical devices, so he is backing Prometheus, a company that trains \"physical AI\" and says it cuts some engineering design work from months to 12 hours.",
+   "background_en": "Bezos spoke at the Semafor summit, together with Prometheus co-founder Vik, to explain why he invested in the company in late 2024 and became closely involved. The talk also covered politics, housing, Nvidia, AI investment and the casting of James Bond.",
+   "conclusion_en": "Bezos's position is that physical AI can greatly speed up the invention cycle in engineering, and that Prometheus will pursue it with open tools and an investment ecosystem. The host says the first answers on whether the bet pays off may come within a year or two.",
+   "points_zh": [
+    "贝索斯的核心判断是：大语言模型靠读互联网学习，擅长符号推演，但工程设计需要另一个层级的知识，必须专门训练模型。他用类比说明：读1000本体操书成不了体操运动员；把牛顿、爱因斯坦、麦克斯韦请进一个房间让他们造小烤箱，他们也不知道从哪下手，因为懂麦克斯韦方程组对造烤箱没有帮助。维克补充说，手机里的射频模块背后是几十年的设计经验，专业化在语言模型领域也已是趋势。",
+    "普罗米修斯目前的进展（均为贝索斯和维克在访谈中的说法）：团队约250人，筹资约145亿美元，大部分用于算力；做法是为数值模拟建立神经替代模型，再用单一的多物理场模型覆盖多种任务。模拟芯片、射频模块这类设计，过去需要10到20人干6到9个月，现在12小时可完成。团队里一位参与过火星直升机的前JPL成员，只用提示词就让工具重新设计出与真实火星直升机很接近的方案，工具还自己生成需求，拿不准时会主动提问。目前正与包括蓝色起源在内的企业做封闭阿尔法测试，公开上市时间未定。",
+    "商业模式上不做围墙花园。制造业是数十万亿美元的市场，不可能自己造烤箱或喷气发动机，所以工具对外开放、按需使用，同时投资使用这些工具的公司。贝索斯说，在这个领域想建围墙花园的策略注定徒劳，只能与成千上万家公司合作。针对客户对数据泄露的顾虑，维克表示训练只用非专有数据，企业真正要保护的前沿工艺流程不会碰，公司自己也会生成大量数据。",
+    "铸造是贝索斯举的例子：要做出无气孔无裂纹的铸件，今天仍靠试错，先铸造、用X光检查，再由专家决定在模具哪里加隔热层，反复调整。这种试错很难靠模拟解决，普罗米修斯想帮这类企业把工艺变得可重复。维克说铸造无法被完全虚拟化，效率提升后铸造厂会更赚钱，原本等9到12个月的复杂铸件也许一个月就能拿到。贝索斯还认为，很多公司自以为拥有的独特数据集，价值没那么大，但真有的话应当严加保护。",
+    "贝索斯把这件事放在“发明是财富之源”的框架下：从犁到蒸汽机，发明让人类更富裕，普罗米修斯要加速从梦想到构建的循环。他说自己2024年底在种子阶段就投了钱，越了解越投入，称之为“第二类乐趣”。",
+    "访谈后半段的其他观点：（1）政治：他与克林顿以来的每任总统都合作过，称特朗普主动沟通的频率远超此前任何总统，认为总统需要听商界意见，国家需要自由市场驱动财富创造。（2）住房：核心问题是可负担性，我们补贴需求却限制供给，唯一出路是增加供给；他举奥斯丁为例，取消每套公寓必须配车位的规定等政策，在人口大增时压低了住房成本，并认为把开发商或科技公司当替罪羊是下策。（3）英伟达：他说外界不了解董事会内情，但若黄仁勋不回归，他的建议是内部提拔，复杂公司空降CEO成功率极低。（4）AI投资：早期市场分不清好坏机会，所有实验室都能融到资，之后资金会向更好的想法集中，投资者会更审慎，但技术本身真实可靠。维克从医疗角度补充：应少承诺多兑现，AI会让研发效率短期内大幅提升，但不意味着10年内治愈所有疾病。（5）007选角：从大批候选人筛到五人，穿全套戏服在真实布景里拍三场戏，看回放后包括导演在内一致选中罗伯特·帕丁森，尽管起初有人觉得他太有名。"
+   ],
+   "points_en": [
+    "Bezos's central claim is that language models learn by reading the internet and are good at symbolic reasoning, but engineering design needs knowledge at a different level, so it needs purpose-trained models. He gives two illustrations. Reading 1,000 books on gymnastics does not make a gymnast. Newton, Einstein and Maxwell in one room could not build a small toaster oven, because knowing Maxwell's equations does not help with that. Vik adds that the RF modules in phones rest on decades of design experience, and that specialization is already a trend among language models.",
+    "Prometheus's progress, as stated by Bezos and Vik in the interview: about 250 people and roughly $14.5 billion raised, much of it spent on compute. The method builds neural surrogate models for numerical simulation and covers many tasks with one multiphysics model. Designs for analog chips and RF modules once took a team of 10 to 20 people 6 to 9 months, and now take 12 hours. A team member from JPL who worked on the Mars helicopter used only prompts to have the tool redesign it, and the result was close to the real design. The tool also wrote its own requirements and asked questions when unsure. Closed alpha tests are under way with companies including Blue Origin, and no public launch date is set.",
+    "The business model is not a walled garden. Manufacturing is a market worth tens of trillions of dollars, and Prometheus cannot build ovens or jet engines itself. So the tools will be open for use on demand, and the company will also invest in firms that use them. Bezos says any walled-garden strategy in this field is bound to fail, and that the company must work with thousands of firms. On data concerns, Vik says training uses only non-proprietary data, that firms' core engineering processes are not touched, and that Prometheus generates a lot of its own data.",
+    "Bezos uses metal casting as an example. Making flawless castings still depends on trial and error: cast a part, check it with X-ray, then have experts decide where to add insulation to the mold, and repeat. He says this is hard to solve by simulation, and Prometheus wants to make such processes repeatable. Vik says casting cannot be fully virtualized, so foundries will earn more with higher efficiency, and a complex casting that took 9 to 12 months might take one month. Bezos also says many companies overestimate the value of their data sets, but a truly unique one should be protected.",
+    "Bezos frames the work as part of the idea that invention is the source of wealth, from the plow to the steam engine. Prometheus aims to speed up the cycle from dream to build. He says he invested at the seed stage in late 2024 and became more committed as he learned more. He calls this \"type two fun\".",
+    "Other views from the second half of the talk: (1) Politics: he has worked with every president since Clinton and says Trump initiates contact far more often than any earlier president. He says presidents need to hear from business leaders and the country needs free markets to create wealth. (2) Housing: the core issue is affordability, because we subsidize demand while limiting supply, and the only way out is to build more. He cites Austin, where policy changes such as dropping the parking-space requirement per apartment lowered costs during strong population growth. He calls scapegoating developers or tech companies a poor approach. (3) Nvidia: he says outsiders do not know what happened on the board, but if Jensen Huang does not return, his advice is to promote from within, since outside CEOs rarely succeed at complex companies. (4) AI investment: early in a tech cycle, all labs can raise money, and later capital concentrates on better ideas, so investors become more prudent. He says the technology itself is real. Vik adds from a healthcare view that firms should promise less and deliver more, and that AI will raise R&D efficiency in the short term without curing all diseases in 10 years. (5) Bond casting: a large pool was cut to five finalists, who each filmed three scenes in full costume on real sets. After reviewing the footage, the group, including the director, agreed on Robert Pattinson, even though some had first worried he was too famous."
+   ],
+   "topics": [
+    "Physical AI",
+    "Jeff Bezos",
+    "Prometheus"
+   ]
+  },
+  {
+   "id": "yt-rQktQuQajV0",
+   "kind": "video",
+   "source": "Two Minute Papers",
+   "source_url": "https://www.youtube.com/@TwoMinutePapers",
+   "title": "Claude’s New Discovery Is Not What You Think",
+   "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+   "published": "2026-12-03T09:52:34+00:00",
+   "basis": "transcript",
+   "brief_zh": "Anthropic 发布的格密码论文只是一个理论结果，不是对 RSA 或现有加密的破解；Claude 找到的量子捷径起步成本高到不现实，已部署的系统不受影响。",
+   "background_zh": "11 月底社交媒体流传“AI 实验室破解了 48 位 RSA”的传言，媒体随之大肆渲染。视频作者认为这些标题失控，于是按时间线梳理事实，并讲解论文本身。",
+   "conclusion_zh": "作者的结论是，这项工作是有趣的理论成果，没有任何系统因此被攻破，后量子密码学依然安全。他还感叹，澄清事实的视频得到的关注，可能只是未经证实的谣言的一小部分。",
+   "brief_en": "The Anthropic lattice cryptography paper is a theoretical result, not a break of RSA or of current encryption. The quantum shortcut Claude found has a start-up cost far too large to use, and deployed systems are unaffected.",
+   "background_en": "In late November, rumors spread on social media that an AI lab had cracked 48-bit RSA, and the media amplified them. The author thinks the headlines got out of control, so he lays out the timeline and then explains the paper itself.",
+   "conclusion_en": "The author concludes that this is an interesting theoretical result, that no system was broken because of it, and that post-quantum cryptography remains safe. He adds that a video setting out the facts will probably get only a small fraction of the views that the unverified rumors received.",
+   "points_zh": [
+    "事件经过表明这不是一次破解。11 月 16 日 Anthropic 在 MIT 的邀请制研讨会上私下分享了结果。11 月 28 日 21 位密码学家成立 Cryptography Incident Review Group，同日 RSA 传言扩散。11 月 30 日 Anthropic 在 GitHub 公开四篇论文和 Lean 证明，确认这是理论结果，该小组也声明已部署的系统不受影响。12 月 1 日 Cloudflare 发文确认后量子密码学是安全的。Cloudflare 指出，这种攻击需要至少数十亿个逻辑量子比特的容错量子计算机，目前并不存在。视频还提到有研究者估计，攻击规模需要的原子数比可观测宇宙中的还多。",
+    "第一个发现：对量子计算机来说，把格里每个重复块做大，并不像人们以为的那样让破解难度指数级上升。原因是现今标准中的格并非完全随机，而是有重复结构。就像一座城市里每个街区的街道布局都一样，量子计算机可以利用这一点走一条捷径，使难度曲线大幅下降。",
+    "第二个发现：这条捷径的起步成本极高，实际中没有威胁。针对现行加密标准，它需要远多于 2 的 1000 次方个量子步骤。随着重复块变大，已有攻击变慢得很快，而 Claude 的方法变慢得少，两条线最终会交叉，之后 Claude 的方法占优。但交叉点对应的问题规模远大于实际所需，所以在实际参数下，旧攻击仍然快得多，而且同样无望成功。作者也不认同“先存储、以后解密”的担忧：Signal 这类系统把后量子加密与前向保密结合，密钥会不断丢弃并重新生成，可能每条消息一换，攻击者要把这种天文级攻击重复几十次甚至上千次。",
+    "第三个发现：论文的核心结果有形式化验证支持。这篇 283 页的论文有 81 个主定理，用 Lean 语言写成，可由计算机检查正确性，视频称检查全部通过。论文还引用了几位匈牙利科学家的工作。",
+    "格密码的基本思路是把秘密消息变成格点，再稍微偏移一点。二维时，攻击者一眼就能看出最近的格点。维度到三维，难度明显上升，到 500 维甚至 1000 维则几乎无法破解，而知道密钥的接收方可以立即解开。"
+   ],
+   "points_en": [
+    "The timeline shows that nothing was broken. On November 16 Anthropic shared the results privately at an invitation-only workshop at MIT. On November 28 21 cryptographers formed the Cryptography Incident Review Group, and the RSA rumor spread the same day. On November 30 Anthropic published four papers and Lean proofs on GitHub and confirmed a theoretical result, and the group stated that deployed systems remain unaffected. On December 1 Cloudflare published a breakdown confirming that post-quantum cryptography is safe. Cloudflare notes that the attack would need a fault-tolerant quantum computer with at least billions of logical qubits, which does not exist. The video also says some researchers estimate that the attack would need more atoms than exist in the observable universe.",
+    "The first finding is that making each repeating block of the lattice larger does not make the problem exponentially harder for a quantum computer, as people had thought. The reason is that the lattices in today's standards are not fully random. They have a repeating structure. The video compares this to a city where every neighborhood has the same street layout. A quantum computer can use that to take a shortcut, which bends the difficulty curve down sharply.",
+    "The second finding is that the shortcut has a very large start-up cost, so it is no practical threat. Against current encryption standards it would need far more than 2 to the power of 1000 quantum steps. As the repeating blocks grow, existing attacks slow down quickly while Claude's method slows down much less. The two curves eventually cross, and after that point Claude's method wins. The crossing point lies at a problem size far larger than anything used in practice, so at real parameters the old attacks are still much faster and still hopeless. The author also argues against the \"harvest now, decrypt later\" worry. Systems such as Signal pair post-quantum encryption with forward secrecy, so keys are discarded and renewed, possibly for every message. An attacker would have to repeat the astronomical attack dozens or even thousands of times.",
+    "The third finding is that the paper's core results are formally verified. The 283-page paper rests on 81 main theorems written in Lean, which a computer can check for correctness. The video says everything checks out. The paper also cites work by several Hungarian scientists.",
+    "The basic idea of lattice cryptography is to turn a secret message into a lattice point and shift it slightly. In 2D an attacker can see the nearest lattice point at a glance. In 3D the problem is already much harder, and at 500 or 1,000 dimensions it is hopeless, while the receiver who holds the secret key can unlock the message instantly."
+   ],
+   "topics": [
+    "Lattice Cryptography",
+    "Post-Quantum Security",
+    "Quantum Algorithms"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-04T21:52:29.442140+00:00"
+}

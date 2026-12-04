@@ -1,6 +1,40 @@
 {
- "last_run": "2026-12-03T05:20:01.011547+00:00",
- "waiting": {},
+ "last_run": "2026-12-04T21:38:40.862327+00:00",
+ "waiting": {
+  "SYoL3t7C3B4": {
+   "video_id": "SYoL3t7C3B4",
+   "title": "The MATCH Act: Trump’s New Plan to Control ASML",
+   "url": "https://www.youtube.com/watch?v=SYoL3t7C3B4",
+   "published": "2026-12-03T09:30:00+00:00",
+   "description": "Check out Assembly Required: https://toolong.news/products/assembly-required\n\nOrder Too Long: Winter 2026: https://toolong.news/TL010\n\nA new proposed legislation by the US is threatening the future of ASML, arguably Europe's largest tech firm in the AI race. In this video, we're taking a look at why ASML is so important and what the EU can do about the proposed legislation.  \n\n📰 Too Long: https://toolong.news/\n🎉 TLDR Party:  https://toolong.news/pages/tldr-party\n📖 Read our Manifesto: https://tldrnews.co.uk/manifesto\n\nOur mission is to explain news and politics in an impartial, efficient, and accessible way, balancing import and interest while fostering independent thought.\n\nTLDR is a completely independent & privately owned media company that's not afraid to tackle the issues we think are most important. The channel is run by a small group of young people, with us hoping to pass on our enthusiasm for politics to other young people. We are primarily fan sourced with most of our funding coming from donations and ad revenue. No shady corporations, no one telling us what to say. We can't wait to grow further and help more people get informed. Help support us by subscribing, engaging and sharing. Thanks!\nSources:\n\nUS MATCH Act\nhttps://www.congress.gov/bill/119th-congress/house-bill/8170/text\n\nDutch response\nhttps://www.politico.eu/article/dutch-resist-unacceptable-us-bid-to-tighten-semiconductor-export-controls-asml/ \nhttps://www.bloomberg.com/news/articles/2026-11-26/netherlands-plans-to-fight-rollout-of-proposed-us-curbs-on-asml \nhttps://www.aa.com.tr/en/europe/netherlands-will-not-be-dictated-to-by-us-over-chip-exports-to-china-trade-minister-says/4140238\nhttps://dealroom.co/news/177170-dutch-take-us-match-act-fight-over-asml-to-brussels-for-eu-backing/ \n\n00:00 - Introduction\n01:01 - What is ASML?\n02:46 - What's the Deal with the US Legislation?\n05:48 - What Next?\n07:21 - Assembly Required",
+   "channel": "TLDR News EU",
+   "channel_url": "https://www.youtube.com/@TLDRnewsEU",
+   "short": false,
+   "tries": 0
+  },
+  "Ka--Vy1VHMM": {
+   "video_id": "Ka--Vy1VHMM",
+   "title": "7倍价差！MAGI-2 vs Seedance 2.5 实测 | 全新视频生成模型MAGI-2到底能不能打？",
+   "url": "https://www.youtube.com/watch?v=Ka--Vy1VHMM",
+   "published": "2026-12-03T12:00:38+00:00",
+   "description": "🎁 频道专属福利\nPollo AI 注册链接：https://pollo.ai/go/Me3b0Q9\n优惠码：kexue20（充值打 8 折，名额有限）\n\n一个视频生成模型，价格只有 Seedance 2.5 的七分之一，跑分却以 5 分的微弱优势把 Seedance 2.5 挤下了榜首。\n生成一分钟视频，Seedance 2.5 大约要 34 美元，MAGI-2 只要 4.8 美元。\n\nMAGI-2 来自成立不到三年的中国 AI 创业公司 sand.ai（三呆科技），有 4800 亿参数，还计划开源。\n这期我在 Pollo AI 上用 4 个典型案例，对比两个模型在文生视频、图生视频、多参考生成视频里的真实表现：\nMAGI-2 到底是空有跑分的花架子，还是真能以七分之一的价格干翻 Seedance 2.5？\n\n⏱ 时间线\n00:00 七倍价差，跑分反超\n01:11 MAGI-2 是什么：参数、输入输出、用法\n02:09 测试 1：文生视频（怀表、敲击声、开箱）\n04:46 测试 2：图生视频（镜子里的熊猫打太极，先猜后揭晓）\n07:04 测试 3：多参考 30 秒（16 宫格分镜 + 角色图）\n10:00 测试 4：多参考 15 秒（只给角色图，人物一致性）\n11:44 视频模型的未来：实拍交给视频模型，3D/2D 交给大语言模型\n12:19 结论：王者地位和性价比\n\n𝕏 我的推特：https://twitter.com/YTkexue\n\n💬 你会把模型换成 MAGI-2 吗？欢迎在评论区一起聊。\n\n#MAGI2 #Seedance #AI视频 #视频生成 #文生视频 #图生视频 #PolloAI #氪学家日报",
+   "channel": "氪學家",
+   "channel_url": "https://www.youtube.com/@kexue",
+   "short": false,
+   "tries": 1
+  },
+  "an7XcLcldTw": {
+   "video_id": "an7XcLcldTw",
+   "title": "AI图片水印 到底藏哪了",
+   "url": "https://www.youtube.com/watch?v=an7XcLcldTw",
+   "published": "2026-12-03T09:00:16+00:00",
+   "description": "老王的AI/Python训练营：https://t.zsxq.com/ubYr8\nHiDDeN: Hiding Data With Deep Networks: https://arxiv.org/abs/1807.09937\nStegaStamp: Invisible Hyperlinks in Physical Photographs: https://arxiv.org/abs/1904.05343\nSynthID-Image: Image Watermarking at Internet Scale: https://arxiv.org/abs/2510.09263\nInvisible Image Watermarks Are Provably Removable Using Generative AI: https://arxiv.org/abs/2306.01953\nAn Undetectable Watermark for Generative Image Models: https://arxiv.org/abs/2410.07369\n\n00:00:00 引子\n00:00:42 LSB\n00:03:03 HiDDeN\n00:06:12 SynthID\n00:08:15 重绘攻击\n00:09:48 PRC水印",
+   "channel": "程序员老王",
+   "channel_url": "https://www.youtube.com/@programmer-wang",
+   "short": false,
+   "tries": 0
+  }
+ },
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
   "jP9yjEDlc4k": "2026-11-24",
@@ -73,18 +107,31 @@
   "qDpU-JsDfz4": "2026-12-03",
   "_uakNjlJ718": "2026-12-03",
   "0t30zuP9nIc": "2026-12-03",
-  "YRm4UuK-_tY": "2026-12-03"
+  "YRm4UuK-_tY": "2026-12-03",
+  "EHyuIDyh28I": "2026-12-04",
+  "xOrqngf-hD4": "2026-12-04",
+  "y2o5_EwWV_8": "2026-12-04",
+  "8eB8OX2mQck": "2026-12-04",
+  "ggw6ynVcf78": "2026-12-04",
+  "XASgUFwKSMo": "2026-12-04",
+  "rQktQuQajV0": "2026-12-04",
+  "jB7dhzsucMs": "2026-12-04",
+  "M9jLT8Q0dXM": "2026-12-04",
+  "1UD3-X_nRWA": "2026-12-04"
  },
  "taken": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "channels": {
    "Best Partners TV": 2,
-   "TLDR News EU": 1,
+   "TLDR News EU": 2,
    "Stefan Mischook": 1,
+   "This Day in AI Podcast": 1,
+   "氪學家": 1,
    "Two Minute Papers": 1,
    "Fireship": 1,
-   "The Knowledge Graph Conference": 1,
-   "硅谷101": 1
+   "硅谷101": 1,
+   "程序员老王": 1,
+   "凱文大叔AI程式設計教室": 1
   }
  }
 }
