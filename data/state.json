@@ -222,7 +222,23 @@
   "https://pluralistic.net/2026/12/03/eating-the-elephant/": "2026-12-04",
   "https://dfarq.homeip.net/apple-iigs-released-september-1986/?utm_source=rss&utm_medium=rss&utm_campaign=apple-iigs-released-september-1986": "2026-12-04",
   "https://www.johndcook.com/blog/2026/12/03/regular-primes/": "2026-12-04",
-  "https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html": "2026-12-04"
+  "https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html": "2026-12-04",
+  "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/": "2026-12-05",
+  "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": "2026-12-05",
+  "https://pluralistic.net/2026/12/05/thank-you-come-again/": "2026-12-05",
+  "https://www.johndcook.com/blog/2026/12/05/dlp-attack/": "2026-12-05",
+  "https://www.construction-physics.com/p/reading-list-12052026": "2026-12-05",
+  "https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/": "2026-12-05",
+  "https://dfarq.homeip.net/tips-for-using-cleaning-floppies/?utm_source=rss&utm_medium=rss&utm_campaign=tips-for-using-cleaning-floppies": "2026-12-05",
+  "https://nesbitt.io/2026/12/05/this-week-in-package-management.html": "2026-12-05",
+  "https://simonwillison.net/2026/Dec/5/lawrence-lessig/": "2026-12-05",
+  "https://blog.coredump.cx/p/cursed-circuits-7-incandescent-gain": "2026-12-05",
+  "https://x.com/Acyn/status/2128521225047790006": "2026-12-05",
+  "https://simonwillison.net/2026/Dec/4/talk-python/": "2026-12-05",
+  "https://simonwillison.net/2026/Dec/4/datasette-lite/": "2026-12-05",
+  "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling": "2026-12-05",
+  "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in": "2026-12-05",
+  "https://garymarcus.substack.com/p/generative-ais-total-addressable": "2026-12-05"
  },
  "seen_undated": [
   "http://www.paulgraham.com/13sentences.html",
@@ -580,5 +596,5 @@
   "xania.org",
   "xeiaso.net"
  ],
- "last_run": "2026-12-04T21:31:35.277839+00:00"
+ "last_run": "2026-12-05T21:21:33.715855+00:00"
 }

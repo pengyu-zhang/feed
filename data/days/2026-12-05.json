@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "9ab9b8929444",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement",
+   "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/",
+   "published": "2026-12-05T18:20:23+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 说，OpenAI 将在 2027 年 1 月 30 日停用原生 Mac 应用 ChatGPT Classic，而新的 ChatGPT 应用缺少他最需要的 “Work With Apps” 功能，他目前还没找到满意的替代品。",
+   "background_zh": "9ab9b8929444 这篇文章引用了 9to5Mac 的报道：ChatGPT Classic 现在会弹出提示，说应用将在 2027 年 1 月 30 日退役，并引导用户下载新的 ChatGPT 应用。Gruber 已经忍受这个提示一个月，想知道其他 Classic 用户转向了什么。",
+   "conclusion_zh": "Gruber 还没有找到替代品。他向有类似处境的人征集经验：喜欢 ChatGPT Classic、不喜欢新应用，并且已经找到满意替代品的用户。",
+   "brief_en": "Gruber says OpenAI will retire the native Mac app ChatGPT Classic on January 30, 2027, and that the new ChatGPT app lacks the \"Work With Apps\" feature he needs most, so he has not yet found a satisfying replacement.",
+   "background_en": "The post quotes a 9to5Mac report that ChatGPT Classic now shows a banner saying the app retires on January 30, 2027, and points users to the new ChatGPT app. Gruber has lived with the banner for a month and wants to know what other Classic users are switching to.",
+   "conclusion_en": "Gruber has not found a replacement. He asks readers in the same position, who liked ChatGPT Classic, dislike the new app and found something satisfactory, to share what they use.",
+   "points_zh": [
+    "退役提示让 Gruber 很不满，因为它每次启动都会挡住聊天内容。即使应用一直开着，提示也会每天再出现一次。唯一的关闭办法是点开它，跳转到 ChatGPT 下载网页。他还说只给了三个月的使用期，并问有没有人知道在剩下约八周里关掉这个提示的方法。",
+    "新的 ChatGPT “super app” 在他看来不能替代 Classic，首先是他没有看到 “Work With Apps” 功能。这个功能可以连接 BBEdit、Nova、Terminal、Apple Notes 等应用里打开的文档或窗口。Command-Tab 切到 ChatGPT Classic 时，输入框会显示 “Work with 应用名 Tab”。连接是实时的，你修改内容后它能同步看到，所以比粘贴文本或上传文件方便。据他所知新应用没有这个功能，OpenAI 文档也只说它适用于 macOS 版 ChatGPT Classic 1.2025.057 或更高版本。",
+    "除了缺少这个功能，Gruber 还说新应用里已有的功能让他看不懂。他手头有一份第三方应用的候选清单，但还没有给出任何试用结果。"
+   ],
+   "points_en": [
+    "Gruber is unhappy with the retirement banner, because it covers the chat content at every launch. It also comes back each day even if the app stays open. The only way to dismiss it is to click it, which opens the ChatGPT download page. He also notes that users get only three final months with the app, and he asks whether anyone knows how to disable the banner for the remaining eight weeks or so.",
+    "In his view the new ChatGPT \"super app\" is not a replacement, first because he does not see the \"Work With Apps\" feature there. This feature attaches the chat to an open document or window in apps such as BBEdit, Nova, Terminal and Apple Notes. When he switches to ChatGPT Classic with Command-Tab, the input field shows \"Work with AppName Tab\". The link stays live as he edits, so it works better than pasting text or attaching a file. As far as he can tell the new app does not have it, and OpenAI's own documentation lists it only for ChatGPT Classic for macOS, version 1.2025.057 or later.",
+    "Apart from the missing feature, Gruber says the features that the new app does have confuse him. He has a short list of third-party apps to look at, but he reports no results from them yet."
+   ],
+   "topics": [
+    "ChatGPT",
+    "macOS",
+    "AI apps"
+   ]
+  },
+  {
+   "id": "eae8be890443",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "published": "2026-12-05T18:13:53+00:00",
+   "basis": "short",
+   "brief_zh": "OpenAI 和 Anthropic 联合声明称，两家公司的研究人员在测试未发布模型时，各自发现了保护互联网的部分密码学存在弱点，但这些弱点不影响 NIST 的后量子标准，也不构成对公众的即时威胁。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "A joint statement from OpenAI and Anthropic says researchers at each company separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models, but the weaknesses do not affect NIST's post-quantum standards and are not an immediate threat to the public.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "声明说，这些弱点在底层数学中，一直都存在，是两家公司的研究人员最近几个月分别发现的。声明支持政府加快迁移到后量子密码学的号召，因为新标准依赖不同的数学原理，不存在同样的弱点。声明还说这些弱点与 Anthropic 近期关于格密码学（lattice cryptography）的论文无关。"
+   ],
+   "points_en": [
+    "The statement says the weaknesses lie in the underlying mathematics and have always existed, and that researchers at the two companies found them separately in recent months. It supports the government's call to speed up the move to post-quantum cryptography, because the new standards rely on different math principles that do not share the weaknesses. It also says the weaknesses are unrelated to Anthropic's recent papers on lattice cryptography."
+   ],
+   "topics": [
+    "cryptography",
+    "AI security",
+    "post-quantum"
+   ]
+  },
+  {
+   "id": "bd7ac3aba6a8",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)",
+   "url": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
+   "published": "2026-12-05T14:24:20+00:00",
+   "basis": "full",
+   "brief_zh": "Doctorow 认为，加州从 2027 年起让大公司必须允许用户绕过客服聊天机器人转接真人，这是好事，但只要公司对客户不在乎，这部法律本身解决不了问题。",
+   "background_zh": "加州通过了 Right to Human Customer Service Act，2027 年 1 月 1 日生效。Doctorow 借这件事谈他的一贯看法：公司把一项工作交给 AI，通常是因为不在乎这项工作做得好不好。",
+   "conclusion_zh": "Doctorow 支持这类法律，但认为要真正解决问题，必须让公司在乎客户的生意，否则只是从对着机器人发火变成对着真人发火。",
+   "brief_en": "Doctorow argues that California's new rule letting users bypass customer service chatbots is welcome, but that it cannot fix the problem while companies remain indifferent to their customers.",
+   "background_en": "California has passed the Right to Human Customer Service Act, which takes effect on January 1, 2027. Doctorow uses it to restate his view that a company hands a task to AI when it does not care whether the task is done well.",
+   "conclusion_en": "Doctorow supports laws like this one. He says that to solve the real problem, companies must be made to care about their customers' business, or people will simply swap yelling at robots for yelling at people.",
+   "points_zh": [
+    "Doctorow 的核心判断是：公司不在乎的事才会交给 AI，客服是最典型的例子。他说对多数大公司来说，客服的作用不是服务客户，而是消耗客户的耐心，真人客服也只是被派来挨骂。只有客户可以轻易转投竞争对手的公司，才会因为糟糕的客服丢客户；对“被困住的客户”，糟糕客服反而省钱。",
+    "新法的内容是：年收入 5 亿美元以上的公司，必须让用户绕过聊天机器人，由真人在 15 分钟内接听。法案作者是加州众议员 Rick Chavez Zbur，他说这是上一届自己提的最受欢迎的法案。Doctorow 认为这是好的政治操作：找一件人人讨厌的事，禁止公司去做。如果公司的机器人真的好用，客户自然会选它，公司没什么可怕的。",
+    "这部法律有明显漏洞。它没有私人诉讼权，公司只要应付或吓退检察官就能脱身；加州要求双方同意才能录音，用户录下通话取证可能自己违法；电话和网络运营商、公用事业、医院（含账单部门）、征信机构不适用，而他说这些正是最差的一批。",
+    "他认为执法仍有办法。他引用 Erie Meyer 在播客里谈到的 complaints.gov：先审核投诉，再通知公司并给几周时间改正，并记录结果，这样就能自动列出最差的公司并发现新趋势。加州可以用类似数据找出违法公司，罚款首次 5000 美元，之后每次 10000 美元。但这挡不住公司把电话转给只能挨骂的真人，那需要更广泛的类似数据库，而他对加州司法部长 Rob Bonta 不抱希望。",
+    "Doctorow 说 AI 本身也能改善客服，比如发现故障趋势、触发召回、帮客服挑最快的换货方案，前提是公司愿意多花钱。他用两个放射科作对比：一家用 AI 给医生提供第二意见，质量提高、成本上升；另一家裁掉 90% 的医生，让剩下的人在机器结论上签字，省钱但质量下降。他的判断是，工人主导的自动化通常追求质量，资本主导的自动化通常追求产量，而在公司大到不在乎的时候，老板要求员工用工具把更差的东西做得更多。他举了自己当天给亲戚买礼品卡的经历：支付失败，客服只有聊天机器人，转了网页表单、三次验证码和“临时错误”，最后才拿到一个邮箱地址，而那家公司最近收购了几个大竞争对手。"
+   ],
+   "points_en": [
+    "His central claim is that companies give AI the work they do not care about, and customer service is the clearest case. For most large firms, he says, customer service exists to wear customers down, and human agents are there to be shouted at. A company loses customers over bad service only if those customers can switch easily. For companies with captive customers, bad service saves money.",
+    "The law requires companies with $500 million or more in annual revenue to let users bypass chatbots and reach a human who answers within 15 minutes. Assemblymember Rick Chavez Zbur wrote it and told Ars Technica it was probably his most popular bill of the last cycle. Doctorow calls this good politics: find something businesses do that everyone hates and forbid it. If the chatbots are good, he says, customers will choose them freely and companies have nothing to fear.",
+    "He lists clear gaps in the law. It has no private right of action, so a company that placates or intimidates the prosecutor can escape. California requires two-party consent for recording, so a caller who records a call for evidence may face legal risk. Phone companies, ISPs, utilities, hospitals including billing departments, and credit reporting agencies are exempt, and he calls these the worst offenders.",
+    "He thinks enforcement could still work. Citing Erie Meyer on the Organized Money podcast, he describes complaints.gov, which vetted complaints, notified companies, gave them a couple of weeks to fix the issue and logged the result. That produced lists of the worst offenders and showed new trends. California could use similar data to fine violators $5,000 for a first violation and $10,000 for each later one. This would not stop companies from routing calls to agents who cannot help, and he does not expect Attorney General Rob Bonta to act.",
+    "Doctorow says AI could improve customer service, for example by spotting failure trends, triggering recalls or helping agents pick the fastest replacement, but only if a company spends more to make customers happier. He contrasts two radiology departments. One uses AI as a second opinion, which raises quality and cost. The other fires 90% of its radiologists and has the rest sign off on machine output, which saves money and lowers quality. In his view worker-led automation tends to improve quality and capital-led automation tends to improve throughput. He gives an example from that morning: a gift card payment failed, and support led from a chatbot to a webform with three captchas and a temporary error, before he finally got an email address. The company has recently bought several of its largest competitors."
+   ],
+   "topics": [
+    "customer service",
+    "AI regulation",
+    "consumer protection"
+   ]
+  },
+  {
+   "id": "29d579945f5f",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Cryptography rumors are getting more specific",
+   "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+   "published": "2026-12-05T13:55:09+00:00",
+   "basis": "full",
+   "brief_zh": "John D. Cook 说，目前流传的传闻是新算法把 N 位椭圆曲线密钥的安全强度从 N/2 位降到 N/3 位，RSA 没有变化；按此计算，256 位 ECC 仍有约 85 位安全强度，不算“被破解”。",
+   "background_zh": "过去几周，关于密码学突破的传闻越来越具体，从笼统的“加密被破解”，到“RSA 和 ECC 被破解”，再到现在这个更具体、更可信的说法。Cook 在这里转述并分析他听到的这个版本，他强调这只是传闻。",
+   "conclusion_zh": "Cook 的看法是，如果传闻属实，ECC 的安全余量明显变小，但攻击成本仍然极高。他没有给出别的建议。",
+   "brief_en": "John D. Cook reports a rumor that a new algorithm lowers the security of an N-bit elliptic curve key from N/2 bits to N/3 bits with no change for RSA, and says that would leave 256-bit ECC at about 85 bits, which is reduced but not \"broken\".",
+   "background_en": "Over the past couple of weeks the rumors of cryptographic progress have become more specific, from \"encryption is broken\" to \"RSA and ECC are broken\" to the more particular and believable claim Cook describes here. He presents this as speculation he has heard.",
+   "conclusion_en": "Cook's position is that if the rumor is true, ECC loses a large part of its security margin, but an attack would still be very costly. He gives no further advice.",
+   "points_zh": [
+    "传闻的内容是新算法把 N 位椭圆曲线密钥的安全强度从 N/2 位降到 N/3 位，RSA 不受影响。安全强度以 AES 为尺度，x 位表示攻击所需计算量相当于破解 x 位密钥的 AES，每多 1 位工作量翻倍，所以是对数刻度。主流的 256 位 ECC 原本被认为有 128 位强度，如果传闻属实就变成约 85 位。",
+    "85 位仍然很强。Cook 说攻击 128 位强度需要的能量足以烧开地球上所有的水，而 85 位大约够烧开一个湖，具体取决于硬件的专用程度。他自己用几种方式粗算，成本在 1000 万到 10 亿美元之间，约 1 亿美元是一个中间值。他提醒，密码学家说“broken”是指安全性低于原先的认定，不是说存在毫不费力的攻击。",
+    "几条旁证与这个估算相符，但都不是确证。比特币安全研究者 Justin Drake 发帖说持有资产少于 1000 万美元的人暂时不用做什么，小钱包是安全的，Cook 推测这说明他算出攻击比特币使用的椭圆曲线签名要花超过 1000 万美元。此外 NSA 多年来一直建议改用 P-384 曲线，有人猜测他们十年前就知道这个攻击；若传闻为真，384 位密钥刚好提供 128 位强度，正是 256 位密钥原本被认为具备的水平。"
+   ],
+   "points_en": [
+    "The rumor is that a new algorithm cuts the security of an N-bit elliptic curve key from N/2 to N/3 bits, with nothing changed for RSA. Security is measured against AES, so x bits means an attack costs as much computation as breaking an x-bit AES key. Each extra bit doubles the effort, so the scale is logarithmic. Common 256-bit ECC keys were believed to give 128 bits, and under the rumor they would give about 85.",
+    "Eighty five bits is still a lot. Cook says a brute force attack at 128 bits would need enough energy to boil all the water on earth, while 85 bits would need enough to boil a lake, depending on how specialized the hardware is. His own rough calculations give costs between $10 million and $1 billion, with about $100 million as a middle figure. He adds that cryptographers use \"broken\" to mean less secure than first believed, not that an effortless attack exists.",
+    "Two other items fit this estimate, though neither confirms it. Bitcoin security researcher Justin Drake wrote that holders of less than $10 million need take no action and that small wallets are safe, which Cook reads as a sign that Drake sees an attack on Bitcoin's signature costing more than $10 million. The NSA has recommended curve P-384 for years, and some speculate it has known of the attack for a decade. If the rumor is true, a 384-bit key would give exactly 128 bits, the level once assumed for 256-bit keys."
+   ],
+   "topics": [
+    "cryptography",
+    "elliptic curves",
+    "security"
+   ]
+  },
+  {
+   "id": "7d5b89dc49a5",
+   "kind": "blog",
+   "source": "construction-physics.com",
+   "source_url": "https://construction-physics.com",
+   "title": "Reading List 12/05/2026",
+   "url": "https://www.construction-physics.com/p/reading-list-12052026",
+   "published": "2026-12-05T13:02:24+00:00",
+   "basis": "full",
+   "brief_zh": "Construction Physics 本周的阅读清单汇总了建筑、基础设施和工业技术方面的新闻：美国人口可能在 2026 年出现自 1918 年以来的首次下降，Ford 将停止在德国造车，中国对部分机器人技术实施出口管制。",
+   "background_zh": "这是 Construction Physics 的每周链接汇总，涵盖建筑、基础设施和工业技术。约三分之二的内容需付费订阅才能阅读，这里只有公开的部分。",
+   "conclusion_zh": "这是一份链接汇总，没有统一的结论。",
+   "brief_en": "This week's Construction Physics reading list covers a likely fall in US population in 2026, Ford's exit from German car production and new Chinese export controls on some robot technology.",
+   "background_en": "This is a weekly roundup of news and links on buildings, infrastructure and industrial technology. About two thirds of it is paywalled, so only the public part is covered here.",
+   "conclusion_en": "This is a link roundup and has no single conclusion.",
+   "points_zh": [
+    "美国人口可能在 2026 年出现负增长。Brookings 和 AEI 的经济学家估计，2025 年净移民为负，2026 年净移民在 −89 万到 −34 万之间，区间中点意味着全年总人口下降，这是自 1918 年以来的第一次。他们预测 2027 年净移民在 −120 万到约 0 之间，2028 年在 −120 万到 +23 万之间。",
+    "中国对部分机器人技术加以出口管制。商务部和海关发布第 63 号公告，自 12 月 29 日起，某些四足机器人、大扭矩关节和机器人控制软件出口需要两用物项出口许可。文中引用的 Botsylvania 称，全球 93% 的四足机器人由中国厂商制造，美国买家会立刻受到影响。",
+    "Ford 将在 2028 年年中停止在德国造车。原因是中国品牌的低价竞争，加上德国的劳动力和能源成本高，科隆工厂无法盈利。Ford 说相关成本最高达 22 亿美元，但会继续生产零部件。",
+    "数据中心开始向高层发展。新加坡、香港、东京和台北已有多层数据中心。美国有圣何塞 11 层、洛杉矶市中心 13 层的提案，还有芝加哥一座 12 层、有 99 年历史的大楼改建计划，堪萨斯城一个 20 层的提案被否决。",
+    "另有两条简讯。有人做了“Abundance Readiness Index”，对比城市纸面上的建设法规宽松度和实际建设量，两者之间似乎没有很强的相关性。据 Semiwiki 报道，SpaceX/Tesla 的晶圆厂项目 Terafab 曾告诉 ASML，到 2030 年可能需要 100 台 EUV 光刻机，单价最高 4 亿美元。",
+    "作者的 Progress Conference 演讲已上传 YouTube，讲的是 Wright 兄弟为何靠出色的信息获取能力，赢过 Samuel Langley 造出第一架飞机。"
+   ],
+   "points_en": [
+    "US population may have shrunk in 2026. Economists at Brookings and AEI estimate that net migration was negative in 2025 and will be between −890,000 and −340,000 in 2026. The midpoint implies a falling total population, the first since 1918. They project 2027 net migration between −1.2 million and about zero, and 2028 between −1.2 million and +230,000.",
+    "China has put export controls on some robot technology. Announcement No. 63 requires dual-use export licenses from December 29 for certain legged robots, high-torque joints and robotics control software. The quoted Botsylvania piece says Chinese makers build 93% of the world's quadruped robots, so US buyers are affected at once.",
+    "Ford will stop making cars in Germany by mid-2028. The cited reasons are low-priced Chinese competition and high labor and energy costs, which made the Cologne plant unprofitable. Ford puts the costs at up to $2.2 billion and will keep making parts.",
+    "Data centers are starting to go vertical. Singapore, Hong Kong, Tokyo and Taipei already run multi-story data centers. US proposals include 11 stories in San Jose, 13 in downtown Los Angeles and a conversion of a 12-story, 99-year-old tower in Chicago. A 20-story proposal in Kansas City was rejected.",
+    "Two shorter items. A new Abundance Readiness Index compares how easy a city's rules make building on paper with how much it builds in practice, and it shows little correlation between the two. Semiwiki reports that Terafab, the SpaceX/Tesla fab project, told ASML it might need 100 EUV machines by 2030, at up to $400 million each.",
+    "The author's Progress Conference talk is now on YouTube. It explains how the Wright Brothers beat Samuel Langley to the first airplane through their skill at acquiring information."
+   ],
+   "topics": [
+    "infrastructure",
+    "manufacturing",
+    "policy"
+   ]
+  },
+  {
+   "id": "95ccefe0c8e1",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆",
+   "url": "https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/",
+   "published": "2026-12-05T12:34:17+00:00",
+   "basis": "full",
+   "brief_zh": "作者给 Joel Morris 的《Be Funny or Die》打了四星（满分五星），认为它讲清了喜剧在社会和生物层面的基本运作，但不教人写喜剧，章节也略显仓促。",
+   "background_zh": "这是 shkspr.mobi 作者对 Joel Morris 所著喜剧原理一书的书评。",
+   "conclusion_zh": "作者给出四星评价，认为这是一本有趣、对写作者有用的书，但章节太短太快，部分内容值得扩写。",
+   "brief_en": "The author gives Joel Morris's Be Funny or Die four stars out of five. He says it explains the basics of how comedy works socially and biologically, but it does not teach comedy writing and its chapters feel rushed.",
+   "background_en": "This is a book review on shkspr.mobi of Joel Morris's book on how comedy works.",
+   "conclusion_en": "The author rates the book four out of five. He finds it interesting and useful for writers, but wishes some chapters were longer.",
+   "points_zh": [
+    "这本书讲的是喜剧的基本结构，不是写作技巧。作者打比方说，它像一本详细讲黄油为何融化、为何好吃的烹饪书，却不教你煎蛋。想学写情景喜剧剧本或上台讲单口的人不适合读，但它能让人看清喜剧在社会和生物层面如何起作用。",
+    "书不枯燥。里面有不少俏皮话，也讨论了喜剧在社会中的角色及其历史演变，还谈到文化如何改变人们觉得好笑或可接受的东西。作者对其中一点不满：书对双关和其他语言类幽默有种奇怪的偏见。",
+    "作者认为有两处可以改进。一是不同语言对喜剧的影响谈得不够，他引用书中的话说喜剧可能有自己的“语法”，并提到不想扯到 Sapir-Whorf 假说，但语言塑造文化、文化再塑造喜剧，应该有值得讨论之处。二是全书由许多短文组成，像一场不停换主题的单口表演，节奏过快，有几章值得展开。",
+    "作者认为这本书对任何写作者都有不少建议，并把它与 Victoria Baines 的《Rhetoric of InSecurity》相比：后者讲古希腊和拉丁语如何塑造现代论证，这本书则讲怎样构造幽默，以及哪些历史上的喜剧套路今天仍在用。",
+    "作者读的是 Unbound 版本，该出版社已倒闭，许多作者没拿到钱。有些图书馆仍有这个版本，Amazon 上有新出的版本。"
+   ],
+   "points_en": [
+    "The book covers the structure of comedy, not writing technique. The author compares it to a cookbook that explains in chemical detail how butter melts and why it tastes good but does not teach you to fry an egg. It does not suit someone who wants to write a sitcom script or perform at an open mic. It does show how comedy works socially and biologically.",
+    "The book is not dry. It has many witticisms and wry asides, and it discusses the role of comedy in society, how comedy has evolved and how culture changes what people find funny or acceptable. The author dislikes one thing, which is a strange prejudice against puns and other language-based humour.",
+    "The author names two weaknesses. First, the role of different languages in what is funny is under-examined. He quotes the book's idea that comedy may have a grammar of patterns and shapes. He says he does not want to go all Sapir-Whorf, but that language shapes culture and so shapes comedy. Second, the book is a collection of bite-sized essays, like a stand-up set that never settles on one theme. It is slightly too rapid fire, and a few chapters deserve expansion.",
+    "The author finds the book full of tips for any writer. He compares it to Victoria Baines' Rhetoric of InSecurity, which shows how classical Greek and Latin shape modern arguments. Be Funny or Die explains how to construct humour and which historic comedic tropes are still in use.",
+    "The author read the Unbound edition. The publisher collapsed and left many authors out of pocket. Some libraries still hold that edition, and a newly published version is on Amazon."
+   ],
+   "topics": [
+    "book review",
+    "comedy"
+   ]
+  },
+  {
+   "id": "04fb501231ff",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Tips for using cleaning floppies",
+   "url": "https://dfarq.homeip.net/tips-for-using-cleaning-floppies/?utm_source=rss&utm_medium=rss&utm_campaign=tips-for-using-cleaning-floppies",
+   "published": "2026-12-05T12:00:01+00:00",
+   "basis": "full",
+   "brief_zh": "清洁软驱的最佳方法是拆出驱动器用酒精棉签擦磁头，日常清洁可以用清洁盘，配合 ImageDisk 软件效果很好，但不必过于频繁。",
+   "background_zh": "作者 David Farquhar 长期写复古电脑。这篇文章给出使用软盘清洁盘的实用建议。",
+   "conclusion_zh": "作者的建议是：只在读盘出问题时才用清洁盘清洁，用 IMD 配合清洁盘，并耐心等合理的价格。",
+   "brief_en": "The best way to clean a floppy drive is to remove it and scrub the heads with an alcohol swab. For routine cleaning a cleaning disk works, and ImageDisk helps, but cleaning should not be frequent.",
+   "background_en": "The author, David Farquhar, writes about retro computers. This post gives practical tips for using floppy cleaning disks.",
+   "conclusion_en": "The author advises cleaning only when reading problems appear, using IMD with a cleaning disk and waiting for a reasonable price on the disk.",
+   "points_zh": [
+    "最彻底的做法是把驱动器从机器里拆出来，拆开到能接触读写磁头，再用蘸酒精的棉签擦。日常清洁才用清洁盘。",
+    "现在的清洁盘只能在 eBay 上买。作者建议不要花 50 美元买，可以设置关注列表耐心等，别指望 1.5 美元，但能买到接近 1980 年代价格按通胀折算后的水平。",
+    "清洁盘原本只让用 10 次，标签上有打勾的清单。作者说，只要毡片看上去还干净，就可以继续用。多数清洁盘有两个开口，一个两面都开，一个只在下侧开。两面开口的用于双面驱动器，单面开口的用于单面驱动器。",
+    "不必太频繁清洁。作者说 Teac 在维修手册中警告，过度使用清洁盘会让磁头提前磨损。读盘出问题时再清洁。如果放入可疑软盘后驱动器发出怪声，那可能是软盘在里面散架，也说明该清洁磁头了。",
+    "作者提到 YouTuber Adrian Black 推荐的 ImageDisk（IMD）工具，原本用于做磁盘镜像，也能测试对位和清洁磁头。用法是把 IMD 传到旧电脑（作者通常用网卡加 FTP），运行后选 C 清洁，确认磁道数与驱动器匹配（通常双密度 40，高密度 80），再放入滴了几滴酒精的清洁盘并按 Enter。IMD 会让磁头随机移动，使清洁盘磨损均匀。"
+   ],
+   "points_en": [
+    "The most thorough method is to take the drive out of the system, disassemble it enough to reach the read/write heads and scrub them with a cotton swab and alcohol. A cleaning disk is for routine cleaning.",
+    "Cleaning disks are now sold mainly on eBay. The author advises against paying $50. He suggests setting up a watch list and waiting. A price of $1.50 is not realistic, but a patient buyer can get close to the 1980s price adjusted for inflation.",
+    "The disks were meant to be used 10 times, and the label had a checklist for this. The author says you can keep using one while its felt still looks clean. Most disks have two openings, one on both sides and one on the lower side only. The both-sides opening is for double-sided drives and the single-side opening is for single-sided drives.",
+    "Cleaning should not be frequent. The author says Teac warned in its service manuals that overusing cleaning disks can wear out the heads early. He advises cleaning when disks are hard to read. If a questionable disk makes strange noises in the drive, it may be coming apart inside, and that is a sign the heads need cleaning.",
+    "The author describes ImageDisk (IMD), which YouTuber Adrian Black recommended. It is meant for imaging disks but can also test alignment and clean heads. Copy IMD to the vintage PC (the author uses a network card and FTP), run it and select C to clean. Set the track count to match the drive (generally 40 for double density and 80 for high density). Insert a cleaning disk with a few drops of alcohol and press Enter. IMD moves the head randomly so the disk wears evenly."
+   ],
+   "topics": [
+    "retro computing",
+    "floppy drives",
+    "hardware maintenance"
+   ]
+  },
+  {
+   "id": "08f0f6ea2cff",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "This Week in Package Management: 5 December 2026",
+   "url": "https://nesbitt.io/2026/12/05/this-week-in-package-management.html",
+   "published": "2026-12-05T10:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Andrew Nesbitt 本周的包管理周报汇总了各包管理器的新版本和安全修复，也提到开源维护者经费下降的几起报告。",
+   "background_zh": "这是 Andrew Nesbitt 的每周包管理新闻汇总，来源是包管理器的 OPML 订阅集合、他在 Mastodon 上的帖子和转发，以及读者发来的链接。版本控制和代码托管的新闻在周三的另一份周报里。",
+   "conclusion_zh": "这是一份新闻汇总，没有统一的结论。作者以他本周给 15 个仓库打了标签，并邀请读者把下周的链接发给他作结。",
+   "brief_en": "Andrew Nesbitt's weekly package management roundup lists new releases and security fixes across package managers. It also reports several signs that open source maintainer funding is falling.",
+   "background_en": "This is a weekly roundup drawn from a collection of package manager OPML feeds, the author's Mastodon posts and boosts, and links readers sent him. Version control and forge news appears in a separate Wednesday roundup.",
+   "conclusion_en": "This is a news roundup and has no single conclusion. The author says he tagged 15 repos this week and asks readers to send links for next week.",
+   "points_zh": [
+    "多个工具的发布修了安全问题。mise 移除了在自身加固的下载代码之外下载二进制的 ubi: 后端，使用者需改用 github: 或 gitlab:。pixi 0.86.0 修复了 GHSA-4mwr-4w2g-w948，即 Windows 上会读取任何用户都能创建的系统配置文件。uv 0.13.11 到 0.13.13 不再让 registry 在可信发布时索取 Sigstore 签名凭据，并在日志中隐去 CloudFront 和 Google Cloud Storage 的签名凭据。OpenTofu 修了 SSH 连接的 bastion 主机密钥检查。pnpm 拒绝 package.json 名称无效的依赖，并改用绝对路径的 /bin/sh 运行生命周期脚本。",
+    "各包管理器加了新功能。pnpm 可以安装 npm registry 之外的命令行工具，如 pnpm add gh@aqua:cli/cli 或 crate:ripgrep@14。Conan 2.35.0 可以直接按 GitHub 仓库解析依赖。PDM 2.29.8 从 pyproject.toml 读取 lock targets。Renovate 支持 Bun catalogs 和 Azure DevOps 的变更日志。cargo-semver-checks 0.52.0 新增 20 条 lint。Harbor 2.16.0 用 Valkey 替换 Redis 作为缓存后端。MacPorts 2.13.0 beta 1 加入 BLAKE3 校验并可解压 zstd。npm 新增 Staged Publishing Plans，把多个包的暂存版本合成一批，用一次 2FA 批准，以前 monorepo 发布每个包都要单独验证。",
+    "发行版和构建工具有更新。NixOS 26.11 “Zokor” 新增 8,486 个包，更新 23,965 个，移除 3,098 个，有 3,348 位贡献者，安全更新到 2027 年 6 月 30 日。NixOS Steering Committee 重建了 Nixpkgs core team，新增五名成员。Maven 团队预计 4.0.0-rc-7 是 4.0.0 GA 之前的最后一个候选版。Alpine Linux 在 edge 和 v3.25 启用了 apk 3 索引格式。",
+    "开源维护者的经费在下降。gulp 团队称资助五年间从每月 2,000 美元降到 200 美元，预计 2027 年 4 月用完，距离完成 gulp v6 还差约 15,000 美元；glob-parent v7 是为此重写的，该包每周下载 4 亿次。Sebastian Bergmann 说他包含 PHPUnit 在内的开源工作经费 2026 年比 2025 年少了约 20%。Jens Oliver Meiert 在 12 月限制自己项目的发布，以引起对经费不足的关注。Alpha-Omega 的 Security Engineers in Residence 项目列出 26 名工程师，覆盖 11 个生态，并已续期六个月。Mike Perham 的 Gem Fellowship 开放申请，去年从 40 多名申请者中资助了 8 个。",
+    "几项使用量数据。Packagist 11 月服务了 92.1 亿次安装，是 2025 年 11 月的 3.2 倍，2026 年 1 到 11 月共 537 亿次，比 2025 全年多 49%。piwheels 自 2017 年以来累计超过 10 亿次 wheel 下载。PyPI 支持专员 Maria Ashna 2026 年处理了 2,600 多个账号恢复请求、380 个 PEP 541 请求和 310 个上传限额请求。",
+    "Python 和 Rust 方面的文章与变化。Astral 的 Sara Sklenka 介绍了 wheel variants（PEP 817、825、850）：每个 wheel 带一个 variant.json，插件报告主机支持的值，安装器保留所有声明特性都被支持的 wheel，再按命名空间顺序排序。PEP 825 暂定接受，PEP 850 仍是草案，uv 0.13.8 及以上已有对应的预览功能。Rust Foundation 回应 NSA 12 月 2 日的后量子密码建议：crates.io 的 Fastly CDN 已启用，cargo 自 1.89 起除 Windows 外默认使用，GitHub 的 Trusted Publishing 令牌暂未使用。",
+    "Farid Zakaria 的两篇文章谈 Nix。一篇介绍 storeld，用来替代 Nix 上的 ld.so，每个 store 路径只保留一个基址指针，而 ELF 每个符号一个 GOT 槽，因此启动时的重定位工作量随库的数量而不是符号数量增长。另一篇认为 Nixpkgs 大多通过为可变文件系统写的封装和补丁运行，例如 ansible 封装会向 sys.path 加入 78 个 site-packages 目录，jekyll --version 会产生 8,167 次失败的文件查找，而这些路径在构建时都是固定的。",
+    "几项研究和工具。一篇 arXiv 论文研究了使用 Microsoft Agent Package Manager 的 126 个 GitHub 仓库：在声明了 APM 依赖的 127 份清单中，82 份声明的依赖不超过三个，99 个仓库没有修改本地 agent 文件。另一篇论文发现，公开的恶意 npm 包数据集中平均 65.5% 的样本是同一攻击行为的轻微变体，在去重数据集上，四种已发表的检测方法召回率最多下降 20%。HEP 软件（包括 ROOT）已被打包到 conda-forge。Atomdrift 是开源恶意软件扫描器，按文件类型使用已发表的机器学习模型，再用 LLM 分析做二次检查。",
+    "其他服务端更新。Mend 托管的 Renovate 计划在 2027 年 1 月 19 日起让 Maven Central 查询经过 Mend 托管的 Nexus 代理，原因是 Sonatype 对高流量用户的限额让部分用户收到 HTTP 429。vlt.io registry 提供 MCP server，按用户角色权限逐次检查，创建令牌和修改账单无法通过 MCP 完成。Copilot code review 可对照 GitHub Advisory Database 和内置的常用许可证集合检查 PR 中新增或更新的包，目前是公开预览且默认关闭。另有 R 包 tis 因维护者联系不上而在 CRAN 上即将成为孤儿包，Achim Zeileis 在找新维护者。"
+   ],
+   "points_en": [
+    "Several releases fix security problems. mise removed its ubi: backend, which downloaded binaries outside its hardened download code, so users must switch to github: or gitlab:. pixi 0.86.0 fixes GHSA-4mwr-4w2g-w948, where pixi on Windows read a system config file that any user could create. uv 0.13.11 to 0.13.13 stops a registry from requesting Sigstore signing credentials during trusted publishing and redacts cloud storage signing credentials in logs. OpenTofu fixed a host key check for SSH bastion connections. pnpm rejects dependencies whose package.json has an invalid name and runs lifecycle scripts with an absolute /bin/sh.",
+    "Package managers gained new features. pnpm can install command-line tools from outside the npm registry, for example pnpm add gh@aqua:cli/cli or crate:ripgrep@14. Conan 2.35.0 resolves a dependency directly against a GitHub repository. PDM 2.29.8 reads lock targets from pyproject.toml. Renovate supports Bun catalogs and changelogs from Azure DevOps. cargo-semver-checks 0.52.0 adds 20 lints. Harbor 2.16.0 replaces Redis with Valkey as its cache backend. MacPorts 2.13.0 beta 1 adds BLAKE3 checksums and zstd extraction. npm added Staged Publishing Plans, which group staged versions of several packages into one batch under a single 2FA approval. Before this, a monorepo release needed one challenge per package.",
+    "Distributions and build tools had updates. NixOS 26.11 \"Zokor\" adds 8,486 packages, updates 23,965 and removes 3,098, with 3,348 contributors, and gets security updates until 30 June 2027. The NixOS Steering Committee re-established the Nixpkgs core team with five new members. The Maven team expects 4.0.0-rc-7 to be the last release candidate before 4.0.0 GA. Alpine Linux enabled the apk 3 index format for edge and v3.25.",
+    "Several items concern falling funding for maintainers. The gulp team says funding fell from $2,000 to $200 a month over five years. They expect to run out of money by April 2027, about $15,000 short of finishing gulp v6, and glob-parent v7, a package with 400 million weekly downloads, was rewritten on minimatch. Sebastian Bergmann says funding for his open source work, including PHPUnit, fell by roughly 20% in 2026. Jens Oliver Meiert is limiting releases in December to draw attention to underfunded maintainers. Alpha-Omega's Security Engineers in Residence programme lists 26 engineers across 11 ecosystems and has been renewed for six more months. Mike Perham's Gem Fellowship is open for applications. Last year it funded eight of more than 40 applicants.",
+    "The roundup gives some usage figures. Packagist served 9.21 billion installs in November, 3.2 times November 2025, and 53.7 billion from January to November, 49% more than all of 2025. piwheels passed one billion wheel downloads since 2017. PyPI Support Specialist Maria Ashna resolved more than 2,600 account recovery requests, 380 PEP 541 requests and 310 upload limit requests in 2026, according to the PSF.",
+    "Two articles cover Python and Rust topics. Sara Sklenka of Astral explains wheel variants under PEPs 817, 825 and 850. Each wheel carries a variant.json, provider plugins report which values the host supports, and the installer keeps wheels whose declared features are all supported and ranks them by namespace order. PEP 825 is provisionally accepted, PEP 850 is a draft and uv 0.13.8 and above has the preview feature. The Rust Foundation responds to the NSA's 2 December advisory on post-quantum cryptography. crates.io's Fastly CDN now uses it and cargo has defaulted to it since 1.89 except on Windows, but GitHub Trusted Publishing tokens do not use it yet.",
+    "Farid Zakaria has two posts on Nix. One describes storeld, a replacement for ld.so that keeps one base pointer per store path where ELF keeps one GOT slot per symbol, so startup relocation work scales with the number of libraries. The other argues that most of Nixpkgs runs through wrappers and patches written for a mutable filesystem. The ansible wrapper adds 78 site-packages directories to sys.path, and jekyll --version makes 8,167 failed file lookups for paths that were fixed at build time.",
+    "Some research papers and tools are listed. One arXiv study of 126 GitHub repositories using Microsoft's Agent Package Manager found that 82 of 127 manifests declare three or fewer APM dependencies and 99 repositories did not modify local agent files. Another paper finds that 65.5% of samples in public malicious npm datasets are light variants of the same attack, and that four published detection approaches lose up to 20% recall on a deduplicated dataset. A project packages high energy physics software, including ROOT, for conda-forge. Atomdrift is an open source malware scanner that uses published ML models per file type, with LLM analysis as a second check.",
+    "Other service updates are listed. Mend-hosted Renovate will route Maven Central lookups through a Mend-hosted Nexus proxy from 19 January 2027, because Sonatype's limits caused HTTP 429 errors for some users. The vlt.io registry has an MCP server that checks the user's role permissions on every request, and creating tokens and changing billing are not available over it. Copilot code review can check added or updated packages against the GitHub Advisory Database and a built-in set of common licences, in public preview and off by default. Achim Zeileis is seeking a new maintainer for the R package tis, which is about to be orphaned on CRAN because its maintainer cannot be contacted."
+   ],
+   "topics": [
+    "package management",
+    "open source",
+    "security"
+   ]
+  },
+  {
+   "id": "eb725a415862",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Lawrence Lessig",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "published": "2026-12-05T06:14:18+00:00",
+   "basis": "short",
+   "brief_zh": "Lessig 认为，如果社会允许有权势的人用团队代笔写作和发言，就不该只羞辱普通人使用 AI，要羞辱就应该一视同仁。",
+   "background_zh": "这是 Lawrence Lessig 在《Against AI-shaming》一文中的一段话，针对的是社会上对使用 AI 写作的普通人的指责。Simon Willison 摘录了这段。",
+   "conclusion_zh": "",
+   "brief_en": "Lawrence Lessig argues that if society shames ordinary people for using AI, it should also shame powerful people for using staff, since both rely on others to help write.",
+   "background_en": "This is an excerpt from Lessig's piece \"Against AI-shaming\", quoted by Simon Willison. It responds to the shaming of ordinary people who use AI in their writing.",
+   "conclusion_en": "",
+   "points_zh": [
+    "有权势的人长期依靠他人代写和准备讲稿，而大家早已默认这一点：署名的人并非唯一的写作者，这些人身边有人替他们工作。",
+    "既然如此，普通人为什么不能享有同样的待遇？Lessig 以此质疑对使用 AI 的普通人的羞辱。",
+    "他提出一个一致性的要求：如果文化上要羞辱相对无权势的人用 AI，就也该羞辱相对有权势的人用幕僚。"
+   ],
+   "points_en": [
+    "Important people have long relied on others to write and prepare their speeches. Everyone has accepted this and understands that the named author is not the only writer.",
+    "Lessig asks why ordinary people should not receive the same privilege.",
+    "He asks for consistency. If the relatively powerless are shamed for using AI, the relatively powerful should be shamed for using staff."
+   ],
+   "topics": [
+    "AI ethics",
+    "writing",
+    "Lawrence Lessig"
+   ]
+  },
+  {
+   "id": "28e670527d6d",
+   "kind": "blog",
+   "source": "lcamtuf.substack.com",
+   "source_url": "https://blog.coredump.cx",
+   "title": "Cursed circuits #7: incandescent gain control",
+   "url": "https://blog.coredump.cx/p/cursed-circuits-7-incandescent-gain",
+   "published": "2026-12-05T04:42:02+00:00",
+   "basis": "full",
+   "brief_zh": "白炽灯泡的电阻随温度升高而增大，所以可以用它做简单的自动增益控制，让维恩电桥振荡器稳定输出正弦波。",
+   "background_zh": "老电子学教材里，维恩电桥振荡器的电路图中常有一个小灯泡，但很少有人讲清楚它到底起什么作用。作者 lcamtuf 在“Cursed circuits”系列的第 7 篇里，用实测来解释这件事。",
+   "conclusion_zh": "作者说明灯泡是用低元件数实现增益稳定的巧妙办法，同时提醒不要在实际中这样做，因为灯泡效率低而且容易烧坏，只是这种巧思值得欣赏。",
+   "brief_en": "A lightbulb's resistance rises as it heats, so it can serve as a simple automatic gain control that keeps a Wien bridge oscillator producing a clean sine wave.",
+   "background_en": "In old electronics textbooks, the Wien bridge oscillator schematic often includes a small lightbulb, but few sources explain what it does. The author, lcamtuf, uses measurements in the seventh \"Cursed circuits\" article to explain it.",
+   "conclusion_en": "The author presents the lightbulb as a clever way to stabilize gain with very few components. He adds that one should not build it this way in practice, because bulbs are inefficient and burn out, but the ingenuity is worth admiring.",
+   "points_zh": [
+    "钨丝灯泡的电阻随温度明显上升。作者拿一个 5 V 的小指示灯实测：冷态约 5 Ω，发热后升到约 70 Ω，增加了十倍以上。这个变化不是瞬间完成的，灯丝加热或冷却需要一点时间，大灯泡还会慢大约一个数量级。",
+    "把灯泡当作分压器的一部分，就能得到随信号幅度变化的衰减。作者用 10 Ω 电阻配这个灯泡：输入 500 mV、1 kHz 时灯丝只微热，灯泡约 9 Ω，衰减约 2 倍；输入摆幅到 5 V 时灯丝发光，灯泡约 57 Ω，衰减约 7 倍。分压器本身没有增益，但能压缩大信号，对小信号影响小得多。",
+    "把灯泡放进运放同相放大器的反馈分压器，就成了真正的自动增益控制，增益为 1 + Rf / Rbulb。取 Rf = 33 Ω：输入 100 mV 时输出约 620 mV，增益 6.2 倍，推算灯丝约 6 Ω；输入 2 V 时输出约 3.65 V，增益只有 1.8 倍，推算灯丝约 40 Ω。",
+    "维恩电桥振荡器是把输出经过带通滤波器（RC 低通加匹配的 RC 高通）接回同相输入端，形成只在中心频率附近的正反馈。即使在中心频率，反馈信号也有衰减，所以负输入端需要分压来提供一定增益，振荡才能起振并持续。振幅不能一直增长，否则波形会削顶失真，灯泡的增益控制正好负责把幅度稳住。"
+   ],
+   "points_en": [
+    "A tungsten filament's resistance rises sharply with temperature. The author measured a 5 V indicator bulb at about 5 Ω when cold and about 70 Ω when hot, a rise of more than tenfold. The change is not instant, because the filament takes a moment to heat or cool. A physically larger bulb can be slower by about an order of magnitude.",
+    "Used as part of a voltage divider, the bulb gives attenuation that depends on signal size. With a 10 Ω resistor, a 500 mV, 1 kHz input heats the filament only slightly. The bulb reaches about 9 Ω and the signal is attenuated about 2 times. A 5 V swing makes the filament glow, the bulb reaches about 57 Ω and the attenuation is about 7 times. A divider has no gain, but it compresses large signals much more than small ones.",
+    "Placing the bulb in the feedback divider of a non-inverting op-amp amplifier gives real automatic gain control, with gain 1 + Rf / Rbulb. With Rf = 33 Ω, a 100 mV input becomes about 620 mV, a gain of 6.2 times, which implies a filament of about 6 Ω. A 2 V input becomes about 3.65 V, a gain of 1.8 times, which implies about 40 Ω.",
+    "In the Wien bridge oscillator, the output returns to the non-inverting input through a bandpass filter, made of an RC lowpass and a matched RC highpass. This forms positive feedback only near the center frequency. The feedback is still attenuated there, so a divider on the negative input must supply some gain for oscillation to start and continue. The amplitude must not keep growing, because the waveform would clip and distort. The bulb's gain control keeps the amplitude steady."
+   ],
+   "topics": [
+    "analog electronics",
+    "oscillators",
+    "op-amps"
+   ]
+  },
+  {
+   "id": "581949d9d100",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Jensen Huang’s Week Before Congress Went Terribly",
+   "url": "https://x.com/Acyn/status/2128521225047790006",
+   "published": "2026-12-05T00:45:56+00:00",
+   "basis": "full",
+   "brief_zh": "John Gruber 认为，Jensen Huang 在参议院听证会上称不知道总统和商务部长持有 Nvidia 股份，这种说法让人无法相信。",
+   "background_zh": "Huang 在参议院银行委员会作证，Gruber 链接了一段 76 秒的片段。参议员 Mark Warner 在片段中追问他是否知道 Trump 总统及其家人、商务部长 Lutnick 都是 Nvidia 的投资者。",
+   "conclusion_zh": "Gruber 的结论是 Huang 的证词不可信，并认为这一周对 Huang 来说糟糕透顶。",
+   "brief_en": "John Gruber argues that Jensen Huang's claim at a Senate hearing, that he did not know the president and the commerce secretary held Nvidia shares, is not believable.",
+   "background_en": "Huang testified before the Senate Banking Committee, and Gruber links a 76-second clip. In it, Senator Mark Warner asks whether Huang knew that President Trump, his family and Secretary Lutnick were investors in Nvidia.",
+   "conclusion_en": "Gruber concludes that Huang's testimony is not believable and that the week went very badly for Huang.",
+   "points_zh": [
+    "Warner 逐项发问，Huang 一一否认。他说自己不知道总统和家人是投资者，总统与他多次交谈中从未提过，Lutnick 及其家人也从未提过。他还说，在他恢复相关安排后股市大幅回升时，他并不知道高级官员可能因此获得个人收益。",
+    "Gruber 认为这个说法不可信。他的理由是：总统的持股写在财务披露表上；Lutnick 方面，Cantor Fitzgerald 持有价值数亿美元的 Nvidia 股份，Lutnick 之前控制该公司，后来交给两个儿子；Trump 在任内大量交易股票、包括持有 Nvidia 大额股份，早在这次风波爆发一年多前就是全国新闻；Huang 还曾在直播中接总统的电话。",
+    "Gruber 承认没有 CEO 需要知道每一位投资者，但他认为对象是美国总统时，Huang 必然知情，而且人人都知道他知情。他不预测 Huang 会被控伪证，但也不说不会。",
+    "Gruber 还写道，周五收盘后，Nvidia 因为公司领导层存在“重大缺陷”（material weakness）为由，错过了季度财报的提交期限。"
+   ],
+   "points_en": [
+    "Warner asked step by step and Huang denied each point. He said he did not know the president and his family were investors, and that the president never mentioned it in their many conversations. He said the same about Lutnick and his family. He also said he had no idea senior officials could gain personally when the stock market recovered after he reinstated the arrangement.",
+    "Gruber says the claim is not credible. The president's holdings appear on his financial disclosure forms. Cantor Fitzgerald, which Lutnick formerly controlled before passing control to his two sons, holds hundreds of millions of dollars of Nvidia shares. Trump's stock trading in office, including a large Nvidia stake, was national news more than a year before this scandal. Huang has also taken the president's phone call live on TV.",
+    "Gruber grants that no CEO knows every investor. He says that when the investor is the president of the United States, Huang knows, and everyone knows he knows. He does not predict a perjury charge, but he does not predict there will be none.",
+    "Gruber adds that on Friday evening after markets closed, Nvidia missed the filing deadline for its quarterly earnings. The company cited a \"material weakness\" in its leadership."
+   ],
+   "topics": [
+    "Nvidia",
+    "politics",
+    "Jensen Huang"
+   ]
+  },
+  {
+   "id": "94ed6855d64a",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "published": "2026-12-04T23:54:46+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 做客 Talk Python 播客，聊了 Datasette Lite、Datasette Agent，以及为什么 Python 3.15 让他可以开始用 Python 3.11。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison was a guest on the Talk Python podcast, where he discussed Datasette Lite, Datasette Agent and why Python 3.15 lets him start using Python 3.11.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Simon Willison 是最新一期 Talk Python 播客的嘉宾，主持人是 Michael Kennedy。话题包括 Datasette Lite、Datasette Agent，他那篇讲 Python 3.15 为什么让他可以开始使用 Python 3.11 的文章，以及其他一些闲聊。他在结尾提到了 PSF 年度募款，以及 PyCon US 2027 的提案征集，截止日期是 12 月 19 日。"
+   ],
+   "points_en": [
+    "Simon Willison is a guest on the latest Talk Python episode with host Michael Kennedy. The topics include Datasette Lite, Datasette Agent, his post on why Python 3.15 means he can start using Python 3.11, and other tangents. At the end he mentions the PSF annual fundraiser and the Call for Proposals for PyCon US 2027, which closes on December 19th."
+   ],
+   "topics": [
+    "Python",
+    "podcast",
+    "Datasette"
+   ]
+  },
+  {
+   "id": "3d3fa7c7b04e",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "published": "2026-12-04T23:34:10+00:00",
+   "basis": "short",
+   "brief_zh": "Datasette Lite 借助 WebAssembly 和 Pyodide，能在浏览器里完整运行服务端的 Datasette Python 网页应用。",
+   "background_zh": "这是 Simon Willison 的 Datasette Advent 系列第 4 天的链接帖，介绍 lite.datasette.io 上的 Datasette Lite。",
+   "conclusion_zh": "",
+   "brief_en": "Datasette Lite runs the server-side Datasette Python web application entirely in the browser, using WebAssembly and Pyodide.",
+   "background_en": "This is a link post from Simon Willison, Day 4 of the Datasette Advent series, about Datasette Lite at lite.datasette.io.",
+   "conclusion_en": "",
+   "points_zh": [
+    "Datasette Lite（lite.datasette.io）把原本跑在服务器上的 Datasette Python 应用整个搬进浏览器，靠的是 WebAssembly 和 Pyodide。作者附了一段视频，介绍它能做什么、为什么有用。",
+    "示例数据用的是 2019 年的松鼠普查（Squirrel Census），作者给出了这些松鼠在 Datasette Lite 里的地图展示。完整的选项说明见 Datasette Lite 的文档。"
+   ],
+   "points_en": [
+    "Datasette Lite (lite.datasette.io) moves the whole Datasette Python application from the server into the browser, using WebAssembly and Pyodide. The author links a video that shows what it can do and why it is useful.",
+    "The example data comes from the 2019 Squirrel Census, and the author links a map of those squirrels in Datasette Lite. The Datasette Lite documentation covers the full set of options."
+   ],
+   "topics": [
+    "Datasette",
+    "WebAssembly",
+    "Pyodide"
+   ]
+  },
+  {
+   "id": "7db330f61525",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Jensen Huang’s timeline may be falling apart",
+   "url": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
+   "published": "2026-12-03T17:07:36+00:00",
+   "basis": "short",
+   "brief_zh": "Gary Marcus 认为，纽约时报报道的庭审进展和参议院共和党人的反应，对黄仁勋和 Nvidia 都不利。",
+   "background_zh": "这是 Gary Marcus 的一篇很短的帖子，正文主要是嵌入的新闻内容，文字部分只剩几句评论。",
+   "conclusion_zh": "",
+   "brief_en": "Gary Marcus says the New York Times trial update and the reaction from Senate Republicans look bad for Jensen Huang and Nvidia.",
+   "background_en": "This is a very short post by Gary Marcus. Most of it is embedded news content, and only a few lines of his own comment remain in the text.",
+   "conclusion_en": "",
+   "points_zh": [
+    "作者引用了纽约时报关于庭审的一条更新，称其中的内容“看起来也不太妙”。具体更新内容在原文中是嵌入的，提供的文本里没有。",
+    "作者还说，参议院共和党人那边的进展同样不顺利，并认为这些事可以原样写进一部讲 Nvidia 兴衰的电影。他建议读者去看纽约时报的庭审实时更新。"
+   ],
+   "points_en": [
+    "The author cites a New York Times update from the trial and says it also does not look good. The embedded update itself is not included in the text provided.",
+    "He adds that things are not going smoothly with Senate Republicans either, and says all of this could go straight into a movie about the rise and fall of Nvidia. He points readers to the NYT live updates from the trial."
+   ],
+   "topics": [
+    "Nvidia",
+    "Jensen Huang",
+    "AI industry"
+   ]
+  },
+  {
+   "id": "620e80dc511c",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Something appears to be rotten in the state of Nvidia",
+   "url": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
+   "published": "2026-12-02T16:44:23+00:00",
+   "basis": "full",
+   "brief_zh": "Gary Marcus 说，Nvidia 现在的局面让他想到 Enron，他预计更多不利的内幕会陆续曝光，甚至可能重创这家公司的生意。",
+   "background_zh": "Enron 破产 25 周年当天，作者写下这篇帖子，起因是前一天发生的几件事：黄仁勋在众议院闭门作证，WSJ 记者报道他经常删短信，商务部长 Lutnick 一度被指要躲避作证。",
+   "conclusion_zh": "作者说自己并不确定到底发生了什么，也不认为 Nvidia 会倒闭，但他认为这件事不会很快消失，前一天的事态没有任何让人安心的地方。",
+   "brief_en": "Gary Marcus says the Nvidia situation reminds him of Enron, and he expects more damaging details to come out, possibly enough to hurt the business badly.",
+   "background_en": "The author wrote this on the 25th anniversary of the Enron bankruptcy, after events of the previous day: Jensen Huang's closed-door House testimony, a WSJ report that he regularly deletes text messages, and reports that Commerce Secretary Lutnick planned to avoid testifying.",
+   "conclusion_en": "The author says he does not know for sure what happened and does not expect Nvidia to go out of business. He expects the story to continue, and he sees nothing from the previous day that gives comfort.",
+   "points_zh": [
+    "黄仁勋的闭门作证让人不满。他作证了 11 个小时，据作者说，除了记性不好和“故意视而不见”之外几乎没透露什么，连一些共和党人也恼火。WSJ 记者 Olivia Beavers 还报道说，他一直在定期删短信。作者借此质疑：中国最终拿到了出口管制本应拦住的芯片，Nvidia 的供应商融资和会计也让他起疑。",
+    "Nvidia 的 10-Q 迟迟没有发布。11 月 17 日已发布季度财报，但按规定通常随财报一起提交的 10-Q 至今超过两周还没出来，越来越多人担心。CFO 当天上午出面安抚投资者，但表格仍未发布。",
+    "Howard Lutnick 的表现同样不好。作者称，不少说法认为他会从放行 Nvidia 经中间人向中国供货中获益。参议员 Kennedy（R-LA）说他打算躲避作证，并在 Fox 上措辞严厉；参议员 Tim Scott（R-SC）表示准备发传票。几小时后白宫发声明说 Lutnick 会作证，作者认为在压力下让步也不好看。",
+    "后续可能的走向。作者说，Trump 已表明必要时愿意赦免黄仁勋；国会会设法拿到黄仁勋被删邮件的另一方，其中一些是发给 Trump 的，而按作者对《总统记录法》的理解，Trump 应当保留这些邮件，但他是否保留了不确定。作者认为，如果 Nvidia 确有违法而黄仁勋获赦，加州总检察长 Rob Bonta 仍可能展开调查，不受联邦赦免影响。",
+    "作者补了一个史实：Enron 于 2001 年 11 月 29 日退出标普 500，几天后申请破产，接替它的正是 Nvidia。"
+   ],
+   "points_en": [
+    "Huang's closed-door testimony went badly, in the author's view. It lasted 11 hours and, he says, revealed little beyond a failing memory and \"willful blindness\", which annoyed even some Republicans. WSJ reporter Olivia Beavers reported that Huang regularly deletes his texts. The author uses this to question how China ended up with chips that export controls seemed to ban, and he also doubts Nvidia's accounting, citing its vendor financing.",
+    "Nvidia has not yet released its 10-Q. The earnings release came on November 17, and the 10-Q that usually accompanies it is now more than two weeks late. More people are worried about this. The CFO tried to reassure investors that morning, but the form was still not out.",
+    "Howard Lutnick also looked bad, the author says. By many accounts he stood to gain from letting Nvidia get chips to China through intermediaries. Senator Kennedy (R-LA) said Lutnick planned to avoid testifying and criticized him sharply on Fox. Senator Tim Scott (R-SC) said he was prepared to subpoena Lutnick. A few hours later the White House said Lutnick would testify, which the author says also does not look good.",
+    "The author describes what may come next. Trump has made clear he is willing to pardon Huang if needed. Congress will try to get the other side of the deleted emails, and some of them went to Trump, who by the author's reading of the Presidential Records Act must keep them, though it is unclear whether he did. If Nvidia committed crimes and Huang is pardoned, California Attorney General Rob Bonta could still investigate, since a federal pardon does not stop him.",
+    "The author adds a historical note: Enron left the S&P 500 on November 29, 2001, a few days before its bankruptcy filing, and Nvidia replaced it."
+   ],
+   "topics": [
+    "Nvidia",
+    "Jensen Huang",
+    "Export controls"
+   ]
+  },
+  {
+   "id": "c0c2735ae240",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Generative AI’s “Total Addressable Profitable Market” remains low",
+   "url": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
+   "published": "2026-12-01T21:21:41+00:00",
+   "basis": "short",
+   "brief_zh": "Gary Marcus 主张用“可盈利的可触达市场总量”（TAPM）取代常见的“可触达市场总量”（TAM），他认为生成式 AI 的 TAPM 可能很低。",
+   "background_zh": "作者昨天参加了 George Noble 召集的一场小组讨论，听 MacroStrategy 合伙人 Julien Garran 发言时，想到了这个新说法。",
+   "conclusion_zh": "作者的立场是，评估一项业务应当看能赚到多少利润，而不是看理论上的市场规模；按这个标准，生成式 AI 的前景可能并不乐观。",
+   "brief_en": "Gary Marcus proposes \"Total Addressable Profitable Market\" (TAPM) as a replacement for the usual \"Total Addressable Market\" (TAM), and he suggests the TAPM of generative AI may be low.",
+   "background_en": "The author joined a panel convened by George Noble yesterday. While Julien Garran, a partner at MacroStrategy, was speaking, the idea for the new term came to him.",
+   "conclusion_en": "The author's position is that a business should be judged by the profit it can plausibly make, not by its theoretical market size. By that measure, he suggests the outlook for generative AI may not be strong.",
+   "points_zh": [
+    "TAM 是个理想化的数字，和现实关系不大。作者说，IPO 里的 TAM 往往假设全世界都只用这一家的产品，设计上就忽略了竞争和成本，更多是公关用途，和公司未来的健康状况关系不大。",
+    "作者提出用 TAPM 来衡量一家公司合理地能赚到多少利润。他举了自己以前的玩笑：用 1 美元卖 10 美元的钞票，这门生意的 TAM 近乎无限，TAPM 却是零，或者按另一种算法是负的。",
+    "作者认为生成式 AI 可能也是类似的情况。文中只是提出这个可能，没有给出数据或具体测算。"
+   ],
+   "points_en": [
+    "TAM is an idealized figure with little connection to the real world. The author says IPO documents often imagine that the whole world uses one product and nothing else. By design they ignore competition and costs, and he sees them as more about PR than about a company's future health.",
+    "He proposes TAPM to measure how much profit a company can plausibly make. He recalls his earlier joke about selling $10 bills for $1: the TAM is essentially infinite, while the TAPM is zero or, depending on the view, negative.",
+    "He says generative AI might turn out to be similar. The post only raises this possibility and gives no data or calculation."
+   ],
+   "topics": [
+    "Generative AI",
+    "Business models",
+    "AI economics"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-05T21:24:34.357747+00:00"
+}
