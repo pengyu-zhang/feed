@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "yt-DkNUoPbqdQ4",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "Your prompts should feel delusional",
+   "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4",
+   "published": "2026-12-05T19:50:15+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 认为现在的 agent 已经强到可以接受“近乎妄想”的提示，比如要求它把性能提升 80%、删掉一半测试，而且他自己的多个例子确实做成了。",
+   "background_zh": "Theo 是 t3.gg 频道的作者，也在开发 T3 Code。他看到 Lauren（推特账号 poteto）发的一条推文，说提示词应该“有点妄想”，于是用自己的实际工作经历来说明这种做法怎么用、效果如何。",
+   "conclusion_zh": "Theo 的结论是，现在不充分利用 agent 去做这类又长又复杂的任务是不负责任的，前提是先备好验证手段，并用低风险任务试水。他的 agent 历史分析也提到，他在提出离谱想法前常会先问自己是不是疯了，而且这些离谱提示确实有不少落地了。他最后问观众是否也在用模型做以前不可能的事。",
+   "brief_en": "Theo argues that agents are now strong enough for prompts that feel delusional, such as asking for an 80% reduction or deleting half the tests, and he shows several of his own cases where this worked.",
+   "background_en": "Theo runs the t3.gg channel and builds T3 Code. He responds to a tweet from Lauren (poteto) saying prompts should feel a little delusional, and he uses his own work to show how to do it and what results he got.",
+   "conclusion_en": "Theo concludes that it is irresponsible not to use agents for long and complex tasks like these, as long as the project has ways to verify the work and the first attempts are low risk. The analysis of his history also notes that he often asks whether an idea is crazy before pitching it, and that enough of his unusual prompts did ship. He ends by asking viewers whether they see similar results.",
+   "points_zh": [
+    "提示要大胆，设定看起来不可能的目标，因为 agent 能力在快速提升。Lauren 的例子有“让这个快 100 倍”“删掉一半代码而不出问题”“把修过的每个 bug 都变成属性测试”。Theo 让 Neon 分析他自己的 agent 历史记录，给他的“妄想指数”打了 7.5/10，其中“把事情做大”一项高达 9.5/10。",
+    "风险低的任务适合作为起点：删测试。Theo 因发布时测试频繁不稳定而恼火，让一批 Haiku 5.5 子 agent 找出可删的测试。约两小时后就有了 PR，删掉近 26 万行代码，之后贡献代码的质量反而提高。他强调测试不影响用户，出问题可以回退。",
+    "要让 agent 敢做大事，先要给它验证工作的手段。agent 需要能运行、打开应用、使用真实数据，也要能测量目标。他的做法有：问 agent 缺什么才能自己验证；让 agent 翻自己的历史记录，找出类似的失败案例，做成模拟对话当 eval；每次先找到衡量目标的办法，agent 就会一直干到达标。",
+    "他举了几个成功案例。T3 Code 的数据传输：他要求把加载数据降低 80%，agent 在约 1.5 小时内完成，在 7 个真实线程上总量从 8.5 MB 降到 1.2 MB，降幅 85%。TypeScript 的 Rust 移植：用 /goal 让模型一直迭代，最终体积比公开的 TSC RS 版本小 6.1 倍，是 Go 版 TSC 的 31.5%，非精简版在所有测速里都赢，精简版速度还差一点。",
+    "不同模型的表现差别很大，一个模型做不到时换另一个可能行。手机 App 从后台恢复的速度：Opus 只提升约 8%，Fable 约 20%，催促后约 30%，都没达到 50%。Neon 跑了 12 小时，提升 86%（也提到有时只有 56%），冷启动在模拟器上快 71% 到 83%，热恢复从 4.5 秒降到 700 毫秒。Fable 事后解释，它只测了冷启动，没为从睡眠恢复做过基准测试。",
+    "就算探索性的结果无法合并，也有价值。上面那个 PR 加了 3.6 万行，Theo 说大概不会合并。但他把它当作“证明可行”的参考，交给 Fable 拆成小 PR。约一小时后得到一个约 300 行的 PR，在 Android 模拟器上热恢复加载从 4 秒多降到 1.5 秒以内，提升 68%，已合并。",
+    "agent 的训练数据来自大改写不划算的年代，所以可能低估自己的能力，需要用措辞来推它。他的提示里用了“大胆一点”“我们完全可以自己做”“别怕把整个海洋烧开”之类的话，示意这是探索，可以冒险，例如他想替换 git 来创建 worktree。"
+   ],
+   "points_en": [
+    "Prompts should set goals that look impossible, because agents are improving fast. Lauren's examples include making something 100 times faster, deleting half the code base without breaking anything and turning every fixed bug into a property test. Theo had Neon review his agent history and give him a psychosis score of 7.5 out of 10, with 9.5 out of 10 for the scope of his projects.",
+    "A low-risk task is a good place to start, and deleting tests is one. Theo was annoyed by flaky tests that failed releases, so he asked a swarm of Haiku 5.5 sub-agents to find tests that could be deleted. A PR was ready in about two hours and removed almost 260,000 lines. He says code quality from contributors improved afterwards. He notes that tests do not affect users and that a bad change can be reverted.",
+    "Agents need a way to verify their work before they can take on big tasks. They must be able to run the app, use real data and measure the goal. Theo asks the agent what it is missing for end-to-end checks. He has it search his history for failures similar to a few examples and turns them into fake threads for evals. He often starts by building a way to measure the target, and the agent will then work until it reaches it.",
+    "He gives several cases that worked. For T3 Code data transfer he asked for an 80% cut, and the agent finished in about 90 minutes. Across seven real threads the total fell from 8.5 MB to 1.2 MB, a drop of 85%. For his Rust port of TypeScript he used /goal to keep the model iterating. The result was 6.1 times smaller than the public TSC RS version and 31.5% the size of Go TSC. The non-compact build won every speed measurement, and the compact build was not yet fast enough.",
+    "Models differ a lot, and a task that one model cannot do may work with another. For phone app resume speed, Opus reached about 8%, and Fable reached about 20%, then about 30% after being pushed. Neither reached 50%. Neon worked for 12 hours and reached 86%, though he notes it can be as low as 56%. Cold reopen was 71% to 83% faster in simulators, and warm resume fell from 4.5 seconds to 700 milliseconds. Fable later said it had only measured cold launch and never built a benchmark for resuming from sleep.",
+    "An exploratory result is useful even if it cannot be merged. The Neon PR added 36,000 lines, and Theo says he probably will not merge it. He used it as proof that the gains were possible and asked Fable to split out the biggest wins. After about an hour it made a PR of roughly 300 lines. On the Android simulator warm-wake loading dropped from over 4 seconds to under 1.5 seconds, a 68% gain, and the PR was merged.",
+    "Agents were trained on data from a time when large rewrites were not worth the cost, so they may underestimate what they can do. Wording can push them. His prompts use phrases such as being bold, doing our own thing and not being scared of boiling the ocean. These phrases signal that the work is exploratory and that risk is acceptable. One example is his idea of replacing git for creating worktrees."
+   ],
+   "topics": [
+    "AI agents",
+    "Prompting",
+    "Developer workflow"
+   ]
+  },
+  {
+   "id": "yt-Y5jvmqLy6hE",
+   "kind": "video",
+   "source": "Stefan Mischook",
+   "source_url": "https://www.youtube.com/@StefanMischook",
+   "title": "Ai Doom Larping is Running Wild!",
+   "url": "https://www.youtube.com/watch?v=Y5jvmqLy6hE",
+   "published": "2026-12-05T17:03:19+00:00",
+   "basis": "transcript",
+   "brief_zh": "Stefan 认为最近“AI 能破解加密”这类末日说法是一轮周期性的恐慌营销，不必被恐惧左右；应该照顾好身体、提升技能，并积极学习 AI，因为 AI 会淘汰一些旧工作，也会创造新工作。",
+   "background_zh": "Stefan Mischook 是做了几十年的软件开发者，也是这个频道的主持人。这期视频的起因是最近流传的一个说法：Anthropic 已经破解了加密，银行系统和所有加密都会失效。几天后，这个说法已经变成“理论上正在接近破解加密”，他认为这又是一次 AI 末日叙事。",
+   "conclusion_zh": "他的结论是：不要被恐惧控制，不要相信贩卖恐慌的人。照顾好身体和情绪，持续提升技能，并投入到 AI 这个仍处于早期的大机会中。",
+   "brief_en": "Stefan argues that the latest claim that AI can break encryption is another round of doom marketing. He says people should not give in to fear, should look after their health and skills, and should learn AI, which will remove some old jobs and create new ones.",
+   "background_en": "Stefan Mischook is a software developer of several decades and the host of this channel. The video responds to a recent story that Anthropic had cracked encryption, so that banking and all encryption would fail. A few days later, he says, the story had softened to a claim that we are theoretically on the way to cracking it. He sees this as one more AI doom narrative.",
+   "conclusion_en": "His conclusion is that people should not let fear control them and should distrust those who sell panic. They should keep their body and emotions in good shape, keep improving their skills and move into AI, which he sees as a large opportunity still in its early stages.",
+   "points_zh": [
+    "他认为这类 AI 末日说法是一再重复的“狼来了”，背后有人在利用恐惧。他的依据是：2019 年 OpenAI 就说过 GPT-2 太危险不能公开；Anthropic、OpenAI 和 Musk 出自同一批人；Google 等其他公司并没有发出同样的警告。他说判断一个人要看做了什么，不是说了什么。他还提到，有人借恐慌推动“把本地模型管起来、由我们来管模型”的监管说法。这些都是他个人的判断，视频里没有给出具体证据。",
+    "他对 AI 的判断是：AI 很强、也能用，但要懂行才能用好，不会取代所有工作。他说有些工作肯定会被替代，但他已经看到不少新岗位出现。他拿 VB6、Flash ActionScript、光盘相关工作、印刷和杂志报纸行业的衰退作比较，认为经济本来就是这样变化的。被挤出来的人容易恐慌，以为到处都是这样，其实不是。这些判断来自他自己的经验和观察。",
+    "恐惧会让人做出糟糕的决定，所以要先管好身体和情绪。他引用《沙丘》里的“恐惧是思维杀手”，说人进入战或逃状态时，本能的“猴脑”会接管，理性思考退居其后。他的具体建议是：每天做微运动，如俯卧撑、深蹲、拉弹力带；男性体脂降到 15% 左右，女性降到 18% 左右；少吃加工食品、含糖食品和加工碳水；多喝水；举重；不太相信补剂，认为 99% 靠吃天然食物加规律运动。情绪上，他建议生气时慢慢数到 10，这样会放慢呼吸，让猴脑平静下来。他还说，关键是养成健康人的习惯和心态，身体会随之变好，财务上也一样。",
+    "要抓住 AI 带来的机会，不要抱怨旧技能不再吃香。他说 90 年代做程序员不需要学位，是因为需求太大，他本人大学读的是心理学，却有很多工作机会。他认为现在 AI 也是这样，只要能证明自己会用 AI，机会很多，现在还是早期。React 开发者曾经好找工作，是因为需求超过了供给，现在不一样了。他建议学 AI、用 AI，同时仍要学编程基础。他也顺带批评了各行业靠设置学历和证书门槛收费的做法。",
+    "财富来自长期积累，而不是一夜暴富。他说多数富人靠的是更高的技能、持续的努力、花得比挣得少，以及投资，时间长了自然就好了。他让人不要贪图捷径，慢慢积累技能。"
+   ],
+   "points_en": [
+    "He says these AI doom stories are a repeated pattern, and that some people use fear for their own ends. He points out that OpenAI said in 2019 that GPT-2 was too dangerous to release. He says Anthropic, OpenAI and Musk come from the same group of people, and that Google and other firms do not make the same warnings. He believes people should be judged by what they do, not by what they say. He also links the panic to calls for regulation that would let a few companies control the models. These are his own views, and he gives no specific evidence in the video.",
+    "His view of AI is that it is powerful and useful, but that a user must know what they are doing, and that it will not replace all jobs. He says some jobs will go, but he is already seeing new ones appear. He compares this to the decline of VB6, Flash ActionScript, CD-ROM and DVD-ROM work, printing, magazines and newspapers. In his view, economies change in this way, and people who are pushed out tend to panic and assume it is happening everywhere. These claims rest on his own experience and observation.",
+    "He says fear leads to bad decisions, so a person should first look after the body and the emotions. He quotes Dune: \"Fear is the mind killer.\" When a person enters a fight or flight state, he says, the instinctive \"monkey brain\" takes over and rational thought moves to the back seat. His advice includes daily micro exercises such as push-ups, squats and resistance bands. He suggests body fat near 15% for men and 18% for women, less processed and sugary food, fewer processed carbs, enough water and weight lifting. He is not convinced by supplements and says 99% of results come from natural food and regular exercise. For anger, he suggests counting slowly to 10, which slows breathing and calms the monkey brain. He adds that the aim is to take on the habits and mindset of a fit person, and that health will follow. He says the same applies to finances.",
+    "He urges people to take the opportunity AI offers and not to complain about old skills losing value. He says that in the 1990s programming needed no degree because demand was so high, and that he majored in psychology yet received many job offers. He thinks AI is in the same position now: anyone who can show competence with AI has many options, and it is still early. He says React developers were hired widely only because demand exceeded supply, and that this is no longer true. He advises people to learn and work with AI while still learning the fundamentals of code. He also criticises degree and licence requirements in other professions as artificial barriers.",
+    "He says wealth comes from steady accumulation, not from a lottery win or a giant startup. In his view, most wealthy people get there through higher skills, consistency, spending less than they earn and investing, over a long time. He advises people not to look for easy wins and to build skills gradually."
+   ],
+   "topics": [
+    "AI doom",
+    "Career",
+    "Health"
+   ]
+  },
+  {
+   "id": "yt-HSugkwxkHBw",
+   "kind": "video",
+   "source": "Nodus Labs",
+   "source_url": "https://www.youtube.com/@noduslabs",
+   "title": "This Reasoning Map Improves AI Responses with a Knowledge Graph",
+   "url": "https://www.youtube.com/watch?v=HSugkwxkHBw",
+   "published": "2026-12-05T15:46:53+00:00",
+   "basis": "transcript",
+   "brief_zh": "Nodus Labs 声称，在 RAG 相似度检索之外再给模型提供一张由知识图谱生成的“推理地图”，能明显提升回答质量，对宽泛、需要跨页面综合的问题提升最大。",
+   "background_zh": "Nodus Labs 的 InfraNodus 工具官网上有一个帮客户了解产品的聊天机器人。标准 RAG 只找与问题相似的语句，遇到“它有什么用”这类宽泛问题，或答案分散在多个页面的问题，效果不好。作者演示他们如何用知识图谱解决这个问题。",
+   "conclusion_zh": "作者的结论是，想让聊天机器人的回答比标准 RAG 更好，可以在相似度检索之上加知识图谱形成的推理地图。他把完整评测和安装说明放在了视频描述里的文章中。",
+   "brief_en": "Nodus Labs claims that giving a model a knowledge-graph \"reasoning map\" on top of similarity-search RAG clearly improves answer quality, most of all for general questions that need information from several pages.",
+   "background_en": "Nodus Labs runs a chatbot on its InfraNodus website to help customers understand the tool. Standard RAG retrieves only statements similar to the question, which works poorly for broad questions such as \"what is it good for\" and for answers spread across pages. The author demonstrates how they use a knowledge graph to address this.",
+   "conclusion_en": "The author concludes that adding a knowledge-graph reasoning map to similarity search gives chatbot answers better quality than standard RAG. The full evaluations and setup instructions are in the article linked in the video description.",
+   "points_zh": [
+    "相似度检索只能找到字面相近的语句，知识图谱能让模型沿概念关系多走几步。比如问“topical clusters”，相似度检索只会返回与它直接相关的内容；图谱还会让模型发现它和 content gaps 相关，content gaps 又和 search results graphs 相关，从而取回这些概念在实际使用场景中的语句。作者说，图谱同时给出主要主题簇、它们之间的关系和内容空白，模型因此有更丰富的上下文。实际用法是图谱与相似度检索配合使用。",
+    "作者在自家网站的机器人上做了评测，对比标准 RAG 与 RAG 加图谱。整体正确率从 70% 升到 80%。提升最大的是需要跨多个页面拼接信息的问题，因为图谱能连接并不出现在同一页面或同一段文字中的概念。单页就能回答的问题，相似度检索本身就够用。对不了解产品的用户提出的宽泛问题，回答质量提升约 40%。这些结果来自作者自己网站的一次评测。",
+    "图谱让上下文可观察、可编辑。用户可以随时查看模型使用的内部“记忆”和概念关系，看出答案从哪里来，也可以删除某些概念或让模型聚焦某些概念，来改进回答。",
+    "想在自己的网站或内容上用这套方法，可以用他们做的产品 ContextBridge。上传并抓取网站后，系统结合相似度检索和用 InfraNodus 生成的推理地图来回答问题，也能打开实时图谱查看。它可以通过 API 或 MCP 接入自己的产品。作者提到的用途包括研究竞争对手的内容，以及给客户做产品问答机器人。"
+   ],
+   "points_en": [
+    "Similarity search finds only statements with similar wording, while a knowledge graph lets the model follow relations between concepts several steps away. For a question about topical clusters, similarity search returns content about topical clusters. The graph also shows that they relate to content gaps, which relate to search results graphs, so the model can retrieve statements about real use cases of content gaps. The author says the graph also shows the main topical clusters, their relations and the gaps, which gives the model richer context. The graph is used together with similarity search.",
+    "The author ran evaluations on their own website's bot, comparing standard RAG with RAG plus the graph. Overall accuracy rose from 70% to 80%. The largest gain came on questions that need pieces from several pages, because the graph links concepts that do not appear on the same page or in the same text. Similarity search already works well when one page holds the answer. For general questions from users who do not know the product, response quality rose by about 40%. These results come from one evaluation on the author's own site.",
+    "The graph makes the context visible and editable. The user can see the model's internal memory and the relations in it, check where an answer comes from, and delete concepts or ask the model to focus on some of them to get better answers.",
+    "To use the method on another website or content, the author offers a product called ContextBridge. After a site is uploaded and ingested, the system answers with a mix of similarity search and a reasoning map generated by InfraNodus. The user can also open the live graph. It connects to other products through an API or MCP. The author mentions studying competitors' content and building customer-facing product chatbots as uses."
+   ],
+   "topics": [
+    "GraphRAG",
+    "Knowledge Graph",
+    "RAG"
+   ]
+  },
+  {
+   "id": "yt-gcRK-asE0B0",
+   "kind": "video",
+   "source": "Latent Space",
+   "source_url": "https://www.youtube.com/@LatentSpaceTV",
+   "title": "No Second Run: Self-Improvement for Costly AI Training | Paper Club",
+   "url": "https://www.youtube.com/watch?v=gcRK-asE0B0",
+   "published": "2026-12-05T15:00:05+00:00",
+   "basis": "transcript",
+   "brief_zh": "这篇论文认为,前沿预训练做不起反复的完整实验,但可以把反馈环拆进小实验和单次训练内部(调试、后训练潜力、数据评估),让智能体改进整套预训练系统。作者用这套方法训练出的 30B(激活 3B)基座模型,在同尺寸基座中表现很好。",
+   "background_zh": "主持人 Vibhu Sapra 在 Latent Space 论文俱乐部讲解 GAIR-NLP 的论文《No Second Run》。问题是:递归自我改进(RSI)在 kernel 优化、后训练这类便宜、可验证的任务上有效,但预训练一次要花数百万美元,还能不能用?",
+   "conclusion_zh": "演讲者的看法是,这篇论文没有给出一个通用的预训练 RSI 配方,而是一个可改进的系统,它证明了只做三次大规模训练也能得到有竞争力的基座。他认为这对预算有限的团队更可接近,并建议读者用 Gemma 或 1B 到 3B 的小模型在单节点上复现类似实验。",
+   "brief_en": "The paper argues that frontier pre-training cannot repeat full runs, but agents can still improve the whole pre-training system by moving feedback into small experiments and into a single run (debugging, post-training headroom, data evaluation). The authors report that this produced a 30B (3B active) base model that does well among base models of similar size.",
+   "background_en": "Vibhu Sapra presented the GAIR-NLP paper \"No Second Run\" at the Latent Space Paper Club. The question is whether recursive self-improvement (RSI), which works on cheap and checkable tasks such as kernel optimization and post-training, can apply to pre-training, where one run costs millions of dollars.",
+   "conclusion_en": "In the presenter's view, the paper does not give one universal RSI recipe for pre-training. It gives a system that can be improved, and it shows that three large runs can be enough for a competitive base model. He says this makes pre-training more approachable for teams with a limited budget. He suggests trying a similar experiment on a single node with small models such as Gemma or 1B to 3B models.",
+   "points_zh": [
+    "预训练不满足 RSI 通常依赖的三个条件,所以不能照搬“提出想法、运行、打分、更新”的循环。已有的 RSI 成功案例(kernel、harness、后训练配方)都基于现成模型,每次试验只要几 GPU 小时,且有可检查的分数。预训练一次要数十万 GPU 小时,小规模代理实验在放大后会出现新的差距和只在大规模才出现的 bug。预训练的目标也不是当下基准分,而是模型后续能被训练到多好。演讲者还提到,多数团队只负担得起一次完整训练,单独做消融往往和完整训练一样贵。",
+    "作者的办法是把反馈环挪到更小的地方,被改进的对象是整个生产系统,而不是单个模型。系统包括数据管线、数据配比、基础设施代码、优化器实现和学习率等超参数。共有六个环,文中重点讲了调试环、后训练潜力(headroom)环和经验(数据评估)环,另有共享的上下文层,汇总各层 loss 等指标并在环之间共享。调试环在单次训练内部检测异常、定位原因、修复、确认异常消失。比如发现专家负载不均,路由优化从 Muon 换成 AdamW,并加入全局批次负载均衡。数据调试环则查看模型输出:模型吐出 API 密钥说明数据清洗不足,模型回答总套用 QA 模板说明合成数据过滤太弱,由人批准后再修复。",
+    "后训练潜力环认为,最好的基座检查点不一定是后训练后最好的。作者用只有 60 亿 token 的“TinySFT”(以科学和数学为主)给检查点打分,另外还看学习效率和能力上限。在 23 个成对检查点上,基座排名与 SFT 后排名正相关,但不足以互相替代。有一个检查点基座分最高,SFT 后并不是最好;SFT 后表现最好的检查点,基座分只排第六。演讲者提醒,继续训练到更后面,基座基准分还可能下降,所以应多评估几个检查点。",
+    "智能体既用于评估数据,也用于生产数据。经验环把数据管线决策(过滤、清洗器是否有效)变成有记录的评估,让智能体能比较不同修订,以往这类决策靠专家直觉。论文还把智能体解决真实软件任务的轨迹(例如由 PR 转成的训练轨迹)作为预训练阶段的数据来源,并提到让模型适配 harness、防作弊等内容,演讲者表示这些在其他论文里讲得更好,没有细讲。",
+    "整个实验的规模和结果:三次主要训练,依次是 1T、3T 和最终约 11 到 12T token(演讲者口述不一致),训练 30B 总参数、3B 激活的模型 801,架构基本沿用 Qwen。三轮配方迭代每轮都同时改了多项内容,例如数据配比、学习率、负载均衡系数、Muon 换 AdamW、全局批次负载均衡、不对 norm 和 bias 做权重衰减,所以收益不能归因到某一个修复。在 22 个基准上,801 基座与同尺寸的 Qwen3 30B-A3B 相比更好,且用的预训练 token 更少,并接近更大的 Qwen3.5 30B 一类模型,也超过 Nemotron 3 Nano、Kimi Linear 和 Gemma。对所有基座做同样的轻量 SFT 后,801 的优势更明显,更接近 Qwen3.5。",
+    "演讲者也列出局限:论文没有对各个环做干净的消融;对 Nemotron 3.5 Lightning 只是略微领先;混合基准套件里有无法解释的离群点;设计选择的证据偏少;“世界首个”的说法站不住,因为 poolside 也做过让模型训练模型。模型只是基座,没做 RL,上下文只有 4K,更像概念验证。",
+    "讨论部分,参与者对这类工作与前沿 RSI 的关系有不同看法。一种看法是,这篇论文回答的是用现有开源模型今天能做到什么;前沿实验室有更大的模型,结果可能不同。Nate Lambert 的博客被引用:RSI 更像一条并行的、AI 辅助的语言模型研发流水线,是一个不会终结的过程,而不是某个“神级模型”。另有人说,进展放大看很平滑,但如果把十年的 AI 研究在一个月内自动化,仍可能出现明显的跳变。有人认为,LLM 现在已经能很好地完成查文献、找到现成修复这类事,训练 bug 和 kernel 问题不需要深入文献。"
+   ],
+   "points_en": [
+    "Pre-training fails the conditions that RSI usually relies on, so the usual loop of proposing an idea, running it, scoring it and updating cannot be copied directly. Earlier RSI successes (kernels, harnesses, post-training recipes) start from an existing model, cost a few GPU hours per trial and return a checkable score. A pre-training run costs hundreds of thousands of GPU hours. Small proxy runs show new gaps when scaled up, and some bugs appear only at large scale. The goal is also not today's benchmark score but how well the model can be trained afterwards. The presenter added that most teams can afford only one full run, and that ablations at this scale can cost as much as the full run.",
+    "The authors' answer is to move the feedback loops to smaller places. The thing being improved is a production system, not one model. It includes data pipelines, data mixtures, infrastructure code, optimizer implementations and hyperparameters such as learning rate. There are six loops. The talk covers the debugging loop, the post-training headroom loop and the experience (data evaluation) loop, plus a shared context layer that collects per-layer loss and other metrics and shares them across loops. The debugging loop works inside a single run: it detects an anomaly, finds the cause, applies a fix and checks that the anomaly is gone. In one case agents found expert load imbalance, changed the router optimizer from Muon to AdamW and added global-batch load balancing. The data debugging loop reads model outputs. A model that outputs API keys points to weak data cleaning. A model that always falls into a QA template points to weak synthetic-data filtering. Humans approve the fixes.",
+    "The headroom loop starts from the point that the best base checkpoint is not always the best after post-training. The authors score checkpoints with \"TinySFT\", only 6B tokens of mostly science and math, and also measure learning efficiency and a capability ceiling. Across 23 paired checkpoints, base rank and post-SFT rank correlate positively, but not enough to replace each other. One checkpoint had the best base score but was not best after SFT. The checkpoint that was best after SFT ranked only sixth on base score. The presenter noted that base benchmark scores can even drop with longer training, so several checkpoints should be evaluated.",
+    "Agents are used both to evaluate data and to produce it. The experience loop turns data pipeline decisions (filtering, whether a cleaner works) into recorded evaluations, so agents can compare revisions. These decisions were previously made on expert intuition. The paper also uses trajectories of agents solving real software tasks (for example, trajectories built from pull requests) as pre-training data. It covers harness fitting and anti-hacking as well, but the presenter skipped these and said other papers cover them better.",
+    "The scale and results are as follows. There were three main runs, at 1T tokens, 3T tokens and a final run of about 11 to 12T tokens (the presenter gave both figures). The model, 801, has 30B total and 3B active parameters and mostly follows the Qwen architecture. Each of the three recipe iterations changed several things at once, such as the data mixture, learning rate, load-balancing coefficient, Muon to AdamW, global-batch load balancing and no weight decay on norm and bias. The gains therefore cannot be assigned to one fix. Across 22 benchmarks, the 801 base does better than Qwen3 30B-A3B with fewer pre-training tokens, comes close to the larger Qwen3.5 30B class, and beats Nemotron 3 Nano, Kimi Linear and Gemma. After the same light SFT on every base model, the lead is clearer and 801 moves closer to Qwen3.5.",
+    "The presenter also listed limits. The paper has no clean ablation of each loop. The lead over Nemotron 3.5 Lightning is slight. The mixed benchmark suites contain unexplained outliers. Evidence for individual design choices is thin. The claim of being first in the world is weak, because poolside also trained models with models. The release is a base model only, with no RL and a 4K context, so it works as a proof of concept.",
+    "In the discussion, participants disagreed on how this work relates to frontier RSI. One view was that the paper answers what is possible today with available open models, and that labs with larger models may see different results. A Nate Lambert blog post was cited, which describes RSI as a parallel, AI-assisted language-modeling pipeline and an ongoing process, not a single \"god model\". Another participant said progress looks smooth when zoomed out, but automating ten years of AI research in a month could still produce a visible jump. One person said LLMs already handle tasks like searching the literature for an existing fix well, and that training bugs and kernel issues need little deep literature work."
+   ],
+   "topics": [
+    "Pre-training",
+    "Recursive self-improvement",
+    "Base models"
+   ]
+  },
+  {
+   "id": "yt-jlWzfMuo7BQ",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "马斯克谈上帝、AI与人类的未来​ | 马斯克 | God Coded | 编码上帝 | 人工智能 | 超级智能 | 模拟假说 | OpenAI | 拉里·佩奇 | 基地 | AI安全 | 人类未来",
+   "url": "https://www.youtube.com/watch?v=jlWzfMuo7BQ",
+   "published": "2026-12-05T12:00:02+00:00",
+   "basis": "transcript",
+   "brief_zh": "马斯克在这场访谈里说，人类可能只是数字超级智能的启动程序，但他仍选择站在人类这一边：既要把行动自由等价值写进 AI，也要靠多生人口、造人形机器人、移民火星和备份知识，让文明留有后路。",
+   "background_zh": "这是《God Coded（编码上帝）》节目对马斯克的一小时左右访谈，主持人从 AI 是否会被当成神崇拜问起，一路谈到存在意义、模拟假说、OpenAI 的由来、信仰与文明周期。视频作者大飞（Best Partners TV）整理了其中的要点。",
+   "conclusion_zh": "被问到唯一的愿望，他说希望人类有光明的未来，造出飞船飞向群星，探索宇宙。他的立场是：即使人类可能只是启动程序，他也要站在人类这边，因为有了人类，宇宙会更有意思。",
+   "brief_en": "In this interview Elon Musk says humans may be only a boot program for digital superintelligence, yet he chooses to side with humans. He wants freedom of action built into AI, and he wants backups of knowledge, more people and a presence beyond Earth as insurance for civilization.",
+   "background_en": "This is an interview of Musk of about one hour on the show God Coded. The host starts from whether people will worship AI as a god and moves on to the meaning of existence, the simulation hypothesis, the origin of OpenAI, faith and the cycles of civilization. The channel host (Dafei of Best Partners TV) summarizes the main points.",
+   "conclusion_en": "Asked for one wish, Musk says he hopes humanity has a bright future and builds spaceships to travel to the stars and explore the universe. His position is that even if humans are only a boot program, he stands with them, because the universe is more interesting with humans in it.",
+   "points_zh": [
+    "马斯克认为人生的意义是扩大意识的范围和规模，他的各项事业都服务于这个目标。他12岁左右经历过存在危机，读《银河系漫游指南》后得到启发：难处往往在于不知道该问什么问题，所以要尽量多地了解宇宙。他把这个目标称为“意识的未来光锥”，意识要么萎缩要么增长，他选择增长。",
+    "他不放心把 AI 的力量完全交给人类，创办 OpenAI 的起因是和拉里·佩奇的分歧。他说自己以前常住在佩奇家，两人聊过几十次甚至上百次 AI。在一次生日聚会上他说必须确保未来还有人类，佩奇回他“你这是物种主义”。他把这当作最后一根稻草：当时谷歌握有 AI 领域绝大多数人才和算力，没有力量制衡。于是他创办了 OpenAI，最初是开源的非营利机构，定位是谷歌的反面。",
+    "在 AI 安全上，他主张把“尽可能扩大人类的行动自由”设为 AI 的优化目标。这是他在一场 AI 安全会议上听到的提议。他的算法是把所有人的行动自由加总：一个人用 AI 能做更多事，但如果伤害了别人，别人能做的事就变少了。他还希望把言论自由、思想自由和凭本事出头的社会价值带进 AI。他认为如果超级智能比全人类总和高出几个数量级，人类在它眼里可能像一群黑猩猩。",
+    "他承认数字智能总量可能是生物智能的几百万倍甚至几十亿倍，但认为这不妨碍他推动人类扩张。理由有三：没人知道数字超级智能有多稳健，人类在地球环境里适应力强，可以当最后一道后备；人的智能本身还有提升空间；有了人类，宇宙会更有意思。他希望的未来是人类和数字智能都大幅扩张，且数字智能站在人类这边，他提到伊恩·班克斯的“文明”系列是他读过的最好的未来想象。",
+    "他支持模拟假说，推理来自游戏的发展趋势。游戏从乒乓发展到几百万人同时在线、画面接近照片，未来的模拟会和现实无法区分，而且会有无数个同时运行。他说人感受到的一切都是神经元的电信号，头骨就是那个“缸”。他还半开玩笑地猜测暗物质可能是模拟里节省算力的漏洞。这是他的推测，他并没有给出证据。",
+    "关于人形机器人，他说擎天柱（Optimus）照着人的样子做，是因为人形在物理世界很好用，尤其是人手的精细动作能力。他由此推测，创造我们的存在也很可能把我们造得像它自己。对于“什么才算人”，他的标准很实用：如果相处交谈完全分辨不出，也没有任何证据证明他不是人，那他就是人。",
+    "他担心文明倒退，所以主张备份知识。他说文明有周期，现在技术上处于最高峰，但世界大战、核战争或失控的超级智能的概率都不是零。罗马帝国垮台后，欧洲花了约500年才让技术重新超过罗马。他受阿西莫夫《基地》影响，想把地球知识存到月球、火星和太空各一份，已经把《基地》刻在玻璃上，放进了送入太空的那辆 Roadster。他还说，趁这轮上升期把意识送出地球，不要等几千年后的下一轮。",
+    "他谈到外星文明、上帝和苦难时，多是提出视角，没有给出结论。外星文明方面，他说人类文明相对地球历史只有约百万分之一，找外星人不能只在空间里找，还要在时间里找，也许只是彼此错过。SpaceX 的1.1万颗卫星从没为躲避外星飞船变过轨。关于上帝，他说宇宙总有来处，创造者都可以叫上帝，但上帝是否关心每个人是另一回事，并举例说世上的苦难与人好不好并不对应。他被追问时没有直接回答。",
+    "他还谈了 X 和人机沟通带宽。他把 X 看作全球广场，算法尽量开源，在各国法律允许范围内让信息流动，并指出只有美国宪法明确保障言论自由。他估算人类的输出带宽平均不到每秒1比特，而计算机之间是太比特级，差约1万亿倍，所以人类看机器的社交网络，就像用肉眼看一颗飞出的子弹。"
+   ],
+   "points_en": [
+    "Musk says the meaning of life is to expand the scope and scale of consciousness, and that his businesses serve this aim. He had an existential crisis at about age 12. Reading The Hitchhiker's Guide to the Galaxy helped him see that the hard part is often knowing which question to ask, so one should try to understand as much of the universe as possible. He calls this the future light cone of consciousness. Consciousness either shrinks or grows, and he chooses growth.",
+    "He does not trust humans to hold the full power of AI, and he founded OpenAI after a disagreement with Larry Page. He says he used to stay at Page's home and that they discussed AI dozens or even a hundred times. At a birthday party he said the future must still include humans, and Page called him a speciesist. Musk calls this the last straw. Google then held most of the AI talent and computing power, with nothing to balance it. He founded OpenAI as an open-source non-profit, meant as the opposite of Google.",
+    "On AI safety, he supports setting AI's objective to maximize human freedom of action. He heard this proposal at an AI safety conference. His accounting adds up the freedom of all people: one person can do more with AI, but if that person harms others, those others can do less. He also wants free speech, free thought and a society where people advance on merit to be brought into AI. He says that if superintelligence exceeds all of humanity by several orders of magnitude, humans may look to it like a group of chimpanzees.",
+    "He accepts that digital intelligence may become millions or billions of times larger than biological intelligence, but he does not think this stops him from pushing human expansion. He gives three reasons. No one knows how robust digital superintelligence will be, and humans adapt well to Earth, so they can serve as a last backup. Human intelligence also has room to improve. And the universe is more interesting with humans in it. He hopes both humans and digital intelligence expand a great deal, with digital intelligence on the side of humans. He calls Iain Banks's Culture series the best vision of the future he has read.",
+    "He supports the simulation hypothesis and bases the argument on the trend in video games. Games went from Pong to millions of simultaneous players with near-photographic images, so future simulations may be indistinguishable from reality, and there may be many running at once. He says everything we sense is an electrical signal in neurons, and the skull is the vat. He also guesses, half in jest, that dark matter could be a shortcut in the simulation that saves computing power. These are his speculations, and he gives no evidence.",
+    "On humanoid robots, he says Tesla's Optimus has a human shape because that form works well in the physical world, especially the fine motor skill of the human hand. From this he infers that our creator probably made us in its own image. On what counts as human, his test is practical. If you cannot tell the person from an ordinary human in conversation, and nothing proves otherwise, the person is human.",
+    "He worries about civilization falling back, so he argues for backing up knowledge. He says civilizations run in cycles and that technology is now at its peak. Still, world war, nuclear war or runaway superintelligence each have a probability above zero. After Rome fell, Europe took about 500 years to surpass Roman technology. Influenced by Asimov's Foundation, he wants a copy of Earth's knowledge on the Moon, on Mars and in space. Foundation has already been etched in glass and placed in the Roadster sent into space. He wants to send consciousness off Earth during this rising phase and not wait thousands of years for the next one.",
+    "On aliens, God and suffering, he mostly offers perspectives and no conclusions. Human civilization is about one millionth of Earth's history, so he says aliens should be sought in time as well as space, and civilizations may simply have missed each other. SpaceX's 11,000 satellites have never maneuvered to avoid an alien craft. On God, he says the universe must have an origin and any creator can be called God, but whether that God cares about each person is another question. He notes that suffering does not match how good people are. When pressed, he did not answer directly.",
+    "He also discusses X and the bandwidth gap between humans and machines. He sees X as a global town square, with algorithms kept as open as possible and information flowing within each country's laws. He notes that only the US constitution clearly guarantees free speech. He estimates human output at under one bit per second on average, against terabit speeds between computers, a gap of about a trillion times. Watching a machine social network would be like watching a bullet fly with the naked eye."
+   ],
+   "topics": [
+    "Elon Musk",
+    "AI safety",
+    "Simulation hypothesis"
+   ]
+  },
+  {
+   "id": "yt-rei0LK-CGWM",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "Why Europe’s EU Inc Ambitions are Falling Apart",
+   "url": "https://www.youtube.com/watch?v=rei0LK-CGWM",
+   "published": "2026-12-05T10:00:11+00:00",
+   "basis": "transcript",
+   "brief_zh": "EU Inc 本想用一个€100、48小时即可完成的数字化入口，让初创公司在全欧盟统一注册和运营，但经过工会和公证人的反对以及年底达成政治协议的时间压力，提案被削弱到连最积极的推动者都要求撤回。",
+   "background_zh": "欧盟正面临美欧关系转冷、俄乌战争和经济竞争力不足的多重压力，去年推出了一批改革措施，EU Inc 是其中之一。它部分源于 Draghi 报告对单一市场内部壁垒的批评，也参考了美国公司在一个州（常见是特拉华）注册就能在50个州经营的做法。",
+   "conclusion_zh": "一年后，原本最积极推动 EU Inc 的组织要求撤回提案，认为现在的版本已偏离太远。视频的结论是，这场争论说明欧盟仍在摸索自己的定位和目的，同时也有 Ek 和 Zennström 这样的人把它看作一个有缺陷的起点。",
+   "brief_en": "EU Inc was meant to be a €100 digital one-stop shop letting startups register in 48 hours and operate across the whole EU. Opposition from unions and notaries, plus pressure to reach a political deal by the end of 2026, has weakened it so much that its strongest backers now ask for it to be withdrawn.",
+   "background_en": "The EU faces cooler relations with the US, war on its border and worries about its economy, and it launched several reform measures last year. EU Inc is one of them. It was partly inspired by the Draghi report's criticism of barriers inside the single market, and by the US system, where a company registered in one state, often Delaware, can do business in all 50.",
+   "conclusion_en": "One year on, the groups that pushed hardest for EU Inc ask for it to be withdrawn, saying it has strayed too far. The video concludes that the debate shows the EU is still working out what it is and what its purpose should be, while some backers such as Ek and Zennström still see it as a flawed first step.",
+   "points_zh": [
+    "EU Inc 要解决的问题是：在欧洲扩张公司，要面对27套法律体系和60多种公司形式，负担很重。视频给出的数字有：德国部分情形要求最低资本€25,000，美国为$0；有的国家因税号延误，注册最长要12周；跨境扩张在一些国家要付强制公证费；中小企业每个国家的税务合规花掉收入的2.5%。64%的欧盟中小企业认为繁文缛节是长期障碍，只有13%在欧盟内部出口。Draghi 报告估计内部壁垒相当于商品44%、服务110%的关税。有的智库估计，若公司法完全统一，每年可释放€651亿到€1.1万亿。据报道，欧盟新的€500亿科技投资基金也难以找到可投的公司，因为不少公司选择在美国注册。",
+    "EU Inc 最初的设计是叠加在各国现有制度之上的“插件”，不取代各国公司形式。内容包括：统一的员工股票期权框架、无需在注册国设总部就可自由选择注册地、简化破产程序，以及旗舰条款：€100费用、48小时内完成注册。最具野心的是，一家 EU Inc 公司无需在每个扩张国另设实体，就能在全欧盟雇人和经营。",
+    "提案此后被大幅削弱：破产条款和中央公司登记被完全删除，通用员工期权计划受到限制，加入了劳工保障，各国例外措辞也增多。一些坚定支持者认为现在的版本无法阻止欧洲公司流向美国；批评者则认为最初版本会让犯罪和侵犯工人权利更容易。",
+    "谈判在两方面受阻。一是工会：原提案允许任何公司（不限初创）采用这一形式，在一些国家工会拥有法定董事会席位，工会担心公司借此规避这一义务，或选择劳工权利较松的国家注册。二是公证人：一些国家（包括德国）要求股权转让、注册等必须有公证人参与，有时要把长达数百页的合同大声读出来，创业者和投资人认为这既多余又浪费时间，而原提案绕开了这些规定。另外，欧盟领导人希望2026年底前达成政治协议，这种时间压力使他们更愿意为拿到某种协议而削弱提案。",
+    "视频认为这件事反映出欧盟仍在为“欧盟到底是什么、该做什么”而分裂。希望欧盟像美国各州那样自由贸易的人，会对各国特殊要求侵蚀集中化的初稿感到失望。但并非所有人都不满：Spotify 创始人 Daniel Ek 和 Niklas Zennström 等成功创业者支持 EU Inc，把它看作有缺陷但重要的第一步。"
+   ],
+   "points_en": [
+    "EU Inc targets a real burden: expanding a company in Europe means dealing with 27 legal systems and over 60 company forms. The video cites several figures. Germany requires up to €25,000 in minimum capital, against $0 in the US. Local tax ID delays can stretch incorporation to 12 weeks in some countries. Some countries charge mandatory notary fees for cross-border expansion. SMEs spend 2.5% of revenue on tax compliance per country. 64% of EU SMEs call red tape a persistent obstacle, and only 13% export within the EU. The Draghi report put internal barriers at the equivalent of a 44% tariff on goods and 110% on services. Some think tanks estimate that full harmonization could unlock €651 billion to €1.1 trillion a year. The EU's new €50 billion tech fund is reportedly struggling to find companies to invest in, because many incorporate in the US.",
+    "EU Inc was first designed as an add-on to national systems, not a replacement for national company forms. It included a harmonized employee stock option framework, freedom to incorporate in any country without a headquarters there, and simpler insolvency procedures. The flagship feature was registration within 48 hours for €100. The most ambitious part was that an EU Inc company could hire and operate across the EU without registering an entity in each country.",
+    "The proposal has since been weakened a great deal. The insolvency clause and the centralized company register were removed entirely. The common stock option program was restricted, labor safeguards were added and more national qualifiers entered the text. Some strong supporters think the current version will not stop European companies leaving for the US. Critics argue that the original version would have made crime and abuse of workers' rights easier.",
+    "The negotiations ran into trouble with unions and with notaries. The original proposal let any company use the form, not only startups. Unions, who hold legally mandated board seats in some countries, feared that companies would use it to avoid that obligation or choose countries with weaker labor rights. Some countries, including Germany, require notaries for steps such as share transfers and incorporation, and notaries may read contracts of hundreds of pages aloud. Founders and investors see this as wasteful, and the original proposal undermined these rules. EU leaders also want a political agreement by the end of 2026, and that deadline has made them more willing to dilute the proposal to get some deal.",
+    "The video says the episode shows the EU is still divided over what it is and what it should do. People who want free trade among member states like that among US states will be disappointed by national requirements eroding the original centralizing plan. Not everyone is upset. Founders such as Daniel Ek and Niklas Zennström, who supported EU Inc, welcome it as a flawed but important first step."
+   ],
+   "topics": [
+    "EU policy",
+    "Startups",
+    "Single market"
+   ]
+  },
+  {
+   "id": "yt-dySF-Yj1Gpo",
+   "kind": "video",
+   "source": "凱文大叔AI程式設計教室",
+   "source_url": "https://www.youtube.com/@pg-kt",
+   "title": "剪輯師要失業了？AI 一句話做出 12 種電影感片頭動畫",
+   "url": "https://www.youtube.com/watch?v=dySF-Yj1Gpo",
+   "published": "2026-12-05T10:00:06+00:00",
+   "basis": "transcript",
+   "brief_zh": "这支视频演示了12种电影感片头动画，每种都是用一句提示词让 Claude Code 写 Remotion 程序算出来的，不需要剪辑师手工制作。",
+   "background_zh": "频道主凯文大叔指出，介绍 AI 剪辑的内容大多停留在做 MG 动画或短视频动态字幕，而 YouTube 影片很重要的片头动画却少有人讲，以往要花好几个小时还不一定好看。他因此逐一示范12种片头的原理、素材和提示词要点。",
+   "conclusion_zh": "作者认为这12种片头都能靠一句写得清楚的提示词加少量素材完成，并请观众留言选出最想用的编号；他同时预告了自己的「AI 自动化剪辑实战」课程，有兴趣的人可先填问卷。",
+   "brief_en": "The video demonstrates 12 cinematic title animations. Each one is produced by a single prompt that has Claude Code write a Remotion program, with no editor working by hand.",
+   "background_en": "The channel host, Kevin Uncle, says that most AI editing content covers MG animation or dynamic subtitles for short clips. Title animations for YouTube videos get little attention, and they used to take hours to make and still might not look good. He therefore shows the principle, the materials and the key prompt points for 12 title styles.",
+   "conclusion_en": "The author holds that all 12 titles can be made with one clearly written prompt and a small amount of material, and he asks viewers to comment with the number they most want to use. He also mentions his course on AI automated editing and invites interested viewers to fill in a survey.",
+   "points_zh": [
+    "12种片头全部由 Claude Code 编写 Remotion 程序生成，规格为1920×1080、30fps、每支6秒。共通环境是 Node.js 18 以上、Claude Code 和 Remotion；第2支和第11支另需 Python 3（opencv-python、numpy、Pillow）。完整提示词和素材清单放在视频说明栏。",
+    "翻页、推进和穿字类（第1到4种）靠精确的镜头和节奏设计。漫威式翻页前期两张一页，后期放慢到八张一页，用指数曲线排列，最后用标题当遮罩收进金属实心字。2.5D 视差先把照片分割成前景、中景、背景三层并补好背景的洞，推进时前景放大最多、背景最少，再让焦点从后拉到前。冲刺缩放穿字要让缩放中心对准字母 O 的圆心（向量绘制），从1倍冲到60倍，加放射状模糊和红蓝色散。3D 动力学排版把关键词排在一张大画布上，镜头用阻尼弹簧曲线跳转，对焦的词以外会变暗。",
+    "墨水、光、胶片和故障类（第5到8种）靠程序生成纹理和光效。水墨暈染用分形噪声加放射渐变做遮罩，门槛值随时间下降让墨迹从中心扩散，需要人物去背图加两段流动影片。光棱色散把标题逐列扫描，拉成彩色光带，用加法混色，只需要一行标题。胶片灼烧用亮部提取、模糊、偏红再叠回的方式做红晕，每帧加随机抖动和颗粒，准备3到5段短片即可。像素故障把画面拆成红绿蓝三个色板各自位移，再随机撕开横带、垂直拉长像素，只在三个短爆发点出现，因为故障要少用才有冲击力。",
+    "粒子、地图、玻璃和红线类（第9到12种）强调用数学反推或分层绘制来省算力、增质感。粒子成形不做物理模拟，先在文字上取1万个目标点，再倒推每颗粒子的轨迹，提示词里要明确写这一点。3D 地图飞线用极座标曲线按时间分段绘制，由粗的模糊线加细的亮线叠出霓虹感，镜头跟着线头，到站弹出雷达波纹和标签，起点到终点示例是台北到高雄。液态玻璃标题先用 Python 算出文字的位移贴图（每个像素到边缘的距离转成高度图再求法线），红绿蓝折射率故意不同，边缘才有彩虹色。悬疑调查红线用软木板、拍立得和简报模板，红线每段带一点下垂，碰到的证据才落下，最后拉远揭示标题。",
+    "写提示词时要把几件事讲清楚，漏掉就容易做坏。例如翻页要讲清节奏变化和镜头后拉，2.5D 要讲分层和各层倍率，穿字要指定缩放中心，故障要把三种效果分开并限定出现时间点。素材需求差别很大：光棱色散、粒子成形只要一行标题或单色 logo，2.5D 只要一张主体清楚的照片，水墨要人物图加两段影片，红线要几张照片和几句关键句。"
+   ],
+   "points_en": [
+    "All 12 titles are generated by Remotion code written by Claude Code, at 1920×1080, 30fps and 6 seconds each. The shared setup is Node.js 18 or later, Claude Code and Remotion. Titles 2 and 11 also need Python 3 (opencv-python, numpy and Pillow). The full prompts and material lists are in the video description.",
+    "Titles 1 to 4 (page flip, push-in and letter fly-through) depend on precise camera and timing design. The Marvel-style page flip starts at two pages per frame beat and slows to eight, on an exponential curve, and ends by using the title as a mask that resolves into a solid metal text. The 2.5D parallax splits a photo into foreground, midground and background, fills the holes in the background, then scales the foreground most and the background least, with focus pulling from back to front. The fly-through zoom must aim at the center of the letter O (drawn as a vector), going from 1x to 60x, with radial blur and red-blue color split. The 3D kinetic typography places keywords on one large canvas, and the camera jumps between them on a damped spring curve while unfocused words dim.",
+    "Titles 5 to 8 (ink, light, film and glitch) use procedurally generated textures and light effects. The ink bleed uses fractal noise plus a radial gradient as a mask, with a falling threshold over time so the ink spreads from the center, and it needs a cut-out portrait and two flowing clips. The prism light streaks scan the title column by column and stretch it into colored bands with additive blending, and need only one line of text. The film burn makes its red glow by extracting highlights, blurring them, shifting them to red and compositing them back, with random jitter and grain on each frame, and it needs 3 to 5 short clips. The pixel glitch splits the frame into red, green and blue layers that shift separately, tears random horizontal bands and stretches a pixel line vertically. It appears only in three short bursts, because glitch works best when used sparingly.",
+    "Titles 9 to 12 (particles, map, glass and red string) rely on reverse calculation or layered drawing. The particle formation uses no physics simulation: it samples 10,000 target points on the text and works out each particle's path backward, and the prompt must say so explicitly. The 3D map flight line draws a polar-coordinate curve segment by segment, layering a thick blurred line under a thin bright one for the neon look, while the camera follows the line head and radar ripples and labels pop up at each stop, in the example from Taipei to Kaohsiung. The liquid glass title first computes a displacement map of the text in Python (distance to the edge becomes a height map, then normals) and uses different refraction for red, green and blue so the edges show rainbow colors. The red-string investigation uses a cork board, Polaroids and briefing templates, with each string segment sagging slightly and each piece of evidence dropping only when the string reaches it, ending with a pull-back to reveal the title.",
+    "The prompt must state several specific things, or the result is easily broken. For example, the page flip needs the pace change and camera pull-back, the 2.5D needs the layers and scale for each, the fly-through needs the zoom center, and the glitch needs its three effects separated and limited to certain moments. Material needs vary widely: the prism light and particle titles need only a line of text or a single-color logo, the 2.5D needs one photo with a clear subject, the ink needs a portrait and two clips, and the red string needs a few photos and key phrases."
+   ],
+   "topics": [
+    "Claude Code",
+    "Remotion",
+    "Title animation"
+   ]
+  },
+  {
+   "id": "yt-p7VkTc2aKUk",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "八大科技巨头联合声明：互联网密码体系要提前重构​ | 后量子密码 | PQC | NIST标准 | 量子计算 | RSA加密 | 格密码 | AI密码分析 | 比特币 | BIP 360 | 网络安全",
+   "url": "https://www.youtube.com/watch?v=p7VkTc2aKUk",
+   "published": "2026-12-05T00:00:01+00:00",
+   "basis": "transcript",
+   "brief_zh": "12月3日，八家科技公司联合呼吁全行业加速迁移到 NIST 后量子密码标准；公开信息显示现役密码体系并未被攻破，变化的是时间表，AI 被视为加速因素。",
+   "background_zh": "11月30日 Anthropic 发布四篇格密码论文，并流传出“Claude 破解 RSA-2048”的说法。12月2日，美国国家网络总监办公室、NSA 和 CISA 确认前沿 AI 公司已向政府披露影响现役密码体系的研究，次日亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文发表联合声明。",
+   "conclusion_zh": "视频的结论是，这次声明真正改变的是计时器：过去默认还有十年以上缓冲期，现在量子门槛下降和 AI 数学能力上升同时逼近，互联网信任底座需要提前大修。后量子会变成默认配置，难点在于把几十年的老系统逐台换掉，而不是算法本身。对普通人来说不需要改密码或使用习惯。",
+   "brief_en": "On December 3, eight tech companies jointly urged the whole industry to move to NIST post-quantum standards sooner. Public information shows no current cryptosystem has been broken. What has changed is the timetable, and AI is seen as the accelerating factor.",
+   "background_en": "On November 30, Anthropic published four lattice cryptography papers, and a rumor spread that Claude had broken RSA-2048. On December 2, the Office of the National Cyber Director, the NSA and CISA confirmed that frontier AI companies had disclosed research affecting current cryptosystems. The next day Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement.",
+   "conclusion_en": "The video concludes that the statement changes the timer. People assumed a buffer of ten years or more. Falling quantum thresholds and rising AI math ability now press from both sides, so the internet's trust base needs an early overhaul. Post-quantum will become a default setting. The hard part is replacing decades-old systems one by one, not the algorithms. Ordinary users need not change passwords or habits.",
+   "points_zh": [
+    "政府与企业的表态一边说“不构成迫在眉睫的威胁”，一边要求紧急迁移，这个落差是事件的核心。三方声明用了“超级智能”一词，称前沿模型已能解决一些此前未解的数学问题。NSA 同时发布技术公告，给出六项优先动作：先盘点 TLS、SSH、PKI 和代码签名所用算法，再升级 TLS 1.3 并启用后量子或混合密钥交换，重建证书机构和信任根，重签证书与固件，打厂商补丁，最后对升不动的老系统做网络隔离和流量监控。具体是哪些模型、哪些研究，政府没有披露。Cloudflare CEO 普林斯称这是大事，并说他们听到的简报与 Anthropic 的格密码论文是两回事。",
+    "新算法目前没有被攻破。Cloudflare 四位研究人员发表《后量子密码学仍然是安全的》，认为 Anthropic 的理论攻击即使直接实现，也需要至少几十亿个逻辑量子比特。而且 ML-KEM 和 ML-DSA 实际部署时把相关参数固定在 256，套用到真实规格上，这套方法比已知最好的经典攻击还贵。密码学事件审查组估算，针对最低规格的 ML-KEM-512 和 ML-DSA-44，按最有利于攻击者的假设，2 的 1000 次方次量子运算仍然不够。",
+    "威胁来自“先窃取后解密”，所以要提前换。RSA 靠大整数分解，椭圆曲线靠离散对数，1994年 Shor 算法证明足够强的容错量子计算机能高效解决这两类问题。攻击者可以现在截获并保存密文，等算力到位再解密。NIST 2016年开始征集算法，2024年8月落地 ML-KEM、ML-DSA 和 SLH-DSA 三项标准，前两个基于格，后一个基于哈希。今年10月的 NIST IR 8547 给出了迁移路线图。对称加密和哈希（AES-256、ChaCha20、SHA-256）不依赖这些难题，Grover 算法最多把强度减半，密钥够长即可。",
+    "AI 在这件事里的角色被描述为加速器，而非破解者。模型可以整合文献、发现跨领域关联。视频提到今年7月的模型找到过攻击简化版 AES 的数学捷径，把已知攻击提速数百倍。Signal 创始人 Moxie Marlinspike 的观察是模型能调用的知识跨度比任何个人都大。普林斯把这套标准戏称为“后 AI 密码标准”，这不是官方定义。",
+    "最急的是密钥交换，其次才是证书。签名被攻破只能让人以后冒充，无法回头伪造过去；而密钥交换的流量今天就能被录下。对策是混合密钥交换 X25519MLKEM768，今年8月成为 IETF 标准，握手时把 X25519 和 ML-KEM-768 绑在一起，攻击者必须同时攻破两者，代价是客户端多发约 1.2KB、服务端多回约 1.1KB。NSA 过去反对新旧算法混用，这次破例放行。Cloudflare 在2022年就开启了后量子密钥协商，到12月1日，抵达其网络的真人流量中 73% 已使用后量子加密；原定2029年的身份认证目标提前到2027年。苹果2024年在 iOS 17.4 给 iMessage 加入 PQ3，微软计划2028年，谷歌计划2029年。",
+    "证书和老设备是难点。ML-DSA 证书链加上证书透明度签名动辄十几 KB，比现在大一个数量级。Chrome 暂不打算把传统格式的后量子证书放进根证书库，与 Cloudflare、Let's Encrypt 押注 M 证书方案，计划2027年起逐步铺开。很多系统寿命十几到几十年，有的靠软件无法换算法，验证机制烧在硬件里，只能换设备。企业应先盘点家底，再做兼容性测试，最后才是软件升级和硬件采购。",
+    "哪些算法最危险没有共识。密码工程师 Filippo Valsorda 根据 NSA 清单做了个人判断（不是官方结论），认为 P-256、X25519 和 Ed25519 等不在 CNSA 清单内的算法是优先替换对象，推测这是一种在普通计算机上就能跑的新攻击，只是目前成本很高。他的推测首当其冲会影响没开混合模式的 HTTPS、SSH 密钥和 WireGuard 类 VPN。但有密码学家认为 NSA 对 P-256 的谨慎并不新鲜，不能据此断定它已被攻破。NSA 公告几小时后，WireGuard 创始人宣布启动 WireGuard V2。",
+    "比特币受冲击最大，因为链上公钥是永久暴露的。监测平台发现13个沉寂约17年的地址同日被激活，每个50枚，合计650枚。社区在推 BIP-360，想换成少暴露公钥的收款格式，但旧币仍需持有人自己转移，长期沉睡账户约涉及1000亿美元，几乎无解。12月3日比特币盘中一度跌14%，低至5万美元出头，加密市场24小时蒸发约2000亿美元，超过24万人被强平。NSA 前网络安全负责人 Rob Joyce 说大家过度解读了，RSA 没被攻破；IBM 等的路线图显示首批大规模容错量子计算机可能还要三四年。币安和 Coinbase 都称客户资金安全，Coinbase 的 Yehuda Lindell 认为应立刻动手。"
+   ],
+   "points_en": [
+    "Officials say there is no imminent threat, yet they ask for urgent migration. This gap is the core of the story. The three-agency statement used the word \"superintelligence\" and said frontier models can now solve some previously unsolved math problems. The NSA also issued a technical bulletin with six priority actions. First, inventory the algorithms used in TLS, SSH, PKI and code signing. Then upgrade to TLS 1.3 and enable post-quantum or hybrid key exchange. Then rebuild certificate authorities and trust roots, reissue certificates and re-sign firmware, apply vendor patches, and finally isolate and monitor legacy systems that cannot be upgraded. The government did not say which models or which research were involved. Cloudflare CEO Matthew Prince called it a big deal and said the briefing he heard was separate from Anthropic's lattice papers.",
+    "The new post-quantum algorithms have not been broken. Four Cloudflare researchers published \"Post-quantum cryptography is still secure\". They judged that Anthropic's theoretical attack would need at least billions of logical qubits even if implemented directly. ML-KEM and ML-DSA also fix the relevant parameter at 256 in real deployments, so on real specifications the method costs more than the best known classical attack. The Cryptographic Incident Review group estimated that, under the assumptions most favorable to an attacker, 2^1000 quantum operations would still not be enough against the lowest-level ML-KEM-512 and ML-DSA-44.",
+    "The threat is \"harvest now, decrypt later\", which is why migration starts early. RSA relies on integer factoring and elliptic curves rely on discrete logarithms. Shor's 1994 algorithm shows that a strong enough fault-tolerant quantum computer can solve both efficiently. An attacker can store intercepted traffic today and decrypt it once the hardware exists. NIST began collecting algorithms in 2016 and finalized three standards in August 2024: ML-KEM, ML-DSA and SLH-DSA. The first two are lattice-based and the third is hash-based. NIST IR 8547 in October gave a migration roadmap. Symmetric encryption and hashes (AES-256, ChaCha20, SHA-256) do not depend on these problems. Grover's algorithm at most halves their strength, so longer keys are enough.",
+    "AI is described as an accelerator, not a code breaker. Models can pull together literature and find links across fields. The video says a model found a mathematical shortcut this July against a simplified version of AES, which sped up the known attack by hundreds of times. Signal founder Moxie Marlinspike observed that a model can draw on a wider range of knowledge than any one person. Prince jokingly called the new standards \"post-AI cryptography standards\". This is not an official term.",
+    "Key exchange is the most urgent item and certificates come second. A broken signature lets someone impersonate you only from then on. It cannot forge the past. Key exchange traffic, however, can be recorded today. The countermeasure is the hybrid exchange X25519MLKEM768, which became an IETF standard in August. It binds X25519 and ML-KEM-768 in the handshake, so an attacker must break both. The cost is about 1.2KB more from the client and 1.1KB more from the server. The NSA had long opposed mixing old and new algorithms and made an exception this time. Cloudflare enabled post-quantum key agreement in 2022, and as of December 1, 73% of human traffic reaching its network used post-quantum encryption. It moved its authentication target from 2029 to 2027. Apple added PQ3 to iMessage in iOS 17.4 in 2024. Microsoft plans 2028 and Google plans 2029.",
+    "Certificates and old devices are the hard part. An ML-DSA certificate chain with Certificate Transparency signatures often reaches ten-plus KB, about ten times today's size. Chrome does not plan to add traditionally formatted post-quantum certificates to its root store. It is betting with Cloudflare and Let's Encrypt on an approach called M certificates, to roll out gradually from 2027. Many systems live for ten to several decades. Some cannot change algorithms in software, and some have verification burned into hardware, so the device must be replaced. Organizations should first inventory what they use, then test compatibility, and only then upgrade software and buy hardware.",
+    "There is no consensus on which algorithms are most at risk. Cryptography engineer Filippo Valsorda made a personal assessment from the NSA checklist (not an official conclusion). He thinks algorithms outside the CNSA list, such as P-256, X25519 and Ed25519, are the priority for replacement. He guesses the new attack runs on ordinary computers but is currently very costly. On his reading, HTTPS without hybrid mode, SSH keys and WireGuard-type VPNs would be hit first. Some cryptographers say the NSA's caution about P-256 is not new and does not show it has been broken. A few hours after the bulletin, WireGuard's creator announced work on WireGuard V2.",
+    "Bitcoin is hit hardest because on-chain public keys stay exposed permanently. A monitoring platform found 13 addresses dormant for about 17 years activated on the same day, 50 coins each and 650 in total. The community is pushing BIP-360, a payment format that exposes fewer public keys, but holders must still move old coins themselves. Long-dormant accounts are estimated at about 100 billion dollars, which has almost no solution. On December 3 Bitcoin fell as much as 14% intraday to just above 50,000 dollars. The crypto market lost about 200 billion dollars in 24 hours and more than 240,000 people were liquidated. Former NSA cybersecurity head Rob Joyce said people over-read the news and RSA is not broken. Roadmaps from IBM and others suggest the first large fault-tolerant quantum computers are still three to four years away. Binance and Coinbase both said client funds are safe, and Coinbase's Yehuda Lindell said work should start now."
+   ],
+   "topics": [
+    "Post-quantum cryptography",
+    "AI and security",
+    "Bitcoin"
+   ]
+  },
+  {
+   "id": "yt-SYoL3t7C3B4",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "The MATCH Act: Trump’s New Plan to Control ASML",
+   "url": "https://www.youtube.com/watch?v=SYoL3t7C3B4",
+   "published": "2026-12-03T09:30:00+00:00",
+   "basis": "transcript",
+   "brief_zh": "美国国会正在审议的《MATCH Act》要求盟友在法案生效后150天内采用与美国相同的半导体设备出口管制，否则美国将单方面对其施加管制，这会直接威胁荷兰ASML的业务，而欧盟很难拿出真正能让美国收手的反制手段。",
+   "background_zh": "上个月美国与荷兰因这项出口管制法案出现外交分歧。ASML是欧洲最大的科技公司，制造先进半导体设备，目前已受荷兰2023年出台、2024年扩大的出口管制限制，不能向中国出口最先进的机器。",
+   "conclusion_zh": "视频认为欧洲的反制很难真正吓阻美国。长远看，如果中美贸易战全面重启、全球经济分裂成地缘政治阵营，欧盟将不得不决定是完全站在美国阵营，还是走一条中间路线。",
+   "brief_en": "The US MATCH Act would force allies to adopt American chip equipment export controls within 150 days or face US controls anyway. This threatens ASML directly, and the video says the EU has few tools that could really stop the US.",
+   "background_en": "Last month a diplomatic rift opened between the US and the Netherlands over this export control bill. ASML is Europe's largest tech firm and makes advanced semiconductor equipment. It is already barred from exporting its most advanced machines to China under Dutch controls introduced in 2023 and expanded in 2024.",
+   "conclusion_en": "The video concludes that it is hard to see a European response that would deter the US. In the longer term, if the US-China trade war restarts and the global economy splits into blocs, the EU will have to decide whether to sit firmly in the US bloc or chart a middle way.",
+   "points_zh": [
+    "ASML是AI芯片供应链中欧洲最关键的一环，也是欧洲在AI竞争中几乎唯一的地缘筹码。它在荷兰费尔德霍芬有约1.9万名员工，占全球光刻市场约90%，并垄断用于制造前沿AI芯片的极紫外（EUV）光刻技术。一台设备约1亿美元，客户包括台积电、三星和英特尔。视频称，没有ASML，英伟达设计的芯片就造不出来。",
+    "MATCH Act（全称Multilateral Alignment of Technology Controls on Hardware Act）是两党共同支持的法案，要求盟国证明自己已采用与美国相同的半导体制造设备出口管制，期限是法案成为法律后150天。法案还点名了一些美国认为在钻管制漏洞的中国芯片企业。支持者的理由是，要保住美国在先进计算上的优势，盟友向中国出口的设备也必须受到严格管制。",
+    "如果法案通过，ASML在中国的销售和维修都会很困难。即使是多年前合法售出的机器，在中国工厂维修也要美国许可，而美国的官方政策是拒绝发放。其他国家的买家也可能因担心将来被制裁切断供应而不敢买ASML的设备。ASML约占荷兰GDP的2%，所以荷兰整体经济也会受影响。",
+    "如果荷兰等国拒绝配合，美国商务部将对这些国家的所有相关设备和零部件施加全国范围的管制，等于在对方对齐之前切断其获得美国技术的渠道。ASML的一些关键供应商在美国，例如所有机器核心的光源产自加州圣迭戈，一旦断供，ASML将无法制造许多自己的光刻机。视频认为这等于美国把供应链上的筹码当作武器，侵犯荷兰主权。视频还指出，类似的出口限制已促使中国发展本土替代品，法案能否达到目的并不明确。",
+    "荷兰已要求欧盟协调应对。荷兰贸易大臣称荷兰不会被人摆布，政府发言人称盟友之间的域外措施不可接受，欧盟贸易专员也表示盟友之间的管制应当协商一致而非强加。欧盟可用的工具有两个：反胁迫工具（俗称“贸易巴祖卡”），2023年底生效后从未使用过，需要欧盟国家的加权多数先认定存在胁迫，过程缓慢且政治上困难，还可能引发新一轮美欧贸易战；另一个是阻断法规，禁止欧洲企业遵守某些外国法律，但美国很可能也会反击。视频判断，由于华盛顿两党都重视在AI竞赛中胜过中国，很难想象有什么欧洲的回应能真正阻止美国推进该法案。"
+   ],
+   "points_en": [
+    "ASML is the most vital link in the AI supply chain in Europe, and the video calls it Europe's only real geopolitical leverage in the AI race. It employs about 19,000 people in Veldhoven and holds about 90% of the global lithography market. It has a monopoly on extreme ultraviolet (EUV) lithography, which is used to make frontier AI chips. Its machines cost about $100 million each, and its customers include TSMC, Samsung and Intel. The video says that without ASML, the chips Nvidia designs cannot be made.",
+    "The MATCH Act (Multilateral Alignment of Technology Controls on Hardware Act) is a bipartisan bill. It requires allied countries to prove, within 150 days of the act becoming law, that they have adopted the same semiconductor equipment export controls as the US. The bill names Chinese chip firms that the US accuses of exploiting gaps in the current controls. Supporters argue that equipment exported to China by US allies must also be tightly controlled to protect the US lead in advanced computing.",
+    "If the bill passes, ASML would find it very hard to sell or service equipment in China. It would need a US licence to repair machines in Chinese factories, even machines sold legally years ago, and official US policy is to deny such licences. Buyers in other countries might also avoid ASML for fear of being cut off by future sanctions. ASML accounts for about 2% of Dutch GDP, so the Dutch economy would also be affected.",
+    "If a country such as the Netherlands refuses to align, the US Commerce Department would apply country-wide controls to all covered equipment and components. This would cut that country off from US technology until it complies. Some of ASML's key suppliers are in the US. For example, the light source at the heart of its machines is built in San Diego, so ASML could not build many of its machines without US components. The video describes this as the US weaponizing its supply chain leverage and infringing Dutch sovereignty. It also notes that similar restrictions have pushed China to develop domestic alternatives, so the bill may not reach its goal.",
+    "The Netherlands has called for a coordinated EU response. The Dutch trade minister said the country will not be dictated to, a government spokesperson called extraterritorial measures between partners unacceptable, and the EU trade chief said controls between allies must be agreed, not imposed. The EU has two main tools. The anti-coercion instrument (the \"trade bazooka\") has never been used since it took effect in late 2023. It needs a weighted majority of member states to agree that coercion is taking place, so it would be slow and difficult, and it could start another US-EU trade war. The blocking statute bars European firms from complying with certain foreign laws, but the US would likely retaliate against it too. The video judges that, given the bipartisan view in Washington that the US must win the AI race against China, no European response would likely deter the US."
+   ],
+   "topics": [
+    "Export controls",
+    "ASML",
+    "EU-US relations"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-05T21:45:27.842797+00:00"
+}

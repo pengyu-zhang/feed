@@ -1,17 +1,6 @@
 {
- "last_run": "2026-12-04T21:38:40.862327+00:00",
+ "last_run": "2026-12-05T21:29:44.791864+00:00",
  "waiting": {
-  "SYoL3t7C3B4": {
-   "video_id": "SYoL3t7C3B4",
-   "title": "The MATCH Act: Trump’s New Plan to Control ASML",
-   "url": "https://www.youtube.com/watch?v=SYoL3t7C3B4",
-   "published": "2026-12-03T09:30:00+00:00",
-   "description": "Check out Assembly Required: https://toolong.news/products/assembly-required\n\nOrder Too Long: Winter 2026: https://toolong.news/TL010\n\nA new proposed legislation by the US is threatening the future of ASML, arguably Europe's largest tech firm in the AI race. In this video, we're taking a look at why ASML is so important and what the EU can do about the proposed legislation.  \n\n📰 Too Long: https://toolong.news/\n🎉 TLDR Party:  https://toolong.news/pages/tldr-party\n📖 Read our Manifesto: https://tldrnews.co.uk/manifesto\n\nOur mission is to explain news and politics in an impartial, efficient, and accessible way, balancing import and interest while fostering independent thought.\n\nTLDR is a completely independent & privately owned media company that's not afraid to tackle the issues we think are most important. The channel is run by a small group of young people, with us hoping to pass on our enthusiasm for politics to other young people. We are primarily fan sourced with most of our funding coming from donations and ad revenue. No shady corporations, no one telling us what to say. We can't wait to grow further and help more people get informed. Help support us by subscribing, engaging and sharing. Thanks!\nSources:\n\nUS MATCH Act\nhttps://www.congress.gov/bill/119th-congress/house-bill/8170/text\n\nDutch response\nhttps://www.politico.eu/article/dutch-resist-unacceptable-us-bid-to-tighten-semiconductor-export-controls-asml/ \nhttps://www.bloomberg.com/news/articles/2026-11-26/netherlands-plans-to-fight-rollout-of-proposed-us-curbs-on-asml \nhttps://www.aa.com.tr/en/europe/netherlands-will-not-be-dictated-to-by-us-over-chip-exports-to-china-trade-minister-says/4140238\nhttps://dealroom.co/news/177170-dutch-take-us-match-act-fight-over-asml-to-brussels-for-eu-backing/ \n\n00:00 - Introduction\n01:01 - What is ASML?\n02:46 - What's the Deal with the US Legislation?\n05:48 - What Next?\n07:21 - Assembly Required",
-   "channel": "TLDR News EU",
-   "channel_url": "https://www.youtube.com/@TLDRnewsEU",
-   "short": false,
-   "tries": 0
-  },
   "Ka--Vy1VHMM": {
    "video_id": "Ka--Vy1VHMM",
    "title": "7倍价差！MAGI-2 vs Seedance 2.5 实测 | 全新视频生成模型MAGI-2到底能不能打？",
@@ -21,7 +10,7 @@
    "channel": "氪學家",
    "channel_url": "https://www.youtube.com/@kexue",
    "short": false,
-   "tries": 1
+   "tries": 2
   },
   "an7XcLcldTw": {
    "video_id": "an7XcLcldTw",
@@ -117,20 +106,26 @@
   "rQktQuQajV0": "2026-12-04",
   "jB7dhzsucMs": "2026-12-04",
   "M9jLT8Q0dXM": "2026-12-04",
-  "1UD3-X_nRWA": "2026-12-04"
+  "1UD3-X_nRWA": "2026-12-04",
+  "SYoL3t7C3B4": "2026-12-05",
+  "jlWzfMuo7BQ": "2026-12-05",
+  "p7VkTc2aKUk": "2026-12-05",
+  "rei0LK-CGWM": "2026-12-05",
+  "Y5jvmqLy6hE": "2026-12-05",
+  "DkNUoPbqdQ4": "2026-12-05",
+  "gcRK-asE0B0": "2026-12-05",
+  "HSugkwxkHBw": "2026-12-05",
+  "dySF-Yj1Gpo": "2026-12-05"
  },
  "taken": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "channels": {
    "Best Partners TV": 2,
-   "TLDR News EU": 2,
+   "TLDR News EU": 1,
    "Stefan Mischook": 1,
-   "This Day in AI Podcast": 1,
-   "氪學家": 1,
-   "Two Minute Papers": 1,
-   "Fireship": 1,
-   "硅谷101": 1,
-   "程序员老王": 1,
+   "Theo - t3.gg": 1,
+   "Latent Space": 1,
+   "Nodus Labs": 1,
    "凱文大叔AI程式設計教室": 1
   }
  }
