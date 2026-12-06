@@ -238,7 +238,16 @@
   "https://simonwillison.net/2026/Dec/4/datasette-lite/": "2026-12-05",
   "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling": "2026-12-05",
   "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in": "2026-12-05",
-  "https://garymarcus.substack.com/p/generative-ais-total-addressable": "2026-12-05"
+  "https://garymarcus.substack.com/p/generative-ais-total-addressable": "2026-12-05",
+  "http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026": "2026-12-06",
+  "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/": "2026-12-06",
+  "https://www.johndcook.com/blog/2026/12/06/ed448/": "2026-12-06",
+  "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/": "2026-12-06",
+  "https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss&utm_medium=rss&utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time": "2026-12-06",
+  "https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/": "2026-12-06",
+  "https://susam.net/msc-maths.html": "2026-12-06",
+  "https://simonwillison.net/2026/Dec/5/datasette-agent/": "2026-12-06",
+  "https://simonwillison.net/2026/Dec/5/datasette-llm/": "2026-12-06"
  },
  "seen_undated": [
   "http://www.paulgraham.com/13sentences.html",
@@ -596,5 +605,5 @@
   "xania.org",
   "xeiaso.net"
  ],
- "last_run": "2026-12-05T21:21:33.715855+00:00"
+ "last_run": "2026-12-06T21:22:44.987984+00:00"
 }

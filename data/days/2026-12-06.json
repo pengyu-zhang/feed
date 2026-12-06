@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "id": "302a38d6a597",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "WorkOS: Internal Apps, Protected From Day One",
+   "url": "http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+   "published": "2026-12-06T21:20:13+00:00",
+   "basis": "full",
+   "brief_zh": "这是 WorkOS 的赞助推广页，介绍其产品 Atlas：用 AI 编程代理做内部应用时，平台自动为每个应用加上 SSO、角色权限和审计日志。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "This is a sponsored page from WorkOS for Atlas, a product that adds SSO, role-based access and audit logs to internal apps built with AI coding agents.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Atlas 声称每个应用从第一次 push 起就带有托管、企业登录（SSO）、按用户/角色/群组的访问控制、出站流量管控和审计记录，数据库、存储、密钥、定时任务和 AI gateway 等也由平台提供。管理员只需连接一次 Slack、Notion、Linear、GitHub 等公司工具，再决定哪些应用可以使用，开发者全程接触不到凭据。Atlas 目前只向一小批团队开放。"
+   ],
+   "points_en": [
+    "WorkOS says every Atlas app gets hosting, enterprise sign-in (SSO), access control by user, role and group, governed outbound traffic and an audit trail from the first push. The platform also provides a database, storage, secrets, scheduled jobs and an AI gateway. Admins connect tools such as Slack, Notion, Linear and GitHub once and choose which apps may use them, so builders never see credentials. Atlas is open to a small group of teams first."
+   ],
+   "topics": [
+    "Sponsored",
+    "Internal tools",
+    "Security"
+   ]
+  },
+  {
+   "id": "083f5bee73d3",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+   "published": "2026-12-06T21:17:20+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 认为 2026 年 App Store 大奖的获奖名单很出色，他个人最喜欢的是获得 iPhone 年度应用的 Not Boring 的 !Camera。",
+   "background_zh": "Apple 公布了 2026 年 App Store Awards 的获奖名单。Gruber 引用了 Apple Newsroom 的介绍，并逐一评论其中几款应用。",
+   "conclusion_zh": "Gruber 对这份名单评价很高，并希望出现更多像 Not Boring 系列这样原创、独特又认真做事的应用。",
+   "brief_en": "Gruber finds the 2026 App Store Award winners a delightful list, and his personal favorite is Not Boring's !Camera, named iPhone App of the Year.",
+   "background_en": "Apple announced the 2026 App Store Award winners. Gruber quotes the Apple Newsroom text and comments on several of the apps.",
+   "conclusion_en": "Gruber praises the list and says there should be more apps like the Not Boring suite: original, fresh, distinctive and serious about their function.",
+   "points_zh": [
+    "Things 虽然不新，但依然出色。它的第一个 Mac 版本说明可追溯到 0.8a 和 Mac OS X 10.5 Leopard。Gruber 说它既有自己的一套任务组织方式，也遵循 Macintosh 的习惯，是跨 Apple 平台独立开发的典范：Mac 和 iOS 版本都是好应用，彼此衔接自然，不像是谁附属于谁。",
+    "Letterboxd 获奖的平台是 Apple TV，Gruber 认为很合适。他提到有报道称 The New York Times 可能以 3 亿美元以上收购 Letterboxd，他认为 Times 会是称职的长期管理者。他说 Letterboxd 好用，是因为它从一开始就由爱电影的人为爱电影的人而做，从未改变。",
+    "Gruber 最喜欢的是 Not Boring 的 !Camera。他去年 10 月写过长文介绍，自己已用它拍了近 2,000 张照片。他的唯一明显不满是不知道该怎么称呼它（“Not Boring Camera”“!Camera”还是“(Not Boring) Camera”）。他说这款应用既好玩，又是严肃的相机，并希望有更多这类原创、有个性而又认真对待自己功能的应用。"
+   ],
+   "points_en": [
+    "Things is far from new but still fresh. Its Mac release notes start with version 0.8a for Mac OS X 10.5 Leopard. Gruber says it has its own way of organizing tasks and also follows the Macintosh way. He calls it an example of cross-Apple-platform indie development: the Mac and iOS versions are each good apps that work together naturally.",
+    "Letterboxd won for Apple TV, which Gruber thinks is a good fit. He notes reports that The New York Times may buy it for more than $300 million, and he expects the Times to be a good long-term steward. He says Letterboxd is good because it was made by people who love movies for people who love movies, and it has never changed in that.",
+    "Gruber's favorite pick is Not Boring's !Camera. He wrote about it at length last October and has shot close to 2,000 photos with it. His one serious complaint is that he is unsure what to call it (\"Not Boring Camera\", \"!Camera\" or \"(Not Boring) Camera\"). He says it is both fun and serious as a camera, and he would like more apps that are original and distinctive yet serious about what they do."
+   ],
+   "topics": [
+    "Apple",
+    "App Store Awards",
+    "Apps"
+   ]
+  },
+  {
+   "id": "e626e5749b1c",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Goldilocks and Elliptic Curve Cryptography",
+   "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+   "published": "2026-12-06T13:49:36+00:00",
+   "basis": "full",
+   "brief_zh": "John D. Cook 说，如果椭圆曲线安全强度下降的传言属实，Ed448 比 NSA 推荐的 P-384 更合适，而且这条曲线因其素数的形式被称为“Goldilocks”。",
+   "background_zh": "此前人们普遍认为，在约 2^n 个元素的域上，椭圆曲线密码（ECC）提供 n/2 位安全强度，现在有传言说实际只有 n/3 位。NSA 建议大家从 Curve25519、secp256k1 这类 256 位曲线迁移到它设计的 P-384，Cook 讨论了这一建议和替代方案。",
+   "conclusion_zh": "作者的立场是，若不选 P-384，Ed448 是许多人建议的替代：它更大、更快、是 Safe Curve，也已获 NIST 批准。想了解更多，可以读他以前关于这条曲线的文章和 Hamburg 的论文。",
+   "brief_en": "John D. Cook says that if the rumors of a lower ECC security level are true, Ed448 is a better choice than the NSA-recommended P-384, and the curve gets its name Goldilocks from the form of its prime.",
+   "background_en": "ECC over a field with about 2^n elements was widely believed to give n/2 bits of security, but rumors now say it is n/3. The NSA recommends moving from 256-bit curves such as Curve25519 and secp256k1 to its own P-384, and Cook discusses that advice and the alternatives.",
+   "conclusion_en": "Cook's position is that Ed448 is the alternative many people suggest if P-384 is not wanted. It is larger, faster, a Safe Curve and approved by NIST. He points readers to his earlier post on the curve and to Hamburg's paper for more.",
+   "points_zh": [
+    "传言若属实，256 位曲线的安全强度会从 128 位降到约 85 位。128 位安全强度远超可预见的资源，而 85 位在花费巨大的情况下可能被破解，作者给了成本估算的链接。按这个算法，384 位曲线的安全性相当于 256 位曲线原先的水平，这也是 NSA 建议迁移到 P-384 的背景。",
+    "P-384 有两个顾虑。一是它由 NSA 设计，可能有后门：Anthropic 的研究人员曾逆向出部分参数的选取方式，这让担忧有所缓解，但仍有人担心存在只有 NSA 知道的弱点。二是 P-384 不是“safe curve”，要安全地实现比较棘手。",
+    "许多人建议改用 Ed448。它有 448 位密钥，安全性比 P-384 更高。Edwards 曲线上的 ECC 实现更高效，所以 Ed448 比 P-384 更快，它还是 Safe Curve，并已被 NIST 的 SP 800-186 和 FIPS 186-5 批准。",
+    "“Goldilocks”的来历：Ed448 所在的素数是 p = 2^448 − 2^224 − 1。设计者 Mike Hamburg 说，这个形式对应黄金分割的多项式 φ² − φ − 1，取 φ = 2^224 代入即可，所以称它为 Goldilocks 素数。Hamburg 还认为这条曲线的大小“刚刚好”，呼应 Goldilocks 与三只熊的故事。",
+    "作者在脚注中提到，实现缺陷带来的安全风险远大于数学上的弱点。例如按推荐密钥长度使用的 RSA 据目前所知一直没被破解，却因实现薄弱被攻破过很多次。"
+   ],
+   "points_en": [
+    "If the rumors are true, a 256-bit curve drops from 128 bits of security to about 85. 128 bits is far beyond foreseeable resources, while 85 bits could be broken at great expense, and Cook links to cost calculations. A 384-bit curve would then give what a 256-bit curve used to give, which is the basis of the NSA advice to move to P-384.",
+    "P-384 raises two concerns. The NSA designed it and could have added a backdoor. Anthropic researchers reverse engineered how some of its parameters were chosen, which eased this worry, but some people still fear a weakness known only to the NSA. Also, P-384 is not a safe curve, so it is delicate to implement securely.",
+    "Many people suggest Ed448 instead. It has 448-bit keys and more security than P-384. ECC is more efficient on Edwards curves, so Ed448 is faster than P-384. It is a Safe Curve and is approved by NIST in SP 800-186 and FIPS 186-5.",
+    "The name Goldilocks comes from the prime p = 2^448 − 2^224 − 1. The designer, Mike Hamburg, says its form matches the polynomial φ² − φ − 1 that defines the golden ratio, with φ = 2^224 inserted. He also argues that Ed448 is just the right size, as in the story of Goldilocks and the Three Bears.",
+    "In a footnote, Cook says implementation flaws are a far greater security risk than mathematical weaknesses. As an example, RSA with recommended key sizes has remained unbroken as far as anyone knows, yet it has been broken many times through weak implementations."
+   ],
+   "topics": [
+    "Cryptography",
+    "Elliptic curves",
+    "Ed448"
+   ]
+  },
+  {
+   "id": "c41a901ef7d5",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Every Book I Read in the Last Year",
+   "url": "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/",
+   "published": "2026-12-06T12:34:21+00:00",
+   "basis": "short",
+   "brief_zh": "作者在过去一年读了 74 本书，高于上一年的 64 本，并分享了自己的阅读习惯和全部书评数据。",
+   "background_zh": "这是作者每年一篇的年度阅读总结。他曾被问到怎么读这么多书，并在文中给出了答案。",
+   "conclusion_zh": "作者没有下结论，只是邀请写过书的人留言，说他会尽量在 2027 年读，并预告以后会再写一篇关于“未读书事件视界”的文章。",
+   "brief_en": "The author read 74 books in the past year, up from 64 the year before, and shares his reading habits and his full review data.",
+   "background_en": "This is the author's yearly reading summary. Someone once asked him how he reads so much, and he answers that in the post.",
+   "conclusion_en": "The author draws no formal conclusion. He asks authors to leave a comment and says he will try to read their books in 2027. He also promises a later post on the Unread Book Event Horizon.",
+   "points_zh": [
+    "作者说读得多的原因很简单，就是比起大多数事情他更喜欢读书，只有写博客排在读书之前。他的电子阅读器能装下一辈子也读不完的书，他觉得这既安心又可怕。",
+    "他的阅读习惯是严格交替读非虚构和小说，并尽量保持作者性别比例均衡，新书旧书都读。电子书主要从 Kobo 购买，因为 Amazon 限制了 DRM，也会从本地图书馆借，并通过 NetGalley 拿到作者提供的预览版。他读小说用无衬线字体，读非虚构用衬线字体。",
+    "他提供了一个 JSON 文件供下载，包含近 500 本书的完整书评，使用 Schema.org 结构化元数据，采用 CC BY-SA 许可，欢迎大家用它做点有意思的事。",
+    "往年的数量是：2025 年 64 本，2024 年 46 本，2023 年 52 本，2022 年 42 本，2021 年 85 本，2020 年 42 本（那年只读女性作者的书），2019 年 50 本。"
+   ],
+   "points_en": [
+    "He says the reason is simple: he prefers reading to most other things, with only blogging ahead of it. His eReader holds more books than he will ever finish, which he finds both comforting and terrifying.",
+    "He strictly alternates between fact and fiction and tries to keep an even gender ratio among authors. He reads old books as well as new ones. He mostly buys eBooks from Kobo because Amazon has restricted its DRM, borrows from his local library and gets advance copies through NetGalley. He reads fiction in a sans-serif font and non-fiction with serifs.",
+    "He offers a JSON file of his reviews for download. It holds full reviews of nearly 500 books as Schema.org structured metadata under a CC BY-SA licence, and he invites others to use it.",
+    "Earlier years were: 2025 with 64 books, 2024 with 46, 2023 with 52, 2022 with 42, 2021 with 85, 2020 with 42 (all by women) and 2019 with 50."
+   ],
+   "topics": [
+    "Reading",
+    "Books",
+    "Year in review"
+   ]
+  },
+  {
+   "id": "a3188d4c013b",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Running Tenable and Qualys agents together at the same time",
+   "url": "https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss&utm_medium=rss&utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time",
+   "published": "2026-12-06T12:00:24+00:00",
+   "basis": "full",
+   "brief_zh": "作者在自己的测试中发现，Tenable 和 Qualys 的 agent 装在同一台机器上，用默认设置跑并不会互相干扰，但他并不推荐这样做。",
+   "background_zh": "有同事问作者，在同一台机器上同时运行 Tenable 和 Qualys 两家竞争对手的 agent 会发生什么。作者做过五年左右与这两家都有合作的工作，当年为了取得两边的数据，在旧办公电脑上实际试过。",
+   "conclusion_zh": "作者不推荐同时运行两个 agent。但如果实在需要，按他的经验，系统不会因此崩溃。",
+   "brief_en": "In the author's own testing, the Tenable and Qualys agents ran on the same machine with default settings without interfering with each other, though he does not recommend doing so.",
+   "background_en": "A colleague asked the author what happens when the agents of these two rival products run on one machine. The author worked for about five years at companies that partner with both vendors, and he tried it on old office PCs to collect data from both.",
+   "conclusion_en": "The author does not recommend running both agents. If it cannot be avoided, he says that in his experience the systems will not melt down.",
+   "points_zh": [
+    "两个 agent 同时运行，没有出现问题。作者先装一个，让它跑了大约 24 小时，再装另一个。他说这两个 agent 本身比较轻量，因为它们要和别的安全 agent 共存，Tanium 就是出了名的重。他还见过 Crowdstrike Falcon 配置不当时，把一台 i7 拖慢到像 Celeron。",
+    "结论有明确的前提。如果两个 agent 在短时间内先后全新安装，更容易出问题，因为刚装好时它们最吃资源。作者测试时全部用默认设置，他说把其中一个或两个调到最高就不能指望还能和平共处。",
+    "作者还做了负载测试。他在这些机器上以满负荷运行 Folding At Home，有合适显卡时同时开 CPU 和 GPU 折叠，用 CPU 折叠来模拟企业里的工作负载。两个 agent 和 Folding At Home 互不影响。",
+    "企业环境里有一个小例子。作者的一个客户从其中一个产品迁移到另一个，时间很紧，旧 agent 没来得及禁用就开始部署新 agent，两者在同一台机器上短暂共存，没有出现不良影响。",
+    "这只是作者个人的经验，不是厂商的说法。他声明自己不代表任何一家公司，两家都不会支持同时运行，出了问题都会让你卸载对方的 agent，而且它们也无法测试对手的 agent。"
+   ],
+   "points_en": [
+    "The two agents ran together without problems. The author installed one, let it run for about 24 hours, then installed the other. He says both agents are fairly lightweight because they must coexist with heavier security agents. He names Tanium as a notorious example and says he has seen a badly administered Crowdstrike Falcon turn an i7 into a Celeron.",
+    "The result comes with conditions. Installing both fresh within a short time is more likely to cause trouble, because both agents demand the most resources right after installation. He used default settings throughout and says they may not coexist well if one or both are set to the maximum.",
+    "He also ran a load test. He ran Folding At Home at full power on the machines, with CPU folding and also GPU folding where a suitable GPU existed. CPU folding was meant to simulate a corporate workload. The two agents and Folding At Home did not affect one another.",
+    "One corporate case supports this. A client was migrating from one product to the other on a tight schedule and could not disable the old agent before deploying the new one. Both agents sat on the same machines for a short time with no ill effects.",
+    "This is the author's personal experience and not a vendor position. He says he does not speak for either company. Neither vendor will support running both agents, and each would tell the customer to remove the other. Neither is in a position to test the rival agent."
+   ],
+   "topics": [
+    "security agents",
+    "vulnerability management",
+    "endpoint"
+   ]
+  },
+  {
+   "id": "bc64184956da",
+   "kind": "blog",
+   "source": "berthub.eu",
+   "source_url": "https://berthub.eu",
+   "title": "If Europe does not support the ICC, then what good is Europe?",
+   "url": "https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/",
+   "published": "2026-12-06T10:25:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，欧洲必须在 2027 年 4 月美国制裁生效前行动起来，让国际刑事法院（ICC）靠欧洲自己的银行、保险和软件正常运转，否则欧洲在世界舞台上就失去意义。",
+   "background_zh": "美国因 ICC 对包括内塔尼亚胡在内的以色列官员发出逮捕令，并调查美军在阿富汗的行为，而威胁并制裁 ICC。作者 Bert Hubert 是软件领域的人，他参与撰写了智库 European Stability Initiative 的相关报告，并为此发文呼吁欧洲出手。",
+   "conclusion_zh": "作者要求欧洲各国和相关机构把这视为生死攸关的挑战，不要等美国恢复正常，也不要指望别人替他们做。到明年 4 月之前，ICC 应该能够自己办理银行业务、买到保险、出行和上网。他担心若保护不了 ICC，说欧洲无足轻重的人就说对了。",
+   "brief_en": "The author argues that Europe must act before the US sanctions take effect in April 2027, so that the ICC can run on European banking, insurance and software. He says that if Europe fails, it becomes irrelevant.",
+   "background_en": "The US has threatened and sanctioned the ICC over arrest warrants for Israeli officials, including Netanyahu, and an inquiry into US soldiers in Afghanistan. The author, Bert Hubert, works in software. He contributed to a report by the think tank European Stability Initiative and writes this post to call on Europe to act.",
+   "conclusion_en": "The author asks European countries and institutions to treat this as an existential challenge and to act instead of waiting for the US to return to normal or for others to act. By next April, he wants an ICC that can bank, get insurance, travel and use the internet. He fears that if Europe fails, those who call it irrelevant would be right.",
+   "points_zh": [
+    "美国的制裁已经在伤害 ICC。作者引述的报道称，针对 ICC 的制裁将在 2027 年 4 月生效，一家欧洲银行已关闭 ICC 的账户，荷兰银行 ABN Amro 承受着很大压力，一家法国保险公司也已停止为 ICC 服务。被制裁的法官 Beti Hohler 说，她的 Apple ID、Amazon、PayPal 等账户一夜之间被封，信用卡全部被取消，连订机票都困难。",
+    "欧洲作为 ICC 的东道方和缔约方，有责任出手。作者说，ICC 自身也许有问题，但这不能成为让美国单方面毁掉它的理由。他还说，如果这件事放任不管，国际法院和欧洲人权法院可能是下一个。他认为欧洲是少数还大体支持人权和国际法治的力量。",
+    "具体该做什么，作者列出了 ESI 报告 Breaking the Siege 中建议的步骤：在中央银行为法院开户，为保险等基本服务准备公共备用方案，启用欧盟的 Blocking Statute 等阻断法规，把放弃服务法院的供应商排除出公共采购，让 ICC 成为数字主权的试点，建立不依赖美国的支付体系。",
+    "这件事也是对欧洲数字主权的检验。作者说，ICC 已经改用欧洲的电子邮件软件和服务，而且过渡几乎毫不费力，他本人曾在提供该软件的公司工作。他指出欧洲在支付方面对美国的依赖几乎是全面的，而欧洲各国经济体每年的总营业额约 30000 亿欧元，足以自己做银行、保险和软件。"
+   ],
+   "points_en": [
+    "The US measures are already hurting the ICC. The article he quotes says the sanctions take effect in April 2027. One European bank has closed ICC accounts, ABN Amro is under pressure to do the same and a French insurer has stopped working for the court. Judge Beti Hohler, who is sanctioned, says her Apple, Amazon and PayPal accounts were blocked overnight and her credit cards were cancelled, so even buying a plane ticket is hard.",
+    "Europe is the host and a signatory, so the author says it must act. He grants that the ICC may have its own problems, but says this is no excuse to let the US ruin the court alone. He warns that the International Court of Justice and the European Court of Human Rights could be next. He sees Europe as one of the last major groups that broadly supports human rights and international law.",
+    "He lists steps from the ESI report Breaking the Siege. They are to open accounts for the court at central banks, to prepare a public fallback for services such as insurance, to activate the EU Blocking Statute and other blocking statutes, to exclude suppliers who abandon the court from public contracts, to make the ICC a pilot for digital sovereignty and to build payment systems that work without the US.",
+    "He also treats this as a test of European digital sovereignty. The ICC has already moved to European email software and services, and the move was nearly effortless. The author used to work at the company that provides that software. He says Europe's dependence on the US for payments is nearly total. He notes that the European economies turn over about 30,000 billion euros a year, which he says is enough for their own banking, insurance and software."
+   ],
+   "topics": [
+    "ICC",
+    "digital sovereignty",
+    "Europe"
+   ]
+  },
+  {
+   "id": "8ec6bbf3fef8",
+   "kind": "blog",
+   "source": "susam.net",
+   "source_url": "https://susam.net",
+   "title": "Six Years of Mathematics",
+   "url": "https://susam.net/msc-maths.html",
+   "published": "2026-12-06T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者一边全职工作，一边用六年业余时间在 Open University 读完数学硕士，并以优异成绩（Distinction）毕业。他说这段经历虽然艰苦，但学得很有乐趣。",
+   "background_zh": "作者 Susam 今年完成了 Open University 的数学硕士，毕业论文做的是代数图论。起因是六年前他在 Hacker News 上看到一条讲这门硕士课程很艰难的评论，于是在毕业离校 15 年后报了第一门课。（原文在讲到 Coding Theory 的部分被截断，以下只涵盖已有内容。）",
+   "conclusion_zh": "原文在讲到编码理论的后面单元时被截断，未能看到作者对后两门课和全文的总结。就已有内容来看，作者的态度是：这六年虽艰苦，但他从中得到了很多学习的乐趣，并且仍会常常翻看那些讲义。",
+   "brief_en": "The author completed a Master's in Mathematics at the Open University over six years, part-time alongside a full-time job, and earned a Distinction. He says it was brutal but he enjoyed the learning.",
+   "background_en": "Susam finished the Open University Master's in Mathematics this year, with a dissertation in algebraic graph theory. It began six years ago when he read a Hacker News comment describing how hard the programme is, and he signed up for a first module 15 years after finishing his undergraduate studies. The text is cut off in the Coding Theory section, so this summary covers only what is present.",
+   "conclusion_en": "The text is cut off, so the author's closing remarks on the last two modules and on the programme as a whole are missing. From what is present, he describes the six years as demanding but full of enjoyment in learning, and he says he still returns to the course notes.",
+   "points_zh": [
+    "整个学习过程像一个越做越大的业余项目。他 2020 年报了第一门解析数论，之后每年一门：2021 年变分法与高等微积分，2022 年解析数论 II，2023 年编码理论，2024 年伽罗瓦理论，2025 年代数图论论文。他 5 月提交论文，7 月得知论文和整个学位都是 Distinction，9 月拿到证书。每门课八个月，他还提到妻子的鼓励帮他撑过了几次想放弃的时候。",
+    "学习量很大。六年里他读了约 1800 页课程讲义和五本共约 1400 页的教材，平均每月要学 60 多页。他每月拿出大约一半的晚上学习，完成了约 350 道导师批改作业题。他评价 Open University 的讲义写得极好，常常比教材好，尤其是变分法、编码理论和伽罗瓦理论三门，他希望能作为教材出版，但学校并不对外出售。",
+    "作业带给他的乐趣比考试多。批改作业不计入成绩，前五门课要求四次作业中至少通过三次才能参加期末考试。他很认真地对待这些题，并享受写出完整严格证明的过程。期末考试占成绩 100%，虽然可以翻书，但题多难，时间紧，他觉得压力很大，只把它当作必须跨过的门槛。",
+    "解析数论是这一切的起点。这两门课学完了 Apostol 的 Introduction to Analytic Number Theory，他终于能看懂童年起就着迷的素数定理的证明：先把素数定理化为 ψ(x)/x 趋于 1，再通过 ψ₁(x) 的积分表示和对黎曼 zeta 函数在 Re(s)=1 附近的研究完成证明。学第二门时，他还开始主持读书会，和别人逐行读这本书。他说这也让他理解了黎曼猜想是什么，以及它为什么重要又困难。他还写道，根据对 Levent Alpöge 的 Lean 证明的验证工作，现在看来黎曼猜想似乎已经有了证明。",
+    "变分法这门课他用最速降线问题做了说明。他用 Euler-Lagrange 方程处理最短路径和最速降线两个问题：前者得到直线 y=x，后者得到摆线弧，参数约为 r≈0.572917，θ 范围约 0 到 2.412011。摆线比直线长，但起始更陡，粒子加速更快，所以用时更短。通过二阶变分可以确认这两条曲线都是局部极小。他还提到导师考前来信说，结果只是一张纸，并不定义一个人的能力。",
+    "编码理论他早年在工程学习中接触过，这次学到了更深的数学基础。他讲了用多项式环、有限域和陪集等抽象代数工具构造并分析纠错码，课程涵盖线性码、循环码，以及 Hamming 码、simplex 码、BCH 码、Reed-Muller 码和 Golay 码等。原文在介绍后面讲突发错误纠正的单元时被截断。"
+   ],
+   "points_en": [
+    "The programme grew from a hobby into a six-year project. He took analytic number theory in 2020, then one module a year: calculus of variations in 2021, analytic number theory II in 2022, coding theory in 2023, Galois theory in 2024 and the dissertation in 2025. He submitted the dissertation in May, learnt in July that both it and the degree earned a Distinction and received the certificate in September. Each module lasted eight months, and his wife's encouragement helped him continue when he wanted to give up.",
+    "The workload was large. Over six years he studied about 1800 pages of course notes and five textbooks of about 1400 pages, which is over 60 pages a month. He spent about half of his evenings each month on study and solved about 350 problems in the tutor-marked assignments. He found the Open University course notes exceptionally well written, often better than the textbooks. He names the notes for Calculus of Variations, Coding Theory and Galois Theory, and says the university does not sell them to the public.",
+    "He enjoyed the assignments more than the exams. The assignments did not count towards the grade, but in the first five modules he had to pass at least three of four to sit the exam. He took them seriously and liked writing complete, rigorous proofs. The final exam made up 100% of the grade. It was open book, but the questions were many and hard, and he found the time limit stressful and treated the exam as a hurdle.",
+    "Analytic number theory started the journey. The two modules covered Apostol's Introduction to Analytic Number Theory. They gave him the skills to follow a proof of the prime number theorem, which had fascinated him since childhood. The proof reduces the theorem to ψ(x)/x tending to 1, then to an asymptotic for ψ₁(x), using a contour integral and a study of the zeta function near Re(s)=1. During the second module he also hosted a book club that read the book line by line. He says the course helped him see what the Riemann hypothesis is about and why it is so hard. He also writes that, based on the verification work reported for Levent Alpöge's Lean proof, it now looks as though a proof of the Riemann hypothesis exists.",
+    "In the calculus of variations module he worked through the brachistochrone problem. Using the Euler-Lagrange equation, the shortest path gives the straight line y=x. The least-time path gives an arc of a cycloid, with r about 0.572917 and θ from 0 to about 2.412011. The cycloid is longer, but its steeper start lets the particle speed up sooner and arrive earlier. The second variation shows that both curves are local minimisers. He also recalls a note from his tutor before the exam saying the result is just a piece of paper and does not define a person.",
+    "He had met coding theory about twenty years earlier in engineering, and this module gave him a deeper mathematical foundation. It used polynomial rings, finite fields and cosets to build and analyse error-correcting codes. It covered linear and cyclic codes and families such as Hamming, simplex, BCH, Reed-Muller and Golay codes. The text is cut off while describing the later units on burst errors and interleaving."
+   ],
+   "topics": [
+    "mathematics",
+    "Open University",
+    "analytic number theory"
+   ]
+  },
+  {
+   "id": "3472e9852ecd",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "published": "2026-12-05T23:57:34+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 发布了一段视频，介绍 Datasette Agent，这是一个能帮助分析和探索 SQLite 数据库中数据的 AI 助手。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison shares a video introducing Datasette Agent, an AI assistant that helps analyze and explore data in a SQLite database.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "视频演示了 Datasette Agent 与 Datasette Charts 的集成，包括让 agent 给图表加注释来解释数据中的一段空缺。视频是在 agent.datasette.io 预览实例上录制的，可用 GitHub 登录试用，登录只是为了防止滥用。他还更新了 datasette.io 首页来展示这个 advent calendar（这是 Datasette Advent 第 5 天）。"
+   ],
+   "points_en": [
+    "The video demonstrates Datasette Agent working with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the data. He recorded it on the agent.datasette.io preview instance, which readers can try by signing in with GitHub. Sign-in is there only to discourage abuse. He also updated the datasette.io homepage to show the advent calendar (this is Day 5 of Datasette Advent)."
+   ],
+   "topics": [
+    "Datasette",
+    "AI agents",
+    "SQLite"
+   ]
+  },
+  {
+   "id": "78c9d60c21dd",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-llm 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "published": "2026-12-05T23:12:52+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-llm 0.2a0 给 Datasette 新增了 datasette llm 子命令，让用户可以直接用它运行全部标准 LLM 命令，比如设置 API key。",
+   "background_zh": "安装 Datasette Agent 时总会带上 datasette-llm 依赖，而它又会装上 LLM。但如果用 Homebrew 或 uv tool install 安装 Datasette，再装插件，LLM 并不在 $PATH 里，用户没法直接调用 LLM 命令。",
+   "conclusion_zh": "",
+   "brief_en": "datasette-llm 0.2a0 adds a datasette llm sub-command to Datasette, which makes all the standard LLM commands available, such as setting an API key.",
+   "background_en": "Installing Datasette Agent always pulls in datasette-llm, which in turn pulls in LLM. When Datasette is installed with Homebrew or uv tool install and the plugin is added afterwards, LLM is not on the $PATH, so users could not call LLM directly.",
+   "conclusion_en": "",
+   "points_zh": [
+    "datasette-llm 现在提供 datasette llm 子命令，LLM 的所有标准命令都能通过它使用。例如配置 OpenAI 的 key，可以运行 datasette llm keys set openai，然后粘贴 key。",
+    "这解决了之前的不便：过去必须直接使用 LLM，但按上述方式安装 Datasette 后，LLM 不在 $PATH 上，所以这条路走不通。"
+   ],
+   "points_en": [
+    "datasette-llm now provides a datasette llm sub-command that exposes all of the standard LLM commands. For example, a user can run datasette llm keys set openai and then paste the key.",
+    "This fixes an earlier problem. Users previously had to use LLM directly, but after installing Datasette in the ways above, LLM was not on the $PATH."
+   ],
+   "topics": [
+    "Datasette",
+    "LLM",
+    "CLI"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-06T21:24:32.024230+00:00"
+}
