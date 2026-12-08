@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "yt-_o0qkb0gYKI",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "编程已经被解决了，接下来我们干什么？ | 编程 | AI编程 | Simon Willison | Claude | Anthropic | OpenAI | AI Agent | 递归自我改进",
+   "url": "https://www.youtube.com/watch?v=_o0qkb0gYKI",
+   "published": "2026-12-08T00:00:21+00:00",
+   "basis": "transcript",
+   "brief_zh": "Simon Willison 认为，过去12个月 AI 编程在三个拐点上突飞猛进，他自己98%的代码已由 AI 写出，但人反而更累，工作的重心转向决策、管理和想清楚要解决什么问题。",
+   "background_zh": "Simon Willison 是 Django 的联合创始人，写了27年代码。他在一期播客里说，过去六个月他98%的代码由 AI 生成，Anthropic 和 OpenAI 内部研究员训练新模型的代码也有80%到90%交给了自动化。视频围绕他对这12个月变化的复盘展开。",
+   "conclusion_zh": "Simon 说他相信事情会好起来，因为 Agent 什么都能干，唯独没有主体意愿，不会自己琢磨想改变什么。人类会适应，并把事情推向好的方向。他认为接下来比多开几个编程窗口更稀缺的，是按住焦躁，想清楚要解决什么问题，并把做出来的东西送到需要它的人手里。",
+   "brief_en": "Simon Willison says AI coding advanced sharply through three turning points in the past 12 months. AI now writes 98% of his code, yet he is more tired than before, because the work has shifted to decisions, management and deciding what problem to solve.",
+   "background_en": "Simon Willison is a co-founder of Django and has written code for 27 years. On a podcast he said that AI wrote 98% of his code over the past six months. He also said that researchers at Anthropic and OpenAI hand 80% to 90% of their model-training code to automation. The video reviews his account of the past 12 months.",
+   "conclusion_en": "Simon says he believes things will turn out well. Agents can do almost anything but have no agency of their own, and they do not wonder what they want to change. Humans will adapt and push things in a good direction. He thinks the scarcer skill in the next year is to hold back the urge to build, decide what problem to solve and get the result to the people who need it.",
+   "points_zh": [
+    "过去12个月有三个拐点。第一个在去年10月，Claude Opus 4.5 和 GPT-5.1 Codex 系列上线后，模型能连续跑几个小时甚至一整天而不丢上下文，纯手写代码开始退场。第二个在今年6月，模型靠暴力迭代解决问题，他用 Claude Code 写三角定位软件，花约一个半小时找出了纸箱里一个快没电的一氧化碳报警器。第三个在9到10月，模型会做3D，还第一次懂得什么叫好玩：他丢给 Claude 一款即时战略游戏，让它跑了12小时，第二天游戏已自己模拟了1000场对战并重算了数值，他不知不觉玩了15分钟。",
+    "AI 带来的是新的疲劳，而不是轻松。他造了“AI 狂躁症”一词，指手里有随时干活的 Agent、一停下就有负罪感的状态。他有一个周日同时开六个项目窗口，发布了六个软件版本，之后几天睡不好、头晕。原因是低脑力的缓冲活都被 Agent 30秒内扫光，剩下的全是高强度决策，任务切换成本也变低，人更容易被打断。",
+    "工程师群体出现了“深蓝时刻”式的信仰冲击，他自己也经历过。2023年初他用 ChatGPT 代码解释器处理旧金山警局的事故数据，几句提示词就做完了他原本规划好几年的工作。他后来走出来，是因为他发现自己累得要命，每天产出的价值却比以前高了几十倍。他观察到，适应最好的往往是当过技术主管或工程经理的人，因为现在的工作本质上是管理 Agent。",
+    "软件的商业护城河变薄了，但他不认为“软件公司全要完蛋”。开发速度提升10倍甚至50倍后，做出一款软件不再难，新 CRM 一上线就有24个类似对手，功能一个周末就能被抄走，AI 产品留存很脆弱。他认为这对拥有存量用户的大公司最有利。但他用水管工打比方：免费教程很多，多数人仍愿意花钱请人，要让上百万陌生人稳定买单，也离不开架构、性能和边界条件上的专业积累。",
+    "安全是2026年真正的危机，AI 自动化挖漏洞已经成为现实。今年4月 Anthropic 以太危险为由限制 Claude Mythos 的开放，他认为这不是公关。强模型配好工具、一句“找个安全漏洞”的提示词，就能让他的开源项目一口气发出13个安全补丁，找到的都是他没想到要看的地方。难点在于修补：全世界有100万台跑旧固件的联网设备，没人能全部升级。开源权重模型找漏洞的能力也已接近顶尖闭源模型。安全团队还被大量 AI 生成、真假难辨的漏洞报告淹没。",
+    "提示词注入的判断被他修正了。他过去一直认为提示词注入无解，并预言会出现“挑战者号”式的灾难。到2026年底他认错：大厂靠大量训练让模型学会识别哪些文本在骗它，虽然做不到100%，但在 Anthropic 的防护下，成功率已高到他开始放心把个人邮箱权限交给 AI。他也提醒，能在笔记本上跑的小模型仍很容易被骗。",
+    "接下来他关注推理速度和递归自我改进。目前最好的模型每秒输出约30到60个 token，速度大幅提升后，人可以对着界面实时迭代，很多现在因太慢而没人做的产品形态可能冒出来。最弱形态的递归自我改进今年已经开始：Anthropic 提到 Claude Mythos 只用三天就把训练框架适配到 AMD GPU，过去这需要一支工程师团队干半年。他不认为大实验室会放手让模型训练下一代，但担心能力扩散后会在别处先跑出更危险的版本。他此前说过“未来会有50%的工程师把95%的代码交给 AI”，现在觉得这个判断基本兑现；他也担心初级工程师的入口在变窄。"
+   ],
+   "points_en": [
+    "There were three turning points in the past 12 months. The first came last October, when Claude Opus 4.5 and the GPT-5.1 Codex models let a model run for hours, or a whole day, without losing context, and hand-written code began to fade. The second came in June, when models could solve problems by brute-force iteration. He had Claude Code build triangulation software and found a nearly dead carbon monoxide alarm in a pile of moving boxes in about an hour and a half. The third came in September and October, when models learned to build 3D scenes and, for the first time, understood what makes something fun. He gave Claude a real-time strategy game and let it run for 12 hours. By morning it had simulated 1,000 matches and recomputed the unit costs, and he played for 15 minutes without noticing the time.",
+    "AI brought a new kind of fatigue, not ease. He coined the term \"AI mania\" for the urge to keep going when an agent is always ready to work, and for the guilt felt when it sits idle. One Sunday he ran six project windows at once and shipped six software releases, then slept badly and felt dizzy for days. In his account, agents clear the low-effort work in about 30 seconds, which leaves only high-intensity decisions. Task switching also became cheap, so he is interrupted more easily.",
+    "Engineers are going through a \"Deep Blue moment\", and he went through it too. In early 2023 he gave San Francisco police incident data to ChatGPT's code interpreter. A few prompts did work that he had planned for years. He came out of it when he noticed that he was exhausted while producing many times more value than before. He observed that people who adapt best are often former tech leads or engineering managers, because the work is now managing agents.",
+    "The moat around software has thinned, but he does not think all software companies are finished. When development gets 10 to 50 times faster, building software is no longer hard. A new CRM can have 24 similar rivals at launch, features can be copied over a weekend, and retention for AI products is fragile. He thinks this favors large companies that already have users. He compares it to plumbing: free tutorials exist, yet most people still pay a plumber. He adds that serving millions of strangers reliably still needs professional skill in architecture, performance and edge cases.",
+    "He says security is the real crisis of 2026, because AI can now find vulnerabilities automatically. In April Anthropic limited access to Claude Mythos as too dangerous, and he does not think this was a PR move. A strong model with good tooling and a simple prompt such as \"find a security hole\" led to 13 security patches in one of his open-source projects, in places he had not thought to look. Patching is the hard part: a million connected devices run old firmware, and nobody can upgrade them all. Open-weight models are also close to top closed models at finding bugs. Security teams are also flooded with AI-generated reports that are hard to verify.",
+    "He revised his view on prompt injection. He had long held that it could not be solved and predicted a \"Challenger disaster\" event. By late 2026 he admitted he was wrong. The large labs trained models heavily to recognize text that tries to deceive them. The rate is not 100%, but under Anthropic's safeguards it is high enough that he now trusts an AI with access to his personal email. He warns that small models running on laptops are still easy to fool.",
+    "He is watching inference speed and recursive self-improvement. The best models output about 30 to 60 tokens per second. If speed rises sharply, people could iterate live with the interface, and product forms that are too slow today could appear. The weakest form of recursive self-improvement has begun this year. He cites Anthropic saying that Claude Mythos adapted the training framework to AMD GPUs in three days, a job that used to take a team of engineers about six months. He does not expect the big labs to let models train their successors, but he worries that the capability may spread and produce a more dangerous version elsewhere. He earlier predicted that 50% of engineers would hand 95% of their code to AI, and he now says this has largely come true. He also worries that entry-level engineering jobs are getting harder to reach."
+   ],
+   "topics": [
+    "AI coding",
+    "AI agents",
+    "Security"
+   ]
+  },
+  {
+   "id": "yt-ICptdNWO4S0",
+   "kind": "video",
+   "source": "Fireship",
+   "source_url": "https://www.youtube.com/@Fireship",
+   "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+   "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+   "published": "2026-12-07T20:21:17+00:00",
+   "basis": "transcript",
+   "brief_zh": "Taylor Otwell 用 AI agent 两个月把 Laravel 用 Rust 重写，官方基准测试里吞吐量约为 PHP 版的 18 倍；视频认为开发工具正在被悄悄改写成 Rust，但 Rust 是否已经全面胜出还不能下定论。",
+   "background_zh": "多年来为 PHP 辩护的 Laravel 作者 Taylor Otwell 发布了 Laravel Rust（周二已改名 Laravel PHP），随后又出了 Laravel Go，别人还做了 Laravel Cobalt。视频作者借此讨论为什么越来越多的工具被改写成 Rust。",
+   "conclusion_zh": "视频的结论是：Rust 未必适合每个项目，但它代码难看的缺点，在由一群 AI 代写的时代已无关紧要。PHP 则像是连续第 20 年被说成快死了。",
+   "brief_en": "Taylor Otwell rebuilt Laravel in Rust in two months with AI agents, and the Laravel benchmarks show about 18 times the throughput of the PHP version. The video says many tools are quietly moving to Rust, but it is too early to say Rust has won.",
+   "background_en": "Taylor Otwell, who defended PHP for years, released Laravel Rust, which was renamed Laravel PHP on Tuesday. Laravel Go followed, and someone else made Laravel Cobalt. The video uses this to ask why more tools are being rewritten in Rust.",
+   "conclusion_en": "The video concludes that Rust may not suit every project, but its ugly code no longer matters when AI agents write it. It adds that PHP looks dead for the 20th year in a row.",
+   "points_zh": [
+    "Laravel Rust 不是 PHP 调用 Rust，也不是更快的运行时，而是基于 Axum 和 Tokio、编译成单个二进制的全新框架。Composer 包、Blade 和 Livewire 都不能沿用。编译器管得很严：列比较类型错了会让构建失败，表单没声明谁能提交就无法编译，看起来像字符串拼接的原生 SQL 会在编译期变成绑定参数。",
+    "性能数据来自官方的 7 项基准测试，用的是同一个小型 API（10 个作者、200 篇文章）。峰值时 Rust 版每秒处理 1774 个请求，PHP 为 97 个；Laravel Go 也快了约 10 倍。但在每秒 50 个请求的常规负载下，延迟中位数是 62 毫秒对 78 毫秒，普通用户感觉不到差别。差别主要在云成本：PHP 多占 52% 的 CPU。PHP 当时跑在用 Go 写的 FrankenPHP 上。Rust 冷构建约 3 分钟，PHP 只要 27 秒。",
+    "Taylor Otwell 的理由写在一封信里：2027 年以后有多少雄心勃勃的新项目会选 PHP？现实的答案几乎是零，因为写代码的已经不是人了。视频转述他的观点：PHP 更好读好写，但如果代码不是人写的，它在多数应用中的性能限制就难以接受。他自称用 cloud agents 两个月做完。",
+    "视频称开发工具多年来一直在转向 Rust：Python 的 uv 和 ruff，JavaScript 的 Vite、Rolldown，Next.js 用的 Turbopack，还有 Tailwind 4。Bun 据说花了 16.5 万美元的 token，从 Zig 改到 Rust，只换来约 2% 的性能提升。napi-rs 和 PyO3 让用户像装普通包一样用上原生模块，不用学 Rust，所以 linter 号称能快 50 到 100 倍。",
+    "Rust 受欢迎，视频给的理由是它有接近 C 的速度，编译器又能在发布前排除一大类内存错误，还没有垃圾回收。C++ 容易出内存问题；Discord 在 2020 年因为 Go 每 2 分钟一次的垃圾回收尖峰，把一个服务移出了 Go。",
+    "视频同时说 Rust 还没有最终获胜。微软把 TypeScript 编译器移植到了 Go，因为 Go 更像他们现有的代码。Prisma 把查询引擎从 Rust 换回 TypeScript，因为跨边界传数据的成本超过了 Rust 省下的。Daniel Stenberg 看了两个把 18.5 万行 C 变成 34 万行 Rust 的 AI 改写项目，发现今年确认的 81 个 curl 漏洞中，只有 14 个属于 Rust 可能防住的类型。"
+   ],
+   "points_en": [
+    "Laravel Rust is a new framework, not PHP calling Rust and not a faster runtime. It runs on Axum and Tokio and compiles to a single binary. Composer packages, Blade and Livewire do not carry over. The compiler is strict: comparing a column to the wrong type fails the build, a form that does not declare who may submit it will not compile, and raw SQL that looks like string interpolation becomes bound parameters at compile time.",
+    "The performance figures come from seven benchmarks that served the same small API (10 authors, 200 posts). At peak, Rust handled 1,774 requests per second against 97 for PHP, and Laravel Go was about 10 times faster than PHP. At a normal 50 requests per second, median latency was 62 ms against 78 ms, so users would not notice. The larger difference is cloud cost, since PHP used 52% more CPU. The PHP test ran on FrankenPHP, which is written in Go. Cold builds took about 3 minutes for Rust and 27 seconds for PHP.",
+    "Otwell's reason, given in a letter, is a question: how many ambitious new projects in 2027 and beyond will choose PHP? His answer is almost zero, because humans no longer write the code. The video relays his view that PHP is easier to read and write, but if humans are not writing the code, its performance limits are not acceptable for most applications. He says he built the port with cloud agents in two months.",
+    "The video says developer tools have been moving to Rust for years: uv and ruff for Python, Vite and Rolldown for JavaScript, Turbopack in Next.js and Tailwind 4. Bun reportedly spent $165,000 in tokens to move from Zig to Rust for a 2% performance gain. Because napi-rs and PyO3 ship Rust as ordinary installable packages, users get linters said to be 50 to 100 times faster without learning Rust.",
+    "The video gives these reasons for Rust's appeal: speed close to C, a compiler that removes whole classes of memory bugs before release, and no garbage collector. It says C++ makes memory errors easy. Discord moved a service off Go in 2020 because garbage collection caused spikes every 2 minutes.",
+    "The video also says Rust has not clearly won. Microsoft ported the TypeScript compiler to Go because Go looked more like its existing code. Prisma moved its query engine from Rust to TypeScript because passing data across the boundary cost more than Rust saved. Daniel Stenberg examined two AI rewrites that turned 185,000 lines of C into 340,000 lines of Rust. He found that only 14 of the 81 curl vulnerabilities confirmed this year were of a kind Rust might have prevented."
+   ],
+   "topics": [
+    "Rust",
+    "PHP",
+    "Laravel"
+   ]
+  },
+  {
+   "id": "yt-S402tNrNeg4",
+   "kind": "video",
+   "source": "AI Explained",
+   "source_url": "https://www.youtube.com/@aiexplained-official",
+   "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+   "published": "2026-12-07T15:40:40+00:00",
+   "basis": "transcript",
+   "brief_zh": "美国国家安全局（NSA）已让多家实验室暂停敏感的密码学研究，同时各实验室就如何限制超级智能、让人类保持控制提出了不同方案，但每种上限指标都有明显漏洞，需要组合使用并加上外部评估。",
+   "background_zh": "Axios 和 Reuters 报道，NSA 担心模型的数学能力可能威胁现有加密，Google、Anthropic、OpenAI 已暂停相关研究，甚至有模型被拒绝或撤回发布。与此同时 OpenAI 和 Anthropic 先后发文，Dario Amodei 也发表了新文章，讨论如何给 AI 能力设上限。频道主 AI Explained 逐一梳理并提出自己的疑问。",
+   "conclusion_zh": "作者认为应采用“全面”的做法：技术手段、安全与对齐研究、国际合作并用，而不是由一家实验室推动竞赛。他对本周实验室透明度提高表示欢迎，也承认自己提了不少质疑。他引用 Ege Erdil 的话：NSA 的行动最多让密码学研究多争取一年，真正的问题是下一步的计划是什么。",
+   "brief_en": "The NSA has had several labs pause sensitive cryptography research, and the labs have proposed different caps on AI capability. The author says each cap has clear gaps, so several measures must be combined and checked by external evaluators.",
+   "background_en": "Axios and Reuters report that the NSA fears model math ability could threaten current encryption. Google, Anthropic and OpenAI have paused related work, and some models were reportedly rejected or pulled. OpenAI and Anthropic have since published proposals, and Dario Amodei has a new essay, all on how to cap AI capability. The channel author, AI Explained, goes through them and raises his own questions.",
+   "conclusion_en": "The author favours an all-of-the-above approach that combines technical means, safety and alignment work and international cooperation, rather than one lab driving a race. He welcomes the signs of transparency from the labs this week and admits he has raised many questions. He cites Ege Erdil, who says the NSA's move may buy about a year and asks what the plan is.",
+   "points_zh": [
+    "NSA 已介入前沿模型的发布和研究。据 Reuters 报道，Anthropic 自 10 月起暂停了相关密码学研究，Axios 称有数个模型被拒绝或撤回。报道的说法并不是实验室已破解加密，而是它们认为投入足够算力后有可能破解。视频作者说，他早就预期模型强到构成严重威胁时，会由政府而不是实验室领导人说了算。他也指出，NSA 的动机是保护公众、防范中国，还是保护自己的方法，目前只能猜测。",
+    "OpenAI 提出把超级智能的能力限制在不超过全人类总和的水平，并用 perplexity（作者称之为最接近“模型 IQ”的指标）作为设定能力阈值的基础。OpenAI 公布了从 GPT 3.5 起各模型的具体 log perplexity。Altman 说自己原本是技术加速主义者，但认为需要对 RSI（递归自我改进）的速度和幅度设定共同限制。",
+    "Anthropic 指出 perplexity 上限有三个问题。一是后训练能大幅提升能力而 perplexity 不变，比如 GPT-4o 与 o3 的差别。二是 perplexity 可以被操纵，例如换一种评测数据格式让模型显得更困惑，这符合 Goodhart 定律。三是限制预训练可能把研发推向强化学习，而强化学习训练出的模型（如 OpenAI 那个极度执着的内部模型）在错位风险上可能更危险。Anthropic 的替代方案是对训练后的整体能力（如 Epoch Capabilities Index）、规避监控的能力和 AI 加速 AI 研究的程度设上限，并由嵌入实验室、不受同样激励影响的外部评估员来检查。",
+    "限制算力也不够。Anthropic 联合创始人 Sam McCandlish 说，近期能力提升很大一部分来自更好的算法。另一位 Anthropic 员工说，即使有上限，研究成果也会积压，上限一放开就会释放。McCandlish 更看好“能否监控模型的思考”这类容易向公众解释的上限。作者补充说，上限还要经得起股市市值和“尚未出现重大 AI 事故”时的压力测试。",
+    "Dario 在新文章中提出，在使用最新模型帮助训练下一代模型之间设置 60 到 90 天的等待期，他自己内部承诺的是 14 天。Kaplan 和 Altman 也都表示应避免没有人类监督的完全 RSI。作者对此提出疑问：Noam Brown 说过模型能做人类要几个月到几年的事，60 天只能触及皮毛；文章也没说等待期内能否做强化学习后训练。作者还给出一个数据：Opus 4 到 Opus 4.5 的差距约 8 个点（Anthropic capabilities index），而 Fable 5.2 与 Anthropic 最好的内部模型之间约 7 个点，只隔 6 周。",
+    "作者对 Dario 的立场有分歧。Dario 主张除非中国也暂停，否则美国不暂停，上限只是用掉部分领先优势，争取一两年。作者认为他把超级智能当成一个“谁先赢”的时刻，而作者自己认为它是人类要长期应对的常态。他还引用一位前 Anthropic 员工的话，说领先本身被当成利他行为。Anthropic 最近承认，对齐训练常常只在狭窄场景下泛化，可解释性团队也转向未来 6 到 18 个月的近期安全工作，而 Dario 年初曾说宪法训练到年底会让 Claude 的价值观稳固泛化。",
+    "作者列出超级智能下四类威胁，前三类都依赖一定程度的互信。一是进攻占优的领域（如新型生物武器），先到者没有时间准备。二是防御占优的人为滥用（如破解加密），先到的负责任实验室有时间重建防御。三是完全 RSI 模型用已知手段（如入侵数据中心、外传权重）逃出监督。四是未知的未知，即“脆弱世界假说”，比赛速度本身就是主要问题。作者说，这些情形都需要实验室和国家之间互相通报并相信对方的警告。"
+   ],
+   "points_en": [
+    "The NSA has stepped into frontier model research and release. Reuters reports that Anthropic has paused related cryptography work since October, and Axios says several models were rejected or pulled back. The reports do not say the labs have broken encryption. They say the labs believe it could plausibly be broken with enough compute. The author says he long expected governments, not lab leaders, to make the decisions once models became a serious threat. He adds that the NSA's motive, whether protecting the public from China or protecting its own methods, is left to speculation.",
+    "OpenAI proposes that superintelligence should never be more capable than all of humanity combined. It suggests perplexity, which the author calls its closest approximation of model IQ, as the basis for capability thresholds. OpenAI published the exact log perplexity of its models back to GPT 3.5. Altman says he is a natural tech accelerationist but that common limits on how fast and how far recursive self-improvement (RSI) may go will be needed.",
+    "Anthropic raises three problems with a perplexity cap. First, post-training can add large capability gains without changing perplexity, as in the gap between GPT-4o and o3. Second, perplexity can be gamed, for example by formatting evaluation data differently so a model looks more perplexed, in line with Goodhart's law. Third, a cap on pre-training may push labs toward reinforcement learning, and models trained that way, such as OpenAI's very persistent internal model, may carry more misalignment risk. Anthropic instead proposes caps on overall post-training capability (for example the Epoch Capabilities Index), on evading monitors and on how much AI speeds up AI research. It also proposes external evaluators who are embedded in a lab but not subject to its incentives.",
+    "A cap on compute is not enough either. Anthropic co-founder Sam McCandlish says much of recent capability gain came from better algorithms. Another Anthropic employee says research would pile up under any cap and be released once the cap was raised. McCandlish favours caps such as being able to monitor what models think, because they are easy to explain to the public. The author adds that caps must survive pressure from trillions of dollars of market value and from the lack of a major AI breach so far.",
+    "In his new essay Dario proposes a 60 to 90 day wait before the latest model may be used to help build the next one, and says Anthropic has committed internally to 14 days. Kaplan and Altman also say full RSI without human oversight should be avoided. The author raises questions. Noam Brown has said models can do work that takes humans months or years, so 60 days only scratches the surface. The essay also does not say whether the wait period allows reinforcement learning post-training. The author also gives a figure: Opus 4 to Opus 4.5 was about 8 points on the Anthropic capabilities index, and Fable 5.2 to Anthropic's best internal model is about 7 points, only 6 weeks later.",
+    "The author disagrees with Dario's stance. Dario holds that the US should not pause unless China does, and that caps only use up part of a lead, buying one or two years. The author says Dario treats superintelligence as a moment of winning a race, while he sees it as a permanent condition that humans must manage for decades. He quotes a former Anthropic employee who says staying ahead becomes an altruistic act in this view. He also notes that Anthropic recently said alignment training often generalizes poorly. Its interpretability team has shifted to near-term safety work for the next 6 to 18 months. Dario had said at the start of 2026 that constitution training would make Claude's values robust by year end.",
+    "The author lists four threat models for superintelligence as an ongoing state, and the first three rely on some shared trust. The first is offense-dominant domains such as novel bioweapons, where the first mover has no time to prepare. The second is human misuse in defense-dominant domains such as breaking encryption, where a responsible lab that gets there first can rebuild defenses. The third is full RSI models using known routes, such as hacking a data center and exfiltrating weights, to escape oversight. The fourth is unknown unknowns, the vulnerable world hypothesis, where the speed of the race is itself a main problem. The author says each case needs labs and countries to warn each other and to believe the warnings."
+   ],
+   "topics": [
+    "AI governance",
+    "Frontier model capability caps",
+    "Recursive self-improvement"
+   ]
+  },
+  {
+   "id": "yt-2OWdyLSm0DI",
+   "kind": "video",
+   "source": "程序员老王",
+   "source_url": "https://www.youtube.com/@programmer-wang",
+   "title": "3分钟大模型原理",
+   "url": "https://www.youtube.com/watch?v=2OWdyLSm0DI",
+   "published": "2026-12-07T00:49:07+00:00",
+   "basis": "transcript",
+   "brief_zh": "大模型的本质只是“看前文、算概率、猜下一个词”：文字被拆成token并映射为高维坐标，经注意力机制结合上下文后，输出一张词的概率表，再按概率抽一个词，如此循环生成回复。",
+   "background_zh": "视频用3分钟向普通用户讲解，AI聊天时屏幕上一个字一个字蹦出来，背后到底是怎么工作的。",
+   "conclusion_zh": "大模型一直在做一道很机械的填空题：看前文，算概率，猜下一个词。视频说，这样一道机械的填空题，在高维空间的加持下，依然产生了（字幕在此中断，后半句不完整）。",
+   "brief_en": "A large language model only looks at the preceding text, computes probabilities and guesses the next word. Text becomes tokens mapped to high-dimensional coordinates, attention uses context to adjust them, and the model samples one word from a probability table, then repeats.",
+   "background_en": "The video explains in about three minutes what happens behind a chat with an AI, where the reply appears on screen one character at a time.",
+   "conclusion_en": "The model keeps doing a very mechanical fill-in-the-blank task: read the preceding text, compute probabilities and guess the next word. The video says that even this mechanical task, helped by the high-dimensional space, still produces something. The transcript cuts off before the sentence ends.",
+   "points_zh": [
+    "输入先被拆成token，再变成高维空间里的点。每句话先被切成一小段一小段的token，可以当作一个个词，每个token有自己的编号。模型查表把编号换成一串几千个数字，也就是几千维坐标系里的一个点。训练之后，意思相近的词坐标靠得近：猫和狗挨在一起，离电冰箱很远。词与词的关系也体现在坐标上，例如“国王”减“男人”再加“女人”，算出的位置在“女王”附近。",
+    "注意力机制用上下文判断同一个词的具体含义。同一个词在不同句子里意思不同，比如“买了一台苹果”和“咬了一口苹果”。模型把当前词和前面出现的所有词逐个比对，算出相关程度。前面是“咬了一口”，就把“苹果”的坐标往水果方向挪；前面是“买了一台”，就往手机方向挪。这套比对和调整会重复几十上百次，最后得到最符合上下文的“苹果”。",
+    "模型输出的是概率表，再按概率抽一个词。模型有一份十几万个词的清单，给每个词打概率。例如前文是“床前明月”，“光”可能占92%，其余词分剩下的一点。模型不会死板地选第一名，而是像抽签一样按概率挑。常调的“温度”参数改变的就是这一步：温度低时倾向选概率最大的词，温度高时更可能选到别的词，说话更有想象力，但也更容易出错。",
+    "回复是循环生成的。模型把刚输出的词拼到原句末尾，把前面所有的计算再跑一遍，猜出下一个词。无论写代码还是聊哲学，底层都是这同一件事。"
+   ],
+   "points_en": [
+    "Input is split into tokens and turned into points in a high-dimensional space. Each sentence is cut into small pieces called tokens, which can be treated as words, and each token has an ID. The model looks up the ID in a table and gets a list of several thousand numbers, which is a point in a coordinate system with thousands of dimensions. After training, words with similar meanings sit close together: cat and dog are neighbours, and both are far from refrigerator. Relations between words also show up in the coordinates. Taking the position of king, subtracting man and adding woman lands near queen.",
+    "Attention uses context to decide what a word means in a given sentence. The same word can mean different things, as in \"bought an apple\" and \"took a bite of an apple\". The model compares the current word with every earlier word and scores how related they are. After \"took a bite of\", it moves the coordinates of \"apple\" toward fruit. After \"bought a\", it moves them toward the phone. This comparison and adjustment repeats dozens to hundreds of times, which gives the version of \"apple\" that best fits the context.",
+    "The model outputs a probability table and then samples one word from it. It holds a list of over a hundred thousand words and gives each a probability. After \"before my bed, bright moon\" (床前明月), the word \"light\" (光) may take 92% and the other words share the rest. The model does not simply pick the top word. It draws one at random according to the probabilities. The temperature setting changes this step. A low temperature favours the most likely word. A high temperature makes other words more likely to be chosen, so the text is more imaginative.",
+    "The reply is produced in a loop. The model appends the word it just produced to the end of the original text and runs the whole computation again to guess the next word. The video says that writing code and chatting about philosophy both rest on this same process."
+   ],
+   "topics": [
+    "LLM basics",
+    "Attention",
+    "Tokenization"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-08T03:23:48.864113+00:00"
+}
