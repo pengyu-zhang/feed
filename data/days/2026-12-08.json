@@ -1,0 +1,715 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "85534ff46b09",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change",
+   "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO",
+   "published": "2026-12-08T00:29:27+00:00",
+   "basis": "short",
+   "brief_zh": "Laurene Powell Jobs 计划在未来十年花掉超过 34 亿美元应对气候变化，并请前美国环保署署长 Lisa Jackson 来领导这项工作。",
+   "background_zh": "Laurene Powell Jobs 是 Steve Jobs 的遗孀。她在 2021 年出资 35 亿美元成立了 Waverley Street Foundation，这家非营利组织专注于推广清洁能源和可持续农业。这篇是 Daring Fireball 对《纽约时报》David Gelles 报道的转述和简短评论。",
+   "conclusion_zh": "作者没有下定论。他的态度是：不确定基金会能做成什么，但两位主事者务实，资金也足够多。",
+   "brief_en": "Laurene Powell Jobs plans to spend more than $3.4 billion on climate change over the next decade and has named former EPA head Lisa Jackson to lead the effort.",
+   "background_en": "Laurene Powell Jobs is the widow of Steve Jobs. She founded the Waverley Street Foundation in 2021 with $3.5 billion, and it works on clean energy and sustainable agriculture. This post quotes a New York Times report by David Gelles and adds a short comment.",
+   "conclusion_en": "The author does not reach a firm verdict. He is unsure what the foundation can achieve, but he notes that both leaders are practical and the funding is large.",
+   "points_zh": [
+    "Lisa P. Jackson 将在 4 月出任 Waverley Street Foundation 的首席执行官。她在奥巴马任内主持过美国环境保护署（EPA）。",
+    "基金会的资金规模和花钱计划已经明确。2021 年创立时有 35 亿美元，到现在已经花了约 10 亿美元。由于投资收益，目前账上仍有约 34 亿美元，目标是在十年内把剩下的钱全部拨付出去。",
+    "Daring Fireball 的作者认为 Powell Jobs 和 Jackson 都很务实。他说自己不清楚这样的基金会能对如此巨大、眼下看似无解的问题起多大作用，但很多类似的大问题最终得到了解决或缓解，而 30 多亿美元不是小数目。"
+   ],
+   "points_en": [
+    "Lisa P. Jackson will become chief executive of Waverley Street Foundation in April. She ran the Environmental Protection Agency under President Barack Obama.",
+    "The foundation's money and timeline are set. It started with $3.5 billion in 2021 and has spent about $1 billion so far. Because of investment gains it still holds about $3.4 billion, and the goal is to disburse the rest within a decade.",
+    "The author of the post thinks Powell Jobs and Jackson both seem practical. He says he does not know what such a foundation can do about so large and seemingly intractable a problem. He adds that many large problems have been solved or eased over the years, and that $3 billion is a lot of money."
+   ],
+   "topics": [
+    "climate",
+    "philanthropy",
+    "news"
+   ]
+  },
+  {
+   "id": "a941d232ddf2",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "published": "2026-12-07T23:57:32+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 演示了 LLM 命令行工具今年最重要的两项新功能：推理 token 显示，以及一条命令即可对接任意 OpenAI 兼容接口的 llm openai endpoint。",
+   "background_zh": "Simon Willison 维护着 LLM 这个命令行工具。这是他 Datasette Advent 系列第 7 天的视频，演示 8 月发布的 LLM 0.32 中的两项主要功能，另外还展示了他当天为 datasette-llm 新增的一个功能。",
+   "conclusion_zh": "这是一篇视频演示的简介，没有另外的结论。内容是展示这些功能的用法。",
+   "brief_en": "Simon Willison demonstrates the two biggest new features in the LLM command-line tool this year: display of reasoning tokens and the llm openai endpoint command for any OpenAI-compatible API.",
+   "background_en": "Simon Willison maintains the LLM command-line tool. This is a video for day 7 of his Datasette Advent series. It covers two main features from LLM 0.32 in August and a datasette-llm feature he added that day.",
+   "conclusion_en": "The post is a short description of a video demo and has no separate conclusion. It shows how the features are used.",
+   "points_zh": [
+    "LLM 现在支持推理功能。模型的推理 token 会以灰色文字显示在标准错误输出上，同时会被记录到日志中，也能通过 Python API 获取。",
+    "新增的 llm openai endpoint 命令可以用一条命令向任何 OpenAI 兼容的 API 端点发送提示词。借助 uvx，甚至不用先安装 LLM。视频里的例子是：通过 llama-server 在本地运行 Qwen 4 35B-A3B，让它描述一张他拍的鹈鹕照片，命令中用 -a 附带图片，并加上 --responses 参数。",
+    "视频最后还演示了他当天给 datasette-llm 加的功能：一个界面，用来管理在 LLM 中不同用途下可以使用哪些模型。"
+   ],
+   "points_en": [
+    "LLM now supports reasoning. Reasoning tokens from models appear as grey text on standard error. They are also logged and available through the Python API.",
+    "The new llm openai endpoint command runs a prompt against any OpenAI-compatible API endpoint in one command. With uvx, LLM does not need to be installed first. The video example runs Qwen 4 35B-A3B locally through llama-server and asks it to describe a photo of pelicans. The command attaches the image with -a and uses the --responses flag.",
+    "The video also shows a feature he added to datasette-llm that day. It is an interface for managing which models are available within LLM for which purposes."
+   ],
+   "topics": [
+    "LLM",
+    "Datasette",
+    "CLI tools"
+   ]
+  },
+  {
+   "id": "148977bb0fe7",
+   "kind": "blog",
+   "source": "lcamtuf.substack.com",
+   "source_url": "https://blog.coredump.cx",
+   "title": "Let’s make a theremin",
+   "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+   "published": "2026-12-07T23:41:58+00:00",
+   "basis": "full",
+   "brief_zh": "用几颗现代芯片和一个 5V 电源就能做出一个简易的类特雷门琴：两个施密特触发反相器振荡器加一个异或门，就能感知手靠近金属片带来的微小电容变化。",
+   "background_zh": "特雷门琴不用触碰，靠手靠近或远离导电表面来控制音量和音高，由 Leon Theremin 在 1920 年发明。作者认为网上的很多电路图太老旧、也很少解释原理，一些市售套件还是用光学传感器的“假特雷门”，所以自己写了这篇制作教程。作者说重点不在声音合成，而在隔空感知。",
+   "conclusion_zh": "作者给出的是一个能工作的粗糙版本，音色不如真正的特雷门琴，但足以展示电容感应的原理。他列出了滤波、正弦波混频、MCU 方案和音量控制等后续改进方向。",
+   "brief_en": "A rough theremin-like instrument can be built from a few modern chips and a 5V supply, using two Schmitt trigger oscillators and an XOR gate to detect the small capacitance change caused by a hand near a metal plate.",
+   "background_en": "A theremin is played without touch, by moving the hands toward or away from conductive surfaces to control pitch and volume. Leon Theremin invented it in 1920. The author says many schematics online are dated and rarely explain how the circuit works, and some kits sold as theremins use optical sensors instead. He says the interesting part is sensing things from afar, not sound synthesis.",
+   "conclusion_en": "The author presents a working but rough version. Its timbre is not that of a real theremin, but it shows how capacitive sensing works. He lists filtering, sine-wave mixing, an MCU design and a volume control as next steps.",
+   "points_zh": [
+    "原理是电容式近距离感应。琴的音高部分由两个振荡器组成：一个频率固定，另一个接一块大金属片当作电容极板。手靠近金属片时，电容略有变化，使这个振荡器稍微变慢，与参考信号产生频率差。",
+    "振荡器用施密特触发反相器（如 74HC14）搭建：电容通过反馈电阻充放电，输入越过高低两个阈值时输出翻转。不能用 74HC04 这类普通反相器，因为它们可能停在两个逻辑电平之间的模拟平衡点上。这种设计便宜但不够精确，不同批次的阈值会有差异，所以作者只是大致瞄准 100 kHz，频率差得远就换电阻。",
+    "装配上有几个限制。振荡器部分不能搭在面包板上，长跳线会像天线一样压过皮法级的电容，让两个振荡器锁定在同一频率；两个反相器也不要放在同一块 74HC14 里，要用两块分开放置的芯片，最好焊在洞洞板或 PCB 上。“天线”需要足够大的表面积，细导线不行，可以用 12 英寸铜管、扳手或小号不锈钢锅，并离导电工作台面至少六英寸，再调节参考振荡器里的电位器，让两路频率一致。",
+    "混频用 74HC86 异或门：两路信号相同时输出 0，相反时输出 1。频率不同时，两路信号会逐渐错开，异或输出的占空比随时间起伏，再用 R-C 低通滤波器取平均，就得到一个慢变化的波形。例如参考振荡器 110 kHz、天线侧 100 kHz，则得到 10 kHz 的信号。之后经运算放大器电压跟随器送到一个普通小喇叭。作者用一段编织水龙头软管当感应元件做了演示，示波器上能看到手移动时频率的轻微变化。",
+    "作者还提到几种改进方向。声音可以用更高阶的低通滤波器加放大器来变得不那么刺耳，或把振荡器改成正弦波并用模拟方式混频；也可以全部数字化，用一颗足够快的 MCU 驱动天线的 R-C 电路并测量检测引脚上电压变化所需的时间，这样上电时能自动校准、不需要电位器，音色也可以自由选择。音量控制通常是垂直于音高天线的另一个元件，工作频率不同以减少干扰；MCU 方案里可以用同样方法处理，模拟方案里则可以用低通滤波器让近处的手（高频）比远处的手衰减更多，再取平均去驱动压控放大器。"
+   ],
+   "points_en": [
+    "The principle is capacitive proximity sensing. The pitch circuit has two oscillators. One has a fixed frequency and the other connects to a large metal element that acts as a capacitor plate. A hand near the element changes its capacitance slightly, which slows that oscillator relative to the reference.",
+    "The oscillators use Schmitt trigger inverters such as the 74HC14. The capacitor charges and discharges through a feedback resistor, and the output flips when the input crosses the high or low threshold. Conventional inverters such as the 74HC04 do not work, because they can settle at an analog point between the logic levels. The design is cheap but imprecise, since the thresholds differ between batches. The author aims for roughly 100 kHz and says to change the resistor if the reading is far off.",
+    "The build has some constraints. The oscillator section cannot sit on a breadboard, because long jumper wires act as antennas, overwhelm the picofarad-range capacitor and lock both oscillators to the same frequency. Two inverters should not share one 74HC14, so two separate chips go well apart on a perfboard or PCB. The antenna needs a reasonable surface area. A thin wire will not do, but a 12-inch copper pipe, a wrench or a small stainless pan can work. It should sit at least six inches from conductive surfaces, and the potentiometer in the reference oscillator is adjusted until the two frequencies match.",
+    "A 74HC86 XOR gate mixes the two signals. It outputs 1 only when the inputs differ. When the frequencies differ, the signals drift apart and the duty cycle of the XOR pulses rises and falls over time. An R-C lowpass filter averages the pulses into a slow waveform. With a 110 kHz reference and a 100 kHz antenna oscillator, the result cycles at 10 kHz. An op-amp voltage follower then feeds a small speaker. The author demonstrates this with a piece of braided faucet hose as the sensing element, and the oscilloscope shows the frequency shifting as his hand moves.",
+    "The author lists possible improvements. A higher-order lowpass filter with an amplifier could make the sound less grating, or the oscillators could produce sine waves mixed in an analog way. A fully digital version could use a fast MCU to drive the antenna R-C circuit and time the voltage change on a sense pin. This would self-calibrate at power-on without potentiometers and allow any waveform. A volume element is usually perpendicular to the pitch antenna and runs at a different frequency to limit interference. An MCU can handle it the same way. In an analog version, a lowpass filter can attenuate high-pitch signals from nearby hands more than low-pitch ones from distant hands, and the averaged result can drive a voltage-controlled amplifier."
+   ],
+   "topics": [
+    "electronics",
+    "theremin",
+    "capacitive sensing"
+   ]
+  },
+  {
+   "id": "a465ea7fa9e6",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "published": "2026-12-07T21:46:56+00:00",
+   "basis": "full",
+   "brief_zh": "Simon Willison 借助 Claude Opus 5.5 做了一个网页应用，通过检测停顿并反复重新处理不断变长的音频，让不支持实时转写的 Cohere Transcribe 2 模型能够实时转写。",
+   "background_zh": "Cohere 当天上午发布了 Transcribe 2 系列语音转文字模型，包括一个完整版和一个 nano 版，均采用 Apache 2.0 许可。Simon 在手机上看到消息后，用 Claude Code Remote Control 在自己的 MacBook Pro 上开了一个远程会话，让 Claude 安装并运行这些模型。",
+   "conclusion_zh": "作者的结果是做出了一个效果很好的应用，演示了在这两个模型上实现实时转写的做法，并附有视频展示。",
+   "brief_en": "Simon Willison built a web app with Claude Opus 5.5 that adds live transcription to Cohere's Transcribe 2 models by detecting pauses and repeatedly reprocessing the growing audio clip, although the models do not support live transcription themselves.",
+   "background_en": "Cohere released its Transcribe 2 speech-to-text models that morning, in a full-sized and a nano variant, both under the Apache 2.0 license. Simon read the news on his phone and used Claude Code Remote Control to start a remote session on his MacBook Pro, asking Claude to install and run the models.",
+   "conclusion_en": "The result is an app that works well and shows one way to get live transcription from these two models. A video demo accompanies the post.",
+   "points_zh": [
+    "这两个模型在 Hugging Face 的 OpenASR 排行榜上成绩不错。完整版大小为 4.32GB，Nano 版只有 933MB。Cohere 也提供了在线演示。",
+    "Simon 做出的应用代码在 simonw/cohere-transcribe-ui。它可以上传音频或用麦克风录音，用其中一个模型转写，也可以两个同时用。整个迭代过程几乎都在手机上完成，通过 Tailscale 预览应用。",
+    "最好用的是实时转写模式，说话时结果会直接显示。模型本身不支持实时转写，是 Claude Opus 5.5 想出了办法：检测音频中的小停顿，把从起点到停顿处的音频送去处理，随着片段变长不断重新处理，上限为 20 秒。",
+    "这种做法的副作用是界面偶尔要改字。视频里的例子是“ocean”被改成“oceonography”，因为更长的音频显示出最初的猜测不对。"
+   ],
+   "points_en": [
+    "The models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB and the Nano model is 933MB. Cohere also runs a live demo.",
+    "The app's code is at simonw/cohere-transcribe-ui. It accepts uploaded audio or microphone recordings and transcribes with either model or both at once. Almost all the iteration happened on his phone, with the app previewed through Tailscale.",
+    "The best feature is the live transcription mode, which shows results as the user speaks. The models do not support this directly. Claude Opus 5.5 worked out a method: detect small pauses, process the audio from the start up to the pause, and keep reprocessing the clip as it grows, up to a cap of 20 seconds.",
+    "The method has a side effect. The interface sometimes has to replace a word. In the video, \"ocean\" becomes \"oceonography\", because the longer clip shows that the first guess was wrong."
+   ],
+   "topics": [
+    "speech-to-text",
+    "Claude Code",
+    "Cohere"
+   ]
+  },
+  {
+   "id": "5458a1574deb",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Goldilocks and Solinas Primes",
+   "url": "https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/",
+   "published": "2026-12-07T21:05:48+00:00",
+   "basis": "full",
+   "brief_zh": "Goldilocks 素数是形如 2^(2k) − 2^k − 1 的素数，属于 Solinas 素数的一种特例，这类素数的形式能让模运算更快，NIST 的素数域椭圆曲线用的都是 Solinas 素数。",
+   "background_zh": "作者在介绍 Mark Hamburg 为 Ed448 曲线选的素数 p = 2^448 − 2^224 − 1，以及这个名字的由来和它所属的素数家族。",
+   "conclusion_zh": "作者没有给出单独的结论，文章落在这几点上：Goldilocks 素数和 Solinas 素数的形式服务于更快的模运算，NIST 的素数域曲线都用 Solinas 素数。",
+   "brief_en": "A Goldilocks prime has the form 2^(2k) − 2^k − 1 and is a special case of a Solinas prime. Such primes speed up modular arithmetic, and every NIST prime field curve uses a Solinas prime.",
+   "background_en": "The author explains the prime p = 2^448 − 2^224 − 1 that Mark Hamburg chose for the Ed448 curve. He also covers the origin of its name and the family of primes it belongs to.",
+   "conclusion_en": "The author gives no separate conclusion. The post ends on the point that the forms of Goldilocks and Solinas primes serve faster modular arithmetic, and that the NIST prime field curves all use Solinas primes.",
+   "points_zh": [
+    "Goldilocks 素数最初指 Hamburg 的 p = 2^448 − 2^224 − 1，后来泛指形如 2^(2k) − 2^k − 1 的素数。Hamburg 这样命名有两个原因：这个式子的形状像定义黄金分割比的多项式 φ² − φ − 1，而且他估计由它给出的域大小正合适。这个素数对应 k = 224，形式特殊是为了让模 p 的运算更高效。",
+    "Hamburg 的素数还是一对连续素数中的一个：k = 224 和 225 都给出素数。作者说已知的另一对是 k = 4 和 5。相关数列是 OEIS 的 A098845。",
+    "Goldilocks 素数是 Solinas 素数的特例。Solinas 素数指形如 f(2^m) 的素数，其中 f 是次数低、系数小的多项式，它们同样能加速模运算。Mersenne 素数也是 Solinas 素数的特例。",
+    "“低次数”和“小系数”的界限由实际计算需要决定，而不是纯数学定义：只要对应素数上的运算效率能接受，就算低次。多项式稀疏也可以，例如 P-384 的素数域有 2^384 − 2^128 − 2^96 + 2^32 − 1 个元素，它相当于 2^32 的 12 次多项式，仍被视为 Solinas 素数。系数通常取 {−1, 0, 1}，因为这样实现最高效。",
+    "Solinas 素数以 Jerome Solinas 命名，他是 NIST 椭圆曲线的设计者之一。作者说所有 NIST 素数域曲线的基域元素个数都是 Solinas 素数，其中包括 NSA 正在推荐使用的 P-384。"
+   ],
+   "points_en": [
+    "The name Goldilocks prime first meant Hamburg's p = 2^448 − 2^224 − 1 and later came to cover all primes of the form 2^(2k) − 2^k − 1. Hamburg had two reasons for the name. The expression resembles the polynomial φ² − φ − 1 that defines the golden ratio, and he judged the resulting field to be just the right size. His prime corresponds to k = 224, and its form was chosen to make arithmetic mod p more efficient.",
+    "Hamburg's prime is one of a pair of consecutive values of k that both give primes: k = 224 and 225. The author says the only other known pair is k = 4 and 5. The sequence is OEIS A098845.",
+    "Goldilocks primes are a special case of Solinas primes. A Solinas prime has the form f(2^m), where f is a polynomial of low degree with small coefficients. These primes also allow faster modular arithmetic. Mersenne primes are another special case.",
+    "The limits on degree and coefficient size come from practical computing, not pure mathematics. A degree counts as low if arithmetic over the prime is fast enough. A sparse polynomial can also qualify. For example, the P-384 base field has 2^384 − 2^128 − 2^96 + 2^32 − 1 elements. This is a 12th degree polynomial evaluated at 2^32, and it still counts as a Solinas prime. The coefficients are typically in {−1, 0, 1} because these give the most efficient implementations.",
+    "Solinas primes are named after Jerome Solinas, one of the designers of the NIST elliptic curves. The author says every NIST prime field curve has a base field whose size is a Solinas prime. This includes P-384, which the NSA is urging people to use."
+   ],
+   "topics": [
+    "cryptography",
+    "number theory",
+    "elliptic curves"
+   ]
+  },
+  {
+   "id": "ba733a909bf3",
+   "kind": "blog",
+   "source": "jeffgeerling.com",
+   "source_url": "https://jeffgeerling.com",
+   "title": "The Raspberry Pi 5 can FINALLY go to sleep",
+   "url": "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/",
+   "published": "2026-12-07T20:50:00+00:00",
+   "basis": "full",
+   "brief_zh": "Raspberry Pi 5 现在有了 Suspend to RAM 睡眠功能（测试版），作者实测挂起时功耗约 150 毫瓦，唤醒不到 1 秒，但网络、USB 和 HDMI 在睡眠中都不工作。",
+   "background_zh": "作者 Jeff Geerling 说这个功能其实一直可以做，只缺固件和内核支持。他 2023 年去 Pi 总部时问过，对方说当时不是优先事项，2026 年终于做出来了，他就实测了一遍。适用于所有使用 BCM2712 的 Pi，包括 Pi 5、500、500+ 和 Compute Module 5。",
+   "conclusion_zh": "作者认为这只是第一步，希望下一代 Pi 能进一步优化，把 USB 唤醒和 Wake on LAN 做出来。目前功能还在 Beta 阶段，Raspberry Pi 开了论坛帖子收集反馈和提供帮助。",
+   "brief_en": "The Raspberry Pi 5 now has Suspend to RAM in beta. The author measured about 150 milliwatts while suspended and a wake time under 1 second, but networking, USB and HDMI do not work during sleep.",
+   "background_en": "The author, Jeff Geerling, says this was possible since launch and only needed firmware and kernel support. He asked about it at the Pi headquarters in 2023 and was told it was not a priority. In 2026 it became one, and he tested it. It applies to any Pi with the BCM2712, including the Pi 5, 500, 500+ and Compute Module 5.",
+   "conclusion_en": "The author sees this as a first step. He hopes the next Pi will be optimized further, with USB and Wake on LAN working. The feature is in beta on the Pi 5, and Raspberry Pi has a forum post for feedback and help.",
+   "points_zh": [
+    "开启方法很简单：先用 apt 更新系统并重启，在 raspi-config 的 Advanced 里打开 Beta access，再做一次 apt full-upgrade 并重启。之后关机菜单里会出现 Suspend 选项，也可以运行 systemctl suspend。作者实测挂起约 2 秒，唤醒不到 1 秒。",
+    "睡眠中的功耗很低。作者的 Pi 5 稳定在约 150 毫瓦，比 Raspberry Pi 自己测的更低，也低于默认设置下的关机功耗。作为对比，他测得开机进入桌面后空闲约 2.3 瓦，默认设置下关机仍有 1.3 瓦，原因是默认要兼容需要供电的 HAT。Pi 工程师说有些板子功耗更高，可能是不同 BCM2712 芯片本身有差异。",
+    "睡眠状态有几处和 Mac 或 Windows 电脑不同：电源灯直接熄灭；HDMI 输出消失；有线和 WiFi 网络都关闭；USB 设备断电，不能用键盘唤醒。所以不能用 Wake on LAN，要靠电源键按一下来唤醒。",
+    "唤醒还有其他途径。可以用 PMIC 上的实时时钟（RTC）定时唤醒，Raspberry Pi 公告里的 5 秒间隔延时摄影例子就是这样做的。作者认为 GPIO 也可以唤醒，但有些情况可能需要改固件，因为信号要经过 RP1 芯片。想做类似 Wake on LAN 的效果，可以用 Fakewake 加一点硬件改造，或者用 RTC 定时。",
+    "作者的其他测试结果：SSH 登录后如果在睡眠期间不输入任何内容，会话能在睡眠和唤醒后保持，一旦输入就会断开。播放 YouTube 时挂起几次，唤醒后视频从原位置继续，WiFi 也自动重连。PCI Express 他没测，Raspberry Pi 称对 NVMe SSD 可用，从 USB 启动则可能不行，需要自己试。",
+    "这个功能适合太阳能延时摄影相机之类的场景：功耗低，电池可以小一些，拍照间隔不太频繁时让 Pi 在两次拍摄之间睡眠即可。作者在文末更新说，官方还计划支持 Hibernate，把内存内容写入磁盘以进入更深的睡眠，代价是每次都要写入大量数据。"
+   ],
+   "points_en": [
+    "Setup is short. Update with apt and reboot, enable Beta access under Advanced in raspi-config, then run apt full-upgrade and reboot again. A Suspend option then appears in the shutdown menu, and systemctl suspend also works. The author found that suspending takes about 2 seconds and waking takes under 1 second.",
+    "Power draw during sleep is low. The author's Pi 5 settled at about 150 milliwatts. This is lower than Raspberry Pi's own measurement and lower than a shut-down Pi with default settings. For comparison, he measured about 2.3 watts idle at the desktop and 1.3 watts when shut down by default, because the default keeps power on for HAT compatibility. Raspberry Pi engineers saw higher draw on some boards, which they attribute to differences between BCM2712 chips.",
+    "Sleep differs from a Mac or Windows PC in several ways. The power LED goes off. HDMI output disappears. Wired and WiFi networking switch off. USB devices lose power and cannot wake the Pi. Wake on LAN is therefore not possible, and a single press of the power button wakes the Pi.",
+    "Other wake methods exist. The RTC timer on the PMIC can wake the Pi, as in the 5-second timelapse camera example from the announcement. The author thinks GPIO can also wake it, but some cases may need firmware changes because the signal goes through the RP1 chip. For a Wake on LAN effect, he suggests Fakewake with some hardware work, or the built-in RTC.",
+    "Other test results: an SSH session survives a suspend and wake cycle only if he types nothing while the Pi sleeps. Typing causes a disconnect. A YouTube video resumed where it left off after suspending a couple of times, and WiFi reconnected. He did not test PCI Express. Raspberry Pi says it works with NVMe SSDs, and booting from USB may not work.",
+    "The low power draw suits uses such as a solar-powered timelapse camera, which needs a smaller battery if the Pi sleeps between pictures and the pictures are not too frequent. In an update, the author adds that Hibernate is also planned. It would write RAM to disk for a deeper sleep, at the cost of writing a lot of data each time."
+   ],
+   "topics": [
+    "Raspberry Pi",
+    "power management",
+    "hardware"
+   ]
+  },
+  {
+   "id": "e6585a3883d4",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "‘Down the Drain’",
+   "url": "https://leancrew.com/all-this/2026/12/down-the-drain/",
+   "published": "2026-12-07T19:50:06+00:00",
+   "basis": "short",
+   "brief_zh": "Gruber 转引 Dr. Drang 的看法：Charles Kindleberger 的《The World in Depression: 1929–1939》里有一张信息设计很出色的图，其中的设计避免了季节性波动干扰主线。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Gruber quotes Dr. Drang's view that a chart in Charles Kindleberger's The World in Depression: 1929–1939 is excellent information design, and that its design keeps seasonal variation from distracting from the main story.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Dr. Drang 之前几次批评过 Paul Krugman 博客上做得不好的图表，这次转而称赞一张好图。这张图出自 Kindleberger 1973 年首次出版的《The World in Depression: 1929–1939》，Krugman 的博客引用了它。Drang 说自己无法评判 Kindleberger 作为经济学家如何，但认为他的作图很好。Gruber 认为这是出色的信息设计，Drang 指出了几处他起初没注意到的巧妙细节，包括这种设计不让季节性波动分散对主线的注意。"
+   ],
+   "points_en": [
+    "Dr. Drang had complained a couple of times about poorly made graphs on Paul Krugman's blog, and here he praises a good one. The chart comes from Kindleberger's book, first published in 1973, and Krugman's blog included it. Drang says he cannot judge Kindleberger as an economist but that he makes a good plot. Gruber calls it excellent information design. He says Drang points out clever details that he did not notice at first, including that the design does not let seasonal variation distract from the narrative."
+   ],
+   "topics": [
+    "data visualization",
+    "information design"
+   ]
+  },
+  {
+   "id": "29e2f52d8d8c",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "The New York Times Acquires Letterboxd for $330 Million",
+   "url": "https://www.nytco.com/press/letterboxd/",
+   "published": "2026-12-07T19:21:19+00:00",
+   "basis": "full",
+   "brief_zh": "纽约时报公司以 3.3 亿美元收购了影迷社区 Letterboxd，Letterboxd 将继续作为独立产品运营，由现有团队负责。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "The New York Times Company has acquired the film community Letterboxd for $330 million. Letterboxd will keep operating as a stand-alone product under its current team.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "据《纽约时报》公司的新闻稿，Letterboxd 成立于 2011 年，现有 3500 万会员，创始人是 Matthew Buchanan、Karl von Randow 和 Catherine Buchanan。该公司称 Letterboxd 已经盈利且增长很快。公司 CEO Meredith Kopit Levien 说，影视是符合其产品标准的领域，Times 过去收购过 Wirecutter、The Athletic 和 Wordle，并让它们保持特色。收购后 Letterboxd 仍保持免费使用加付费订阅的模式，继续在新西兰奥克兰运营，由现任团队包括创始人管理。Gruber 说这次收购此前已有传闻，他很高兴 Letterboxd 保持独立，并认为 Times 管理 Wirecutter、The Athletic 和 Wordle 做得不错。"
+   ],
+   "points_en": [
+    "According to the press release, Letterboxd was founded in 2011 and has 35 million members. Its founders are Matthew Buchanan, Karl von Randow and Catherine Buchanan. The company says Letterboxd is already profitable and fast-growing. CEO Meredith Kopit Levien says film fits the criteria for the Times's products. She points to earlier acquisitions such as Wirecutter, The Athletic and Wordle, which the company says it helped to thrive while keeping their strengths. Letterboxd stays free with paid subscription options and keeps operating from Auckland, New Zealand, run by its current leadership including the founders. Gruber notes that the deal was widely rumored. He says he is delighted that Letterboxd stays independent and that he thinks the Times has been a good steward of Wirecutter, The Athletic and Wordle."
+   ],
+   "topics": [
+    "acquisitions",
+    "media"
+   ]
+  },
+  {
+   "id": "d50bc03f53fa",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Tesla and SpaceX End Merger Talks, for Now",
+   "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60",
+   "published": "2026-12-07T19:00:27+00:00",
+   "basis": "short",
+   "brief_zh": "特斯拉和 SpaceX 因估值等条款谈不拢，已终止合并谈判。",
+   "background_zh": "马斯克在 10 月 20 日首次披露两家公司在谈合并。这篇内容转引《纽约时报》对两家公司监管文件的报道。",
+   "conclusion_zh": "",
+   "brief_en": "Tesla and SpaceX have ended merger talks because they could not agree on valuation and other terms.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "双方董事会成立的特别委员会没能就条款达成一致，估值是分歧之一。特斯拉的文件称双方“无法就条款达成一致”，其中包括估值；SpaceX 的文件说是在“价格和其他条款”上谈不拢。",
+    "谈判期间两家公司的市值变化很大。特斯拉市值到上周五涨到 1.62 万亿美元，此前是 1.48 万亿美元，原因是投资者预期交易会给股东溢价。SpaceX 市值从 2 万亿美元降到 1.79 万亿美元，原因是交易员担心其股东收购特斯拉会付出过高代价。"
+   ],
+   "points_en": [
+    "The special committees formed by both boards could not agree on terms, including valuation. Tesla's filing said so directly, and SpaceX's filing cited an inability to agree on price and other terms.",
+    "The two companies' market values moved sharply after Musk first disclosed the talks on Oct. 20. Tesla rose from $1.48 trillion to $1.62 trillion as of last Friday, because investors expected a premium for their shares. SpaceX fell from $2 trillion to $1.79 trillion, because traders worried its shareholders would pay too much for Tesla."
+   ],
+   "topics": [
+    "Tesla",
+    "SpaceX",
+    "mergers"
+   ]
+  },
+  {
+   "id": "b762089616c2",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "In Defence of Lockfiles",
+   "url": "https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html",
+   "published": "2026-12-07T18:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为锁文件是语言包管理器最好的功能之一，应该继续用，同时让更新依赖变得更容易。",
+   "background_zh": "Homebrew 维护者 Mike McQuaid 发帖说，今年又一次证明升级依赖是好事，“也许锁文件是个坏主意”。作者赞同要定期更新依赖，但不同意放弃锁文件。",
+   "conclusion_zh": "作者最看重的是依赖何时变化由自己决定。每次安装都重新解析，会把安装和更新变成同一个操作，而他常常只想做其中一个。他希望更新依赖更容易，但不愿放弃“只安装、不更新”的能力。即使想从头解析，比如拿最新依赖测试一个库，他也要保留生成的锁文件，以便第二天复现失败的测试。",
+   "brief_en": "The author argues that lockfiles are one of the best features of language package managers and should stay, while updating dependencies should become easier.",
+   "background_en": "Mike McQuaid, who maintains Homebrew, posted that upgrading dependencies is a good idea and that maybe lockfiles were a bad idea. The author agrees that dependencies should be updated regularly but disagrees about lockfiles.",
+   "conclusion_en": "The author values most that he decides when his dependencies change. Resolving on every install makes installing and updating the same operation, but he often wants only one of them. He wants updating to be easier without giving up the ability to install without updating. Even when he resolves from scratch, he wants to keep the resulting lockfile so he can reproduce a failing test the next morning.",
+   "points_zh": [
+    "锁文件让部署、回滚和热修复保持一致。同一个提交无论何时部署，装的版本都相同，比如自动扩容在周五加的机器和周一部署的机器；重试部署装的和失败的那次一样；半年前部署的应用只改一行的热修复，依赖版本也和那次一致。作者提到过一个团队，服务器因启动时间不同，装上了不同版本的 apt 包。",
+    "锁文件让安装更快，也让 CI 更好排查。解析器已经跑过，安装时只需下载锁定的版本；CI 矩阵里所有任务用同一个文件，某个任务只在 Windows 上失败，就说明差别在平台。",
+    "锁文件便于审查和追溯。`git log -p Gemfile.lock` 能看到每个版本是哪次提交加入的，评审者在 PR diff 里能看到所有版本变化。出现安全公告或被投毒的版本时，可以跨仓库搜索锁文件，找到所有受影响的仓库，包括只作为传递依赖的。Dependabot、SBOM 生成器、漏洞扫描器和许可证检查工具也都读锁文件。",
+    "锁文件有安全上的好处。被入侵的维护者账号发布的恶意版本，只有在有人或机器人下次运行更新时才会被装上，再加冷却期还能多拖几天；每次构建都重新解析的项目下一次构建就会装上，而且环境里常有生产凭据。校验和能在镜像源返回不同内容时让安装失败。新版本依赖导致的故障会出现在更新锁文件的 PR 里，由 CI 拦下，而不是在部署中途出现。",
+    "其他替代方案各有缺点。Docker 镜像要重建才能更新，比如三月构建的镜像里一直是三月的 OpenSSL，还得有人跑镜像扫描才知道；Go 或 Rust 二进制要重新编译；两者都比锁文件更大、更难检查，而且只针对一个平台，而 Gemfile.lock 有 PLATFORMS 段，uv.lock 针对所有操作系统和架构解析。包索引快照能让解析可重复，但每次安装都要重新计算，这个问题一般情况下是 NP 完全的，而且不同版本的解析器输出可能不同；锁文件保存的是只算一次的结果。Homebrew 属于滚动发行模式，由维护者统一做一次解析并在 CI 中测试，作者没有否定这种做法。",
+    "安全更新的体验目前确实不好，作者希望改进。今年安全发布多了很多，有锁文件时每一次都要在每个仓库走一遍 PR、CI 和部署。Dependabot 开 PR 比维护者合并得快，每合并一个，排在后面的就会产生锁文件冲突；更新一个包还可能改变依赖树里其他包的版本。删掉锁文件能让修复进入下一次全新安装，但运行中的服务器和已构建的镜像无论如何都要重新部署。"
+   ],
+   "points_en": [
+    "Lockfiles keep deploys, rollbacks and hotfixes consistent. The same commit installs the same versions whenever it is deployed, for example on a machine the autoscaler adds on Friday and one deployed on Monday. A retried deploy installs what the failed one did. A one-line hotfix to an app last deployed six months ago uses the same dependency versions as that deploy. The author describes a team whose servers ended up on different apt package versions depending on launch time.",
+    "Lockfiles make installs faster and CI easier to debug. The resolver has already run, so the package manager only downloads the locked versions. Every job in a CI matrix uses the same file, so a failure only on Windows points to the platform.",
+    "Lockfiles help with review and tracing. `git log -p Gemfile.lock` shows the commit that added each version, and a reviewer sees every version change in the pull request diff. When an advisory or compromised release is announced, a search across lockfiles finds every affected repository, including those with the package only as a transitive dependency. Dependabot, SBOM generators, vulnerability scanners and licence checkers read lockfiles too.",
+    "Lockfiles also help with security. A malicious release from a compromised maintainer account is installed only when a person or bot next runs an update, and a cooldown adds a few days. A project that resolves on every build installs it on the next build, often with production credentials in the environment. Checksums fail the install if a registry or mirror serves different bytes. A new release that breaks something does so in the pull request that updates the lockfile, where CI fails, instead of halfway through a deploy.",
+    "The alternatives each have drawbacks. A Docker image needs rebuilding to update and a Go or Rust binary needs recompiling. An image built in March keeps March's OpenSSL until someone rebuilds, and someone must run a scanner to find that out. Both are larger and harder to inspect than a lockfile and are built for one platform, while Gemfile.lock has a PLATFORMS section and uv.lock is resolved for every operating system and architecture. A package index snapshot makes resolution repeatable, but each install must compute it again, on a problem that is NP-complete in the general case, with resolver output that can change between versions. A lockfile stores the answer from the one time it was computed. Homebrew uses a rolling distribution model in which maintainers do the resolution once for every user.",
+    "Security updates are a real pain point, and the author wants the experience to improve. There have been many more security releases this year, and with a lockfile each one means a pull request, a CI run and a deploy in every repository. Dependabot opens pull requests faster than maintainers merge them, and each merge causes lockfile conflicts in the queued ones. Updating one package can also change other versions in the tree. Deleting the lockfile gets the fix to the next fresh install, but running servers and built images need a redeploy either way."
+   ],
+   "topics": [
+    "lockfiles",
+    "package managers",
+    "dependency management"
+   ]
+  },
+  {
+   "id": "519f56c64c50",
+   "kind": "blog",
+   "source": "devblogs.microsoft.com/oldnewthing",
+   "source_url": "https://devblogs.microsoft.com/oldnewthing",
+   "title": "API design note: Avoiding the mutex trap",
+   "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+   "published": "2026-12-07T15:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "“从损坏中恢复”这类一次性状态不该只在一次调用里返回，而应作为对象的属性保持下去，直到有人修复并显式清除。",
+   "background_zh": "作者（Raymond Chen）在评审一个新 API 时发现，GetOrCreateItem(name) 会返回按名字取得或新建的 item，并附带一个状态值，说明它是新建的、已存在的，还是从损坏中恢复的。他把这个设计问题称为“mutex 陷阱”。",
+   "conclusion_zh": "作者建议用持久的、可显式重置的标志代替只返回一次的状态，让需要知道的代码和能修复的代码都能看到。",
+   "brief_en": "A \"recovered from corruption\" status should not be returned only once from a single call. It should be a property of the object that stays set until someone repairs it and resets it explicitly.",
+   "background_en": "The author, Raymond Chen, was reviewing a proposed API in which GetOrCreateItem(name) returns the named item, creating it if needed, along with a value saying whether it was new, pre-existing or recovered from corruption. He calls the design problem the mutex trap.",
+   "conclusion_en": "The author recommends a sticky flag that is reset explicitly, instead of a status returned once, so that both the code that needs to know and the code that can repair can see it.",
+   "points_zh": [
+    "这个 API 的问题是，只有执行恢复的那次调用会收到“从损坏中恢复”的状态，之后再取同一个 item 都显示正常。设计者的本意是收到该状态的代码进入恢复模式，用程序自己的数据存储重建 item。但收到状态的代码不一定有能力处理它。比如负责搜索的组件拿到这个状态，它不知道怎么修复 item，只会搜索。作者打比方说，这像是把法律通知交给应门的清洁工，重要消息送到了无法处理的人手里。",
+    "Win32 内核 mutex 有同样的问题。如果 mutex 被放弃，下一个获取者会收到特殊返回码 WAIT_ABANDONED，表示上一个持有者崩溃了，被保护的数据可能已损坏。但这个返回码只收到一次，因为获取成功后你就成了新的“上一个持有者”。收到它的函数可能既不会修复数据，也不知道怎么通知会修复的函数。",
+    "作者的建议是把“从损坏中恢复”变成 item 的属性，一直保持，直到被显式重置。这样搜索代码看到标志，就知道结果可能不完整；知道怎么修复的代码能看到这个标志，修复完成后再重置它。"
+   ],
+   "points_en": [
+    "Only the call that performs the recovery receives the \"recovered from corruption\" value, and later calls report the item as fine. The intent was that the receiving code would enter a recovery mode and rebuild the item from the program's own data store. But the code that receives the value may not be able to act on it. A search component, for example, cannot repair the item and can only search. The author compares this to delivering a legal notice to a custodian who answers the door, so the message reaches someone who cannot act on it.",
+    "Win32 kernel mutexes have the same problem. If a mutex is abandoned, the next acquirer receives WAIT_ABANDONED, which means the previous owner crashed and the protected data may be corrupted. The code is received only once, because a successful acquisition makes you the new previous owner. The function that receives it may not know how to repair the data or how to tell the function that does.",
+    "The author suggests making \"recovered from corruption\" a property of the item that stays set until it is explicitly reset. Search code that sees the flag knows its results may be incomplete. The code that knows how to repair the item can see the flag and reset it when the repair is complete."
+   ],
+   "topics": [
+    "API design",
+    "concurrency",
+    "Win32"
+   ]
+  },
+  {
+   "id": "ded7b646eed9",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "What happened to CompUSA?",
+   "url": "https://dfarq.homeip.net/what-happened-to-compusa/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-compusa",
+   "published": "2026-12-07T12:00:32+00:00",
+   "basis": "full",
+   "brief_zh": "CompUSA 倒下，是因为它的商品别家也有、价格没优势、店员水平一般，而幸存的 Micro Center 靠专业爱好者商品和少量门店撑了下来。",
+   "background_zh": "作者 David Farquhar 是写复古电脑的博主，他回答读者常问的问题：曾经的大型电脑连锁店 CompUSA 后来怎么样了。这是他基于自己购物经历的看法，他也说零售和营销不是他的专长。",
+   "conclusion_zh": "作者认为 CompUSA 这个名字没有 Fry's 或 Micro Center 那样的号召力，品牌不太可能再回来，大概已经彻底消失了。",
+   "brief_en": "The author says CompUSA failed because it sold things other stores also sold, had no price advantage and had mediocre staff, while Micro Center survives with enthusiast products and few stores.",
+   "background_en": "The author, David Farquhar, blogs about retro computers and answers a common reader question about what happened to the big-box computer chain CompUSA. The account draws on his own shopping experience, and he says retail and marketing are not his area of expertise.",
+   "conclusion_en": "The author thinks the CompUSA name does not have the cachet of Fry's or Micro Center, so he does not expect it to return. He thinks it is probably gone for good.",
+   "points_zh": [
+    "CompUSA 的品牌先是倒闭，后来被买下复活，最后又消失。它 1984 年在达拉斯起家，1991 年从 Soft Warehouse 改名为 CompUSA，1998 年收购 Computer City，2003 年收购 The Good Guys，巅峰时有 229 家以上门店。2006 年关了 15 家店，2007 年 2 月 27 日宣布再关 126 家，同年 12 月 7 日把门店卖给清算公司，大部分剩余门店 2008 年关闭。Systemax 在 2008 年 1 月 6 日从清算方买下 16 家店，又把另外 11 家改成 CompUSA 招牌，2012 年把 CompUSA 和 Circuit City 并入 Tiger Direct 品牌，2015 年关闭除四家以外的所有 Tiger Direct 门店。Tiger Direct 现在主要做线上。",
+    "作者认为失败原因主要有三个。一是商品缺乏独特性，电子产品连锁店和办公用品连锁店也卖大部分同样的东西；电源、显卡、硬盘的选择比别家多，但不足以让人多开 10 分钟车，价格也没更低。二是没有主板和 CPU，而 Fry's、NCIX、Micro Center 等区域连锁店卖这些，吸引想自己组装电脑的爱好者。三是店员水平，懂电脑的好销售在 IT 部门能挣更多，作者在 Micro Center 得到的帮助比在 CompUSA 好。",
+    "作者自己去 CompUSA 只有两个理由：急需当天拿到货（店离他上班的地方约三个街区，有些东西本地没有别的选择，他曾为一根三英尺的 SCSI 线付了 60 美元），或者有东西打折，他通常只买打折品就走。",
+    "作者认为现存的电脑零售商有吸引力，是因为迎合爱好者。以 Micro Center 为例，它卖组装电脑所需的一切，价格不总是低于网购，但有时更低，而且当天就能拿到；有些网络产品在网上更便宜，但有人图省一次跑腿，也有人知道在 Home Depot 得不到电脑网络方面的好建议。",
+    "门店少可能也有帮助。CompUSA 巅峰时有几百家店，Micro Center 有 25 家，Fry's 有 34 家，滞销库存更少。门店少，就更能负担冷门商品，作者推测 Micro Center 虽然冷门货多得多，滞销库存问题可能反而更小。"
+   ],
+   "points_en": [
+    "The CompUSA brand went out of business, was revived and then disappeared again. The chain started in Dallas in 1984, took the name CompUSA in 1991 (it was Soft Warehouse before), bought Computer City in 1998 and The Good Guys in 2003, and had more than 229 stores at its peak. It closed 15 stores in 2006, announced 126 more closures on February 27, 2007, and sold its stores to a liquidator on December 7, 2007. Most of the rest closed in 2008. Systemax bought 16 stores on January 6, 2008 and converted 11 more to the CompUSA name. In 2012 it moved CompUSA and Circuit City under the Tiger Direct brand, and in 2015 it closed all but four Tiger Direct stores. Tiger Direct is now mainly online.",
+    "The author gives three reasons for the failure. First, CompUSA carried little that electronics and office supply chains did not also carry. Its selection of power supplies, video cards and hard drives was better, but not enough to make people drive 10 more minutes, and its prices were no better. Second, it did not sell motherboards and CPUs, which regional chains such as Fry's, NCIX and Micro Center sold to people building their own PCs. Third, the help was poor, because people who are good at selling computers can earn more in an IT department. The author gets better help at Micro Center than he ever got at CompUSA.",
+    "The author went to CompUSA for only two reasons. He needed something the same day (the store was about three blocks from his work, and for some items he had no other local option, including a three-foot SCSI cable for $60), or something was on sale, in which case he bought only that item.",
+    "The author says the remaining computer retailers have a draw for enthusiasts. Micro Center sells everything needed to build a PC. Its prices do not always beat online orders, but sometimes they do, and the customer gets the item the same day. Some networking items are cheaper online or at Home Depot, but some customers buy to avoid a second stop, and others know they will not get good computer networking advice at Home Depot.",
+    "Having fewer stores probably helps too. CompUSA had a couple hundred stores at its peak, while Micro Center has 25 and Fry's had 34. That means less stale inventory and makes it easier to afford oddball items. The author suggests Micro Center may have less trouble with stale inventory despite carrying much more unusual stock."
+   ],
+   "topics": [
+    "retail",
+    "CompUSA",
+    "computer history"
+   ]
+  },
+  {
+   "id": "a5a50c60dd25",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
+   "url": "https://pluralistic.net/2026/12/07/phineas-fogged/",
+   "published": "2026-12-07T10:01:18+00:00",
+   "basis": "full",
+   "brief_zh": "Cory Doctorow 推荐 Ben Hatke 的图像回忆录《Home/World》：作者几乎全靠陆路和水路环球一周，借此消化丧女之痛，并复兴了环球旅行叙事这一类型。",
+   "background_zh": "Ben Hatke 是知名的儿童图像小说作者，代表作有 Zita the Spacegirl。2019 年他年幼的女儿 Ida 在一次惊马事故中去世，这次环球旅行有很大一部分是他在心理治疗和时间之后，处理剩余悲痛的方式。这是他写给成人的第二本书，也是第一本非虚构作品。",
+   "conclusion_zh": "Doctorow 认为这是一个讲得美、画得美的好故事，为喷气机和互联网时代重新写出了环球旅行叙事。",
+   "brief_en": "Cory Doctorow recommends Ben Hatke's graphic memoir Home/World, in which Hatke travels around the world mostly by surface routes, partly to cope with his daughter's death, and which Doctorow says revives the circumnavigation narrative.",
+   "background_en": "Ben Hatke is a well-known creator of children's graphic novels, including the Zita the Spacegirl series. His young daughter Ida died in a runaway horse accident in 2019. The trip is in large part his way of dealing with the grief that remained after therapy, counseling and time. This is his second book for adults and his first nonfiction title.",
+   "conclusion_en": "Doctorow calls the book a beautiful tale, beautifully told and drawn, and says it revives the circumnavigation narrative for the jet and internet age.",
+   "points_zh": [
+    "Hatke 从自家东门出发，一路走到西门，绕地球一圈。他原计划只走地面路线，但现实条件不允许。疫情后，控制全球绝大部分海运的三家公司停了客运服务，至今没恢复，从亚洲到美国的太平洋航段几乎只能买、租或包一艘私人船。他走丝绸之路时要过阿塞拜疆，但没有合法的陆路口岸，只好飞过去。在乌鲁木齐他感觉很糟，又不想站着坐 36 小时去上海的火车，于是飞过了中国大部分地区。",
+    "除这几段飞行外，他靠步行、汽车、火车和船走完全程，交通工具从 QM2 邮轮、欧洲高速铁路，到高加索地区破旧的前苏联式 ATV「巴士」都有。沿途有朋友和朋友的朋友接待，也有许多对他的旅程又惊讶又高兴的陌生人。",
+    "书用钢笔和水彩渲染绘制，文字部分有的是搭乘各种交通工具的实用门道，有的是对历史、文化和风景的思考。书中还介绍了历史上的大旅行家。丧女之痛是全书挥之不去的背景，他只是偶尔、且多半含蓄地谈到，但文字和画面里都能感到这份失去。",
+    "Doctorow 的评价是：这是一本属于「失落类型」的出色作品，让人感到世界既大又奇怪、既小又熟悉；无论走到哪里，人都带着自己，问题也还在，只是换了个角度看。他还说它提醒我们人与人之间的联系，也体现了漫游的浪漫。Doctorow 说自己很喜欢 Hatke，女儿小时候睡前常读 Zita 系列。"
+   ],
+   "points_en": [
+    "Hatke left through the eastern door of his Virginia home and walked on until he reached the western door, going around the world. He planned to use only surface routes, but conditions made that impossible. After covid, the three companies that control nearly all sea freight ended passenger service and have not restored it, so a Pacific crossing from Asia to the USA is nearly impossible without buying, renting or chartering a private vessel. He retraced much of the Silk Road, but Azerbaijan had no legal land crossings, so he flew. In Urumqi he got a bad feeling and did not want a 36-hour standing train ride to Shanghai, so he flew across most of China.",
+    "Apart from those flights, he crossed the planet on foot, by car, train and boat. His vehicles ranged from the QM2 and European high-speed rail to rattly ex-Soviet ATV \"buses\" in the Caucasus. Friends and friends-of-friends guided him, and many strangers were surprised and pleased by his trip.",
+    "He draws the book in pen and watercolor washes. The text moves between practical travel lore about catching various conveyances and reflections on history, culture and landscape. It also introduces history's great wanderers. The death of his daughter haunts the book. He discusses it only occasionally and mostly obliquely, but the words and the drawings echo with the loss.",
+    "Doctorow's assessment is that the book is a fine example of a lost genre. In his words, it shows how big and strange, yet small and familiar, the world is, and that wherever you go you are still with yourself and your problems remain, seen from a different angle. He also says it shows the threads that bind people and the romance of wandering. He adds that Hatke is one of his favorite graphic novelists and that his daughter loved the Zita books at bedtime."
+   ],
+   "topics": [
+    "Book Review",
+    "Graphic Memoir",
+    "Travel"
+   ]
+  },
+  {
+   "id": "c6f5cb26d07e",
+   "kind": "blog",
+   "source": "idiallo.com",
+   "source_url": "https://idiallo.com",
+   "title": "We Are Still Trying to Hire Software Engineers",
+   "url": "https://idiallo.com/blog/we-are-still-hiring-software-engineers",
+   "published": "2026-12-07T09:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，公司并不是不想招软件工程师，而是招聘需求经过层层管理者后被替换成了「买个 Claude 订阅」，结果让留下的工程师替缺失的人干活，疲惫不堪。",
+   "background_zh": "作者是一名开发者，常听到有人说 AI 会取代初级开发者，他对此很困惑。他的团队一直想招人，但职位需求传到上面后总被换成 AI 订阅。",
+   "conclusion_zh": "作者说他们仍然想招有能力、愿意学习的人，只是中间挡着太多兴奋的管理者。",
+   "brief_en": "The author says companies still want to hire software engineers, but hiring requests pass through layers of management and come back as a Claude subscription, leaving the remaining engineers exhausted from covering the missing roles.",
+   "background_en": "The author is a developer who is confused when people say AI will replace junior developers. His team still wants to hire, but job requests get turned into AI subscriptions on the way up.",
+   "conclusion_en": "The author says his team still wants to hire competent people who are willing to learn, but too many excited managers stand in the way.",
+   "points_zh": [
+    "作者认为 AI 能做的事，初级开发者能做，在他看来资深开发者做的事现在也能用 AI 完成，所以「AI 取代初级开发者」的说法让他困惑。他的玩笑回应是：「初级开发者现在也在这个房间里吗？」",
+    "真正需要的不是打字快的人，而是能对产品负责、理解风险的人。他举例说，团队里的初级开发者在裁员中被裁掉，管理层觉得毫无影响，但按工单解决数这类指标看，生产力明显下滑。他还说，只有最糟糕的职场才用代码行数衡量员工。AI 能干活，但需要有经验的人理解问题并把 AI 当工具使用。他也见过管理者用 AI「帮」开发团队，结果浪费了所有人的时间。",
+    "后果是作者自己得补上缺位的人：初级被 AI 取代，他就用 AI 干初级的活；资深岗位不招，他就用 AI 干资深的活；经理把自己的工作自动化了，他还得把经理用 AI 生成的文档再喂给 AI，才能看懂在说什么。作者说，这就是大家一直很累的原因，省下的时间全用在了本不该由他做的工作上。"
+   ],
+   "points_en": [
+    "The author says everything a junior developer does can be done by AI, and he argues the same is now true of a senior developer's work. This is why the claim that AI replaces juniors confuses him. He jokes in reply: \"Is junior in the room with us right now?\"",
+    "He says what a team needs is not someone who types fast but someone who takes responsibility for the product and understands its risks. When the junior on his team was laid off, management saw no impact, but metrics such as tickets resolved dropped sharply. He adds that only the worst workplaces judge staff by lines of code. In his view AI can do the job, but it needs an experienced person who understands the problem and uses it as a tool. He has also seen managers use AI to \"help\" the dev team and waste everyone's time.",
+    "The result is that he does the missing jobs himself. When AI replaces the junior, he does the junior's work with AI. When no senior is hired, he does the senior's work with AI. When a manager automates his own job, he must feed the manager's AI-generated document back into an AI to understand it. He says this is why everyone is tired, because the time gained goes to doing jobs they are not hiring for."
+   ],
+   "topics": [
+    "Hiring",
+    "AI and Work",
+    "Software Engineering"
+   ]
+  },
+  {
+   "id": "370e6ca039d1",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-llm 0.3a0",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "published": "2026-12-07T07:03:41+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-llm 0.3a0 新增 manage-llm-models 权限，拥有该权限的用户可以在 /-/llm 页面管理各用途的默认模型以及模型的允许和屏蔽列表。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "datasette-llm 0.3a0 adds a manage-llm-models permission that lets users set default models per purpose and the allowed and blocked models at /-/llm.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "拥有新的 manage-llm-models 权限的用户，可以在 /-/llm 页面为每种用途选择默认模型，并设置哪些模型被允许或被屏蔽。datasette.yaml 中的设置优先于页面设置。修改保存在 Datasette 的内部数据库中，页面会显示谁改了什么的历史记录。作者说，他当天的 advent calendar 视频在 4 分 26 秒处演示了这个功能。"
+   ],
+   "points_en": [
+    "Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. The author says his advent calendar video for the day demos this feature at 4m26s."
+   ],
+   "topics": [
+    "Datasette",
+    "LLM Tools"
+   ]
+  },
+  {
+   "id": "21811669dfc5",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "published": "2026-12-07T05:33:18+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 推荐 Taylor Finley 整理的一份 Gist，列出了 LLM（尤其是 Claude）生成 UI 时常见的「味道」，并可贴给 agent 做检查。",
+   "background_zh": "人们熟悉 LLM 生成文字的套话，但越多用 Claude 这类工具做 UI 设计，就越会注意到 UI 上也有类似的固定痕迹。",
+   "conclusion_zh": "Simon 的看法是这份 Gist 好用，在他自己的项目上确实查出了遗漏。",
+   "brief_en": "Simon Willison points to Taylor Finley's Gist listing common tells of LLM-generated UI, especially from Claude, which can be pasted into an agent to run an audit.",
+   "background_en": "People know the tells of LLM-generated text. The more Simon uses tools like Claude for UI design, the more he notices similar tells in UI.",
+   "conclusion_en": "Simon found the Gist handy, since it caught an issue in his own project that he had missed.",
+   "points_zh": [
+    "Taylor Finley 整理了一份 Gist，列出 LLM 生成 UI 的常见特征，Simon 说其中不少他自己的实验里也碰到过。他列举的有四类：Claude 爱放在页面或区块顶部的全大写等宽小标题（Monospace「Eyebrows」和 Tactical Furniture）；文案和标题中的上下文泄漏，例如只要工具用了 file 输入框，模型就忍不住加上「所有文件都在你的浏览器本地处理」；顶部带彩色弧形边框的「Fingernail」卡片和嵌套卡片（Card Inception）；以及 Taylor 所说的 Performative Marketing Copy，即每个界面都读起来像缺乏自信的创业公司落地页。",
+    "这份 Gist 设计成可以直接贴给 agent，让它跑一轮检查。Simon 在自己的一个项目上试过，找出了一处他还没清理掉的问题。"
+   ],
+   "points_en": [
+    "Taylor Finley collected common LLM UI tells in a Gist, and Simon says many of them match his own experiments. He lists four: monospace \"eyebrows\" and tactical furniture, which are small all-caps sub-headings at the top of a page or section; context leakage in copy and headers, such as adding \"All files processed locally in your browser\" to any tool with a file input; \"fingernail\" cards with a colored curved top border, and cards inside cards; and performative marketing copy, which Taylor describes as every screen reading like an insecure startup landing page.",
+    "The Gist is designed to be pasted into an agent to run an audit pass. Simon tried it on one of his own projects and it found something he had not yet removed."
+   ],
+   "topics": [
+    "LLM UI",
+    "Claude",
+    "Design"
+   ]
+  },
+  {
+   "id": "4fc334eec77d",
+   "kind": "blog",
+   "source": "seangoedecke.com",
+   "source_url": "https://seangoedecke.com",
+   "title": "Relentless positivity in big tech companies",
+   "url": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies/",
+   "published": "2026-12-07T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "在大公司里，你应该把“始终保持积极”练成条件反射，因为它既是文化规范，也是政治上的防守手段，还能帮你守住自己的时间和精力。",
+   "background_zh": "作者 Sean Goedecke 在谈大型科技公司里工程师该怎么应对办公室政治和同事冲突。他认为多数工程师的本能反应（抱怨、表达不满）对自己的目标没有帮助。",
+   "conclusion_zh": "作者承认这种做法等于刻意让自己和工作情绪保持距离，很多工程师会反感，但他认为这是合理的取舍。如果你想达成目标、顺着环境走，他建议练习始终积极；如果你愿意当异类，也可以不照做，但要清楚后果，比如别人表面同意却不承诺，或者你一发火就失去支持。",
+   "brief_en": "In big tech companies, a reflex of constant positivity works as a cultural norm, a political defence and a way to protect your time, and the author recommends practising it.",
+   "background_en": "Sean Goedecke writes about how engineers should handle office politics and conflict in large tech companies. He holds that the natural reactions of most engineers, such as complaining or voicing discontent, do not help their goals.",
+   "conclusion_en": "The author admits that this advice amounts to deliberate self-alienation from your work, and that many engineers will dislike it. He still thinks it is a sensible tradeoff for anyone who wants to reach their goals and go with the current. Those who prefer to be iconoclasts can ignore it, but he asks them to do so knowing the consequences, such as people agreeing without committing, or losing support after a sharp reply.",
+   "points_zh": [
+    "积极要练到变成反射，而且越不想积极的时候越要积极。作者拿拳击手练“缩身防守”作比：被打中脸时的本能是躲开，所以必须反复练习另一种反应。工作上有人给你的项目使绊子时，本能是抱怨，要靠练出来的积极反应顶住，同时想下一步怎么办。具体做法是：把让你恼火的人说得像最乐于助人的同事，听到尖锐的反馈也能不带讽刺地说“我很感谢这么坦率的意见”，在让你心里一惊的消息上点爱心表情。",
+    "积极是政治冲突里最好的防守。它让对手抓不到把柄，也让高层看到你冷静、理性。作者说高层是政治争端的裁决者，“挑赢家”本来就是他们的工作；他们通常不懂你的技术细节，但对人有判断，有时就直接选那个看起来最冷静、最讲道理的人。如果你已经有某位工程负责人支持，保持积极还能让对方更有空间，也更容易向上级替你说话。",
+    "积极不等于当软柿子，反而是少让步的办法。作者建议观察资深副总裁拒绝别人时怎么说话，并自己写了一个例子：全是感谢和“我们希望”“探索”“明年”这类模糊的肯定，一个负面词都没有，甚至不说“但是”，却没有给出任何实际承诺。作者还说，按他在大公司的经验，“明年”基本等于“永远不会”。",
+    "大公司的工作很复杂，看似在给你使绊子的人，多半只是在应对自己那一堆奇怪的激励。作者自己有时也不得不要求别的团队做一件他明知是坏主意的事，对方客气回应让他很感激。不和讲道理的人结仇，以后可能还能成为朋友。",
+    "规则可以策略性地打破，但不建议工程师这样做。作者见过很资深的经理公开粗鲁、负面而效果不错，他的解释是这既像一个“断路器”（表示事情严重到要直说），也是在显示权力。他不建议工程师这么做，因为权力不够，会承担后果。私下对话里流露一点“这事确实很糟”“那个人确实难相处”，倒可以拉近关系。"
+   ],
+   "points_en": [
+    "Positivity should become a reflex, and it matters most when you least feel like it. The author compares it to a boxer who drills the habit of shelling up, because the natural reaction to a punch is to turn away. At work, the natural reaction to sabotage is to complain, so a learned positive reaction has to take over while you decide what to do. In practice, this means speaking of a person you resent as the most helpful colleague you have had, saying \"I really appreciate such candid feedback\" without irony, and adding heart reacts to messages that alarm you.",
+    "Positivity is the best defence in a political fight. It gives opponents nothing to latch onto and shows senior leaders that you are calm and rational. The author says senior leaders usually decide these disputes, since picking winners is their job. They often lack your technical context but have a good feel for people, and they sometimes pick whoever seems the most calm and reasonable. If an engineering leader already backs you, positivity also gives that leader room to move and makes it easier to sell your side upward.",
+    "Positivity does not mean giving in. The author says it is a way to concede less. He suggests watching how very senior VPs say no, and offers his own example reply. It is full of thanks and vague affirmations such as \"hope\", \"explore\" and \"next year\", with no negative word and not even a \"but\". It commits to nothing. In his experience at big tech companies, \"next year\" is a synonym for \"never\".",
+    "Work in big companies is complicated, and the person who seems to be sabotaging you is probably responding to their own odd incentives. The author has sometimes had to ask another team to do something he knew was a bad idea, and he was grateful when they answered kindly. If you avoid making enemies of sensible people, you may value their friendship later.",
+    "Breaking the rule can work as a tactic, but the author does not recommend it to engineers. He has seen very senior managers be openly rude with good results. He reads this as a circuit breaker, which signals that the situation is serious, and as a show of power. Engineers lack that power and would bear the consequences. In private talks, a little candour about a messed-up situation or a difficult person can build rapport."
+   ],
+   "topics": [
+    "career",
+    "office politics",
+    "big tech"
+   ]
+  },
+  {
+   "id": "a942e86022c0",
+   "kind": "blog",
+   "source": "refactoringenglish.com",
+   "source_url": "https://refactoringenglish.com",
+   "title": "The Tech Stack for My First Book",
+   "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+   "published": "2026-12-07T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者写第一本书《Refactoring English》时本想用简单的现成工具，结果软件对写书很不友好，最后自己做了一整套定制工具链。",
+   "background_zh": "作者是写技术博客的开发者，刚完成第一本书。他原以为别的开发者作者自己造工具是“写腻了就过度工程”，自己却走上了同样的路，于是分享所用的工具，希望对下一位作者有用。",
+   "conclusion_zh": "作者的结论是：写书用的软件比他预想的差得多，他最后靠自建编译器、检查器和构建系统把流程做顺了，并建议下一位作者用付费现成方案（如 Help This Book）代替自建反馈应用。文章在讲 Lulu 的最大不满时被截断，后面内容原文没有给出。",
+   "brief_en": "The author expected to write his first book, Refactoring English, with simple off-the-shelf tools, but found software poor for the job and ended up building a custom toolchain.",
+   "background_en": "The author is a developer who writes a technical blog and has just finished his first book. He once thought other developer-authors over-engineered their tools out of boredom, then did the same himself. He shares his stack in the hope that it helps other authors.",
+   "conclusion_en": "The author's position is that software for writing a book was much worse than he expected, and that he made it workable with his own compiler, checks and build system. He concludes that a paid off-the-shelf tool such as Help This Book would have beaten his custom feedback app. The text is cut off in the middle of his main complaint about Lulu Direct Buy Button, so nothing further is reported.",
+   "points_zh": [
+    "排版核心是 Asciidoctor，外加作者自己“vibecode”的 Markdown 到 AsciiDoc 编译器。Asciidoctor 的唯一杀手锏是用一套源文件生成 PDF、EPUB 和 HTML，但 AsciiDoc 语法难记，布局选项很窄，连网页上那种红框的好坏示例框都做不出来。作者于是用 Hugo 的 shortcode 格式写 Markdown，让编译器翻译成 AsciiDoc。这样模板样板代码少了很多。他还让编译器把以冒号结尾的段落自动标为不分页，避免示例和引导句被拆到两页；此前他得手动检查每一页。",
+    "构建和辅助工具：Nix 加 AI。他用 Nix 一条命令生成全部格式（epub、html、pdf、印刷版 pdf 等），不像其他作者最后还要在 InDesign 里手调。AI 帮他写 Asciidoctor 插件，还给 Asciidoctor 打了本地补丁。一个例子是 PDF 字距问题：Asciidoctor 只读旧式 kern 表的第一张表，最多 10,920 个字符对，而他的字体有 17,555 对。AI 建议从 GPOS 表里挑出实际用到的 10,920 对做一份字体副本，作为 Nix 构建步骤，用时不到一小时，作者估计自己要花一天诊断、几天修复。他还仿照 Bob Nystrom 做了整本书的视觉差异对比工具，把每页转成 PNG 再比较。",
+    "读者反馈：结构化问卷比邮件有效得多，自己做反馈应用不划算。两年里给约 1,500 名订阅者发章节更新邮件，只有大约三个人回复了具体意见。用 Tally 做的第一份问卷，1,644 个收件人里有 133 人回复。作者又花约 50 小时自建反馈应用，只得到大约五条有用的见解，他回头看认为应该直接试用付费的 Help This Book。",
+    "其他工具各取所需。插图请插画师 Piotr Letachowicz，作者给粗糙的火柴人草图加文字说明，来回几轮定稿。图表前半本用 Excalidraw 手画，后半本改用 AI 生成 SVG，作者更喜欢后者，因为直接在 IDE 里改，而且 SVG 不像 AI 生成的图片那样有“AI 味”。EPUB 用 W3C 的 EPUBCheck 检查，因为最新版只检查 EPUB 3.3，他同时跑 5.3.0 和 4.2.6（最后支持 3.2 的版本）。字体选了 Matthew Butterick 的付费字体，标题用 Concourse，正文用 Heliotrope，因为免费字体让书显得不专业。",
+    "网站和销售尽量少自己维护基础设施。网站用 Hugo 生成（保存后几百毫秒热更新，之前的 Jekyll 要 3 到 5 秒），托管从 Netlify 换到 Surge。下载链接就是 Bunny CDN 上的普通 URL，不加签名，作者的理由是想盗版的人不需要这个链接。预售用 Kickstarter 的“全有或全无”模式，避免只卖出一部分还得退款；目标 5,000 美元，在 30 天预售只剩 5 天时因一篇博客上了 Hacker News 才勉强达标。日常销售转到 Stripe，因为 Kickstarter 收 20% 费用；但 Stripe 的价格和支付链接都是不可变对象，改价要新建价格和链接，作者觉得过于复杂，不过收款和 webhook 一直可靠。印刷版用 Lulu 的 Direct Buy Button 按需印刷，不选 Amazon KDP，因为他在亚马逊卖东西的经历很糟。"
+   ],
+   "points_en": [
+    "The core is Asciidoctor plus a Markdown to AsciiDoc compiler that the author vibecoded. Asciidoctor's one killer feature is producing PDF, EPUB and HTML from one source tree. Its AsciiDoc syntax is hard to remember, its layout options are narrow, and it could not reproduce the red good and bad example boxes from his web chapters. So he wrote Markdown with Hugo-style shortcodes and let the compiler emit AsciiDoc, which removed a lot of boilerplate. He also made the compiler mark any paragraph ending in a colon as unbreakable. Before that, he had to inspect every page by hand for bad page breaks.",
+    "The build and helper tools are Nix and AI. One Nix command builds every format (epub, html, pdf and print pdf), so he avoided the final InDesign tweaks that other authors describe. AI wrote Asciidoctor plugins and a local source patch for Asciidoctor. One example is PDF kerning. Asciidoctor reads only the first table of the legacy kern field, which holds at most 10,920 pairs, while his font had 17,555. The AI suggested a copy of the font with a 10,920-pair subset taken from the GPOS table, built as a Nix step. It took under an hour, where the author estimates a day to diagnose and several days to fix. He also built a whole-book visual diff tool, like the one Bob Nystrom made, which converts each page to PNG and compares them.",
+    "Structured surveys worked far better than email for reader feedback, and a custom feedback app was not worth it. Over two years he emailed about 1,500 subscribers with chapter updates, and about three replied with specific feedback. His first Tally survey drew 133 responses from 1,644 recipients. He then spent about 50 hours building a feedback app and got maybe five useful insights. He now thinks he should have tried the paid Help This Book instead.",
+    "The other tools each had a clear job. Illustrations came from Piotr Letachowicz, who worked from the author's rough stick figures and prose notes over a few rounds. Diagrams were drawn by hand in Excalidraw for the first half of the book and generated as SVG with AI for the second half. He preferred the AI workflow because he can edit in his IDE, and the SVGs lack the \"AI stench\" of generated images. EPUBCheck from the W3C validates EPUBs. Its latest version checks only EPUB 3.3, so he also runs version 4.2.6 for EPUB 3.2. For fonts he chose Matthew Butterick's paid Concourse for headings and Heliotrope for body text, because free fonts made the book look amateurish.",
+    "The website and sales setup keeps his own infrastructure small. The site uses Hugo, which reloads in a few hundred milliseconds after a save, against 3 to 5 seconds with Jekyll. He moved hosting from Netlify to Surge. The download link is a plain Bunny CDN URL with no signature, since someone who wants to pirate the book does not need it. He ran the pre-sale on Kickstarter because its all-or-nothing goal avoids refunds. His goal was $5k, and he was on track to miss it until a blog post reached Hacker News with five of 30 days left. He moved regular sales to Stripe because Kickstarter charges 20%. Stripe prices and payment links are immutable, so changing a price means creating a new price and a new link. He still says Stripe's payments and webhooks are reliable. Print copies use Lulu's Direct Buy Button, and he avoided Amazon KDP because of bad past experiences selling on Amazon."
+   ],
+   "topics": [
+    "book writing",
+    "tooling",
+    "self-publishing"
+   ]
+  },
+  {
+   "id": "34e6363684bc",
+   "kind": "blog",
+   "source": "computer.rip",
+   "source_url": "https://computer.rip",
+   "title": "advent of places - sugarite canyon",
+   "url": "https://computer.rip/2026-12-07-advent-7.html",
+   "published": "2026-12-07T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "新墨西哥州的 Sugarite Canyon 是一座归 Raton 市所有、由州政府运营的州立公园，它的来历和跨州界的地理都很特别。",
+   "background_zh": "这是作者节日系列“Advent of Places”中的一篇，每天写一个对他个人有意义的地方。这一篇写的是 Sugarite Canyon。",
+   "conclusion_zh": "作者说自己喜欢这个地方：城市所有的州立公园、两家水务公司的历史纠纷、旧矿场、一块实际上由新墨西哥维持控制的科罗拉多孤地，加上峡谷本身很美。",
+   "brief_en": "Sugarite Canyon in New Mexico is a state park that the City of Raton owns and the state runs, and its history and its position across a state line are unusual.",
+   "background_en": "This is one entry in the author's holiday series Advent of Places, a daily short piece on a place that feels significant to him. This entry covers Sugarite Canyon.",
+   "conclusion_en": "The author says he loves the place. He lists a city-owned state park, a history of competing water utilities, old mines, an isolated piece of Colorado that New Mexico effectively controls, and a beautiful canyon.",
+   "points_zh": [
+    "这个峡谷由 Raton 市拥有，起因是水源之争。19 世纪 90 年代起，Raton 的主要水源是峡谷高处的水库，几次被风暴冲毁，煤矿则从 90 年代到 1944 年在峡谷里接连开采。1914 年前后，市里想建新水厂，与私营的 Raton Water Works 起了纠纷，两家都要从矿业公司的 Lake Maloya 取水。法官 William H. Pope 审理两周后，最终安排是市里接手水务公司（包括其对投资人的债务）并合并两座水厂，同时市里对湖和整个峡谷主张征用权。",
+    "矿场关闭后，市里买下整个峡谷，最后变成州立公园。煤矿最盛时峡谷里住着近千人，最后一座矿在 1944 年关闭。当时周边很多土地属于 Santa Fe 铁路，Raton 担心供水安全，买下了 9000 英亩。市议会决定发展休闲：1949 年的条例把部分峡谷并入城市并开放钓鱼，之后还开放了弓箭狩猎，但建小屋等计划没有落实，峡谷一度被描述为“偏僻、以聚会、非法砍柴和偷猎闻名”。1985 年它成为州立公园，产权仍归 Raton，由该州的 EMNRD 运营，如今有营地、放养鳟鱼的湖、道路、步道和很好的矿山遗迹解说。2006 年 Camping Life 杂志称它为全美十大州立公园之一。",
+    "峡谷横跨州界，北段成了一块飞地。南部谷口在新墨西哥州，北部在科罗拉多州。从北端进入几乎不可行，越过州界后路况变差，先是科罗拉多州的 Lake Dorothy State Wildlife Area 的破旧标牌，很快就到一道上锁的大门，写着 Raton 市财产、禁止入内。Raton 的 9000 英亩包括科罗拉多一侧的相当大一部分，但只有新墨西哥一侧由 EMNRD 运营。"
+   ],
+   "points_en": [
+    "The city owns the canyon because of a fight over water. From the 1890s, Raton's main water source was a reservoir high in the canyon, and storms washed it away more than once. Coal mines also operated there from the 1890s to 1944. Around 1914, the city planned a new water plant and fell into a dispute with the private Raton Water Works, since both wanted to draw from the mine-owned Lake Maloya. Judge William H. Pope heard the case for two weeks. The settlement had the city take over the Raton Water Works, including its debt to investors, and combine the two plants. The city also claimed eminent domain over the lake and then the whole canyon.",
+    "After the mines closed, the city bought the whole canyon, and it later became a state park. Nearly a thousand people lived there at the peak of mining, and the last mine closed in 1944. Much of the land belonged to the Santa Fe Railroad, and Raton, worried about its water supply, bought 9,000 acres. The City Council chose recreation. A 1949 ordinance annexed part of the canyon and opened the lake to fishing, and bow hunting followed in the 1950s. Plans for cabins and roads did not happen, and the canyon was later described as notorious for partying, illegal wood cutting and poaching. In 1985 it became a state park. Raton still owns it, and the state EMNRD operates it. It now has a campground, a stocked lake, roads, trails and good interpretation of the mine ruins. Camping Life Magazine named it one of the top 10 state parks in the country in 2006.",
+    "The canyon crosses a state line, and its northern part is an exclave. The mouth in the south is in New Mexico, and the upper part to the north is in Colorado. Entering from the north is very difficult. After the border the road gets worse, with a rough sign for the Lake Dorothy State Wildlife Area and then a locked gate marked as City of Raton property. The city's 9,000 acres include a large part of Colorado, but EMNRD operates only the New Mexico side."
+   ],
+   "topics": [
+    "New Mexico",
+    "local history",
+    "state parks"
+   ]
+  },
+  {
+   "id": "ce6df5bff507",
+   "kind": "blog",
+   "source": "downtowndougbrown.com",
+   "source_url": "https://downtowndougbrown.com",
+   "title": "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
+   "url": "https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/",
+   "published": "2026-12-06T23:35:11+00:00",
+   "basis": "full",
+   "brief_zh": "作者用 Claude Code 把两款廉价 USB Blaster 克隆的 CPLD 固件还原成了与出厂位流逐位相同的设计，证实它们都改自 GPL 的 ixo-jtag 项目，并认为这很可能违反了 GPL。",
+   "background_zh": "Downtown Doug Brown 两年前写过修复 Altera USB Blaster 克隆的文章：这些设备在 Linux 下有问题，他换用开源 CPLD 设计并修复一个读回延迟的 bug 后才正常。当时他怀疑原厂固件就是这个开源设计，但没能生成相同的位流，也觉得手工逆向太费时间，这次想借助 LLM 来验证。",
+   "conclusion_zh": "作者认为证据支持他此前的猜测，也倾向认定 Waveshare 和 AliExpress 厂商违反了 GPL。他还把 MAX 3000A 的熔丝图扩展成一个断断续续做了数月的研究项目，记录了整个 Altera MAX 3000 和 MAX 7000 系列 CPLD 的熔丝图，并在 GitHub 上放了一些针对 Altera jtagd 在 Linux 下问题的修复。",
+   "brief_en": "The author used Claude Code to rebuild the CPLD designs of two cheap USB Blaster clones, fuse for fuse, found that both derive from the GPL ixo-jtag project, and believes they probably violate the GPL.",
+   "background_en": "Downtown Doug Brown wrote two years ago about fixing Altera USB Blaster clones. The devices failed on Linux, and they worked only after he used an open-source CPLD design and fixed a readback delay bug. He suspected the stock firmware was that same design, but he could not produce an identical bitstream and judged manual reverse engineering too costly. This time he used an LLM to settle the question.",
+   "conclusion_en": "The author says the evidence supports his earlier suspicion, and he leans toward the view that Waveshare and the AliExpress seller violated the GPL. He also extended the MAX 3000A fuse map into a months-long research project that documents the fuse maps of the whole Altera MAX 3000 and MAX 7000 CPLD family, and he published some Linux jtagd fixes for Altera bugs on GitHub.",
+   "points_zh": [
+    "作者让 Claude 先摸清 EPM3064A 的熔丝图，再还原设计，用的是 Quartus II 13.0sp1。他给的提示是：手上有 Waveshare 和 AliExpress 两个克隆的 CPLD 读回文件，让它通过反复改设计、看位流变化来推断每个熔丝的含义，再反推出等价的 HDL。Claude 跑了大量设计，很快映射出熔丝含义，识别出 4 位状态机和带三态的 8 位数据总线，并认出这是 USB Blaster（文件名可能也给了线索）。作者让它多次自查，并对照 MAX 3000A 数据手册核对，它还发现了 Quartus 和手册似乎不一致的一处细节。",
+    "第一次得到的设计并不完全一致：位流有 90 个熔丝不同（共 30,682 个），Verilog 是由杂乱命名的原语堆成的，几乎不可读。作者随后把自己带有 CPLD 修复的 GitHub 仓库交给它参考，又提示了几次让它继续深挖。最终它发现源文件中条目的顺序会影响结果，经反复迭代和测试，做出了与两款克隆的出厂位流 100% 熔丝一致的版本。",
+    "还原结果显示两款设备都几乎肯定改自 ixo-jtag 项目，只做了很小的改动。Waveshare：引脚映射按自家 PCB 改了；状态枚举里 output_enable 和 set_WR_low 的顺序对调（逻辑不变）；.qsf 里把未用引脚设为三态输入。AliExpress 通用款：引脚映射改了；多引出了一个 B_OE 的反相副本到 CPLD 的 21 脚，但 PCB 上没有接到任何地方。用原 jtag_logic.vhd 加这些小改动和对应的 .qsf，就能在 Quartus II 13.0sp1 下生成与出厂完全相同的位流。",
+    "作者由此得出两个判断。第一，他之前的修复对这两款设备是正确的，现在有了证据。第二，除非两家厂商与 ixo-jtag 原作者有协议，他倾向认为它们违反了 GPL：原 jtag_logic.vhd 采用 GPL 2.0 或更新版本，他认为自己本应随设备收到许可证副本并能索取 CPLD 位流的源码。他觉得设计这么接近、连 Linux 兼容性 bug 也相同，很难相信是各自独立从头做出来的，并认为那些小改动可能是为了让位流看起来不同，但也说直接假设恶意并不公平。",
+    "作者对用 LLM 这件事有自己的保留。他承认有讽刺：这个 LLM 被认为是用大量开源代码训练的，而他用它做逆向才得出这个结论。他还问：如果让 Claude 从零设计一个 CPLD 版 USB Blaster，它可能训练过 GPL 代码，输出代码的许可证该怎么算？这会不会上法庭？现在是否已过了无法回头的点？这些他都没有给出答案。他之所以让 LLM 做，是因为这是枯燥、耗时的迭代过程，结果可验证，不用担心幻觉。"
+   ],
+   "points_en": [
+    "The author had Claude work out the EPM3064A fuse map and then rebuild the designs, using Quartus II 13.0sp1. His prompt gave it readbacks from the Waveshare and AliExpress CPLDs and asked it to infer what each fuse means by changing designs and watching the bitstream, then to produce equivalent HDL. Claude ran many designs through Quartus and mapped the fuses quickly. It identified a 4-bit state machine and an 8-bit tristate data bus, and it recognised a USB Blaster, perhaps helped by the file names. The author had it review its own work several times and check it against the MAX 3000A datasheet, and it found one detail where Quartus and the datasheet seem to disagree.",
+    "The first result was not identical. The bitstream differed by 90 fuses out of 30,682, and the Verilog was unreadable, built from unorganised primitives with poor names. The author then pointed it to his GitHub repo with the CPLD fix and prompted it several more times to look deeper. It found that the order of items in the source file mattered, and after more iteration and testing it produced versions that matched the stock bitstreams of both clones in 100% of fuses.",
+    "The recovered designs show that both devices derive almost certainly from the ixo-jtag project, with small changes. The Waveshare design changes the pin mappings to fit its PCB, swaps the order of output_enable and set_WR_low in the state enum with no change in logic, and sets unused pins as tri-stated inputs in the .qsf file. The generic AliExpress design changes the pin mappings and brings an inverted copy of B_OE out to pin 21, which is not routed anywhere on the PCB. With the original jtag_logic.vhd plus these tweaks and a matching .qsf, Quartus II 13.0sp1 yields bitstreams identical to the shipped ones.",
+    "The author draws two conclusions. First, his earlier fix was correct for both devices, and he now has proof. Second, unless the vendors have an agreement with the ixo-jtag author, he leans toward believing they violated the GPL. The original jtag_logic.vhd is licensed GPL 2.0 or newer, and he thinks he should have received a copy of the license and been able to request the CPLD source. He finds it hard to believe that two vendors independently arrived at such a close design with the same Linux bug. He suspects the tweaks were meant to make the bitstream differ, but says it is not fair to assume malicious intent at once.",
+    "The author has reservations about using an LLM. He sees irony in using a model trained on open-source code to reach this finding. He asks how he can be sure of the licensing if Claude designs a USB Blaster from scratch after training on GPL code, whether this will be tested in court, and whether it is too late given how widely AI is adopted. He gives no answers. He chose an LLM because the job was tedious and slow, and the results could be verified, so hallucination was not a worry."
+   ],
+   "topics": [
+    "reverse engineering",
+    "CPLD",
+    "GPL"
+   ]
+  },
+  {
+   "id": "6540d6687dba",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "There are 3 types of thinkers. Most productivity advice only works for one.",
+   "url": "https://www.joanwestenberg.com/p/there-are-3-types-of-thinkers-most",
+   "published": "2026-12-06T22:48:10+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为人的思考方式大致分为 Database、Library、Canvas 三类，多数生产力建议只适合 Database 型，找到自己的类型比硬套别人的方法更重要。",
+   "background_zh": "作者 Joan Westenberg 多年套用为自由发散型思维设计的创意和笔记系统，结果越用越乱，陷入长期的不堪重负，甚至抑郁。戒酒（至今七年）之后，他才有精力观察自己的大脑到底怎么运转，发现自己需要的是结构，而不是更多灵感火花。",
+   "conclusion_zh": "作者的立场是：先弄清自己属于哪种思考类型，再选与之匹配的方法，而不是照搬别人的流程。他认为这是理解自己大脑如何运转的第一步，可以避免在别人的做法上浪费时间。",
+   "brief_en": "The author argues that thinkers fall into three broad types, Database, Library and Canvas, that most productivity advice suits only the Database type, and that finding your own type matters more than copying someone else's method.",
+   "background_en": "Joan Westenberg spent about a decade using creativity and note-taking systems built for loose, freeform thinkers. They left him overwhelmed, doubting himself and eventually depressed. After he stopped drinking (seven years ago), he began to notice how his mind actually works and found that he needed structure, not more sparks.",
+   "conclusion_en": "The author's position is that you should first work out which type of thinker you are and then choose methods that fit, instead of following someone else's playbook. He presents this as a good first step to understanding how your brain works best.",
+   "points_zh": [
+    "思考方式可以分成三类，现实中每个人都是三者的混合，但通常明显偏向其中一种。Database 型喜欢分类、打标签、放进盒子，再决定下一步，举的例子是 Linnaeus。Library 型喜欢归档和建立索引，记住每条信息的出处和相关内容，举的例子是 Darwin（写出《物种起源》前做了二十多年笔记）和 Borges。Canvas 型喜欢在空白画布上找不寻常的模式和联系，边做边摸索，举的例子是 Picasso。达·芬奇被认为偏向 Canvas 与 Library 之间。作者说这些归类都是“大概如此”的推测，三类没有高下之分。",
+    "多数生产力建议出自 Database 型的人，所以其他两类用起来会失败，并容易误以为是自己有问题。Canvas 型人周日装好新系统，周三放弃，周五自责，但作者认为这并不是他们意志力差，只是没有发挥自己的长处。Library 型人只会把这些技巧收藏进“生产力”文件夹，之后不再翻看。反过来，Database 型人照搬 Canvas 或 Library 的方法，也会开始很多、坚持很少，整体感觉混乱。",
+    "三类人对“一个想法什么时候最值钱”的假设不同，这是系统失效的根源。Database 型认为归档好的想法三月和今天价值一样，追求一致性。Canvas 型认为想法当下最有价值，三周后就大幅贬值，追求热情，工作是一阵一阵的。Library 型认为想法的回报在很久之后，价值来自它与十年间积累的其他想法的连接，追求丰富，为将来的回报而积累。错配的例子包括：Canvas 型用 Library 方法，两个月看不到回报就放弃；Library 型用 Canvas 方法，会不满于必须马上行动而不能让想法沉淀；Database 型用 Canvas 方法，会抱怨热情带来的混乱。",
+    "笔记习惯可以帮你判断自己偏哪类。Database 型把笔记分进文件夹和子文件夹，找东西快，但一条笔记属于多个文件夹时只能选一个，会损失一些含义，他们爱用 PARA 这类框架，作者自称是这一类。Canvas 型把零散的笔记、图片、收据背面的字迹堆在一起，外人看着很乱，自己也常找不到，但偶尔两条笔记突然对上，就会产生新的洞见。Library 型用标签把笔记彼此连成网，可能多年没有产出，一旦见效就能对很多话题说“我读过相关的东西”并找出来。",
+    "针对每种类型，作者给出了不同的建议。Database 型：不要重构，想新建结构时先等两周；每周留一天无会议日；管理系统花的时间超过使用时，就把它缩减到一半；多与 Canvas 型的人交流。Canvas 型：立刻记录想法但不要整理，用笔记本、纯文本应用或走路时录音；每月留一大段思考时间；每个想法做完一个再开下一个。Library 型：给收集设定目标，例如全年三个最想回答的问题；每周输出文章或通讯；至少每年回顾一次已收藏的内容，找出其中的联系。",
+    "在工作和生意上，三类人适合卖不同的东西。Database 型适合卖框架，如课程、代码、方法和结构，并应雇用 Canvas 型的人。Canvas 型适合卖想法，如文章、艺术、品牌和发明，并应雇用 Database 型的人。Library 型适合卖筛选，如通讯、阅读清单、研究和评论，也应雇用 Database 型的人。AI agent 对三类人都有用：Canvas 型可以用来记录、分类和追踪，Library 型可以用来在几秒内搜索十年笔记，Database 型可以用来生成想法，也可以让为某一类设计的 agent 去做另一类的工作。如果三类比较均衡，就找出自己最喜欢哪一环（想点子、做完、收集），把其余的交给别人，否则会为了做喜欢的事而在讨厌的活里耗尽自己。"
+   ],
+   "points_en": [
+    "There are three types of thinkers. Everyone is a mix, but most people lean strongly toward one. Database thinkers sort, classify and tag, then decide next steps. The example given is Linnaeus. Library thinkers archive and index, and remember where each item came from and what relates to it. The examples are Darwin, who took notes for more than 20 years before writing On the Origin of Species, and Borges. Canvas thinkers look for unusual patterns and connections, and they need a blank canvas and permission to flounder. The example is Picasso. Leonardo da Vinci is said to sit between Canvas and Library. The author hedges these assignments with \"probably\" and says none of the types is better than the others.",
+    "Most productivity advice comes from Database minds, so the other two types often fail with it and blame themselves. A Canvas thinker installs a new system on Sunday, drops it by Wednesday and berates themselves by Friday. The author says this is not quitting but a failure to play to their strengths. A Library thinker bookmarks the tip in a Productivity folder and never returns to it. A Database thinker who follows advice meant for the other two types starts many things, finishes few and feels jumbled.",
+    "The three types make different assumptions about when an idea is most valuable, and mismatches cause the failures. A Database thinker assumes a properly filed idea holds its value in March and seeks consistency. A Canvas thinker assumes an idea is worth most right away and far less after three weeks, so they seek enthusiasm and work in bursts. A Library thinker assumes an idea pays off long after capture, through connections with many other ideas, so they seek abundance. Examples of mismatch: a Canvas thinker using Library methods quits after two months with no payoff, a Library thinker using Canvas methods resents having to act at once, and a Database thinker using Canvas methods complains about the chaos.",
+    "Note-taking habits hint at your type. Database note-takers sort notes into folders and find things fast. An item that fits several folders must go in only one, which loses some meaning. They like frameworks such as PARA, and the author says he is one of them. Canvas note-takers pile up scraps, images and sentence fragments that look chaotic to others. They often lose notes, but sometimes two notes click together into a new insight. Library note-takers tag and link notes into a web. Little may come of it for years, but later they can answer many topics with \"I've read something about this\" and find it.",
+    "The author gives different advice to each type. Database: do not restructure, and wait two weeks before building a new system. Keep one meeting-free day a week. Halve any system whose upkeep takes more time than its use. Network with Canvas people. Canvas: record ideas at once without organizing them, using a notebook, a plain text app or audio notes on walks. Reserve extended thinking time about once a month. Finish one project before starting another. Library: set a few burning questions, say three, for the year and collect only what helps answer them. Share weekly through a letter, post or newsletter. Revisit the collection at least once a year to find links.",
+    "The author also suggests what each type should sell. Database thinkers should sell frameworks such as classes, code, methods and structures, and hire Canvas thinkers. Canvas thinkers should sell ideas such as essays, art, brands and inventions, and hire Database thinkers. Library thinkers should sell curation such as newsletters, reading lists, research and reviews, and hire Database thinkers. AI agents can help any type: Canvas thinkers can use agents that record, sort and track, Library thinkers can use agents that search ten years of notes in seconds, and Database thinkers can use agents that generate ideas. An agent built for one type can also do the work of another. A person near the middle of the three should find which part they enjoy most (generating ideas, finishing them or collecting them) and hand the rest to others. Otherwise they burn out on work they hate in order to keep doing work they love."
+   ],
+   "topics": [
+    "productivity",
+    "note-taking",
+    "thinking styles"
+   ]
+  },
+  {
+   "id": "e9a5d0e989d3",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "published": "2026-12-06T21:40:29+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 介绍了 Datasette Apps：一种在 Datasette 内部运行的 HTML+JavaScript 应用，运行在沙箱里，可以受控地查询已挂载的数据库。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison presents Datasette Apps, which are HTML+JavaScript applications that run inside Datasette in a sandbox with controlled access to run queries against attached databases.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Datasette Apps 是存放在 Datasette 里的 HTML+JavaScript 应用，运行在沙箱中，只能以受控的方式对附加的数据库执行查询。作者在视频演示中用它基于 iNaturalist 的鹈鹕观察数据做了一个自定义仪表盘。更多细节在 datasette-apps 插件的 README 里。这是 Datasette Advent 系列的第 6 天。"
+   ],
+   "points_en": [
+    "Datasette Apps are HTML+JavaScript applications that live inside Datasette. They run in a sandbox that lets them run queries against attached databases in a controlled way. In a video demo, the author uses them to build a custom dashboard on iNaturalist pelican sightings data. More detail is in the datasette-apps plugin README. This post is Day 6 of Datasette Advent."
+   ],
+   "topics": [
+    "Datasette",
+    "web apps",
+    "sandboxing"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-08T03:07:42.195027+00:00"
+}
