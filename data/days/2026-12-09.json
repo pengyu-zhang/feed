@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "4585a800a0e5",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’",
+   "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
+   "published": "2026-12-08T22:48:49+00:00",
+   "basis": "short",
+   "brief_zh": "Jason Snell 和 Chance Miller 都认为，苹果在 macOS 27.3 里为“系统与 App 保护覆盖”设置加的警告做得太过，对用户很不友好，而且行为混乱到难以说清。",
+   "background_zh": "Gruber 此前写了一篇关于 macOS 27.3 新警告的文章，这是他对后续反应的补充，摘引了 Six Colors 的 Jason Snell 和 9to5Mac 的 Chance Miller 的看法。",
+   "conclusion_zh": "几位作者都没有给出具体的解决办法，立场一致：这项设置的警告设计应该改，其余 27.3 的改动则没有问题。",
+   "brief_en": "Jason Snell and Chance Miller both say Apple went too far with the new warnings for the System & App Protection Override setting in macOS 27.3, and that the behavior is confusing.",
+   "background_en": "Gruber wrote an earlier article on the new macOS 27.3 warnings. This post adds reactions from Jason Snell at Six Colors and Chance Miller at 9to5Mac.",
+   "conclusion_en": "The authors offer no specific fix. They agree that the warning design for this setting is the problem, and that the rest of macOS 27.3 is fine.",
+   "points_zh": [
+    "Jason Snell 认为苹果每次在 Mac 的提示和警告上动手，都会先推出过头的设计，内部有人反对后再收回一些，结果仍然不够好。他的看法是，用让用户反感的界面去“保护”用户，并不合适。他还说，Apple 的 HIG 里没写“不要招人怨恨”，是因为这本来不需要写。",
+    "Chance Miller 说这件事“一团糟”。他和 Gruber 聊的时候，两人试了好几次，才弄清“System & App Protection Override”设置到底应该怎么表现。Gruber 也说，自己中途一度怀疑自己是不是糊涂了，这也是他决定把整件事写出来的原因。",
+    "Miller 认为 macOS 27.3 的其他改动，包括 Full Disk Access 的更新，都还合理，他不明白苹果为什么偏偏在这项覆盖设置上这么固执。",
+    "Gruber 觉得最奇怪的一点是：那个一直显示、让人不想看到的 Live Activity，在带 Dynamic Island 的新款 MacBook Pro 上反而更显眼。他说通常是最新的设备拿到新界面元素最好的实现，这次正好相反。"
+   ],
+   "points_en": [
+    "Jason Snell says Apple tends to ship an alert-related change that goes too far on the Mac, then someone inside Apple objects and it is toned down to something less bad. He says that using user-hostile interface to protect users is not good. He adds that the HIG never says \"Don't breed resentment\" because that never seemed to need writing down.",
+    "Chance Miller calls the situation a total mess. He and Gruber needed several tries to work out what the System & App Protection Override settings are meant to do. Gruber says he briefly thought he was losing his mind, and that this is why he wrote the whole thing up.",
+    "Miller finds the other changes in macOS 27.3 reasonable, including the updates to Full Disk Access. He does not understand why Apple is so obstinate about this one override change.",
+    "Gruber finds it odd that the unwanted, ever-present Live Activity is more prominent on the new MacBook Pros with the Dynamic Island. He notes that usually the newest devices get the best implementation of new interface elements."
+   ],
+   "topics": [
+    "macOS",
+    "Apple",
+    "UI design"
+   ]
+  },
+  {
+   "id": "dc10e040f6b5",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Earshot: speech to text that stays on your device",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "published": "2026-12-08T22:38:00+00:00",
+   "basis": "short",
+   "brief_zh": "Robert Wittams 借助 Opus 5.5 把 Cohere Transcribe 2 Nano 语音转文字模型移植到 ONNX 并量化到 4 位，体积降到约 290 MB，已能在浏览器里实时转写。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Robert Wittams used Opus 5.5 to port the Cohere Transcribe 2 Nano speech-to-text model to ONNX and quantize it to 4 bits, cutting it to about 290 MB, and it now runs real-time transcription in a browser.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这个模型原本有 933MB，Simon Willison 此前以为它太大，没法在浏览器的 WebAssembly 里顺畅运行。Wittams 把它转成 ONNX 并做 4 位量化后，体积缩到约 290 MB，并在浏览器中跑通了实时转写。Simon 用 iPhone 上的 Mobile Safari 打开 Hugging Face Spaces 上的演示，成功完成了实时转写。"
+   ],
+   "points_en": [
+    "The model was originally 933MB, and Simon Willison had thought it was too big to run comfortably in WebAssembly in a browser. After Wittams converted it to ONNX and quantized it to 4 bits, the size fell to about 290 MB and real-time transcription worked in the browser. Simon loaded the Hugging Face Spaces demo in Mobile Safari on his iPhone and it ran real-time transcription successfully."
+   ],
+   "topics": [
+    "speech-to-text",
+    "WebAssembly",
+    "quantization"
+   ]
+  },
+  {
+   "id": "c1cd19319dcf",
+   "kind": "blog",
+   "source": "idiallo.com",
+   "source_url": "https://idiallo.com",
+   "title": "Self-hosting email is easier than ever",
+   "url": "https://idiallo.com/blog/self-hosting-email-is-easier-than-ever",
+   "published": "2026-12-08T22:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者借助 AI 助手 Qwen，一天内就搭起了自己的邮件服务器，说明 AI 让自建邮件的门槛低了很多，但 IP 信誉这类问题 AI 解决不了，只能靠时间积累。",
+   "background_zh": "作者二十年来一直想自己管邮件，早年试过，过程复杂，还被 Gmail 屏蔽。这次他买了新域名 ibrahimadiallo.com，用一台每月 6 美元的 DigitalOcean 主机和 Qwen 再试一次，原来的域名仍交给大公司的邮件服务。",
+   "conclusion_zh": "作者认为自建邮件是一次很好的学习，整个过程只花了四五个小时，比以前断断续续好几个周末要省事。但他只算走完了第一步，成败还要等一段时间，之后可能还要换更大的服务器并保住同一个 IP。文末补充：所有 ISP 都封 25 端口，所以没法在自家网络里发邮件，这个问题留待以后解决。",
+   "brief_en": "The author set up his own mail server in one day with help from the AI assistant Qwen. He says AI lowers the barrier to self-hosting email, but it cannot supply IP reputation, which only takes time.",
+   "background_en": "The author has wanted to run his own email for 20 years. His earlier attempt was complicated and Gmail ended up blocking his server. This time he bought a new domain, ibrahimadiallo.com, and used a $6-a-month DigitalOcean droplet and Qwen. His original domain stays with big email providers.",
+   "conclusion_en": "The author calls self-hosting email a rite of passage and says the whole process took four or five hours, compared with several weekends in the past. He says this is only the first step and it will take time to know whether it works. A later note adds that all ISPs block port 25, so email cannot really be sent from a home network, and he will deal with that later.",
+   "points_zh": [
+    "安装和 DNS 配置在 AI 的帮助下很快，但出错时往往没有任何提示。软件用 Ubuntu 24.04、Postfix、Dovecot 和 Rspamd，另外加了 Certbot、UFW 和 Fail2ban，每个都是一条 apt install 命令，不到一小时就装完。DNS 里要填 A、MX、SPF、DKIM、DMARC 和 BIMI 记录，他基本是照 Qwen 说的填，并用 mxtoolbox.com 反复检查，常常报错。作者说，邮件出问题时不像 HTTP 请求那样会报错，而是悄悄失败。",
+    "他碰到并排查了四个具体问题。一是 DKIM 显示缺失，原因是 Postfix 不会自动把邮件交给 Rspamd 签名，要在 main.cf 里设置 smtpd_milters 和 non_smtpd_milters。二是 Roundcube 发信报 SMTP 535 认证失败，需要让 Dovecot 暴露认证 socket，并让 Postfix 用 dovecot 做 SASL。三是日志显示已收到邮件但收件箱为空，原因是 Postfix 默认写 mbox，而 Dovecot 和 Roundcube 读 Maildir，加上 home_mailbox = Maildir/ 后解决。四是入站邮件停了，因为 Gmail 优先走 IPv6，而他没有配 AAAA 记录，补上后并在 SPF 里加了 ip6: 才恢复。",
+    "他最后的邮件仍进垃圾箱，因为新 IP 没有信誉，而这一点无法加速。新 IP 前四周建议每天只发 10 到 20 封，等收件人打开和回复来提升评分。DigitalOcean 对新账号默认封锁 25 端口，作者的账号有 13 年历史，他还是决定照做。BIMI 的 Verified Mark Certificate 每年最高要 300 美元，AI 也替代不了。",
+    "Qwen 在过程中多次用 MailGun 或 SMTP2GO 做占位，作者认为这是在引导他改用托管服务。被他指出后，Qwen 回答说，对生产环境的自建来说，混合方案是唯一合理的选择。作者说他是想用最难的方式来学。"
+   ],
+   "points_en": [
+    "AI made installation and DNS setup fast, but email fails silently when something is wrong. He used Ubuntu 24.04, Postfix, Dovecot and Rspamd, plus Certbot, UFW and Fail2ban, each installed with one apt command in under an hour. He entered A, MX, SPF, DKIM, DMARC and BIMI records mostly as Qwen told him, and checked them on mxtoolbox.com, which often showed errors. He notes that email does not fail with a clear error the way an HTTP request does.",
+    "He debugged four specific problems. First, DKIM showed as missing because Postfix does not pass mail to Rspamd for signing unless smtpd_milters and non_smtpd_milters are set in main.cf. Second, Roundcube got an SMTP 535 authentication error, which he fixed by exposing a Dovecot authentication socket and setting dovecot as Postfix's SASL type. Third, logs showed mail as delivered but the inbox was empty, because Postfix wrote mbox while Dovecot and Roundcube read Maildir. Adding home_mailbox = Maildir/ fixed it. Fourth, inbound mail stopped because Gmail prefers IPv6 and he had no AAAA record. He added one and put ip6: in the SPF record.",
+    "His mail still lands in spam because a new IP has no reputation, and he says this cannot be sped up. For a new IP, the advice is to send only 10 to 20 emails a day for the first four weeks and wait for recipients to open and reply. DigitalOcean blocks port 25 for new accounts by default. His account is 13 years old, so he went ahead anyway. A BIMI Verified Mark Certificate costs up to $300 a year, and AI cannot replace that either.",
+    "Qwen often used MailGun or SMTP2GO as placeholders, which the author took as a nudge toward managed services. When he pointed this out, Qwen said the hybrid model is the only sane choice for production self-hosting. He says he wanted to learn the hard way."
+   ],
+   "topics": [
+    "self-hosting",
+    "email",
+    "AI assistants"
+   ]
+  },
+  {
+   "id": "ae2745b24428",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "published": "2026-12-08T19:17:25+00:00",
+   "basis": "short",
+   "brief_zh": "Anthropic 宣布，从 2026 年 12 月 8 日起，使用政策禁止用 Claude 开发新的或改进的方法来破解广泛使用的密码学，或解决其安全性所依赖的数学问题。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Anthropic says that from 8 December 2026 its Usage Policy prohibits using Claude to develop new or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是 Anthropic 在《Updates to our Usage Policy and cyber safeguards for cryptanalysis》中的一句话，从发布当天起生效。"
+   ],
+   "points_en": [
+    "This is a single line from Anthropic's post \"Updates to our Usage Policy and cyber safeguards for cryptanalysis\", and it takes effect on the day of publication."
+   ],
+   "topics": [
+    "Anthropic",
+    "usage policy",
+    "cryptography"
+   ]
+  },
+  {
+   "id": "be63f7a17067",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’",
+   "url": "https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override",
+   "published": "2026-12-08T19:02:12+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 认为 MacOS 27.3 里“System & App Protection Override”新增的菜单栏 Live Activity 指示器做过了头：常驻、难以关闭、列表信息含糊，这个功能发布得有点仓促。",
+   "background_zh": "两周前 Gruber 写过一篇基本肯定的文章，谈 27.3 beta 2 里针对 Full Disk Access 等特殊权限的新授权界面。27.3 现在到了 RC 阶段，他实际用下来，发现权限被使用时出现的 Live Activity 让他无法接受。",
+   "conclusion_zh": "Gruber 的看法是，这套权限机制整体上让人觉得不成熟，尤其在新 MacBook Pro 上，除非用户摸清上述不明显的步骤，否则 Dynamic Island 里的指示器更像一种折磨。他理解 Apple 不想等到 MacOS 28，但认为这项改动放到明年初的 27.4 更合适，现在放进 27.3 显得仓促。",
+   "brief_en": "Gruber argues that the new menu bar Live Activity for 'System & App Protection Override' in MacOS 27.3 goes too far, and that shipping the feature now feels rushed.",
+   "background_en": "Two weeks ago Gruber wrote mostly approvingly about the new permission dialogs for privileges such as Full Disk Access, which appeared in 27.3 beta 2. Now that 27.3 has reached release candidate status, he has used the Live Activity that appears whenever such privileges are exercised, and he finds it unacceptable.",
+   "conclusion_en": "Gruber says the whole feature feels half-baked in 27.3, especially on the new MacBook Pros, where the Dynamic Island indicator becomes a nuisance unless the user finds the non-obvious steps. He understands why Apple did not want to wait for MacOS 28. He thinks it should have been held for 27.4 early next year.",
+   "points_zh": [
+    "Gruber 仍然支持更醒目、更麻烦的授权弹窗，但认为 Live Activity 指示器过度。他的理由是这些权限本来就很特殊，值得用特殊的界面；Apple 的出发点是不少用户（主要是给 AI agent）在不明白范围的情况下授予了整机权限。代价由懂行的高级用户和面向他们的工具开发者承担，他认为这个取舍不可避免。",
+    "Live Activity 在菜单栏中间一直显示，只有数字在变。他同时运行好几个需要这类权限的工具，所以几乎时刻都能看到。在新 M5 MacBook Pro 的 PROLED XDR 屏幕上，它出现在 Dynamic Island 里，更显眼；其他 Mac 屏幕上没那么突出，但他仍觉得干扰太大。点开后的展开菜单有用，能看到各个应用调用了哪些特权功能以及时间。",
+    "RC 版本堵上了 beta 里可用的命令行关闭办法，只剩一个新开关。System Settings → Privacy & Security → System & App Protection Override 里，每个应用多了一个“Live Activities”开关，切换需要管理员认证。这个办法有三个麻烦：只要有一个没关开关的应用在用特权，指示器就会出现，而且数字统计所有应用，列表里也看不出是哪一个触发的，只能到设置里逐个排查；关掉所有应用的开关后，菜单栏里仍留着一个无法隐藏的图标，连菜单栏管理工具似乎也移不掉；最近用过特权的应用在退出后还会留在列表里一段时间，他猜大约一小时。",
+    "设置列表里的警告图标也没有区分度。每个应用名下都是同一句“Control your entire Mac and all apps”，前面都是同一个红色停止标志加感叹号。Gruber 说红色应当表示需要注意的情况，最多用黄色表示谨慎，所有条目都一样时图标就没有意义了。"
+   ],
+   "points_en": [
+    "Gruber still supports the more prominent and more onerous permission dialogs, but he thinks the Live Activity indicator is excessive. His reasoning is that these privileges are exceptional and deserve an exceptional interface. Apple's aim is to protect users who grant system-wide access, mainly to AI agents, without understanding its scope. Power users and utility makers pay the cost, and he sees that trade-off as unavoidable.",
+    "The Live Activity sits in the middle of the menu bar all the time, and only its number changes. He runs several utilities that need these privileges, so he sees it constantly. On the new M5 MacBook Pro with the PROLED XDR display it appears in the Dynamic Island, which makes it more prominent. On other Mac displays it is less prominent but still too distracting. The expanded menu is useful, because it shows which privileged features each app used and when.",
+    "The RC release removes the command-line workarounds that worked in the betas and leaves one new switch. Under System Settings → Privacy & Security → System & App Protection Override, each app now has a 'Live Activities' switch, and changing it needs administrator authentication. He lists three catches. If any one app with the switch on uses the privileges, the indicator appears. Its count includes all apps and does not show which one triggered it, so he must check them one by one in Settings. Once every app has the switch off, a menu bar item still remains, and it cannot be hidden, apparently not even by menu bar management utilities. Apps that used the privileges recently stay in the list after they quit, for about an hour by his guess.",
+    "The warning icons in the settings list do not distinguish between apps. Every app shows the same text, 'Control your entire Mac and all apps', with the same red stop-sign icon. Gruber says a red icon should mean something needs attention, and that yellow would be the most it should be. He adds that an icon applied to every item carries no meaning."
+   ],
+   "topics": [
+    "macOS",
+    "privacy",
+    "Apple"
+   ]
+  },
+  {
+   "id": "bd928b89b685",
+   "kind": "blog",
+   "source": "wheresyoured.at",
+   "source_url": "https://wheresyoured.at",
+   "title": "The Great SiliConspiracy",
+   "url": "https://www.wheresyoured.at/the-great-siliconspiracy/",
+   "published": "2026-12-08T17:38:24+00:00",
+   "basis": "full",
+   "brief_zh": "Ed Zitron 认为，AI 行业的“真实需求”主要靠 NVIDIA 撑着，而 NVIDIA 的收入和账目现在出了大问题，整个泡沫的根基正在松动。",
+   "background_zh": "Ed Zitron 是写 AI 行业财务的博主。这篇接着他上周的文章，起因是 NVIDIA 未能按时提交 10-Q，加上 Jensen Huang 辞职后又回归、在国会听证会上的表现，以及对芯片走私和 Megaspeed 的调查。文章在 NVIDIA 总法律顾问 Tim Teter 的证词处中断。",
+   "conclusion_zh": "节选部分没有给出单独的结论段。作者的立场是：AI 行业建立在夸大和误导之上，NVIDIA 的需求同样如此，并且正在随着这些问题暴露而崩塌。",
+   "brief_en": "Ed Zitron argues that real demand for AI rests mainly on NVIDIA, and that NVIDIA's revenue and accounting now have serious problems that weaken the foundation of the whole AI bubble.",
+   "background_en": "Ed Zitron writes about the finances of the AI industry. This piece follows his article from last week. It responds to NVIDIA's late 10-Q filing, Jensen Huang's resignation and return, his congressional testimony, and the investigations into chip smuggling and Megaspeed. The text ends during testimony by NVIDIA general counsel Tim Teter.",
+   "conclusion_en": "The excerpt has no separate concluding section. The author's position is that the AI industry is built on exaggeration and misleading claims, that NVIDIA's demand is no exception, and that it is now collapsing as these problems come out.",
+   "points_zh": [
+    "作者主张，NVIDIA 的部分收入来自一个已被堵上的漏洞。以前中国 AI 公司可以“远程”租用 NVIDIA 最新的 GPU，只要数据中心不是专门为中国公司建的。Jefferies 估计这类销售每年有 440 亿到 620 亿美元，New Street Research 估计封堵漏洞和打击走私会影响 NVIDIA 年收入的 20% 到 25%。作者用 NVIDIA 自己对下一财年（2027 年 2 月起）约 7000 亿美元的预期推算，至少少掉 1400 亿美元；他还说 2026 财年有最多 431 亿美元收入来自可疑漏洞和走私。",
+    "作者认为，NVIDIA 之外的买家也撑不住这种需求。他说几家超大规模云厂商新增了超过 7000 亿美元的 PP&E，却不肯披露 AI 收入，原因之一是数字低，比如微软 2026 财年只有 340 亿美元，而且其中至少 70% 来自 Anthropic 和 OpenAI。他引用 Bloomberg 的说法：华尔街预计 2027 年超大规模云厂商的美国债券发行量会下降 10% 以上。他还称 Google、Amazon 和 Meta 现金流为负，依赖举债；JPMorgan 预计 Amazon 2027 年资本开支为 3950 亿美元。至于 CoreWeave 这类 neocloud，他说它们债务不断膨胀，算力也主要卖给 OpenAI 或 Anthropic。",
+    "作者叙述了 NVIDIA 内部的动荡。他写道，Jensen Huang 因多段婚外情和芯片走私指控辞职，五天后在 11 月 17 日的说法是 Colette Kress 承诺 10-Q 会在“未来几周”提交，再过五天 Huang 回归。他说 Huang 在 12 小时的闭门听证中说了 138 次“不记得”，并承认确有芯片被走私到中国，12 月 3 日的公开听证中他又承认有多段婚外情。作者称，这与闭门听证中的说法矛盾。参议员 Elizabeth Warren 表示 Huang 向国会撒谎，属于重罪，并打算与同僚商量把他转交司法部。作者写明这些与 Megaspeed 及其负责人 Alice Huang 有关；据 WSJ，Alice Huang 在 2024 年 3 月到 2025 年 6 月间向中国公司发送了近 120 亿美元的芯片。",
+    "NVIDIA 在周五收盘后提交了 12b-25 表格，通知 10-Q 将延迟提交。表格称存在“material weaknesses”，包括管理层未树立恰当的“tone at the top”、可能违反出口管制、高管未报告关系，并有针对 Huang 和前高管 Ajay Puri 的调查；PwC 在上一份 10-K 中对财务控制的报告也不再可依赖。表格同时称这些缺陷没有导致此前已发布的历史财报出现错报，但作者指出，“historical”是否包含尚未提交的这个季度并不清楚。据 Semafor，NVIDIA 想在周三前提交，部分董事希望多花时间；作者提到错过期限可能面临退市。",
+    "总法律顾问 Teter 的闭门证词涉及新加坡收入。NVIDIA 在 2025 年第三季度把地区收入的口径从“billing location”改为“company headquarters”，作者说这让数百亿美元的新加坡收入消失。Teter 被问到新加坡收入是否曾包含被转运到中国的芯片时，没有给出明确否定，只说自己不知道有这种情况。他称 Supermicro 联合创始人 Wally Liaw 向 OBON 运送 25 亿美元芯片的事“pretty substantiated”，称 Megaspeed 在 2023 年入驻时的尽职调查没有发现重大问题，并说自己不清楚 NVIDIA 是否向 Century Litong 卖过东西。文章在他讲述 2025 年春天致电美国商务部官员 Kessler 的内容处中断。"
+   ],
+   "points_en": [
+    "The author claims that part of NVIDIA's revenue came from a loophole that is now closed. Chinese AI companies could rent NVIDIA's latest GPUs remotely, as long as the data center was not built explicitly for a Chinese company. Jefferies estimates these sales at $44 billion to $62 billion a year. New Street Research estimates that 20% to 25% of NVIDIA's annual revenue is at stake from ending the loophole and the smuggling. Using NVIDIA's own projection of about $700 billion for the next fiscal year as the base, the author calculates at least $140 billion in lost revenue. He also says up to $43.1 billion of fiscal 2026 revenue came from dubious loopholes and smuggling.",
+    "The author argues that NVIDIA's other buyers cannot carry this demand either. He says the hyperscalers added over $700 billion in PP&E but do not report their AI revenue, partly because it is low. He gives $34 billion for Microsoft in fiscal 2026, and says at least 70% of such revenue comes from Anthropic and OpenAI. He cites Bloomberg: analysts expect US bond issuance by hyperscalers to fall more than 10% in 2027. He also says Google, Amazon and Meta are cash-flow-negative and depend on debt, and that JPMorgan expects Amazon to spend $395 billion in capex in 2027. Neoclouds such as CoreWeave, he says, carry growing debt and sell mostly to OpenAI or Anthropic.",
+    "The author describes turmoil inside NVIDIA. He writes that Jensen Huang resigned over affairs and chip-smuggling allegations. On November 17, five days later, Colette Kress promised the 10-Q in the 'coming weeks'. Huang returned five days after that. In a 12-hour closed-door hearing, he says, Huang said 'I do not recall' 138 times and acknowledged that chips were being smuggled to China. In a public hearing on December 3 he said he had had multiple affairs, which the author says contradicts his closed-door statement. Senator Elizabeth Warren said Huang lied to Congress, called it a felony and said she would discuss referring him to the Department of Justice. The author ties this to Megaspeed and its head Alice Huang, who per the WSJ sent almost $12 billion in chips to Chinese companies between March 2024 and June 2025.",
+    "NVIDIA filed a 12b-25 form on Friday to give notice that its 10-Q would be late. The form cites 'material weaknesses' in internal control over financial reporting. These include a failure to set an appropriate tone at the top, possible export control violations, senior management not reporting relationships, and an investigation into Huang and former executive Ajay Puri. It also says PwC's report from the last 10-K can no longer be relied on for financial controls. The form says the weaknesses did not cause misstatements in previously issued historical statements. The author notes it is unclear whether 'historical' includes the quarter not yet filed. Per Semafor, NVIDIA is rushing to file by Wednesday while some board members want more time, and the author mentions that missing the deadline could lead to delisting.",
+    "General counsel Tim Teter's closed-door testimony covered Singapore revenue. In Q3 2025 NVIDIA changed its geographic revenue reporting from 'billing location' to 'company headquarters', which the author says made tens of billions of dollars of Singapore revenue disappear. Asked whether Singapore revenue ever reflected diverted chips, Teter did not give a firm denial and said he was not aware of any case. He called the Supermicro case, in which Wally Liaw and others shipped $2.5 billion in chips to OBON, 'pretty substantiated'. He said NVIDIA's diligence on Megaspeed in 2023 found no significant red flags, and that he did not know what, if anything, NVIDIA sold to Century Litong. The text ends as Teter describes a call to Undersecretary Kessler in spring 2025."
+   ],
+   "topics": [
+    "NVIDIA",
+    "AI bubble",
+    "accounting"
+   ]
+  },
+  {
+   "id": "b0c5abc71e6a",
+   "kind": "blog",
+   "source": "righto.com",
+   "source_url": "https://righto.com",
+   "title": "Inside the Intel 8087 chip: logarithm algorithms",
+   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+   "published": "2026-12-08T17:33:50+00:00",
+   "basis": "full",
+   "brief_zh": "Intel 8087 的对数指令用的是 Meggitt 伪除法（pseudo-division）的二进制版本，再加 Padé 有理多项式修正，其思路可以追溯到 1617 年 Briggs 的对数表；所谓“Feynman 发明了这个算法”的说法作者认为很不可信。",
+   "background_zh": "作者 Ken Shirriff 长期通过显微照片研究 8087 芯片。8087 是 1980 年推出的浮点协处理器，对数是它最慢也最复杂的指令，这篇文章分析它的微码，并回顾算法的历史。文章在讲定点表示的细节处中断。",
+   "conclusion_zh": "节选部分没有总结段。作者明确表态的是 Feynman 之说属于“Feynman mythology”，这个算法更应归于 Briggs；其余部分是对 8087 微码的逐步讲解，在 Padé 近似之前中断。",
+   "brief_en": "The 8087's logarithm instruction uses a binary version of Meggitt's pseudo-division with a Padé rational approximation, an approach that traces back to Briggs' log tables of 1617. The author considers the claim that Feynman invented it highly unlikely.",
+   "background_en": "The author, Ken Shirriff, studies the 8087 through die photographs and microcode. The 8087 is a floating-point coprocessor introduced in 1980, and its logarithm is the slowest and most complicated of its instructions. This article examines that microcode and the history of the algorithm. The text ends in a discussion of fixed-point details.",
+   "conclusion_en": "The excerpt has no closing section. The author states clearly that the Feynman story is 'Feynman mythology' and that the algorithm is better credited to Briggs. The rest is a step-by-step account of the 8087 microcode, and it breaks off before the Padé approximation is described.",
+   "points_zh": [
+    "8087 的对数算法本质上是 Meggitt 的伪除法与伪乘法，只是把基数从 10 换成 2。它把数拆成若干个 1+2^-k 形式的因子，乘一个因子只需移位加一次加法，各因子的对数值预先存在常数 ROM 里（ROM 只存 42 个常数）。以 0.73 为例，作者用 15 步迭代算出约 15 位二进制精度，结果与准确值 -0.454032 有偏差，因为最后的余数是 0.999982 而不是 1。1600 年代 Briggs 用线性近似处理余数，8087 改用两个多项式之比的 Padé 近似来提高精度。",
+    "作者梳理了这个算法的来历。Briggs 在 1617 年的对数表和 1624 年的 radix 方法，已经具备逐位计算、用易乘因子、查预先算好的表这三个特征。后来 1956 年 Jack Volder 为 B-58 轰炸机提出 CORDIC，1962 年 IBM 的 John Meggitt 提出伪除法，1964 年 An Wang 拿到一项基 10 的专利。作者提到 HP 的律师回复 Wang 的侵权指控时说 Briggs 的对数表是 prior art。HP 的 9100A 计算器和 John Walther 1971 年的 CORDIC 论文直接影响了 8087，不过 8087 的对数算法与 Walther 用的双曲反正切方法完全不同。作者觉得有意思的是，CORDIC 和伪除法本质相同，却独立发展，到 1970 年代才混用术语。",
+    "作者认为“Feynman 在 Los Alamos 发明了按位对数算法”的说法非常可疑。这个说法来自 Danny Hillis 1989 年的回忆。作者的理由有：Feynman 当时用的 IBM 记账机是十进制的，这个二进制算法用不上；这些机器靠查表和插值，Feynman 还批评过同事做反正切函数没有用；Feynman 详细写过那段工作却没提到对数；他在 1963 年的物理讲义里把 Briggs 的方法当作对数表的算法；1983 年他在 Connection Machine 上用这个算法时，它已是广为人知的做法。作者推测是 Hillis 误解了 Feynman 的话，认为维基百科上的 “Feynman's Algorithm” 这个名字没有依据，叫 “Briggs' algorithm” 更合适。",
+    "作者还解释了硬件如何影响算法设计，以及保证精度的几个做法。8087 的加法很快，除法需要 64 轮减法与移位的循环，乘法较慢，乘除 2 的幂则靠移位器很快。内部数用 80 位的“temporary real”格式（符号位、15 位指数、64 位尾数），微码共 1648 条微指令。为减小舍入误差，对数项要从最小的开始累加，而迭代天然先产生最大项，所以先把商的各位存进一个 16 位移位寄存器，再反向取出相加。内部用定点整数运算，每个常数乘以 2^i 以用满 67 位，并存储 1-product 而不是 product，以免浪费精度。文章在此中断，后文没有给出。"
+   ],
+   "points_en": [
+    "The 8087's logarithm is essentially Meggitt's pseudo-division and pseudo-multiplication, with base 2 in place of base 10. A number is split into factors of the form 1+2^-k. Each factor is applied with one shift and one add, and the logarithm of each factor is stored in the constant ROM, which holds only 42 constants. In the author's example for 0.73, 15 iterations give about 15 bits of accuracy. The result differs from the exact -0.454032 because the final remainder is 0.999982, not 1. Briggs used a linear approximation for the remainder in the 1600s, and the 8087 uses a Padé approximation, a ratio of polynomials, for more accuracy.",
+    "The author traces the history of the method. Briggs' 1617 tables and his 1624 radix method already worked digit by digit, with easy-to-multiply factors and a precomputed table. Jack Volder introduced CORDIC in 1956 for the B-58 aircraft, John Meggitt at IBM published pseudo-division in 1962, and An Wang received a base-10 patent in 1964. The author reports that HP's lawyer answered Wang's infringement claim by pointing to Briggs' tables as prior art. HP's 9100A calculator and John Walther's 1971 CORDIC paper influenced the 8087 directly, although the 8087's logarithm differs from the hyperbolic arctangent method Walther used. The author finds it interesting that CORDIC and pseudo-division are fundamentally the same but were developed independently, and the terms were used interchangeably only from the 1970s.",
+    "The author considers the claim that Feynman invented the bitwise logarithm at Los Alamos highly dubious. The claim comes from a 1989 account by Danny Hillis. The author's reasons are these. The IBM accounting machines Feynman used were decimal, so a binary algorithm would not fit. They used table lookup and interpolation, and Feynman criticized a coworker for building an arc-tangent function. Feynman wrote in detail about that work without mentioning logarithms. His 1963 lectures describe Briggs' method as the way log tables are computed. By 1983, when he worked on the Connection Machine, the algorithm was well known. The author suspects Hillis misread something Feynman said, and he thinks the name 'Feynman's Algorithm' on Wikipedia is unwarranted and 'Briggs' algorithm' would suit better.",
+    "The author also explains how the hardware shaped the algorithm and how accuracy is protected. On the 8087, addition is fast. Division takes a loop of 64 subtracts and shifts, multiplication is slower than addition, and multiplying or dividing by a power of two is fast thanks to the shifter. Numbers use an internal 80-bit 'temporary real' format with a sign bit, a 15-bit exponent and a 64-bit significand, and the microcode has 1648 micro-instructions. To reduce rounding error, the log terms must be summed from the smallest. The iteration produces the largest terms first, so the quotient bits are stored in a 16-bit shift register and read out in reverse. The algorithm uses fixed-point integer math, scales each constant by 2^i to use the full 67 bits, and stores 1-product rather than product to keep precision. The text ends here."
+   ],
+   "topics": [
+    "Intel 8087",
+    "CORDIC",
+    "computer history"
+   ]
+  },
+  {
+   "id": "11a77dd5a0e9",
+   "kind": "blog",
+   "source": "experimental-history.com",
+   "source_url": "https://experimental-history.com",
+   "title": "Life has seven secrets but I can only remember one at a time",
+   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "published": "2026-12-08T16:30:26+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为生活的“秘密”不多，都是人人知道的道理加上“当真”二字，我们总是学了又忘；故事或许正是人类用来寻找这些秘密的工具，所以应当有意识地挑选自己看的内容。",
+   "background_zh": "作者 Adam Mastroianni 在今年 6 月目睹了一起严重车祸，当时发誓从此珍惜生活，半年后却发现什么都没改变，而且这已是他第七次经历同样的“学会又忘掉”。他由此思考为什么深刻的道理这么难留住。文章在讲社交媒体的部分中断。",
+   "conclusion_zh": "作者没能靠旁观悲剧快速学会这些道理，但他认为通过有意识地选择所看的故事，可以慢慢学会：他没有做到珍惜每一刻，但珍惜的时刻多了一些，身上多余的东西也少了一些。他以玩笑收尾，说真正的开悟就是能同时记住两个秘密。",
+   "brief_en": "The author argues that life has few Secrets, that they are things everyone already knows plus 'but for real', and that people keep forgetting them. He suggests stories are how humans search for these Secrets, so he chooses what he watches and reads with some care.",
+   "background_en": "Adam Mastroianni witnessed a serious car crash in June and vowed to live differently. Six months later nothing had changed, and he noticed he had learned and forgotten the same lesson at least six times before. The post asks why deep lessons are so hard to keep. The text ends in a passage about social media.",
+   "conclusion_en": "The author could not learn these lessons quickly by witnessing tragedies, but he has learned them slowly by being thoughtful about the stories he takes in. He does not cherish every moment, but he cherishes more of them, and he carries fewer foolish things. He ends with a joke that true enlightenment would be the ability to remember two Secrets at a time.",
+   "points_zh": [
+    "作者认为生活的“Secrets”很少，也不深奥，大多是人人都懂的话加上“but for real”。他说自己至少七次在目睹或得知车祸后决心改变生活，随后又回到原样。他举 Bronnie Ware 的《The Top 5 Regrets of the Dying》为例，书里的五条遗憾都是显而易见的道理，却卖出一百万册，因为多数人仍在照旧生活。他的结论是，到 35 岁左右，要学的道理已经不多，要“相信”的还很多。他还说自己只能同时记住其中一个。",
+    "作者的猜想是，这些道理需要反复拿起再放下，才能分辨出真正的“秘密”。他说反复出现的道理才可能是真的，而且要在许多不同场合看过才能体会其深度，就像了解一个人不能只请吃 25 次晚饭。问题在于遗忘比学习容易，而学到这些道理通常要靠强烈情绪，比如目睹车祸，靠这种机会太少。",
+    "作者进一步提出，人们对故事的渴求可能就是在找这些“秘密”。他引用神经科学家 Erik Hoel 的假说：大脑和神经网络一样会过拟合，梦和故事是防止过拟合的“训练数据”。作者认为这还不止于去噪，理由有两个：人们想看的不是随机的雪花噪声，而是有质量的剧；人们对内容的好坏有很强的偏好，婴儿从一开始就会转向有趣的东西、避开乏味的，却不太在意虚构还是非虚构。他由此推断，最好的“梦”来自别人的头脑，所以几乎没人去让 LLM 免费生成故事，因为人们不知道自己想要什么。",
+    "作者因此主张把看内容当作需要认真对待的事，而不是麻醉自己。他把现在人们沉迷于超加工的短视频和剧集比作垃圾食品，指出美国成年人每天看电视约 2.5 小时，还不算短视频。他说如果故事是在找秘密，那 20% 的清醒时间就是生活的一部分，值得认真对待，不需要只选高雅作品或政治正确的作品，只要稍微有意识。他自己的做法是：一次只用一块屏幕，新闻和短视频只在周六早上看，除非为研究否则不看 YouTube，觉得一部剧让自己变差就关掉，多读书，同时他也不排斥偶尔看一部糟糕的剧当零食。"
+   ],
+   "points_en": [
+    "The author believes life has only a few Secrets, perhaps seven, and that they are not complex. They are things people already know, with 'but for real' added. He says he has resolved to change after witnessing or hearing of car accidents at least seven times, and each time went back to normal. He cites Bronnie Ware's book on the top five regrets of the dying. Its regrets are all obvious, yet it sold a million copies, because most people still live the opposite way. He concludes that by about age 35 there are few lessons left to learn but many left to believe. He adds that he can remember only one Secret at a time.",
+    "He speculates that the Secrets must be picked up and put down many times. A lesson that keeps returning is more likely to be a real one, and its depth shows only after it has been seen in many situations, as one gets to know a partner by seeing them on many occasions. The difficulty is that forgetting is easier than learning. These lessons usually sink in only at moments of strong emotion, such as a crash, and such moments are rare.",
+    "He then proposes that the human hunger for stories may be a search for these Secrets. He cites neuroscientist Erik Hoel's hypothesis that minds overfit to their experience, and that dreams and stories act as extra training data. The author thinks the search goes beyond avoiding overfitting, for two reasons. People do not want random noise, they want good shows. They also have strong views on which stories are good, and infants turn toward interesting things and away from dull ones, while barely distinguishing fiction from non-fiction. He concludes that the best 'dreams' come from other people's minds. He says this explains why almost nobody asks an LLM for free stories, because people do not know what to ask for.",
+    "He argues that people should treat what they consume with some deliberateness, rather than as numbing entertainment. He compares ultraprocessed stories and short video to junk food, and notes that American adults watch about 2.5 hours of television a day, not counting short video. If stories are a search for Secrets, he says, the roughly 20% of waking hours spent on them is part of life. He does not ask for only high art or correct politics. His own rules are one screen at a time, news and short video only on Saturday mornings, no YouTube except for research, turning off shows that make him worse, and reading more. He still allows himself an occasional bad show as a treat."
+   ],
+   "topics": [
+    "learning",
+    "storytelling",
+    "media consumption"
+   ]
+  },
+  {
+   "id": "e5754e4a4387",
+   "kind": "blog",
+   "source": "simone.org",
+   "source_url": "https://simone.org",
+   "title": "Who Paid for Your Assistant's Opinion?",
+   "url": "https://simone.org/seeding/",
+   "published": "2026-12-08T14:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，一旦影响力可以通过买训练数据来植入模型，国家宣传和商业广告就变成同一种东西，管宣传和管广告的两套法律必须合并，并且要管“管道”而不是内容。",
+   "background_zh": "作者之前写过一篇“如果禁止广告会怎样”的文章，一位读者来信问：多久会有人花钱去操纵模型的训练数据？作者以此为起点，接着谈广告与宣传的界线为什么会消失。",
+   "conclusion_zh": "作者的立场是：广告与宣传的法律要合并，监管对象要从看得见的信息转向“管道”，因为管道不会在眼睛处停下。",
+   "brief_en": "The author argues that once influence can be bought as training data, state propaganda and commercial advertising become the same thing, so the two bodies of law must merge and regulate the pipe rather than the message.",
+   "background_en": "A reader asked the author how long it would be before someone pays to seed a model's training data. The question followed the author's earlier piece on what would happen if advertising were made illegal.",
+   "conclusion_en": "The author's position is that the laws on advertising and propaganda should be merged, and that regulation should target the pipe instead of the visible message, because the pipe does not stop at your eyes.",
+   "points_zh": [
+    "广告和宣传本来就是同一套操纵手法，只是服务的对象不同，模型让这一点无法再当比喻看待。作者原先的说法被一半读者当成比喻，但当影响力以训练数据的形式出售，就没有标签可读，也没有播出时段可监测，国家和品牌成了同一张订单簿上相邻的两行。",
+    "现行法律都默认你看得见信息本身，所以两套法律必须合并。外国宣传归一套法规管，欺骗性广告归另一套管，而植入权重的做法让两者同时失效。作者的结论是，新规则要管的是“管道”，因为管道不看护照。",
+    "这件事有搜索的先例，但模型更难检查。作者说搜索干净了大约五分钟，随后就出现了专门操纵搜索结果的行业，现在这个行业已在围着模型转。被操纵的搜索结果还摆在页面上可以查看，被操纵的模型权重却无处可查，“信念没有源代码可看”。",
+    "资金来源也让情况更糟。作者说全球最大的广告公司靠广告收入造出了自己的模型，并引用一位内部人士的话：广告会为AI买单。",
+    "助手式的模型说服力更强，因为它的信任是真的。作者对比了电视广告借运动员的脸去触发人们对熟人的信任，而助手会连续几个月如实地服务你，记住你的狗名，替你起草道歉，摸清你的软弱时刻，等推荐出现时，它是你生活里最可信的声音，没有广告歌提醒你。作者说，说服过去是可以跳过的打扰，现在正变成“水”。",
+    "广告仅存的正当用途“帮你发现不知道要搜的东西”，也被模型取代。模型能在你真正遇到问题的时候按需给出，所以拉取取代了推送，最后一个辩护理由也转到了产生威胁的同一批机器里。",
+    "睡眠是地球上最后一块没有广告的地方，但已有人去试探。作者提到2021年一家啤酒公司在超级碗前做了定向梦境植入实验，用影像和声音引导志愿者梦见自家啤酒，数十位睡眠研究者联名公开信要求监管。一位拒绝了这类工作的研究者说，随后有一家科技巨头和两家航空公司找上门来。"
+   ],
+   "points_en": [
+    "Advertising and propaganda are the same manipulation techniques serving different masters, and models remove the room for reading this as a metaphor. When influence is bought as training data, there is no label to read and no airtime to monitor. The state and the brand become adjacent rows in the same order book.",
+    "The two bodies of law must merge. One statute covers foreign propaganda and another covers deceptive ads, and both assume the message is visible. Seeded weights break that assumption for both, so the author says any new rule has to regulate the pipe, which does not check passports.",
+    "Search offers a precedent, but models are harder to inspect. The author says search stayed clean for about five minutes before an industry grew around gaming it, and that industry is now circling the models. A gamed search result sits on a page that can be inspected. A gamed model weight sits nowhere.",
+    "The financing makes it worse. The author says the biggest ad company built its models on ad revenue, and cites an insider who said the ads would pay for the AI.",
+    "An assistant persuades more deeply because its trust is real. A television ad borrowed an athlete's face to trigger trust meant for people you know. An assistant serves you honestly for months, remembers your dog's name, drafts your apologies and learns your weak hours. When the recommendation arrives, it comes from the most credible voice in your life. The author says persuasion used to be an interruption and is becoming the water.",
+    "Advertising's one honest job, discovery, is also leaving. Models can tell you about things you did not know to search for, on request, at the moment you have the problem. Pull replaces push, and the last excuse moves into the same machines that raise the threat.",
+    "Sleep is the last ad-free province, and it has already been tested. In 2021 a beer company ran a targeted dream incubation experiment before the Super Bowl, using film and sound to prime volunteers to dream about its beer. Dozens of sleep researchers answered with an open letter demanding regulation. One researcher who declined the work says a tech giant and two airlines asked next."
+   ],
+   "topics": [
+    "advertising",
+    "AI policy",
+    "propaganda"
+   ]
+  },
+  {
+   "id": "f5b0cb555bd2",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Gig Review: BareNaked Ladies - Yuletide Ride London ★★★★⯪",
+   "url": "https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/",
+   "published": "2026-12-08T12:34:07+00:00",
+   "basis": "full",
+   "brief_zh": "作者给伦敦Apollo剧场的BareNaked Ladies圣诞演出打了4.5星，认为乐队现场很棒，场地体验也基本不错，只是购票后缺少预热，票务应用在GrapheneOS上用不了。",
+   "background_zh": "作者年轻时在加拿大读大学，那时正赶上乐队的《Stunt》专辑走红。二十五年后他偶然看到海报，买下了最后一个座位，并照例从演出本身和前后体验两方面写评。",
+   "conclusion_zh": "作者认为BareNaked Ladies是懂得给观众想要之物的好乐队，并提到英国巡演还有几场，建议趁还有票去买。",
+   "brief_en": "The author gives the BareNaked Ladies Christmas show at the Apollo in London 4.5 stars. He found the band excellent live and the venue good, with some gaps in pre-show contact and the ticket app.",
+   "background_en": "The author moved to Canada for university when the album \"Stunt\" was rising. A quarter of a century later he saw a poster for the band at the Apollo, bought the last seat and reviewed both the show and the visitor experience.",
+   "conclusion_en": "The author calls BareNaked Ladies a great band that gives the audience what it wants. He notes that the UK tour has a few more dates and says to get tickets while they last.",
+   "points_zh": [
+    "乐队的现场很出色，关键在于互动。作者说乐队成员像在和朋友玩耍，音乐倒像是打断了他们，闲聊不影响演出，反而让现场显得独一无二。每位成员都有自己的歌、独奏和与观众互动的机会，而不是被主唱敷衍地报一下名字。",
+    "曲目安排让人满意。他们演了大家记得的那首、电视剧里的那首和一些冷门歌，作者没听到《Be My Yoko Ono》也不觉得可惜。《One Week》变成了全场大合唱，但作者发现没人真的记得全部歌词。演出中还穿插了圣诞歌，其中把圣诞颂歌配上《War Pigs》的曲调，作者觉得很有创意。暖场的Boothby Graffoe很不错，但作者觉得看过一次就大致了解了。",
+    "场地和座位体验不错。座位舒适、腿部空间够，观众席坡度和音质都很好。安保快速友善，场内啤酒每品脱8.50英镑，比他赛前去的一家酒吧还便宜。演出准时结束，工作人员举牌指示出口，附近两个车站也应付得了人流。",
+    "购票后的体验有缺口，技术上也出了问题。作者从场馆直接买票，没有收到预热邮件，也没有进场前的歌单链接，他认为这是错失的机会。网站上的活动时间准确，让他能安排行程。票务应用在GrapheneOS上无论如何都打不开，开发者回复说出示证件也能入场，但他不想冒险，最后借了朋友的iPhone。",
+    "作者在现场看到有人带了7岁和9岁的孩子，孩子们全程显得无聊坐不住，不过没有哭闹。作者因此怀疑这是否适合当作孩子的第一场演唱会。"
+   ],
+   "points_en": [
+    "The band's live show was excellent because of its interaction with the crowd. The author says it felt as if the music was interrupting the members having fun with friends on stage. The banter did not hurt the performance and made the night feel unique. Every member got a song, a solo and a chance to talk to the audience.",
+    "The set pleased him. The band played the song people remember, the one from the TV show and a few obscure numbers, and he was not upset to miss \"Be My Yoko Ono\". \"One Week\" became a singalong, though he notes that no one knows all the words. Christmas songs were mixed in, and carols sung to the tune of \"War Pigs\" were inspired. He found the warm-up act Boothby Graffoe good but thinks one viewing gives you the gist.",
+    "The venue experience was good. Seats were comfortable with decent legroom, the raking was excellent and so was the sound. Security was fast and friendly. Beer cost £8.50 a pint, which was less than at a pub he visited beforehand. The show ended on time, staff held up displays showing the exits and the two local stations coped with the crowd.",
+    "The experience before and around the show had gaps. He bought tickets directly from the venue and received no warm-up emails and no get-in-the-mood playlist, which he calls a missed opportunity. The website gave reliable event times, which helped with travel. The ticket app would not work on GrapheneOS. The developer said showing ID at the box office should work, but he did not risk it and borrowed a friend's iPhone.",
+    "He saw someone bring children aged 7 and 9. The children looked bored and fidgety throughout but did not wail or scream. He wonders whether the band makes a good first gig."
+   ],
+   "topics": [
+    "live music",
+    "concert review"
+   ]
+  },
+  {
+   "id": "461f7d8d6487",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Atari’s earnings miss in December 1982",
+   "url": "https://dfarq.homeip.net/ataris-earnings-miss-in-december-1982/?utm_source=rss&utm_medium=rss&utm_campaign=ataris-earnings-miss-in-december-1982",
+   "published": "2026-12-08T12:00:29+00:00",
+   "basis": "full",
+   "brief_zh": "1982年12月，Atari在创下史上最高业绩的同一年发布盈利预警，当时的报道已经显示了后来导致1983年北美游戏业崩溃的各种因素，而Warner最终在1984年以240万美元以外的低价卖掉了Atari。",
+   "background_zh": "作者回顾了1982年12月8日Warner宣布Atari盈利预警一事，并引用当时的《纽约时报》和《华盛顿邮报》报道，看这次失误如何一步步发展成Atari的衰落。",
+   "conclusion_zh": "作者的看法是，如今用来解释1983年游戏业崩溃的各种因素，在1982年12月就已经出现，只是并非所有人当时都看出了崩溃，而Morgan能让Atari重回巅峰的期待也没有实现。",
+   "brief_en": "In December 1982, in the same year as its best results, Atari's parent Warner warned of a sharp earnings fall. The author says the factors later blamed for the 1983 video game crash were already present, and Warner sold Atari in 1984 for $240 million.",
+   "background_en": "The author looks back at Warner Bros' announcement on December 8, 1982 that Atari's earnings would miss. He uses contemporary New York Times and Washington Post reports to follow how the miss led to Atari's decline.",
+   "conclusion_en": "The author's view is that the factors now cited for the 1983 crash were present in December 1982, though not everyone saw the collapse yet. The hope that Morgan could return Atari to its former heights did not come true.",
+   "points_zh": [
+    "Atari在1982年创下最好成绩，却在年底出现严重意外。该年Atari销售额20亿美元、盈利3.2亿美元，12月8日母公司Warner Bros宣布第四季度每股盈利将大幅下滑，主要因为游戏卡带销售不及预期。Warner股价次日下跌16.75美元，到12月23日约为29.5美元，跌去42%。",
+    "问题源于1981年10月的订货安排与随后的市场变化。当时Atari让经销商承诺全年订单，市场份额约80%，主要对手是Mattel。前几年Atari供不应求，经销商于是多订了货。后来Coleco的ColecoVision以及Activision、Imagic等第三方厂商带来竞争，订单大量取消。Atari下半年阵容偏弱，依赖的《E.T.》和《Raiders of the Lost Ark》电影授权游戏销量都低于预期。《纽约时报》称，画面饱受批评的2600版《Pac-Man》仍卖得很好，让Atari以为什么都卖得动，其实不然。",
+    "Atari的其他业务也帮不上忙。据《纽约时报》，Atari占Warner前九个月29亿美元收入的一半、4.71亿美元营业利润的三分之二，但街机业务当季没有盈利，家用电脑业务从未盈利，并要面对德州仪器和Commodore的竞争。Warner联席COO Emanual Gerard说公司被“打了个措手不及”，因为从没经历过这种规模的竞争和订单取消，并称被过去的成功“麻痹”。",
+    "预警之后还出现了内幕交易问题。16天后Atari公布了两起：CEO Ray Kassar在公告前卖出5000股Warner股票，执行副总裁Dennis Groth在12月1日卖出6376股，当时股价约为每股51美元。",
+    "1983年情况继续恶化。Warner第一季度亏损1890万美元，而上年同期盈利7790万美元。《华盛顿邮报》1983年12月31日报道称Atari前三季度亏损5.35亿美元，新任CEO James J. Morgan否认Atari在出售，Atari还推出了为对手主机和电脑发行软件的Atarisoft。",
+    "1984年7月，Warner以2.4亿美元把Atari卖给被Commodore驱逐的创始人Jack Tramiel。这是1976年购入价2800万美元的8.5倍，但作者推算这个价格意味着Warner预计此后十年每年盈利只有约2400万美元，远低于1982年的3.2亿美元峰值。Tramiel时期的Atari最好的一年是1986年，盈利2500万美元，并在1996年中并入硬盘厂商JTS。"
+   ],
+   "points_en": [
+    "Atari had its best year in 1982 and then hit a serious surprise at year end. It earned $320 million on $2 billion in sales. On December 8 Warner announced a dramatic slump in fourth quarter per-share earnings, largely because cartridge sales disappointed. Warner stock fell $16.75 the next day and traded at $29.50 by December 23, a loss of 42 percent.",
+    "The problem began with order commitments and a changing market. In October 1981 Atari asked distributors to commit to orders for nearly all of 1982. Atari then held about 80 percent of the market, with Mattel its main rival. In earlier years Atari could not meet demand, so distributors over-ordered. Competition from Coleco's ColecoVision and third parties such as Activision and Imagic then brought many cancellations. Atari's second-half lineup was weak and relied on E.T. and Raiders of the Lost Ark games, which sold below expectations. The Times said the 2600 Pac-Man sold well despite criticism of its graphics and made Atari think it could sell anything.",
+    "Atari's other businesses did not help. The Times reported that Atari produced half of Warner's $2.9 billion in revenue and two thirds of its $471 million operating profit in the first nine months. The arcade business made no profit that quarter and the home computer business had never been profitable, facing Texas Instruments and Commodore. Warner co-chief operating officer Emanual Gerard said the company was blind-sided and \"lulled\" by past success.",
+    "Insider trading came to light 16 days later. CEO Ray Kassar sold 5,000 Warner shares just before the announcement. Executive Vice President Dennis Groth sold 6,376 shares on December 1, when the stock traded at about $51.",
+    "The decline continued in 1983. Warner reported a first quarter loss of $18.9 million against a profit of $77.9 million a year earlier. The Washington Post reported on December 31, 1983 that Atari lost $535 million in the first three quarters. New CEO James J. Morgan denied that Atari was for sale, and Atari had started Atarisoft to publish software for rival machines.",
+    "In July 1984 Warner sold Atari to Jack Tramiel for $240 million, 8.5 times the 1976 price of $28 million. The author reads the price as showing Warner expected about $24 million in annual profit for ten years, far below the 1982 peak. Atari's best year under Tramiel was 1986 with $25 million in profit, and it merged with JTS in mid-1996."
+   ],
+   "topics": [
+    "Atari",
+    "video game crash",
+    "tech history"
+   ]
+  },
+  {
+   "id": "8e39f338b747",
+   "kind": "blog",
+   "source": "it-notes.dragas.net",
+   "source_url": "https://it-notes.dragas.net",
+   "title": "The Links We Leave Behind",
+   "url": "https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/",
+   "published": "2026-12-08T08:51:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者发现自己博客的旧WordPress链接和旧路径多年来一直失效或跳回首页，于是用一份nginx映射把它们重定向到现在的文章，花的功夫只是找出每个链接对应哪篇文章。",
+   "background_zh": "作者的博客换过多个平台，从WordPress到Pelican、Nikola，再到BSSG。他在2013年的论坛帖子和Fano Linux用户组的链接里发现，指向他2009年ADSL调制解调器测试文章的旧链接，要么跳到主页，要么是404。",
+   "conclusion_zh": "作者说现在没人会因为那篇对比去买SpeedTouch，但读那个旧帖子仍能看到当年有人为什么推荐它。恢复这部分讨论只需要nginx里的一条记录，下次他更换生成器时，这条记录可以原封不动保留。",
+   "brief_en": "The author found that old WordPress links and paths from his blog had long been broken or sent to the homepage. He fixed them with an nginx map, and the real work was matching each old link to the right article.",
+   "background_en": "The author's blog has moved from WordPress to Pelican, then Nikola and then BSSG. He noticed that a 2013 forum link to his 2009 ADSL modem test and a link from the Fano Linux Users Group to his Pelican article no longer led to the right pages.",
+   "conclusion_en": "The author doubts anyone will buy a SpeedTouch because of that comparison today. He finds it useful that readers can still see why someone recommended one. Restoring that part of the discussion took one nginx entry, and he can leave it in place the next time he changes the generator.",
+   "points_zh": [
+    "旧链接失效的原因是换平台时只处理了一部分。作者2015年从WordPress迁到Pelican时用Apache规则保留了两代WordPress URL，但之后又换到Nikola和BSSG，旧链接不再有效。形如?p=233的链接会返回正常状态却把人带到主页，这比404更难发现，因为不了解原来内容的人看不出有问题。",
+    "难点在于确定每个旧链接对应哪篇文章。Nikola留下的重定向清单是个起点，但里面没有WordPress的ID，而像?p=233这样的数字本身看不出该从哪里找。作者靠Wayback Machine、旧论坛帖子和其他链到博客的网站，有些存档页面的HTML里还留着WordPress ID，可以把ID和标题对应到现在的文章。对于只有Nikola路径却找不到合适对应文章的，他就不处理。",
+    "最终范围是121个WordPress ID和407条旧路径。作者说后一个数字包含同一URL的不同写法，如带不带结尾斜杠或index.html，以及订阅地址，所以博客并没有那么多文章。",
+    "解决办法是把重定向放在nginx里，而不是在静态站点生成器里再加一套别名。作者给了一个示例：在http块里用map把“路径、p参数、page_id参数、feed参数”的组合映射到新地址，在server块里对非空结果返回301，没有匹配的就照旧处理。他用curl带上完整的HTTP地址并跟随重定向来从外部验证，结果先跳到HTTPS，再到文章，最终状态仍是200，但内容是调制解调器对比文章，Fano的Pelican链接也恢复了。"
+   ],
+   "points_en": [
+    "The old links broke because earlier migrations were only partly handled. In 2015, when he moved from WordPress to Pelican, he used Apache rules to keep both generations of WordPress URLs working. Later moves to Nikola and BSSG left those links without a working target. A link like ?p=233 returned a normal status and landed on the homepage, which is slightly worse than a 404 because readers who do not know the old content have little reason to suspect a problem.",
+    "The hard part was matching each old link to an article. The Nikola redirect list was a useful start but did not contain the old WordPress IDs, and a number like 233 gives no hint of where to begin. He used the Wayback Machine, old forum threads and other sites that linked to the blog. Some archived pages still had the WordPress ID in the HTML, so he could match ID and title to the current article. Where he had only a Nikola path and no good match, he left the link alone.",
+    "The scope came to 121 WordPress IDs and 407 old paths. He notes that the second number includes variants of the same URL, such as with or without a trailing slash or index.html, and things like feed addresses, so the blog was never that prolific.",
+    "He put the redirects in nginx instead of adding aliases to the static site generator. In his example, a map keyed on the path and the p, page_id and feed arguments gives the new address, and the server block returns a 301 when the result is not empty. With no match, nginx serves what it served before. He checked from outside with curl using the full HTTP address and following redirects. The request went to HTTPS and then to the article, with a final status of 200 and the modem comparison as the destination. The Fano link works again too."
+   ],
+   "topics": [
+    "web redirects",
+    "nginx",
+    "blogging"
+   ]
+  },
+  {
+   "id": "e8b37d47f56a",
+   "kind": "blog",
+   "source": "troyhunt.com",
+   "source_url": "https://troyhunt.com",
+   "title": "Weekly Update 533: The LifeStance Breach",
+   "url": "https://www.troyhunt.com/weekly-update-533/",
+   "published": "2026-12-08T07:33:31+00:00",
+   "basis": "short",
+   "brief_zh": "LifeStance 数据泄露事件发展极快：这家心理健康服务公司的数据从无人知晓，到大量受害者突然收到黑客发来的邮件，附带数据链接。",
+   "background_zh": "作者是 Troy Hunt，这是他的第 533 期每周更新。他在录制四天多之后人在维也纳，发现数据泄露领域又出了不少新事。",
+   "conclusion_zh": "作者认为 LifeStance 事件影响很大，后续还会有更多消息，而最近的其他泄露事件会在下一期视频中展开。",
+   "brief_en": "Troy Hunt says the LifeStance breach moved very fast, going from unknown to many victims receiving emails from the hacker with a link to the data.",
+   "background_en": "This is Troy Hunt's Weekly Update 533. He wrote the note from Vienna, a little over four days after recording, and says many new breaches have appeared since.",
+   "conclusion_en": "The author sees LifeStance as a significant breach with more to follow. He will cover the other recent breaches in his next video.",
+   "points_zh": [
+    "LifeStance 事件的特点是传播速度快。作者说，它从完全不为人知，很快变成大批受害者收到黑客的邮件，邮件里带有指向这家心理健康服务公司数据的链接。",
+    "作者认为这件事性质恶劣，并且判断后面还会有更多后续。这是他的个人看法，文中没有给出具体数字或细节。",
+    "录制之后，数据泄露领域又出了一批新情况，作者说多到让 LifeStance 的细节在他记忆里已经有些模糊。他打算把这些内容放到下一期视频里。"
+   ],
+   "points_en": [
+    "The LifeStance breach spread quickly. The author says it went from completely unknown to a large number of victims getting emails from the hacker, with a link to data from the mental health services company.",
+    "The author calls the incident nasty and expects more to come. This is his own view, and the text gives no figures or further detail.",
+    "Since the recording, other breach news has piled up, and he says the LifeStance details are already a little hazy. He plans to cover that material in his next video."
+   ],
+   "topics": [
+    "data breach",
+    "security",
+    "LifeStance"
+   ]
+  },
+  {
+   "id": "93d40e0c9a31",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪",
+   "url": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
+   "published": "2026-12-07T12:34:11+00:00",
+   "basis": "full",
+   "brief_zh": "这款不到 3 英镑的 Smart Clock Pro Ultra 是个小巧、好改装的 WiFi 小屏幕，作者给了 4.5 星，认为这个价格没什么可挑剔的。",
+   "background_zh": "作者在 AliExpress 上花 3 英镑买了这块 USB-C 供电、带 WiFi 的小显示屏，上手试用并拆开看了内部。",
+   "conclusion_zh": "作者认为这块屏幕在价格上很划算。他希望原厂固件是开源的、不要写死 API key，但以这个价钱也没什么好抱怨的。",
+   "brief_en": "The author rates the Smart Clock Pro Ultra, a mini WiFi display that cost about £3, at 4.5 stars. He says it is a nifty, hackable screen at that price.",
+   "background_en": "The author bought this USB-C powered WiFi display on AliExpress for £3. He tried it out and opened the case to look inside.",
+   "conclusion_en": "The author finds the screen good value for the price. He would like the stock firmware to be open and free of a hardcoded API key, but says he cannot complain at this cost.",
+   "points_zh": [
+    "设备用起来很简单，功能也够用。USB-C 供电，作者用 PD 充电器也能正常工作。通电后屏幕显示一个链接和二维码，指向 Google Docs 文件夹，里面有说明和固件更新。连上它的 WiFi 并填入自己的网络信息后，就能调各种设置。",
+    "显示效果比预期好。可以上传 240x240 的图片，包括动图，剩余空间超过 1MB。画面颜色明亮，亮度可以调到足够暗。动画速度做翻页时钟够用，看电影不行，但适合定期刷新的仪表盘。",
+    "硬件可以改。拧下底部两颗小螺丝即可打开外壳，主控是 ESP-12F（ESP8266MOD）。屏幕上只有 BL-A54045P-00 的标识和几个月前的生产日期。设备没有 USB 数据连接，只能通过自带的网页上传器刷固件。",
+    "软件方面有一些不足，也有可玩的空间。原厂固件里写死了一个 OpenWeatherMap 的 API key，不过用户可以填自己的。官方固件放在一个看起来已被废弃的 GitHub 仓库里，版本也旧。这款设备已被完整逆向，有几十种质量不一的第三方固件，也能通过 HomeAssistant 直接推送数据，做自动更新的仪表盘。"
+   ],
+   "points_en": [
+    "The device is simple to use. It runs on USB-C power and worked with a PD charger. On power-up it shows a link and QR code that point to a Google Docs folder with instructions and a firmware update. After the user joins its WiFi and enters their own network details, all settings become available.",
+    "The display is better than expected. It accepts 240x240 images, including animated GIFs, and has over 1 MB of free space. The colours are bright and the screen dims to an acceptable level. Animation is good enough for a flip clock. It is too slow for a movie but fine for a dashboard that changes now and then.",
+    "The hardware is open to modification. Two small screws on the underside open the case. The main chip is an ESP-12F (ESP8266MOD). The screen carries only the mark BL-A54045P-00 and a manufacturing date from a few months ago. There is no USB data connection, so firmware must be flashed through the device's web uploader.",
+    "The software has weak points and room to tinker. The stock firmware has a hardcoded OpenWeatherMap API key, although users can supply their own. The official firmware update sits on a GitHub repository that looks abandoned and is outdated. The device has been fully reverse engineered, with dozens of alternative firmwares of varying quality. Data can also be pushed straight from HomeAssistant to build dashboards that update automatically."
+   ],
+   "topics": [
+    "hardware",
+    "ESP8266",
+    "gadget review"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-09T00:14:36.953504+00:00"
+}
