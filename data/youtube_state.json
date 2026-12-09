@@ -1,40 +1,6 @@
 {
- "last_run": "2026-12-08T03:10:29.126522+00:00",
- "waiting": {
-  "uI5Jzixhjno": {
-   "video_id": "uI5Jzixhjno",
-   "title": "机器人ChatGPT时刻或在3年内到来​ | 英伟达 | 机器人 | 物理AI | 人形机器人 | 世界模型 | VLA | 具身智能 | 仿真 | 灵巧操作",
-   "url": "https://www.youtube.com/watch?v=uI5Jzixhjno",
-   "published": "2026-12-07T12:00:24+00:00",
-   "description": "英伟达机器人与边缘AI副总裁迪普·塔拉判断，机器人的ChatGPT时刻可能在未来1到3年到来。标准很具体：数百甚至数千种应用跨过“10秒门槛”，而且不需要逐任务单独训练。Astra让仿真环境搭建和系统集成的效率各提升约100倍，但物理世界要的是99%后面更多的9，90%的准确率远远不够。世界模型与VLA正在融合，机器人智能会分成System 0到System 3四层；人形是通往通用大脑最快的路径，却不是大多数工业任务的最优解。真正的规模化，还要等客户侧的工作量降到接近于零。\n\nhttps://www.youtube.com/live/rarKwkLN-Bg",
-   "channel": "Best Partners TV",
-   "channel_url": "https://www.youtube.com/@bestpartners",
-   "short": false,
-   "tries": 0
-  },
-  "gkjKFKbdQ-s": {
-   "video_id": "gkjKFKbdQ-s",
-   "title": "Why Spain’s Election Might Reignite Separatism",
-   "url": "https://www.youtube.com/watch?v=gkjKFKbdQ-s",
-   "published": "2026-12-07T10:30:11+00:00",
-   "description": "Check out Assembly Required: https://toolong.news/products/assembly-required\n\nOrder a copy of Too Long: https://toolong.news/TL010\n\nThe victory of the right in Spain's election last month could reignite separatist movements across the country, given Vox's vocal hostility towards regional authority. So how will Catalonia and the Basque Country react to this incoming government?\n\n📰 Too Long: https://toolong.news/\n🎉 TLDR Party:  https://toolong.news/pages/tldr-party\n📖 Read our Manifesto: https://tldrnews.co.uk/manifesto\n\nOur mission is to explain news and politics in an impartial, efficient, and accessible way, balancing import and interest while fostering independent thought.\n\nTLDR is a completely independent & privately owned media company that's not afraid to tackle the issues we think are most important. The channel is run by a small group of young people, with us hoping to pass on our enthusiasm for politics to other young people. We are primarily fan sourced with most of our funding coming from donations and ad revenue. No shady corporations, no one telling us what to say. We can't wait to grow further and help more people get informed. Help support us by subscribing, engaging and sharing. Thanks!\n\n//////////////////////\n\nSource:\nBackground on Catalonia’s 2017 independence push:\n https://www.bbc.co.uk/news/world-europe-29478415 \n\nSánchez’s more conciliatory approach:\n https://www.theguardian.com/world/2021/jun/22/spanish-government-pardons-nine-jailed-catalan-leaders \n https://apnews.com/article/politics-spain-b24b64fd2b9d2d57c42e0a1652e6951f?googsrc=ai-uk \nhttps://www.bbc.com/news/articles/cv229gn317ro\n\nDecline in pro-independence sentiment:\n https://documents.dadesobertes.gencat.cat/ceo/docs/REO1169_dossier_de_premsa.pdf \n\nCatalan nationalists lose majority in 2024:\n https://www.lemonde.fr/en/international/article/2024/05/12/separatists-lose-majority-in-catalan-vote-partial-results-show_6671228_4.html \n\nPP-Vox government could reignite tensions:\n https://www.politico.eu/article/elections-return-of-spanish-right-risks-reigniting-catalan-separatist-flame/ \nhttps://monocle.com/affairs/catalan-independence-spain-elections/ \n\nVox’s hostility towards EH Bildu:\n https://www.democrata.es/en/politics/vox-takes-the-outlawing-of-eh-bildu-to-the-senate-and-forces-the-pp-to-take-a-stance-in-a-key-vote/\nhttps://www.politico.eu/article/basque-country-separatist-eh-bildu-showdown-spain/ \n\nRise of regional parties amid collapse of radical left:\n https://www.lemonde.fr/en/international/article/2026/12/02/spain-s-radical-left-collapses-as-regionalist-parties-gain-ground_6793558_4.html \n\nRise of far-right Catalan Alliance:\n https://www.lavanguardia.com/politica/20261004/11650246/avance-ultraderecha-caida-psc-dibujan-catalunya-ingobernable.html \n\nCarles Puigdemont returning to Catalonia:\n https://www.reuters.com/world/catalan-separatist-puigdemont-return-spain-december-12-2026-11-25/",
-   "channel": "TLDR News EU",
-   "channel_url": "https://www.youtube.com/@TLDRnewsEU",
-   "short": false,
-   "tries": 0
-  },
-  "phJuX__-a5Q": {
-   "video_id": "phJuX__-a5Q",
-   "title": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
-   "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
-   "published": "2026-12-07T21:14:08+00:00",
-   "description": "Jeremy Avigad is a professor of philosophy and mathematical sciences at Carnegie Mellon University and one of the people behind the Lean theorem prover. We sat down with him to talk about what formal verification actually does for mathematics, and where machine-checked proof stops short of real understanding.\n\nSPONSOR:\nThis episode is brought to you by GiveDirectly, a nonprofit that sends no-strings cash straight to families in extreme poverty. Their research and financials are all public at https://givedirectly.org/mlst\n\nJeremy has worked with proof assistants for more than 25 years, and he was there when Lean started as a side project with Leonardo de Moura at Microsoft Research. He walks through what changed when Kevin Buzzard's blog pulled working mathematicians into formalisation, why a tiny trusted kernel lets Lean proofs survive adversarial scrutiny instead of resting on faith, and why Thomas Hales spent 14 years formally verifying the Kepler conjecture after journal referees could check his 300 pages of prose but not his computer code.\n\nFrom there we get into the tension Jeremy has written about directly: checking a proof formally is not the same thing as understanding it. We test that against a recent AI-generated sphere-packing proof and against a future of machine proofs too long for any human to read. Borrowing a distinction from his colleague Matthew Ballard, Jeremy separates Grothendieck-style proofs, which require a genuinely new concept, from MacGyver-style proofs that recombine what already works, and argues current AI is much stronger at the second. We finish on symbolic versus neural systems, Turing's 1950 paper, why capability is not the same as agency, advice for anxious maths students, and walking Seattle with Leonardo de Moura 20 years after the emails that started Lean.\n\nTABLE OF CONTENTS:\n0:00 Cold open: proof without understanding\n0:45 The proof nobody can understand\n1:15 From logic to a tool for mathematicians\n3:04 The IMO Grand Challenge\n4:05 Jeremy, Leo, and the first emails\n8:40 Sponsor: GiveDirectly\n9:20 Kepler, Flyspeck, and the trust problem\n11:47 The kernel and the engineering of trust\n17:17 Correctness is not understanding\n22:23 Grothendieck, MacGyver, and mathematical creativity\n25:04 Capability is not agency\n28:22 Two proofs and the missing map\n29:43 What formalisation leaves out\n31:16 Symbolic systems and neural systems\n33:13 Rules, interpretation, and language models\n38:16 Deliberation is the bridge\n40:41 Our goals are special because they are ours\n42:55 What should students do now?\n45:13 Why Leonardo mattered\n\nPAPERS & WORKS MENTIONED:\nThomas Hales, \"A proof of the Kepler conjecture\" (Annals of Mathematics, 2005): https://annals.math.princeton.edu/2005/162-3/p01\nThomas Hales et al., \"A formal proof of the Kepler conjecture\" (Flyspeck, 2015): https://arxiv.org/abs/1501.02155\nLeonardo de Moura and Sebastian Ullrich, \"The Lean 4 Theorem Prover and Programming Language\": https://lean-lang.org/papers/lean4.pdf\nTheorem Proving in Lean 4 (official documentation): https://docs.lean-lang.org/theorem_proving_in_lean4/\nJeremy Avigad, \"Mathematics and Language\" (2015): https://arxiv.org/abs/1505.07238\nJeremy Avigad, \"Mathematics and the Formal Turn\" (2023): https://arxiv.org/abs/2311.00007\nJeremy Avigad, Johan Commelin, Heather Macbeth, and Adam Topaz, \"Anatomy of a Formal Proof\" (2024): https://arxiv.org/abs/2411.11885\nJeremy Avigad, \"Is Mathematics Obsolete?\" (2025): https://arxiv.org/abs/2502.14874\nJeremy Avigad, \"Mathematical Understanding\" (2026): https://philsci-archive.pitt.edu/27708/\nJeremy Avigad, \"Mathematicians in the Age of AI\" (2026): https://arxiv.org/abs/2603.03684\nBook: Kevin Hartnett, \"The Proof in the Code\" (2026)\n\nSUPPORT MLST:\nPatreon: https://www.patreon.com/mlst\nDiscord: https://discord.gg/HNnAwSduud\n\nINTERACTIVE TRANSCRIPT & COMPANION (ReScript):\nhttps://app.rescript.info/share/32907e3e670b93216064bec94949facd",
-   "channel": "Machine Learning Street Talk",
-   "channel_url": "https://www.youtube.com/@MachineLearningStreetTalk",
-   "short": false,
-   "tries": 0
-  }
- },
+ "last_run": "2026-12-09T00:19:05.371055+00:00",
+ "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
   "jP9yjEDlc4k": "2026-11-24",
@@ -134,17 +100,25 @@
   "_o0qkb0gYKI": "2026-12-08",
   "ICptdNWO4S0": "2026-12-08",
   "S402tNrNeg4": "2026-12-08",
-  "2OWdyLSm0DI": "2026-12-08"
+  "2OWdyLSm0DI": "2026-12-08",
+  "uI5Jzixhjno": "2026-12-09",
+  "gkjKFKbdQ-s": "2026-12-09",
+  "phJuX__-a5Q": "2026-12-09",
+  "sUHauki9bhU": "2026-12-09",
+  "q_7fz7fXCso": "2026-12-09",
+  "4eSV_0p7zq4": "2026-12-09",
+  "z2m8RI1upl4": "2026-12-09",
+  "9cAkSBXcPUk": "2026-12-09",
+  "sm2bIYDMwGM": "2026-12-09"
  },
  "taken": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "channels": {
    "Best Partners TV": 2,
    "TLDR News EU": 1,
-   "Fireship": 1,
-   "AI Explained": 1,
-   "程序员老王": 1,
-   "Machine Learning Street Talk": 1
+   "Theo - t3.gg": 1,
+   "Two Minute Papers": 1,
+   "废才俱乐部Club": 1
   }
  }
 }

@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "yt-sm2bIYDMwGM",
+   "kind": "video",
+   "source": "废才俱乐部Club",
+   "source_url": "https://www.youtube.com/@feicaiclub",
+   "title": "我把我数字人口播的制作的全流程开源了",
+   "url": "https://www.youtube.com/watch?v=sm2bIYDMwGM",
+   "published": "2026-12-09T00:06:33+00:00",
+   "basis": "transcript",
+   "brief_zh": "作者把自己做数字人口播的全流程做成了名为 AI Avatar 的 Skill 并开源。他的做法是：用一张 4K 参考照加 Omni 1.2 Flash 生成视频，再用 Seed Audio 1.5 克隆音色配音，由 agent 自动完成，成片的动作、长相和声音都比较自然。",
+   "background_zh": "作者是自媒体创作者，这期视频里所有出镜画面都是他的数字人。他判断数字人是否自然看三点：动作要和台词对得上，长相要像本人，声音要像本人。他围绕这三点摸索出一套流程，并把它做成 Skill 放到 GitHub 上免费开源。",
+   "conclusion_zh": "作者认为数字人已经可以做得很自然，电商讲品、教程录制和口播出镜都可以尝试用数字人代替真人，省下的时间用来思考更深度的内容。他说这期视频所有出镜镜头都是数字人做的，他本人当时在沙漠中的一个公园里。AI Avatar Skill 已开源，他希望能帮大家提升创作和拍摄速度。",
+   "brief_en": "The author turned his AI avatar talking-head workflow into an open-source Skill called AI Avatar. It uses one 4K reference photo and Omni 1.2 Flash to generate video, then Seed Audio 1.5 to clone his voice for dubbing, and an agent runs all of it. He says the result looks, moves and sounds natural.",
+   "background_en": "The author is a content creator, and every on-camera shot in this video is his digital avatar. He judges an avatar by three things: body movement that matches the speech, a face that looks like him and a voice that sounds like him. He built a workflow around these three points and released it for free on GitHub as a Skill.",
+   "conclusion_en": "The author says avatars can now look very natural. He suggests trying them for product demos, tutorials and talking-head videos, so that people have more time for deeper work. All on-camera shots in this video are avatars, and he was in a park in a desert at the time. He has open-sourced the AI Avatar Skill and hopes it helps others create content faster.",
+   "points_zh": [
+    "流程分四步。第一步，在平时录视频的地方拍一张 4K 照片作为人物参考。第二步，用 Google 的 Omni 1.2 Flash 根据照片和台词生成视频。第三步，把分段生成的视频拼接起来。第四步，用克隆的音色配音。作者也试过 Seedance 2.5、Veo 3.1 Lite 等模型，从成片成功率、画面稳定性和性价比看，目前最满意 Omni 1.2 Flash。它原生最高 720p，更高分辨率要靠放大。",
+    "拼接和配音有具体做法。多图参考模式下每段视频最长 10 秒，台词长了就要分段生成。拼接时先抽帧，对照台词找切点，拼好后检查衔接是否自然，画面跳动就调整切点再查一遍。因为在 Higgsfield 里用 Omni 的多图参考模式时不能直接指定音色，所以用字节的 Seed Audio 1.5 克隆声音后再配音。选它的理由是中文说得自然，而且能参考画面里人物的表演，包括什么时候开口、什么时候停顿。想让某句话更轻松，可以写在提示词里。",
+    "整套流程已交给 agent 自动化。作者只提供台词、参考照片和想拍的内容，agent 自己写提示词、生成视频、分段拼接、反复抽帧检查并配音。视频中他用 Codex 加 Higgsfield 做演示：Higgsfield 可以通过插件或 CLI 两种方式接入 Codex；他让 Codex 通过浏览器操作，用一段录音在 Higgsfield 里克隆出名为“我的音色”的音色；再让 Codex 为正面口播和左前方 45 度机位各写一段提示词，调用 AI Avatar Skill 生成、剪辑并配音，得到约 13 秒的双机位成片。他说用 Claude Code 等其他工具思路相同。",
+    "提示词尽量让 AI 来写。作者的经验是，人物肢体动作如何配合台词、画面如何设计，AI 写得比他自己好。具体写法他整理进了 Skill 的模板。如果有临时想到的创意，可以等 AI 写完后再补进去。",
+    "作者总结了三个细节。一是数字的读法：他在用 Omni 做中文口播时发现数字容易念错，比如型号念“四三”，焦距念“四十三毫米”，所以把稿子里的阿拉伯数字都改成想要的汉字读法，并让生成视频和配音用同一份朗读稿，口型更容易对上。二是台词长度：每段最长 10 秒，写台词时要提前留好气口，方便拼接。三是产品参考图：做产品讲解或带货时，参考图要清晰并提供多个角度，这样数字人转动产品时细节更容易还原，不易变形。"
+   ],
+   "points_en": [
+    "The workflow has four steps. First, he takes a 4K photo in his usual recording place as the person reference. Second, he uses Google's Omni 1.2 Flash to generate video from the photo and the script. Third, he joins the generated segments. Fourth, he dubs the video with a cloned voice. He also tested Seedance 2.5, Veo 3.1 Lite and other models. For success rate, visual stability and cost, he is most satisfied with Omni 1.2 Flash. Its native resolution is at most 720p, so higher resolution needs upscaling.",
+    "Joining and dubbing follow specific methods. In multi-image reference mode each clip is at most 10 seconds, so a long script is split into several clips. He extracts frames and matches them to the script to find cut points. He then checks whether the joins look natural and adjusts the cut points if the picture jumps. In Higgsfield, Omni's multi-image reference mode cannot take a chosen voice, so he clones his voice with ByteDance's Seed Audio 1.5 and dubs afterwards. He chose it because its Chinese sounds natural and it can follow the performance in the video, such as when the person starts and stops speaking. A lighter tone for a line can be requested in the prompt.",
+    "An agent now runs the whole process. The author supplies the script, the reference photos and a description of the shot. The agent writes the prompts, generates the video, joins the segments, checks frames repeatedly and dubs. In the demo he uses Codex with Higgsfield, which connects to Codex either as a plugin or through the CLI. Codex operates the browser to clone a voice named \"my voice\" from a recording. It then writes one prompt for a front-facing shot and one for a camera 45 degrees to the front left. It calls the AI Avatar Skill to generate, edit and dub them, which gives a two-camera video of about 13 seconds. He says the same approach works with Claude Code and other tools.",
+    "He recommends letting AI write the prompts. In his experience, AI designs body movement to fit the script and the overall picture better than he does. He put the specific prompt format into the Skill's templates. If he has an idea of his own, he adds it after the AI has finished the prompt.",
+    "The author gives three details. First, number pronunciation: Omni often misreads numbers in Chinese speech. For example, a model number is read one way and a focal length another. So he rewrites all Arabic numerals in the script as the Chinese words he wants spoken. Video generation and dubbing then use the same script, and lip sync matches more easily. Second, line length: each clip is at most 10 seconds, so he plans breath pauses in the script to make joining easier. Third, product reference images: for product or sales videos, the images should be sharp and show several angles. Then the product keeps its details and does not deform when the avatar turns it."
+   ],
+   "topics": [
+    "AI avatar",
+    "video generation",
+    "agent workflow"
+   ]
+  },
+  {
+   "id": "yt-sUHauki9bhU",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "加速主义者奥特曼，主张给AI设上限 | Sam Altman | OpenAI | a16z | 后量子加密 | 奇点 | 智能体蜂群 | 数学突破 | 文艺复兴 | 递归自我改进 | AGI",
+   "url": "https://www.youtube.com/watch?v=sUHauki9bhU",
+   "published": "2026-12-09T00:00:39+00:00",
+   "basis": "transcript",
+   "brief_zh": "奥特曼说，AI 的数学能力正在快速提升，所以他这位天生的技术加速主义者也主张给 AI 相对人类的智力水平设一个阶段性上限，以保证人类继续掌控未来。",
+   "background_zh": "2026 年 12 月 6 日，OpenAI CEO 奥特曼做客 a16z 播客，与联合创始人本·霍洛维茨和主持人艾里克·托隆伯格对话。访谈前一周，美国国家安全局等机构、八家科技公司、OpenAI 与 Anthropic 先后发表声明，称 AI 在测试中发现了现行密码体系底层数学的缺陷，所以访谈一开始就谈到后量子加密。",
+   "conclusion_zh": "奥特曼依然相信技术加速能带来巨大进步，但他认为当 AI 开始具备超越人类的能力时，速度不再是唯一需要考虑的事。如何让社会跟上、如何避免权力过度集中、如何让人类始终掌握主动权，这些答案要提前找好。",
+   "brief_en": "Sam Altman says AI's maths ability is improving fast. He is an accelerationist by nature, yet he now argues for a staged cap on AI's intelligence relative to humans, so that people keep control of the future.",
+   "background_en": "On 6 December 2026, OpenAI CEO Sam Altman appeared on the a16z podcast with co-founder Ben Horowitz and host Erik Torenberg. In the week before, US security agencies, eight tech companies, and OpenAI and Anthropic jointly issued statements saying AI had found flaws in the maths underlying current cryptography. The talk therefore opened with post-quantum encryption.",
+   "conclusion_en": "Altman still believes accelerating technology brings great progress. He says that once AI exceeds human ability, speed is no longer the only concern. Answers on how society keeps pace, how to avoid concentrated power and how humans stay in charge need to be found early.",
+   "points_zh": [
+    "AI 的数学能力提升很快，现有密码学体系因此面临压力，但奥特曼说眼下没有迫在眉睫的崩溃危机。他的依据是：现有算法大多没有被数学证明绝对安全，只是人类还没破解；他预计会出现大批极擅长数学的模型，能在其中找出严重漏洞。2024 年定稿的首批后量子标准原本针对量子计算机，现在被 AI 提前推到台前。OpenAI 和 Anthropic 的联合声明说，缺陷不影响 NIST 的新标准，两家公司已把内部迁移提前到 2027 年上半年完成。奥特曼的建议是带着紧迫感行动，因为迁移工程量很大。霍洛维茨说，美国政府给国家安全体系定的迁移目标是 2035 年，核心矛盾是机器按机器的时间演进，人类只能按人类的时间运转。",
+    "奥特曼提出，应该对模型相对人类的智力水平设定上限。他说这对他是一个充满遗憾的结论。理由是：超出人类理解范围的东西更难掌控；他对全面开启递归自我改进的后果没有足够把握，用他的话说是信心区间不够宽。霍洛维茨转述，DeepMind 的哈萨比斯也告诉他，递归自我改进的想法最早由他们提出，但现有方向已能产出大量成果，所以主动退了一步，奥特曼认同这个逻辑。他强调这个上限是阶段性的：随着机器更好地解释知识，以及生物学突破、脑机接口出现，人类认知也会提升。整场对话有两条原则：人类要掌控未来；权力不能集中在单一模型、公司或个人手里，所以需要多家前沿公司和开源生态，更关键的是谁能获得算力和模型资源。",
+    "奥特曼认为公众讨论的重点偏了。他说，AI 产生自我意识这类科幻场景不是眼前的风险。AI 不需要有自主意志，只要有人拿超级智能去做蠢事就足以酿成大祸，比如用强数学模型找到匿名体系的漏洞。他认为，对自我觉醒的恐慌分散了注意力，让真正迫在眉睫却听起来无聊的问题得不到重视。",
+    "数学突破和智能体蜂群是奥特曼眼中变化速度的核心例子。他接触过 OpenAI 最新的内部模型后发现，人类对 AI 能力边界的直觉大多是错的：一年前他会断言没有机器能证明加密协议不可破解，现在对这类问题持不可知论。他看到模型几小时内生成超过 1000 万行形式化验证代码，并称这是全新的智力形态。霍洛维茨说，机器可以写出长达 25 万页的证明，因为它不追求优雅。奥特曼把大量智能体去中心化协作（如一万个智能体攻同一个难题，没有领导、个人执念和功劳之争）视为缩放定律之外的新维度，并在画一张图：每年单个问题上能有效消耗的最高算力成本。他还说，已有一批公司以三个创始人加庞大智能体军团的方式跑通了。他自己连 2029 年会发生什么都无法有把握地判断。他还举例说，下一代模型可能做出新游戏、设计芯片、写操作系统内核，太空电梯和纳米机器人也可能变得可行。",
+    "市场对 AI 前景的分歧很大，奥特曼说传统资产定价模型正在失效。他说华尔街按回报递减和泡沫给资产定价，旧金山则在讨论奇点前夜，两边都有局部依据，但他认为后者更接近真相。他说现有 AI 芯片将来更值钱还是会贬值，没人说得准。他也觉得那些既笃定明年超级智能会到来、又能精确描绘未来经济走向的人，两种判断很难同时成立。他称如果今天做投资人，把资金锁十年会让他不安，因为某种程度上已经没有长期这个概念。霍洛维茨说，近两年投资回报和退出整体更好，但能否持续不知道，并购会大幅增加。奥特曼认为算力紧张会随全球数据中心扩建逐步缓解，不过他承认自己在很多事情上判断错过。",
+    "奥特曼认为 AI 带来的变革更像文艺复兴而不是工业革命。霍洛维茨先讲了工业化之前的生活：平均寿命只有 35 岁，摩根的第一任妻子病重时拿到的处方是喝黑啤酒。奥特曼说，工业革命带来物质丰裕，但工厂里的重复劳动让人少了些人性，文艺复兴则是深度的社会重组，扩展了人对自身潜能的认知。霍洛维茨补充，工业革命让人高度专业化，AI 让每个人都能涉足一切。奥特曼预计 AI 会带来明显的通缩，GDP 数字甚至可能下降，但普通人生活质量会大幅提升，感冒、流感这类常见病有望被终结。他不想替未来画图纸，但确定人类在乎的是其他人：品味、判断力、真人提供的服务，例如大众不会热衷看 AI 网红，也没人想看机器人打篮球。如果人类只剩护理、陪伴、娱乐这类情感价值工作，他会觉得遗憾，希望人类仍能创造实实在在的价值。",
+    "美国人对 AI 的情绪异常低，两位对话者给出了解释。斯坦福 HAI 的 2026 年 AI 指数报告显示，认为 AI 利大于弊的受访者比例从 2024 年的 55% 升到 2025 年的 59%，但同期 52% 的人说 AI 产品让他们紧张；美国人对本国政府能否负责任监管 AI 的信任度只有 31%，在受访国家中最低，全球平均为 54%。奥特曼引用一张他自己没有核实过的图表：国家越富裕、越强调个人主义，民众越不喜欢 AI。他说美国人觉得自己可能失去的更多，而 AI 行业一直在用物质财富换自由和自主权的话术，对看重自由的美国人是错误的方向。霍洛维茨则说，穷国的人有更多可得到的，并以墨西哥为例。奥特曼认为应让人看到，人仍能靠自己的工作创造价值，最终方向由自己决定。",
+    "奥特曼谈到如何保持心态。一位朋友曾劝他，在 AI 行业想成功只需要做到一件事：别发疯，因为这个行业里很多人最后都失控了。奥特曼说他努力保持务实的中立立场，因为走极端容易疯狂或做出破坏性的事，在极端间剧烈摇摆也会出问题。OpenAI 内部也尽量避免制造不必要的恐慌，会向员工解释在做什么、为什么这样做，以及随着能力提升如何调整策略。"
+   ],
+   "points_en": [
+    "AI's maths ability is rising fast and puts pressure on current cryptography, but Altman says there is no imminent collapse. Most existing algorithms are not mathematically proven secure; humans have simply not broken them yet. He expects many highly capable maths models to find serious flaws. The first post-quantum standards were finalised in 2024 for quantum computers, and AI has now brought them forward. OpenAI and Anthropic said in a joint statement that the flaws do not affect NIST's new standards, and both have moved their internal migration to the first half of 2027. Altman advises acting with urgency because migration is a large task. Horowitz says the US government's target for national security systems is 2035. He calls the core problem a time mismatch: machines move on machine time and humans on human time.",
+    "Altman proposes capping model intelligence relative to humans, and says this is a conclusion he holds with regret. His reasons: things beyond human understanding are harder to control, and he is not confident about the consequences of full recursive self-improvement. In his words, his confidence interval is not wide enough. Horowitz relays that Demis Hassabis of DeepMind told him the idea originated at DeepMind, but that they pulled back because current directions already yield great results. Altman agrees with this logic. He treats the cap as a stage, since human cognition will also rise through better AI explanations, biology and brain-computer interfaces. Two principles run through the talk: humans must keep control, and power must not concentrate in one model, company or person. That calls for several frontier companies and an open-source ecosystem, and, more than that, for broad access to compute and models.",
+    "Altman thinks the public debate is aimed at the wrong risks. He says science-fiction scenarios such as AI self-awareness are not the near-term danger. AI needs no will of its own: one person using superintelligence to do something foolish is enough, for example using a strong maths model to find a flaw in an anonymity system. He argues that fear of AI awakening distracts attention from pressing but dull problems.",
+    "Maths progress and agent swarms are Altman's main examples of the pace of change. After using OpenAI's latest internal model, he found that human intuitions about AI limits are mostly wrong: a year ago he would have said no machine could prove a cryptographic protocol unbreakable, and now he is agnostic. He saw a model produce over 10 million lines of formally verified code in a few hours, and calls this a new form of intelligence. Horowitz notes that a machine can write a proof of 250,000 pages because it does not need elegance. Altman sees decentralised teams of agents, such as 10,000 agents working on one problem with no leader, ego or credit fights, as a new dimension beyond scaling laws. He is drawing a chart of the maximum compute cost spent effectively on one problem each year. He says some companies already run with three founders and a large agent army. He cannot judge with confidence what 2029 will look like. He also gives examples of what next-generation models might do: new games, chip designs, an operating system kernel, and perhaps space elevators and nanobots.",
+    "Altman says views on AI's prospects are deeply split and that traditional asset pricing is failing. In his account, Wall Street prices in diminishing returns and a bubble, while San Francisco talks about the eve of the singularity. Each view has some basis, but he thinks the second is closer to the truth. Nobody can say whether current AI chips will gain or lose value. He also finds it hard to accept the stance of people who are sure superintelligence arrives next year and yet describe the future economy precisely. He says that if he were an investor today, locking up money for ten years would worry him, because in some sense there is no long term any more. Horowitz says returns and exits have been better in the past two years, though it may not last, and that mergers will increase. Altman expects the compute shortage to ease as data centres are built worldwide, and admits he has been wrong on many such calls.",
+    "Altman thinks AI will be more like a renaissance than an industrial revolution. Horowitz describes pre-industrial life: average life expectancy of 35, and J.P. Morgan's first wife was prescribed black beer when seriously ill. Altman says the industrial revolution brought material abundance but also repetitive factory work that felt less human. The Renaissance was a deep social reorganisation that widened what people saw as possible. Horowitz adds that industry made people specialists, while AI lets everyone work across fields. Altman expects strong deflation, a possibly lower GDP figure and much better daily life, with common illnesses such as colds and flu ended. He does not want to draw the future in detail, but is sure people care about other people: taste, judgement and human service. He gives examples: audiences will not follow AI influencers and nobody wants to watch robots play basketball. He would regret a future where humans only do care, companionship and entertainment, and hopes people keep creating real practical value.",
+    "The speakers discuss why Americans feel so negative about AI. Stanford HAI's 2026 AI Index shows the share who think AI's benefits outweigh its harms rose from 55% in 2024 to 59% in 2025, yet 52% say AI products make them nervous. Only 31% of Americans trust their government to regulate AI responsibly, the lowest of all countries surveyed, against a global average of 54%. Altman cites a chart he has not verified: the richer and more individualist a country, the less its people like AI. He says Americans feel they have more to lose, and that the industry's pitch of trading material wealth for freedom and autonomy is the wrong direction for them. Horowitz says people in poorer countries have more to gain and uses Mexico as an example. Altman says people should see a world where they still create value through their own work and decide their own direction.",
+    "Altman describes how he keeps his balance. A close friend told him that success in AI needs only one thing, which is not to go crazy, because many people in the field lose control. Altman says he tries to hold a pragmatic, neutral position, since an extreme view risks madness or destructive acts, and swinging wildly between extremes also causes problems. OpenAI avoids spreading needless alarm. It explains to staff what it is doing, why, and how it will adjust as capabilities grow."
+   ],
+   "topics": [
+    "Sam Altman",
+    "AI safety",
+    "Post-quantum cryptography"
+   ]
+  },
+  {
+   "id": "yt-9cAkSBXcPUk",
+   "kind": "video",
+   "source": "Two Minute Papers",
+   "source_url": "https://www.youtube.com/@TwoMinutePapers",
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "published": "2026-12-08T14:23:44+00:00",
+   "basis": "transcript",
+   "brief_zh": "Qwen 4 35B-A3B 是一个以 Apache 2.0 协议开放权重的混合专家模型，靠 n-gram 嵌入查找表，在 24 GB 显存下就能跑，表现可比体量大三到四倍的开源模型，但达不到前沿模型水平。",
+   "background_zh": "Qwen 4 是今年最受期待的开放权重模型发布之一。视频作者注意到它有 350 亿参数，比预期大近一倍，想弄清楚它为什么这么大，又怎么能在普通 GPU 上跑起来。",
+   "conclusion_zh": "作者认为这是一个很出色的开源模型，但不要指望前沿水平的智能。他建议买昂贵硬件之前，先花几美元在线上服务商那里试用，或者在 Lambda 上租 GPU 来跑。他还说，一年前这种水平的智能还只存在于耗资数十亿美元的系统里，现在已经能在高配笔记本上免费下载使用。",
+   "brief_en": "Qwen 4 35B-A3B is an open-weights mixture-of-experts model under the Apache 2.0 license. An n-gram embedding table lets it run in 24 GB of GPU memory and compete with open models three to four times its size, but it does not reach frontier level.",
+   "background_en": "Qwen 4 is one of the year's most anticipated open-weights releases. The presenter noticed that its 35 billion parameters are almost twice what he expected, and he asks why it is so large and how it can still run on ordinary GPUs.",
+   "conclusion_en": "The presenter regards Qwen 4 as an excellent open model but says users should not expect frontier-level intelligence. He advises trying it online with a provider for a couple of dollars, or renting a GPU on Lambda, before buying expensive hardware. He adds that a year ago this level of intelligence lived in billion-dollar systems, and now it can be downloaded for free and run on a powerful laptop.",
+   "points_zh": [
+    "模型偏大是因为加入了 n-gram 嵌入：把常见的短词组合（比如 hot dog）做成一张巨大的查找表，查起来很便宜。作者说这是 DeepSeek 做法的一个变体：DeepSeek 把查找记忆分散在多层，Qwen 则放在靠近开头的一个大查找层里。这样昂贵的专家层不用去死记常见短语，可以把算力用在推理上，作者称这几乎不增加计算成本。",
+    "这张表可以放到硬盘上，不必占显存，所以显存需求相应减少，整个模型能装进 24 GB 显存。有人在 32 GB 内存的 MacBook Air 上跑起来了，在更强的硬件上速度很快。",
+    "n-gram、新的训练方式和新架构加在一起，让 Qwen 4 能和体量大三到四倍的开放权重模型竞争。作者说它完成了一个有难度的曲面网页设计任务，在一项独立的幻觉测试中名列前茅。",
+    "许可证是 Apache 2.0，商用、微调和分享自己的版本都不受限制。作者提到，之前的预览版并没有用这个许可证，所以他对这次的选择感到意外。",
+    "局限有两点。一是爱过度思考。二是作者认为它是同级别里最好的，但不是整体最好的。他用它复现一篇经典的模拟论文，结果不错但不是最好，用 Gemini 跑出来的结果好得多。这只是他自己的个别实验。"
+   ],
+   "points_en": [
+    "The model is larger because it adds n-gram embeddings. Common short token combinations, such as hot dog, go into a large lookup table that is cheap to query. The presenter calls this a variant of what DeepSeek does: DeepSeek spreads the lookup memory across several layers, while Qwen puts it in one large layer near the start. The expensive expert layers then do not have to memorize common phrases and can spend their effort on reasoning. The presenter says this adds almost no compute cost.",
+    "The table can be offloaded to a disk drive, so it does not use GPU memory. This brings the memory need down and the model fits in 24 GB of GPU memory. People have run it on a MacBook Air with 32 GB of memory, and on stronger hardware it runs fast.",
+    "The n-gram table, the new training and the new architecture together make Qwen 4 competitive with open-weights models three to four times its size. The presenter says it handled a tricky curved web design task and ranked among the best in an independent hallucination test.",
+    "The license is Apache 2.0, which allows commercial use, fine-tuning and sharing your own version. The presenter notes that the earlier preview model did not have this license, so he finds the choice surprising.",
+    "There are two limitations. The model tends to overthink. The presenter also considers it the best in its category but not the best overall. When he used it to reproduce a well-known simulation paper, the result was a good attempt but not the best, and Gemini gave a much better result. This comes from his own experiments."
+   ],
+   "topics": [
+    "Open-weights LLM",
+    "Mixture of Experts",
+    "Qwen"
+   ]
+  },
+  {
+   "id": "yt-q_7fz7fXCso",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "Supabase如何接住三波AI增长 | Supabase | Postgres | 开源数据库 | 后端即服务 | 氛围编程 | AI 编程 | 向量数据库 | RAG | YC",
+   "url": "https://www.youtube.com/watch?v=q_7fz7fXCso",
+   "published": "2026-12-08T12:00:33+00:00",
+   "basis": "transcript",
+   "brief_zh": "Supabase 两位创始人认为，数据库在 AI 时代依然会存在：他们靠开源社区和开放 API，接住了向量检索、氛围编程、智能体自主构建三波 AI 增长，如今新部署的数据库有 70% 由 AI 完成。",
+   "background_zh": "访谈对象是 Supabase 联合创始人兼 CEO Paul Copplestone 和联合创始人兼 CTO Ant Wilson（字幕音译为保罗·科普尔斯通、安特·威尔逊），主持人是 YC 的 Jared Friedman 和 Harj Taggar。Supabase 是围绕 Postgres 搭建的后端服务，包含数据库、文件存储、认证和自动生成的接口。对话回顾了从 2020 年创立到现在的过程。",
+   "conclusion_zh": "Paul 的判断是：应用形态、界面入口和模型都会变，但只要人还在创造数据，就需要地方存放，所以数据库会继续存在。他们猜第四阶段会有更多人用自己熟悉的工具做产品，Supabase 在后台支撑。",
+   "brief_en": "The two Supabase founders say databases will still exist in the AI era: they handled three waves of AI growth through an open source community and open APIs, and 70% of newly deployed databases are now created by AI.",
+   "background_en": "The guests are Paul Copplestone, co-founder and CEO of Supabase, and Ant Wilson, co-founder and CTO (the subtitles render the names phonetically). The hosts are Jared Friedman and Harj Taggar of YC. Supabase is a backend service built around Postgres, with a database, file storage, authentication and generated APIs. The talk looks back from the 2020 start to today.",
+   "conclusion_en": "Paul's view is that app forms, interfaces and models will change, but people will keep creating data and it needs somewhere to live, so databases will stay. They guess a fourth phase will see more people building with tools they already like, with Supabase supporting them in the background.",
+   "points_zh": [
+    "Supabase 的规模已经很大，而且 AI 是主要推手。平台管理超过 5000 万个数据库，每周新部署超过 100 万个，其中 70% 由智能体创建。2020 年时大多数公司只有一个主库，再加几个项目或开发环境的库。早期有大客户说内部有 3000 个数据库，Paul 当时觉得难以管理，现在他们可能每隔几分钟就能部署出这个数量。",
+    "早期靠一句话定位和开源社区起步。他们把「实时 Postgres」改成「开源版 Firebase 替代品」后，帖子登上 Hacker News 榜首，但产品当时连认证都没有，只好在 YC 期间赶工补上。评论区的需求也直接决定了做什么，比如有人想以 Postgres 为核心，他们就做了行级安全策略。开始收费之后，他们才确认真有市场需求。2020 年 YC 面试是第一次全程 Zoom，Jared 说服其他人的理由是：他们想让 Postgres 像 Firebase 一样好用、真懂数据库、两人各创过三次业。",
+    "AI 带来的需求分三波。第一波是向量检索和 RAG：Paul 认为向量只是一种数据类型，不值得押上公司资源。社区贡献者 Andrew Kane 写的 pgvector 被提交过来，两周后就上线，Supabase 成为最早能用 Postgres 做 RAG 的平台之一，不过 pgvector 在新建数据库中最高也只占约 13%。第二波是氛围编程：2024 年末 Lovable、Replit 等产品让部署量暴涨，团队起初以为是 DDoS 攻击，也讨论过要不要自己做 vibe coding 平台，最后决定聚焦数据问题。第三波是智能体自己做产品，增速最陡，新用户中越来越多没有开发背景。",
+    "能接住氛围编程这波，靠的是产品形态和 API 设计。数据库、存储、认证和接口本来就一起提供，模型只要建好表结构，后端就能逐层生成。Supabase 从一开始就围绕 API 构建，仪表盘和命令行都调用 API。FlutterFlow 想集成时没有对外接口，团队就专门组了一个小组，把仪表盘能做的事全搬进 API。之后 Lovable 没打招呼就接入，等他们发现时已经部署了 100 万个数据库。Paul 还说，SQL 和关系模型有结构，能给模型好的上下文，所以不少模型会默认推荐 Postgres 和 Supabase。",
+    "增长也带来很大的运维压力。团队一直很精简，问题增长得比人快。模型会把图像数据塞进数据库导致崩溃，非技术用户让模型替自己写支持工单，智能体一次建 100 万个库，还会不停轮询日志，推高出站流量账单。2026 年 2、3 月扩容时，他们遇到 IP 地址快用完、各云厂商容量紧张等几乎无解的问题，Paul 称若四周内搞不定会出大事。应对之一是发布 Supabase for Platforms，与平台公司合作，用户在过去 12 个月从约 400 万涨到 1300 万。这次漏斗也不同寻常：激活和转化都在上升。",
+    "公司组织和经营方式偏克制。他们一直远程办公并完全异步，用文字沟通，疫情后已有 30 人、分布在约 20 个国家，很多人来自开源社区。同一岗位不论在湾区还是文莱，薪酬都一样。在 2022 年末到 2023 年的融资寒冬里，他们只把钱花在直接带来收入的地方，所以压力不大。Ant 说这与公司起家于新加坡、没有大笔种子资金可烧有关。",
+    "市场上限难以估计，数据可迁移性比界面更重要。Ant 说没人知道上限，过去按开发者人数估算，现在能做生产级应用的人未必只是开发者。Supabase 目前约有 50 万付费客户。Paul 自己在练习让智能体从头做东西、不看代码，还做了一个健康应用；Harj 把个人智能体迁移到 Supabase，其中一个模块管个人财务，发现仍需要数据库。Paul 说界面可能不再是仪表盘，而是通过 ChatGPT、Claude 或自己的智能体，甚至短信和电话来操作，他更在意数据能否迁移。"
+   ],
+   "points_en": [
+    "Supabase is now very large, and AI drives much of the growth. The platform manages over 50 million databases, and over 1 million new ones are deployed each week. Of these, 70% are created by agents. In 2020 most companies had one main database plus a few for projects or dev environments. An early large customer said it had 3,000 databases, which Paul found hard to imagine managing. Supabase can now deploy that many every few minutes.",
+    "The company started with a clear one-line pitch and an open source community. They changed \"realtime Postgres\" to \"Open Source Firebase Alternative\", and the post reached the top of Hacker News. The product had no authentication yet, so they spent the YC batch building it. Community comments shaped the roadmap. For example, people wanted Postgres at the core, so they built row level security. They only knew there was real demand once people started paying. The 2020 YC interview was the first held fully on Zoom. Jared argued for them because they wanted Postgres to work like Firebase, they knew databases well, and each founder had started three companies before.",
+    "AI demand came in three waves. The first was vector search and RAG. Paul saw vectors as a data type that did not justify betting the company. A contributor, Andrew Kane, wrote pgvector, and Supabase added it two weeks later, becoming one of the first platforms to support RAG on Postgres. Even at its peak, pgvector was only about 13% of new databases. The second wave was vibe coding. In late 2024 Lovable, Replit and similar products caused a surge in deployments. The team first thought it was a DDoS attack, and discussed building its own vibe coding platform. It chose to stay focused on data. The third wave is agents building products on their own, with the steepest growth and more users who have no development background.",
+    "Product shape and API design let Supabase absorb the vibe coding wave. The database, storage, authentication and APIs come together, so a model that sets up the schema can generate the backend layer by layer. Supabase was built around its API from the start, and both the dashboard and the CLI call it. When FlutterFlow wanted to integrate, no public API existed, so a team was formed to move everything the dashboard could do into the API. Lovable later integrated without contacting them, and by the time they noticed it had deployed 1 million databases. Paul adds that SQL and the relational model give models good structure and context, so many models recommend Postgres and Supabase by default.",
+    "Growth brought heavy operational pressure. The team is small, and problems grew faster than headcount. Models stored image data in databases and crashed them. Non-technical users asked models to write support tickets for them. Agents created 1 million databases at once and polled logs constantly, which raised egress bills. In February and March 2026, scaling ran into near-unsolvable problems such as running out of IP addresses and capacity limits at cloud providers. Paul says a failure to fix this within four weeks would have caused serious trouble. One response was Supabase for Platforms, which works with platform companies. Users grew from about 4 million to 13 million in 12 months. The funnel was also unusual, as both activation and conversion rose.",
+    "The company runs lean and remotely. It is fully remote and asynchronous, communicates in writing, and had 30 people in about 20 countries after the pandemic, many hired from the open source community. Pay for the same role is equal in the Bay Area and in Brunei. During the funding downturn of late 2022 and 2023 they spent only where it brought revenue, so they felt little pressure. Ant links this to the company's roots in Singapore, where there was no large seed money to burn.",
+    "The market ceiling is unclear, and Paul puts data portability above the interface. Ant says no one knows the limit, since the market used to be sized by developer count and many more people can now build production apps. Supabase has about 500,000 paying customers. Paul has been practising building with agents without reading the code, and made a health app. Harj moved his personal agent to Supabase, with a module for personal finance, and found a database was still needed. Paul says the interface may no longer be a dashboard. It could be ChatGPT, Claude, a personal agent, or even text and phone calls. He cares more about whether data can be moved."
+   ],
+   "topics": [
+    "Supabase",
+    "AI coding",
+    "Postgres"
+   ]
+  },
+  {
+   "id": "yt-4eSV_0p7zq4",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "What Now for the European Left?",
+   "url": "https://www.youtube.com/watch?v=4eSV_0p7zq4",
+   "published": "2026-12-08T10:00:34+00:00",
+   "basis": "transcript",
+   "brief_zh": "Sánchez 下台后，欧盟主要大国已无一由左翼执政，欧洲左翼处于低谷，但荷兰、芬兰和意大利仍有回升的机会。",
+   "background_zh": "西班牙首相 Pedro Sánchez 在近期大选中败北，即将离任。他是欧盟最后一位主要且最有分量的左翼领导人，视频据此梳理欧洲左翼的现状、复苏前景，以及谁可能接替他的位置。",
+   "conclusion_zh": "视频的结论是，Sánchez 之后欧洲左翼更深地陷入困境，但并非没有机会。荷兰、芬兰和意大利是最值得关注的回升点，其中意大利的结果取决于两派能否团结。",
+   "brief_en": "With Sánchez leaving office, none of the EU's major member states will have a left-wing government, but the left still has chances to recover in the Netherlands, Finland and Italy.",
+   "background_en": "Spanish Prime Minister Pedro Sánchez lost the recent election and is about to leave office. He was the last major and most prominent left-wing leader in the EU. The video looks at the state of the European left, its chances of recovery and who might take his place.",
+   "conclusion_en": "The video concludes that the European left is even further in the wilderness after Sánchez, but it is not without opportunities. The Netherlands, Finland and Italy are the places to watch, and Italy depends on whether the two camps stay united.",
+   "points_zh": [
+    "Sánchez 离任后，欧洲理事会中来自中左翼 S&D 党团的领导人只剩丹麦的 Mette Frederiksen 和马耳他的 Robert Abela，创下历史新低。算上立陶宛（联合政府由社民党领导），中左翼主导的政府共三个：丹麦、马耳他和立陶宛。德国 SPD 和奥地利 SPÖ 只是中右翼大联合政府中的小伙伴，影响力有限，民调分别排第四和远远的第三。英国、挪威、冰岛的中左翼政党在执政，但它们不在欧盟内，不能塑造欧盟的走向。",
+    "接替 Sánchez 的人选很难找。Frederiksen 是欧盟内最有名的中左翼领导人，但她在移民问题上大幅右转，与欧洲左翼关系别扭，与 Meloni 这样的民族保守派有共同立场。Sánchez 主张移民有益，还批评以色列对加沙的行动（称之为种族灭绝），敢于对抗 Trump，并推动欧洲绿色新政，这些议题上左翼的影响力都会下降。Frederiksen 反而可能借机继续推行强硬的移民和庇护政策。",
+    "左翼仍有几处“新芽”。荷兰的 Progressive Netherlands（绿左与工党合并而成，领导人 Jesse Klaver）今年民调领先，已能影响少数派政府，例如 2027 年税收方案的通过。芬兰四个月后大选，在野的社民党被看好赶下保守派主导的联合政府。意大利明年最晚 12 月大选，左翼阵营（民主党加五星运动）民调略微领先右翼阵营，结果取决于两边能否团结：左翼要解决政策和组建联盟方式上的分歧，Meloni 一方则面临极右新党 National Future Party 分走选票的风险。如果 Meloni 下台，左翼将重新执掌欧盟五大国之一。",
+    "五大国中另外四个对左翼不利：德国 AfD 影响力上升，法国明年大选可能让 National Rally 上台，西班牙将组建右翼新政府，波兰 2027 年大选是中右翼与更右翼之间的较量。",
+    "Sánchez 离任还可能改变欧盟内部的力量平衡。据报道，他是维系 S&D、Renew 和 EPP 中间派大联盟的关键人物之一。随着中间派缩小、右翼壮大，这个联盟已在松动，EPP 在庇护和环境立法上越来越多地与 ECR、Patriots for Europe 等右翼和极右翼党团寻找替代多数。失去最后一位主要的中左翼领导人，可能加速这一趋势，并促使犹豫的中左翼考虑结束这一非正式的执政安排。"
+   ],
+   "points_en": [
+    "After Sánchez leaves, only Denmark's Mette Frederiksen and Malta's Robert Abela will represent the centre-left S&D group at the European Council, a historic low. Counting Lithuania, where a social democrat-led coalition governs, there are three centre-left led governments: Denmark, Malta and Lithuania. Germany's SPD and Austria's SPÖ are junior partners in centre-right led grand coalitions with little influence, and they poll fourth and a distant third. The UK, Norway and Iceland have centre-left governments, but they are outside the EU and do not shape it.",
+    "No obvious successor to Sánchez exists. Frederiksen is the most prominent centre-left leader in the EU, but she has an uneasy relationship with the European left because her government turned sharply right on migration, which gives her common cause with national conservatives such as Giorgia Meloni. Sánchez promoted immigration as beneficial, called Israel's assault on Gaza a genocide, challenged Donald Trump more than others did and promoted the European Green Deal. The left will have less influence in all these areas. Frederiksen may use the opening to keep pushing a hard line on immigration and asylum.",
+    "The left has some green shoots. In the Netherlands, Progressive Netherlands (a merger of the green left and labour parties, led by Jesse Klaver) has built a polling lead this year and has shaped the minority government's policy, for example the 2027 tax plan. Finland votes in four months, and the opposition Social Democrats are favoured to oust the conservative-led coalition. Italy holds its election by December next year. The left camp, mainly the Democratic Party and the 5 Star Movement, is slightly ahead of the right bloc in polls. The result depends on whether each camp stays united. The left has differences on policy and on how to form a coalition, and Meloni faces the far-right National Future Party, which could split the right-wing vote. If Meloni is ousted, the left would lead one of the five largest EU countries again.",
+    "The outlook is poor in the other four large countries. The AfD is growing in Germany, National Rally could take power in next year's French election, Spain is set for a right-wing government, and Poland's 2027 election is a contest between the centre-right and the further right.",
+    "Sánchez's departure could also change the EU's balance of power. Reports say he was one of the key figures holding together the centre-spanning coalition of S&D, Renew and the EPP. As the centre shrinks and the far right grows, the coalition is fraying, and the EPP increasingly seeks other majorities with groups such as the ECR and Patriots for Europe, especially on asylum and environmental laws. Losing the last major centre-left leader could speed this up and lead the wavering centre-left to end the informal arrangement."
+   ],
+   "topics": [
+    "European politics",
+    "EU",
+    "Centre-left"
+   ]
+  },
+  {
+   "id": "yt-z2m8RI1upl4",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "GPT-6.2 Is Destroying Your Codebase",
+   "url": "https://www.youtube.com/watch?v=z2m8RI1upl4",
+   "published": "2026-12-08T09:35:01+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 认为 GPT-6.2 Soul 和 Astra 作为代码审查模型会挑出大量无关紧要的问题，把被审查的模型带进无休止的边缘情况修改，让 PR 膨胀到几万行，所以他建议暂时别再用 Soul 做审查。",
+   "background_zh": "Theo（Theo - t3.gg）平时已基本转用 Claude 和 Antigravity，但他一直用 OpenAI 模型做代码审查。最近他在自己的 PR 上多次看到代码被审查反馈撑到极大，于是做了这期视频提醒大家。",
+   "conclusion_zh": "Theo 建议在 OpenAI 发布改进版本之前，先别用 6.2 Soul 做代码审查，他自己也会把它从自己的 council 里拿掉。如果仍要使用，应在审查技能或 agent 指令里设定上限，到一定轮数就停止。他也打算在 T3 Code 里加一个循环保护，避免审查无限循环。",
+   "brief_en": "Theo argues that GPT-6.2 Soul and Astra, used as code reviewers, raise too many minor issues and push the reviewed model into endless edge-case fixes, so PRs swell to tens of thousands of lines. He recommends not using Soul for reviews for now.",
+   "background_en": "Theo (Theo - t3.gg) has mostly moved to Claude and Antigravity, but he still relied on OpenAI models for code review. He recently saw several of his own PRs grow very large after review feedback, so he made this video as a warning.",
+   "conclusion_en": "Theo recommends not using 6.2 Soul for code review until OpenAI releases a better version, and he will remove it from his own council. If someone does use it, he suggests setting a limit in the review skill or agent instructions so the review stops after a set number of rounds. He also plans to add a loop bailout to T3 Code.",
+   "points_zh": [
+    "审查模型挑出太多问题，是导致 PR 膨胀的直接原因。Theo 的例子是：一个 581 行的改动最终变成约 61,000 行，其中约 40,000 行是测试，约 20,000 行是 adapter 和 Antigravity turn outcomes 的大改（从 410 行涨到 5,141 行）。那是一个修 ACP bindings 边缘情况的简单任务，让 Antigravity 的 turn 有时会挂起。审查由 Soul 负责，被审查的是 Gemini 4 Neon，后者很听话，会认真处理每条反馈。如果按 API 价格算，这次要花 1,200 多美元，其中 400 多美元是 Gemini 4 Neon，其余是 Soul 的审查，任务跑了两天多。实际用的是订阅，没有真付这笔钱。",
+    "这不是孤例。Theo 说这是他第四次遇到，另一个 PR 从约 1,000 行涨到 10,000 行：约 4,000 行是非功能代码，比如测试文件、本不需要的国际化文件，以及 515 处 Drizzle 迁移改动。原本任务只是改审批方式。其中约 3,000 行是审查机器人逼着它追边缘情况加出来的。",
+    "Theo 自己的评测显示这些模型得分很高，但行为让人不舒服。在他的评测里，Astra 6.2 比 Fable 高约 20 分，Soul 的运行花费 26 美元，比较便宜。不过这类评测偏重审查，答错扣分，却不惩罚报得太多。结果 6.2 Soul（Max）给出 171 条引用，Fable 5.2 是 78 条，他凭实际使用判断价值并没有多一倍。OpenAI 模型的每次运行里，“可信但不确定”的发现数量都接近“确认有效”的一半，这类含糊反馈最容易把其他模型带偏。",
+    "Theo 担心类似的问题会加重开源维护者的负担。他引用 SQLite 作者的说法：3.54.1 是最后一个 100% 人工编写代码的公开版本，3.54 发布后两个月内收到 600 多份 bug 报告，多数是“AI bugs”，既奇怪又不影响使用，例如 absolute 函数不把 -0.0 转成 0.0，或 4,000 层嵌套生成列导致栈溢出。他推测其中至少有一条来自 6.2 Soul，但这只是猜测。",
+    "Theo 还提到身边的反应：他的同事 Julius 已经不用 6.2 模型，回到 6.1 Soul 做审查和通用助手。Theo 说在 Twitter 上也看到别人报告类似现象，但没有给出具体数据。"
+   ],
+   "points_en": [
+    "Excess findings from the reviewer are the direct cause of the bloat. In Theo's worst case, a 581-line change became about 61,000 lines: about 40,000 of tests and about 20,000 of large changes to the adapter and Antigravity turn outcomes, which grew from 410 to 5,141 lines. The task was a simple fix for ACP binding edge cases that sometimes made Antigravity turns hang. Soul did the review and Gemini 4 Neon was the reviewed model. Neon is agreeable and tries to address every comment. At API prices the run would have cost over $1,200, with over $400 from Gemini 4 Neon and the rest from Soul's reviews. It ran for more than two days. Theo used subscriptions, so he did not pay that amount.",
+    "This was not a one-off. Theo says it is at least the fourth time. Another PR grew from about 1,000 lines to 10,000. About 4,000 lines were non-feature code, such as test files, internationalization files the change did not need and 515 Drizzle migration changes. The task was only a change to how approvals work. About 3,000 of the added lines came from review bots pushing the model to chase edge cases.",
+    "Theo's own benchmark scores these models highly, but their behavior is unpleasant. In his eval, Astra 6.2 leads Fable by about 20 points, and a Soul run cost $26. However, the benchmark is review-oriented: wrong facts lose points, but reporting too many facts is not penalized. 6.2 Soul (Max) made 171 citations against 78 for Fable 5.2. From direct use, Theo says it did not find twice the value. In nearly every OpenAI run, the number of plausible but uncertain findings was almost half the number of valid ones. Vague feedback of this kind is what sends other models down long paths.",
+    "Theo worries that this behavior will add to the maintenance burden of open-source projects. He cites the SQLite creator, who said that 3.54.1 is the last public release written 100% by humans. More than 600 bug reports arrived in the two months after 3.54, and most were described as 'AI bugs': odd, obscure and harmless. Examples include the absolute-value function not converting -0.0 to 0.0 and a stack overflow from 4,000 nested generated columns. Theo guesses at least one of these came from 6.2 Soul, but this is only his guess.",
+    "Theo also reports others' experience. His colleague Julius stopped using the 6.2 models and went back to 6.1 Soul as a reviewer and general helper. Theo says people on Twitter report similar behavior, but he gives no data."
+   ],
+   "topics": [
+    "AI coding",
+    "Code review",
+    "LLM evaluation"
+   ]
+  },
+  {
+   "id": "yt-phJuX__-a5Q",
+   "kind": "video",
+   "source": "Machine Learning Street Talk",
+   "source_url": "https://www.youtube.com/@MachineLearningStreetTalk",
+   "title": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
+   "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
+   "published": "2026-12-07T21:14:08+00:00",
+   "basis": "transcript",
+   "brief_zh": "Avigad 认为，形式验证（Lean）能给数学提供极高的正确性保证，但它不等于理解；AI 在“拼凑已有技术”的证明上很强，能否做出需要全新概念的证明仍是开放问题，所以数学家和人类的审议要留在过程中心。",
+   "background_zh": "嘉宾 Jeremy Avigad 是卡内基梅隆大学哲学与数学科学教授，用证明助手超过 25 年，是 Lean 的主要参与者之一，曾与 Leonardo de Moura 一起推动 Lean 起步。这期访谈借 Kevin Hartnett 的新书《The Proof in the Code》和近期 AI 生成的球堆积形式化证明，讨论形式验证、数学理解与 AI 的关系。",
+   "conclusion_zh": "Avigad 的立场是：形式验证与 AI 结合很有力量，但数学的价值在于理解、提问和人参与的审议。我们应当设计让人始终处于中心的 AI 使用方式，不要把这个过程交给机器。他也承认，现在的焦虑是合理的。",
+   "brief_en": "Avigad argues that formal verification in Lean gives very strong assurance of correctness but is not understanding. He also says AI is strong at proofs that recombine known techniques, whether it can produce proofs that need a new concept is still open, and humans should stay at the centre of the process.",
+   "background_en": "The guest, Jeremy Avigad, is a professor of philosophy and mathematical sciences at Carnegie Mellon University. He has used proof assistants for over 25 years and is one of the people behind Lean, which began with Leonardo de Moura. The conversation draws on Kevin Hartnett's book The Proof in the Code and a recent AI-generated formalisation of sphere packing.",
+   "conclusion_en": "Avigad's position is that formal verification combined with AI is powerful, but the value of mathematics lies in understanding, asking questions and human deliberation. He says AI should be used in ways that keep people at the centre of the process. He also says that the current anxiety is warranted.",
+   "points_zh": [
+    "Lean 的验证标准极高，但并非绝对可靠，可信度靠一个很小的内核来保证。Avigad 说，Lean 把每一步都检查到底，不允许含糊带过；系统分成复杂的外围（界面、解析、补全信息）和很小、写得很谨慎的内核，只有内核需要信任。他说他知道的每个证明助手都出过可靠性漏洞。Lean 4 在发布前和之后各有过几个，都很快修复；最近一个由 AI 先发现，漏洞很隐蔽，Lean 当时有两个独立内核，AI 同时骗过了两个。他区分“合作式使用”（数学家自己检查证明，几乎可视为绝对确定）和“对抗式使用”（比如悬赏百万美元，要提防黑客和 AI 钻空子），后者才需要担心，他认为这些风险可控，Lean Focused Research Organization 正在用 AI 查找漏洞。",
+    "Kepler 猜想的例子说明形式验证能解决人工审稿无法解决的信任问题。Thomas Hales 在 1998 年宣布证明，约 300 页纸面论证加大量计算机计算。审稿人能认可纸面部分，却无法审核代码，《Annals》差点附免责声明、把结果当作“实验性结果”发表。Hales 因此大为恼火，没有形式化背景也自学证明助手，花约 14 年（Avigad 记不清具体年数）完成形式验证，彻底消除了人们的疑虑。",
+    "检查正确不等于理解，数学家真正想要的是能用于下一个问题的能力。Avigad 说，数学家常说“我读了证明，相信它是真的，但不懂它”。数学家读证明是为了学技术和框架，好解决别的问题。早期形式化的宣传点是“查出所有错误”，数学界并不买账，因为数学文献里实质性错误本来就很少。大约 2017 年后数学家才真正接受它，吸引他们的是大型库、知识组织、协作、搜索和自动化，还有形式化迫使人用“模块与接口”的软件工程方式重新理解数学。他提出，谈“理解”时实际上在说推理的能力和技能，应当用能力来刻画理解。",
+    "AI 目前更擅长“MacGyver 式”证明，对“Grothendieck 式”证明还不确定。他转述同事 Matthew Ballard 的区分：Grothendieck 式证明需要引入全新的概念和方法；MacGyver 式证明则是把手边已有的技术拼起来。AI 熟知全部文献且不知疲倦，所以很擅长用已有技术反复尝试。但面对一个问题，事先很难判断它属于哪一类，AI 能否做出真正需要新想法的工作，他说仍是开放问题。",
+    "形式证明可以长到没人读，这时只有人真正关心的产物才有意义。Avigad 说，完整的形式证明（Lean 里可以打印全部内容）是成千上万个符号滚过，难以阅读，人关心的是简洁的故事。以 Gauss 对 8 维和 24 维球堆积的形式化为例：8 维项目的作者正在整理并补写，24 维那份据他所知没人看过、以后也不会有人看，“像森林里倒下的树”，Lean 虽然确认它正确，却对任何人没有用处。他认为我们只关心自己能交互、能使用的产物。",
+    "符号系统与神经系统能力互补，数学是两者交汇的地方。Avigad 说，符号系统（规则、逻辑）的行为完全清楚，产物可以独立检验，但搜索时容易迷路，“只见树木不见森林”；机器学习能从数据里综合出全局图景，却不擅长细节，也不知道它在做什么。用 AI 引导符号系统，产出可检验的符号产物，就能两者兼得。他也认为符号化应该做进系统架构里，不能只指望从数据中涌现；他读 Turing 1950 年的论文，认为末段已预见符号与学习两条路线，并相信 Turing 今天会说“数学是战场”。",
+    "人类不能把审议外包给 AI，因为目标本来就是我们的。他以“市政厅请 ChatGPT 设计桥”为例：数学固然可用在提问的输入端和答案的输出端，但这不够，人们并不预先知道自己想要什么，要靠推理和商议才弄清（桥放上游还是下游、污染、行人、城镇增长、美观等）。所以应与 AI 交互，让答案能被理解并引出新问题。他说我们的目标特殊，只因为它们是“我们的”，他不关心服务器角落里 AI 讨论它自己的目标。",
+    "对焦虑的数学学生，他承认焦虑有道理，但相信有办法让人留在中心。他说数学界的反应从乐观到焦虑不等，年轻人更悲观，他过去一直宣传 AI 的好处，现在对年轻人说“这很棒”会伤到他们。他相信在 AI 时代数学和数学思维“与以往一样重要，甚至更重要”，并指出要靠下一代带领前进。"
+   ],
+   "points_en": [
+    "Lean sets a very high standard of checking, but it is not infallible, and trust rests on a small kernel. Avigad says Lean checks every step and allows no hand-waving. The system has a complex outer part (interface, parsing, filling in information) and a small, carefully written kernel, and only the kernel must be trusted. He knows of no proof assistant that has never had a soundness bug. Lean 4 had a few, found before and after release and fixed quickly. The latest was found first by AI and was subtle. Lean had two independent kernels at the time, and the AI fooled both. He separates cooperative use, where a mathematician checks their own proof and certainty is close to absolute, from adversarial use, such as a million-dollar prize, where hackers and AI exploits are a real concern. He thinks these risks are manageable, and the Lean Focused Research Organization is using AI to look for bugs.",
+    "The Kepler conjecture shows formal verification settling a trust problem that referees could not. Thomas Hales announced a proof in 1998, with about 300 pages of written argument plus extensive computer calculation. The referees could certify the written part but not the code, and the Annals nearly published the result with a disclaimer calling it experimental. Hales was furious. With no background in formal methods, he learned proof assistants and led a verification project of about 14 years (Avigad does not recall the exact length). It put the doubts to rest.",
+    "A correct check is not the same as understanding, and mathematicians want skills they can use on the next problem. Avigad says mathematicians often say they read a proof and believe it but do not understand it. They read proofs to learn techniques and frameworks. Early pitches for formalisation said it would catch every error, and the community was not moved, because substantial errors in the literature are rare. Around 2017 it caught on for other reasons: large libraries, organising knowledge, collaboration, search and automation, and the habit of thinking about mathematics as modules and interfaces, as in software engineering. He proposes that talk of understanding is really talk of abilities and skills in reasoning, and that it should be described in those terms.",
+    "Current AI is better at MacGyver-style proofs, and it is unclear whether it can do Grothendieck-style ones. He reports a distinction from his colleague Matthew Ballard. Grothendieck-style proofs need genuinely new concepts and methods. MacGyver-style proofs combine techniques that already exist. AI knows the whole literature and never tires, so it does well at trying many known techniques. But it is hard to tell in advance which kind a problem is, and he says whether AI can do work that needs a new idea remains open.",
+    "Formal proofs can become too long for anyone to read, and then only artifacts that people engage with matter. Avigad says a full formal proof, which Lean can print in full, is thousands of symbols scrolling by, and what people care about is the simple story. He uses the Gauss formalisation of 8 and 24-dimensional sphere packing as an example. The authors of the 8-dimensional project are now cleaning up and extending the AI material. As far as he knows, nobody has looked at the 24-dimensional one or ever will. He compares it to a tree falling in a forest: Lean certified it, but it does nothing for anyone. He says we care about AI artifacts only as far as we can interact with them.",
+    "Symbolic and neural systems have complementary strengths, and mathematics is where they meet. Avigad says symbolic, rule-based systems are fully transparent and give independently checkable artifacts, but they get lost when searching, seeing the trees but not the forest. Machine learning gives the big picture from data but is weak on details and opaque. Using AI to guide symbolic systems gives the strengths of both. He also thinks symbolisation should be built into system architecture rather than expected to emerge from data. He reads the last paragraph of Turing's 1950 paper as foreseeing both traditions, and he thinks Turing would say mathematics is now the battleground.",
+    "Humans should not outsource deliberation, because the goals are ours. He uses the example of a town council asking ChatGPT to design a bridge. Mathematics helps with precise input and usable output, but that is not enough. People do not know in advance what they want and find out by reasoning and deliberating, for example about location, pollution, pedestrians, town growth and aesthetics. So people should interact with AI in ways that let them understand answers and ask further questions. He says our goals are special because they are ours, and he is not interested in what AI discusses about its own goals on a server in a corner.",
+    "He accepts that students' anxiety is justified, but he believes AI can be used in ways that keep people at the centre. He says reactions in the maths community range from optimistic to anxious, and younger people are more pessimistic. He has spent recent years promoting AI, and telling young people it is great can hurt them. He believes mathematics and mathematical thinking are as important as ever in the age of AI, if not more so, and that the field relies on the next generation."
+   ],
+   "topics": [
+    "Lean",
+    "Formal verification",
+    "AI for mathematics"
+   ]
+  },
+  {
+   "id": "yt-uI5Jzixhjno",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "机器人ChatGPT时刻或在3年内到来​ | 英伟达 | 机器人 | 物理AI | 人形机器人 | 世界模型 | VLA | 具身智能 | 仿真 | 灵巧操作",
+   "url": "https://www.youtube.com/watch?v=uI5Jzixhjno",
+   "published": "2026-12-07T12:00:24+00:00",
+   "basis": "transcript",
+   "brief_zh": "英伟达的迪普·塔拉判断，机器人的 ChatGPT 时刻可能在 1 到 3 年内到来，标准是数百上千种应用越过“10 秒门槛”且不用逐任务训练，但离大规模部署仍差几个数量级。",
+   "background_zh": "迪普·塔拉是英伟达机器人与边缘 AI 副总裁。他刚参加完英伟达在柏林办的 GTC，看到欧洲大量中小型制造企业订单批量小、品种杂、换线频繁，需要真正具备自主能力的机器人，于是谈到物理 AI 离“ChatGPT 时刻”还有多远。",
+   "conclusion_zh": "他认为行业几十年等的拐点正在靠近，但它不会是某个模型发布的那一天，而是准确性、可靠性、安全性、成本和交互被一项项磨过去的过程。这需要一年、三年还是更久，他认为连最乐观的人也不敢打包票。",
+   "brief_en": "Dipti Tara of NVIDIA says the ChatGPT moment for robots may arrive within 1 to 3 years. He defines it as hundreds or thousands of applications passing the \"10-second line\" without task-specific training. He also says large-scale deployment is still several orders of magnitude away.",
+   "background_en": "Dipti Tara is NVIDIA's vice president of robotics and edge AI. He had just attended NVIDIA's GTC in Berlin. There he saw that European small and mid-sized manufacturers run small batches of varied products with frequent line changes, so they need robots that can act autonomously. This led to the question of how far physical AI is from its ChatGPT moment.",
+   "conclusion_en": "He believes the turning point the industry has awaited for decades is getting close. It will not be the day one model is released. It will come as accuracy, reliability, safety, cost and interaction are improved one by one. He says even the most optimistic people would not guarantee whether this takes one year, three years or longer.",
+   "points_zh": [
+    "落地要靠两个约 100 倍的效率提升，但这只是必要条件。第一个来自仿真与合成数据：Astra 这类模型懂物理和空间关系，能从照片、视频估算物体尺寸并搭出仿真环境，过去要几个月，现在几天。第二个来自 agent 写系统集成的“胶水代码”，例如读手册后为二三十年前的 PLC 与管理系统写连接代码。黄仁勋在柏林 GTC 展示的 Microdux 从想法到落地不到一周，他说半年前做不到。",
+    "物理世界对准确率的要求远高于数字世界。数字场景里 90% 到 95% 还能靠人兜底，物理世界没人兜底，要看 99% 后面有几个 9，工业场景要 99.999% 甚至 99.9999%。因此他强调离大规模商用还有很长距离。",
+    "验证应主要放在仿真里。真实环境慢、贵又危险；芯片行业做了 30 多年仿真，设计验证充分才送台积电流片。英伟达为此做了 Isaac Lab（负责策略评估和强化学习）和 Isaac Sim（搭虚拟环境、软硬件在环测试）。他说仿真里能做的测试量可达真实世界的 1000 倍甚至 100 万倍。",
+    "他用“百米 10 秒”衡量各类应用的成熟度：10 秒是入场券，不是终点。自动驾驶已跨过，Waymo 规模翻了 10 倍，靠的是带推理的端到端模型和能批量生成极端场景的仿真。机器人里，AGV 升级成自主移动机器人、配送机器人已接近或达到；刚性物体抓取（拆箱、装箱、分拣）已过线；难的是柔性物体和灵巧操作，如叠衣服、拧扳手。2025 年英伟达与 Google DeepMind、Disney Research 推出物理引擎 Newton，用 GPU 加速，他说灵巧操作的策略评估效率能提升一到两个数量级。",
+    "模型架构方面，世界模型与 VLA 正在融合，智能分成四层。VLA 是视觉语言动作模型；Cosmos 这类世界基础模型能根据动作预测未来，既是仿真器也是预测器和策略评估工具。2025 年底行业开始接入世界模型，出现 WAM，开源的 GR00T N1.7 是视觉语言模型做前端、动作模型做后端，他认为下一代前端会加入世界模型。System 0 在关节附近，约 1000 赫兹，反应 1 到 2 毫秒；System 1 负责快速感知和响应，30 到 100 赫兹，多在本体上；System 2 负责推理，可在本体或工厂的大机器上；System 3 处理长时间想不通的问题，多放云端或边缘节点，模型可能很大。",
+    "算力和模型大小受本体限制。多数 VLA 现在是 20 亿到 40 亿参数，因为人形机器人的重量、体积、功耗和散热都卡得很紧。他说一年前最强的模型约 1 万亿参数，现在约 300 亿参数就能做到，差约 30 倍；再过几个月到一年，不到 10 亿参数可能达到同样水平。装不下的模型可做成 API，他称之为“打电话找朋友”，英伟达的三台计算机思路是训练、仿真、机器人本体。",
+    "数据方面，他的态度比较克制。互联网视频没有编码物理规律，早期机器人数据几乎从零开始，后来靠自建设备采集、遥操作和模仿学习。第一视角数据变得重要；同一任务的数据采到一定量后，再重复采集收益有限，更有价值的是相关任务的跨任务数据。合成数据链条被 agent 打通后，从采集、标注到生成变体和训练，效率提升约 100 倍。他预计未来半年到一年会出现明显更强的模型，即使结构和算法没变。世界模型还能把一次部署失败扩展成 1000 个略有差异的仿真场景，并有望提前预测失败。",
+    "机器人的“ChatGPT 时刻”被定义为数百甚至数千种应用跨过 10 秒线，并且不需要逐任务单独训练；只有十来个应用达标不算。他说所有预测最后都会被证明是错的，但按现在的节奏，答案不会离 1 到 3 年太远，进展更像台阶式跳升。还有一个前提：客户的工作量要接近零。他说全球 GDP 的 90% 到 95% 来自中小企业，理想状态是像带新员工一样示范一遍，之后数据采集和重新训练全自动完成，这可能还需要一两次台阶式突破。",
+    "关于人形：他认为没有某种人形形态几乎不可能走到这一步，因为人形是通向通用大脑最快的路径。理由有三：第一视角数据与人形结构天然匹配；环境本来按人的尺寸和习惯设计；双腿能适应各种地形。但他也说人形不是所有工作的最优解，工业机械臂、协作机械臂和自主移动机器人会长期存在，人形更适合高度非结构化的场景，如某些工厂仓库环节和家庭。他用单反与手机类比，认为专用和通用机器人会并存。",
+    "家庭机器人的方向是社交陪伴，比如照顾老人、理解人的需求。他设想下一代孩子可能与一台约 30 厘米高、很轻、脑子很好的机器人一起长大，机器人随孩子变化形态，记忆保留。这一时刻会比工业场景晚，因为工厂和仓库对经济产出的需求更迫切，但陪伴型机器人不必等太久，现在已有能力有限的宠物机器人。通用机器人要一次解决五件事：任务准确性、可靠性、安全性、经济性，最后是人机交互；前四项不过关，谈交互没有意义。"
+   ],
+   "points_en": [
+    "Two efficiency gains of about 100 times each are needed, but he calls them necessary and not sufficient. The first comes from simulation and synthetic data. Models such as Astra understand physics and spatial relations. They can estimate object sizes from photos and video and build a simulation environment in days instead of months. The second comes from agents that write integration \"glue code\", for example connecting a 20 to 30 year old PLC to a management system after reading the manuals. The Microdux demo at Jensen Huang's Berlin GTC went from idea to demo in under a week, which he says was impossible six months earlier.",
+    "Physical AI needs much higher accuracy than digital AI. In digital settings 90% to 95% is acceptable because a person can cover the rest. In the physical world no one is there to cover, so the question is how many nines follow 99%. Industrial settings need 99.999% or even 99.9999%. For this reason he says large-scale commercial use is still far away.",
+    "Validation should happen mainly in simulation. Real environments are slow, costly and dangerous. The chip industry has used simulation for over 30 years and does not send a design to TSMC before thorough verification. NVIDIA built Isaac Lab for policy evaluation and reinforcement learning, and Isaac Sim for building virtual environments and software-in-the-loop and hardware-in-the-loop tests. He says simulation can run 1,000 to 1 million times more tests than the real world.",
+    "He uses the \"10-second 100 metres\" as a maturity measure. Ten seconds is the entry ticket, not the goal. Autonomous driving has passed it: Waymo grew 10 times, helped by end-to-end models with reasoning and by simulation that generates rare edge cases. Among robots, AGVs upgraded to autonomous mobile robots and delivery robots are near or at the line. Rigid object picking, such as unboxing, boxing and sorting, has passed it. Deformable objects and dexterous manipulation, such as folding clothes or turning a wrench, are still hard. In 2025 NVIDIA, Google DeepMind and Disney Research released the Newton physics engine, which uses GPU acceleration. He says it raises the efficiency of policy evaluation for dexterous manipulation by one to two orders of magnitude.",
+    "World models and VLA are merging, and robot intelligence splits into four layers. VLA means vision-language-action models. World foundation models such as Cosmos predict the future from an action, so they serve as simulator, predictor and policy evaluator. Around the end of 2025 the field began adding world models, giving world action models (WAM). The open GR00T N1.7 uses a vision-language model as the front end and an action model as the back end, and he expects the next front end to include a world model. System 0 sits near the joints at about 1,000 Hz with 1 to 2 ms reactions. System 1 handles fast perception and response at 30 to 100 Hz, mostly on the robot. System 2 handles reasoning and can sit on the robot or on a factory machine. System 3 handles problems that take long to solve, mostly in the cloud or at edge nodes, and its models can be very large.",
+    "The robot body limits compute and model size. Most VLA models today have 2 to 4 billion parameters, because weight, volume, power and heat on a humanoid are tightly constrained. He says the best model a year ago had about 1 trillion parameters and that about 30 billion can match it now, a 30-fold gap. He expects models under 1 billion parameters to reach that level within months to a year. Models that do not fit can be offered as an API, which he calls \"phone a friend\". NVIDIA's three-computer approach covers training, simulation and the robot itself.",
+    "On data, he is cautious. Internet video does not encode physical laws, and early robot data started almost from zero. The field moved to self-built collection rigs, teleoperation and imitation learning. First-person data has become important. For a single task such as folding clothes, further collection adds little after a certain amount, and data from related tasks is more valuable. Once agents connected the synthetic data pipeline, efficiency from collection and labeling to variant generation and training rose about 100 times. He expects clearly stronger models within six months to a year, even if architectures and algorithms change little. World models can also expand one deployment failure into 1,000 slightly different simulated scenes, and may predict failures in advance.",
+    "He defines the robot ChatGPT moment as hundreds or thousands of applications passing the 10-second line without per-task training. Ten applications would not count. He says all predictions end up wrong, but at the current pace the answer would not be far from 1 to 3 years, and progress is more like steps than a smooth curve. One more condition is that the customer's workload must be close to zero. He says 90% to 95% of global GDP comes from small and mid-sized businesses. The ideal is to show the robot a task once, as with a new employee, and let data collection and retraining run automatically. He says this may need one or two more step changes.",
+    "On humanoids, he says reaching this goal is almost impossible without some humanoid form, because it is the fastest path to a general brain. He gives three reasons. First-person data matches the human body structure. The world is designed around human size and habits. Two legs handle varied terrain. He also says humanoids are not best for every job. Industrial arms, collaborative arms and autonomous mobile robots will last, while humanoids suit highly unstructured settings such as some factory and warehouse steps and the home. He compares this to DSLR cameras and phones and expects specialised and general robots to coexist.",
+    "He sees home robots as social companions, for example caring for older people and understanding what people need. He pictures the next generation of children growing up with a light robot about 30 cm tall, which changes form as the child grows and keeps its memories. This will come later than industrial use, because factories and warehouses need economic output more urgently. Companion robots need not wait as long, and limited pet robots exist today. A general robot must solve five things: task accuracy, reliability, safety, economics and, last, good human-robot interaction. If the first four fail, interaction does not matter."
+   ],
+   "topics": [
+    "Physical AI",
+    "Robotics",
+    "NVIDIA"
+   ]
+  },
+  {
+   "id": "yt-gkjKFKbdQ-s",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "Why Spain’s Election Might Reignite Separatism",
+   "url": "https://www.youtube.com/watch?v=gkjKFKbdQ-s",
+   "published": "2026-12-07T10:30:11+00:00",
+   "basis": "transcript",
+   "brief_zh": "西班牙右翼在上月大选中获胜，将由人民党联合极右翼 Vox 组阁，Vox 对地方自治和分离主义的强硬敌意，可能让已经降温的加泰罗尼亚和巴斯克独立问题重新升温。",
+   "background_zh": "2017年加泰罗尼亚独立尝试失败，西班牙陷入民主化以来最严重的宪政危机。后来 Sánchez 上台，采取缓和路线，独立情绪随之消退。上月大选后，政治格局可能再度逆转。",
+   "conclusion_zh": "视频认为，独立运动已不如从前，但土壤仍在，新的敌对政府可能让它重新聚集力量。具体走向取决于 Vox 对人民党政府的影响力有多大，西班牙看来正朝着又一轮分离主义对抗的方向走。",
+   "brief_en": "The right won Spain's election last month, and a People's Party government backed by the far-right Vox could reignite separatism in Catalonia and the Basque Country, because Vox is openly hostile to regional autonomy.",
+   "background_en": "Catalonia's failed 2017 independence bid caused Spain's deepest constitutional crisis since democratization. Pedro Sánchez then took a conciliatory line and pro-independence sentiment receded. Last month's election may reverse that.",
+   "conclusion_en": "The video says the independence movement is weaker than before, but the ground is fertile for a hostile government in Madrid to revive it. The outcome depends on how much influence Vox has over a People's Party government. Spain looks to be heading for another battle over separatism.",
+   "points_zh": [
+    "加泰罗尼亚独立运动在2017年达到顶点，随后被中央政府强力压下。2010年前后，宪法法院削减2006年自治法案，加上债务危机后的紧缩政策，推动了独立运动。2017年10月，加泰政府在被宣布非法的情况下举行公投，92%投票支持独立，但投票率只有43%，统一派抵制了投票。随后议会单方面宣布独立，马德里援引宪法第155条直接接管，包括 Carles Puigdemont 在内的一些领导人流亡比利时，另一些人被捕入狱。",
+    "Sánchez 的缓和政策让独立情绪降温。他在2021年赦免了九名入狱的独立派领导人，2022年废除煽动叛乱罪，2023年为换取分离主义政党支持连任，又推动了大赦法。根据一组民调，支持独立的比例从2019年的近49%降到2025年的38%，反对者升至54%。住房和移民等议题也分走了关注。2024年加泰地区选举中，民族主义政党失去多数席位，亲联邦的社会党大胜。",
+    "这次大选人民党获胜，但要过半数几乎必须依靠 Vox，无论是正式联合执政还是信任与供给协议。Vox 正是因为在加泰危机中强烈反对分离主义而崛起，主张取消地方自治、走向中央集权，还呼吁取缔加泰和巴斯克的独立派政党。人民党比 Vox 温和，但领导人 Alberto Núñez Feijóo 已承诺废除大赦法（不会重开已结案件），并禁止在议会辩论中使用加泰罗尼亚语、巴斯克语、瓦伦西亚语和加利西亚语，这些都可能成为冲突点。",
+    "巴斯克地区同样可能与新政府对立。上月大选中，左翼亲独立的 EH Bildu 首次超过温和的 PNV，成为该地区第一大党，得票超过30%，PNV 不到19%。Vox 对 EH Bildu 尤其敌视，视其为不合法的政治力量，是已解散的暴力组织 ETA 的继承者。加利西亚和安达卢西亚的地方主义政党也有所斩获，主要是因为极左翼在全国范围内溃败。",
+    "加泰罗尼亚的局面正在变得更复杂，也更容易被重新点燃。上月大选中，中右翼的 Junts 下滑，左翼的 ERC 升至该地区第二。极右翼的加泰罗尼亚联盟（Catalan Alliance）在地区民调中最高排到第二，但拒绝参加全国大选。支持独立的仍是少数，但差距今年已缩小。最高法院对 Puigdemont 适用大赦法并撤销刑事案件，他将在本月结束近十年流亡，回到加泰。一位政治学者认为，Junts 在赌马德里的民族主义政府会激怒加泰，以重现2017年之前的局面。"
+   ],
+   "points_en": [
+    "The Catalan independence movement peaked in 2017 and was then suppressed by Madrid. It gained strength around 2010 after the constitutional court curbed the 2006 autonomy statute and after debt-crisis austerity. In October 2017 the Catalan government held a referendum that had been declared illegal. 92% voted for independence, but turnout was 43% because unionists boycotted. Parliament then declared independence unilaterally. Madrid invoked article 155 and took direct rule. Some leaders, including Carles Puigdemont, fled to Belgium, and others were jailed.",
+    "Sánchez's conciliatory policy lowered the temperature. He pardoned nine jailed leaders in 2021 and abolished the crime of sedition in 2022. In 2023 he passed an amnesty law as part of a deal with separatist parties to be reappointed. In one polling series, support for independence fell from nearly 49% in 2019 to 38% in 2025, while opposition rose to 54%. Housing and immigration also took attention. In the 2024 Catalan election, nationalist parties lost their majority and the Socialists won a sizable victory.",
+    "The People's Party won the general election but will almost certainly need Vox, either in a formal coalition or through a confidence-in-supply deal. Vox rose to national prominence through its opposition to Catalan separatism. It wants to undo regional autonomy in favor of centralization and has called for banning pro-independence parties in Catalonia and the Basque Country. The People's Party is less confrontational but still proposes a harder line. Its leader Alberto Núñez Feijóo has pledged to repeal the amnesty, which would not reopen closed cases, and to ban regional languages in parliamentary debates. Both could become flash points.",
+    "The Basque Country could also clash with the new government. At last month's election the left-wing pro-independence EH Bildu overtook the centrist PNV as the region's most popular party, with more than 30% of the vote against under 19% for the PNV. Vox is especially hostile to EH Bildu. It sees the party as an illegitimate actor and the heir of the dissolved group ETA. Regionalist parties in Galicia and Andalusia also did well, mostly at the expense of the far left, which collapsed nationwide.",
+    "Catalonia's situation is becoming more complex and could be revived. At the general election the center-right Junts declined and the left-wing ERC rose to second place in the region. The far-right pro-independence Catalan Alliance has reached second place in regional polls but does not take part in national elections. Support for independence is still a minority view, but the polling gap has narrowed this year. The Supreme Court has applied the amnesty law to Puigdemont and closed his criminal case, so he will return to Catalonia this month after nearly a decade in exile. One political scientist says Junts is banking on a Spanish nationalist government in Madrid to recreate the conditions of 2017."
+   ],
+   "topics": [
+    "Spain",
+    "Catalonia",
+    "Separatism"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-09T00:39:22.122789+00:00"
+}
