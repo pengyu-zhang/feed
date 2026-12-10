@@ -1,0 +1,604 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "id": "918d91d8ce16",
+   "kind": "blog",
+   "source": "jeffgeerling.com",
+   "source_url": "https://jeffgeerling.com",
+   "title": "Can we improve macOS System Settings?",
+   "url": "https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/",
+   "published": "2026-12-10T02:39:00+00:00",
+   "basis": "short",
+   "brief_zh": "作者认为 macOS Ventura 之后的 System Settings 是最糟糕的界面退步,旧版 System Preferences 虽不完美,却更清晰易用。",
+   "background_zh": "作者是 Jeff Geerling。他看到 Mr. Macintosh 的文章称旧版 System Preferences \"完美\",便写下自己同意的理由。原文在此处被截断。",
+   "conclusion_zh": "摘录在作者展开详细理由之前就结束了,所以只能确定他的立场:同意旧版 System Preferences 比现在的 System Settings 好用。",
+   "brief_en": "The author says the post-Ventura System Settings is the worst UI regression in macOS, and that the old System Preferences was clearer and easier to use even though it was not perfect.",
+   "background_en": "The author is Jeff Geerling. He read Mr. Macintosh's post calling the old System Preferences \"perfect\" and decided to explain why he agrees. The text is cut off at this point.",
+   "conclusion_en": "The excerpt ends before the author gives his detailed reasons. His position is clear: he agrees that the old System Preferences was better than the current System Settings.",
+   "points_zh": [
+    "作者说自己每次打开 System Settings 都很反感,并认为它是 macOS \"iOS 化\"过程中最糟的界面退步。这种 iOS 化十多年前就已开始,System Settings 是 Ventura 之前 System Preferences 的 iOS 风格版本。",
+    "作者承认旧版 System Preferences 并不完美,尤其是最后几个版本把不同类别混在一起。但他说它仍是 Mac OS X 体验中熟悉且受欢迎的一部分,用途明确,桌面用户无论靠搜索还是靠眼看都容易找到设置。"
+   ],
+   "points_en": [
+    "The author says he dislikes every visit to System Settings and calls it the worst UI regression in macOS. He says the iOS-ification of macOS began over a decade ago, and System Settings is the iOS-style version of the pre-Ventura System Preferences.",
+    "The author admits the old System Preferences was not perfect, especially in its last versions, which mixed categories together. He still calls it a familiar and welcome part of the Mac OS X experience. Its purpose was clear, and a desktop user could find settings by search or by sight."
+   ],
+   "topics": [
+    "macOS",
+    "UI design"
+   ]
+  },
+  {
+   "id": "71ed6a6ef600",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "PSF Fundraiser campaign for 2026",
+   "url": "https://simonwillison.net/2026/Dec/10/donate/",
+   "published": "2026-12-10T01:39:20+00:00",
+   "basis": "short",
+   "brief_zh": "Python Software Foundation 的 2026 年度募款页面新增了一个制作自己专属蛇形头像的工具,Simon Willison 呼吁大家去做一个并捐款。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "The Python Software Foundation's 2026 fundraiser page now has a tool for making your own snake, and Simon Willison asks readers to make one and donate.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "PSF 年度募款页面现在可以让访客生成自己的蛇形形象。Simon 做了一个卡拉 OK 蛇版本的自己,工具由 Cristián Maureira-Fredes、Georgi Ker 和 Marie Nordin 制作。他邀请读者去生成自己的蛇,并捐款支持 Python 和 Python 生态。"
+   ],
+   "points_en": [
+    "The PSF annual fundraiser page now lets visitors create their own snake. Simon made a karaoke snake version of himself. Cristián Maureira-Fredes, Georgi Ker and Marie Nordin built the tool. He invites readers to make a snake and donate to support Python and its ecosystem."
+   ],
+   "topics": [
+    "Python",
+    "PSF"
+   ]
+  },
+  {
+   "id": "117679e4d112",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "published": "2026-12-09T23:56:27+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 推出新插件 datasette-llama-server,让 Datasette 能在本机离线运行 Qwen 等本地模型来分析数据并构建自定义应用。",
+   "background_zh": "这是 Simon Willison 的 Advent 系列第 9 天,以一段视频演示 Datasette 的新插件。他想展示本地模型如何接入 Datasette Agent。",
+   "conclusion_zh": "文章没有给出评价性的结论,只是展示了这套插件组合能在本地模型上完成数据探索、问答和应用构建,并附上了复现所需的命令和数据库。",
+   "brief_en": "Simon Willison presents a new plugin, datasette-llama-server, that lets Datasette run local models such as Qwen offline to analyze data and build custom apps.",
+   "background_en": "This is day 9 of Simon Willison's Advent series, shown as a video demo of a new Datasette plugin. He wants to show how local models can connect to Datasette Agent.",
+   "conclusion_en": "The post gives no evaluative conclusion. It shows that this plugin combination can handle data exploration, question answering and app building with local models, and it supplies the command and database needed to repeat the demo.",
+   "points_zh": [
+    "datasette-llama-server 是一个全新的 Datasette 插件,它通过 llama.cpp 的 llama-server 子进程来提供本地模型,再由 Datasette Agent 调用。模型装好之后,整个流程可以完全离线运行。",
+    "视频里他演示了两个模型:Qwen 3.5 4B(2.7 GB)和 Qwen 4 35B-A3B(58.8 GB)。用它们在 Datasette 中浏览数据、回答问题,还用 Datasette Apps 做出了一个自定义仪表盘。",
+    "他在 Mac 上启动的命令是用 uvx 同时加载 datasette-apps、datasette-llama-server-mac 和 datasette-agent,再对 content.db 运行 datasette,并加上 --root 与 --internal internal.db 参数。content.db 可以从 datasette.io/content.db 下载。"
+   ],
+   "points_en": [
+    "datasette-llama-server is a new Datasette plugin. It uses a llama-server subprocess from llama.cpp to serve local models, which Datasette Agent can then prompt. Once the models are installed, everything can run fully offline.",
+    "The video demonstrates two models: Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB). He uses them to explore data in Datasette and answer questions. He also builds a custom dashboard with Datasette Apps.",
+    "On his Mac he starts Datasette with uvx, loading datasette-apps, datasette-llama-server-mac and datasette-agent. He runs it on content.db with the --root flag and --internal internal.db. The content.db file can be downloaded from datasette.io/content.db."
+   ],
+   "topics": [
+    "Datasette",
+    "local LLMs",
+    "Qwen"
+   ]
+  },
+  {
+   "id": "e07885f6a3c9",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+   "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+   "published": "2026-12-09T23:25:00+00:00",
+   "basis": "short",
+   "brief_zh": "NASA 公布了 Nancy Grace Roman 太空望远镜的首批七张图像,最大的一张有 10 吉像素。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "NASA has released the first seven images from the Nancy Grace Roman Space Telescope, and the largest one contains 10 gigapixels.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "NASA 称这七张图像展示了快速、高分辨率巡天的能力,也验证了将来用于直接拍摄太阳系外行星的新技术。图像预览了 Roman 计划中的巡天,NASA 说每项巡天都会成为研究者的\"金矿\",可用来探索暗能量、暗物质和系外行星等。作者 John Gruber 补充说,七张看似不多,但分辨率极高,相当于几百张(或几千张)照片拼接而成。他通过 Jason Kottke 看到这则消息,称赞 Kottke 的图像总结,Kottke 还整理了一组用这些图像制作的壁纸。"
+   ],
+   "points_en": [
+    "NASA says the seven images show the power of rapid, high-resolution surveys and prove new technologies that will later be used to image planets outside our solar system directly. The images preview Roman's planned surveys. NASA says each survey will be a gold mine for researchers studying dark energy, dark matter and exoplanets, among other topics. The post's author, John Gruber, adds that seven images sounds like a small number, but the resolution is so high that it is like hundreds (or thousands) of photos stitched together. He found the news through Jason Kottke, whose summary he praises. Kottke also put together a collection of wallpapers from the images."
+   ],
+   "topics": [
+    "astronomy",
+    "NASA"
+   ]
+  },
+  {
+   "id": "3db18b265686",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+   "published": "2026-12-09T22:58:54+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-llama-server-mac 是一个把 macOS 版 llama-server 编译好的二进制文件打包进去的小插件,这样一条 uvx 命令就能在 Mac 上跑起 Datasette、Datasette Agent 和 llama-server 的组合。",
+   "background_zh": "作者在做演示视频,想在视频里只用一条 uvx 命令,就启动一套能用的 Datasette + Datasette Agent + llama-server 环境,于是做了这个插件。",
+   "conclusion_zh": "",
+   "brief_en": "datasette-llama-server-mac is a small plugin that bundles a compiled macOS llama-server binary, so one uvx command can start Datasette, Datasette Agent and llama-server together on a Mac.",
+   "background_en": "The author was making a demo video and wanted a single uvx one-liner to start a working Datasette + Datasette Agent + llama-server setup. This plugin was built for that.",
+   "conclusion_en": "",
+   "points_zh": [
+    "这个插件内置了 llama.cpp 里 llama-server 的最新 macOS 编译版本。作者称它是个“cheeky little plugin”,目的是省掉单独安装 llama-server 的步骤。",
+    "用法是在 Mac 上运行一条 uvx 命令,同时带上 datasette-llama-server-mac、datasette-apps 和 datasette-agent 三个插件,再执行 datasette --root --internal internal.db。作者说,这条命令会启动 Datasette 服务,运行内置的 llama-server,并提供一个安装和运行本地模型的界面。"
+   ],
+   "points_en": [
+    "The plugin bundles the latest compiled macOS binary of llama-server from llama.cpp. The author calls it a \"cheeky little plugin\" and built it so that no separate llama-server install is needed.",
+    "The usage is one uvx command on a Mac. It adds the datasette-llama-server-mac, datasette-apps and datasette-agent plugins and then runs datasette --root --internal internal.db. The author says this starts a Datasette server that runs the bundled llama-server and provides a UI for installing and running local models."
+   ],
+   "topics": [
+    "datasette",
+    "llama.cpp",
+    "local-models"
+   ]
+  },
+  {
+   "id": "799ed3b92b4c",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-llama-server 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "published": "2026-12-09T22:49:53+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-llama-server 是一个 Datasette 插件,装上后 Datasette 会多出一个页面,用来管理 llama-server 子进程,包括选择加载哪些模型,甚至直接从 Hugging Face 安装新模型。",
+   "background_zh": "llama.cpp 项目的 llama-server 除了提供模型服务,还提供加载新模型和查看服务状态的 HTTP API,作者正是用这些接口做出了这个插件。",
+   "conclusion_zh": "",
+   "brief_en": "datasette-llama-server is a Datasette plugin that adds a page for managing a llama-server subprocess, including choosing which models to load and installing new ones from Hugging Face.",
+   "background_en": "The llama-server binary from llama.cpp also offers HTTP API endpoints for loading models and checking server status. The author used these endpoints to build the plugin.",
+   "conclusion_en": "",
+   "points_zh": [
+    "作者认为 llama-server 很出色。它能服务 Hugging Face 上任何 GGUF 模型,提供兼容 OpenAI 的 API(包括 chat completion 和 responses 两种),还自带一个 JavaScript 界面。",
+    "llama-server 还有加载新模型和查看服务状态的 HTTP API,这是插件得以实现的基础。",
+    "安装插件后,Datasette 会多出一个管理 llama-server 子进程的页面,可以选择加载哪些模型,也可以从 Hugging Face 安装新模型。完整演示在最新一期 Datasette Advent calendar 视频里。"
+   ],
+   "points_en": [
+    "The author calls llama-server a gem. It can serve any GGUF model from Hugging Face through an OpenAI-compatible API (both chat completion and responses variants) and it includes a JavaScript UI.",
+    "llama-server also has HTTP endpoints for loading new models and checking server status. These made the plugin possible.",
+    "After the plugin is installed, Datasette gains a page for managing a llama-server subprocess. It can select which models are loaded and install new ones from Hugging Face. A full demo is in the latest Datasette Advent calendar video."
+   ],
+   "topics": [
+    "datasette",
+    "llama.cpp",
+    "hugging-face"
+   ]
+  },
+  {
+   "id": "00ee7aefb53d",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
+   "url": "https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/",
+   "published": "2026-12-09T21:50:19+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 引用一则新闻:费城 Market Street 桥的行人封闭将持续到 2028 年 5 月,官方归因于数据中心建设抢走了电缆供应。他认为这不一定是真正原因,但这个说法可信。",
+   "background_zh": "据 6ABC Philadelphia 报道,Market Street 桥自去年 8 月起已禁止车辆通行,原计划施工期间至少保留一侧供行人通行,现在连行人也要封闭。",
+   "conclusion_zh": "Gruber 没有下定论:他不确定数据中心是不是真因,只说这个解释可信,同时认为封闭对出行是个大麻烦。",
+   "brief_en": "Gruber quotes a news report that Philadelphia's Market Street Bridge will be closed to pedestrians until May 2028, which officials blame partly on data center demand for electrical cables. He says he cannot confirm the cause, but the explanation is believable.",
+   "background_en": "According to 6ABC Philadelphia, the bridge has been closed to vehicles since August. The original plan kept at least one side open to pedestrians during construction, but that is no longer the case.",
+   "conclusion_en": "Gruber reaches no firm verdict. He is unsure that data centers are the real cause, calls the explanation believable and considers the closure a large inconvenience.",
+   "points_zh": [
+    "据 PennDOT 说,桥梁将从下个月起对行人长期封闭,预计持续到 2028 年 5 月。原因是工程所需的电力电缆供应出问题,目前已积压订单一年多,官方说数据中心建设需求增加是主要因素之一。",
+    "Gruber 认为这个封闭很糟糕,而且影响很大。Market Street 是连接 Center City 和 30th Street Station 的主干道,而这个车站除了 Amtrak,还有 SEPTA 通勤列车。南边两个街区有 Chestnut Street 桥,北边一个街区有 JFK Boulevard,但 JFK 是高架,并非每个路口都有行人台阶,所以替代路线有,但不方便。",
+    "Gruber 说自己不知道电缆短缺是否真的因数据中心而起。他说,这也可能只是项目管理不善找的便利借口,但这个借口听起来可信。"
+   ],
+   "points_en": [
+    "PennDOT says the bridge will close to pedestrians starting next month and stay closed until May 2028. The electrical cables needed for the project are backordered by more than a year, and officials say rising demand from data center construction is one major factor.",
+    "Gruber considers the closure a serious problem. Market Street is the main route between Center City and 30th Street Station, which serves Amtrak and SEPTA regional trains. The Chestnut Street bridge is two blocks south and JFK Boulevard is one block north. JFK is elevated and does not have pedestrian steps at every cross street, so the alternatives are inconvenient.",
+    "Gruber says he does not know whether data center construction really caused the cable shortage. He says it could be a convenient scapegoat for a poorly managed project, but it is a believable one."
+   ],
+   "topics": [
+    "data-centers",
+    "infrastructure",
+    "big-tech"
+   ]
+  },
+  {
+   "id": "fb4b38367093",
+   "kind": "blog",
+   "source": "blog.jim-nielsen.com",
+   "source_url": "https://blog.jim-nielsen.com",
+   "title": "Becoming",
+   "url": "https://blog.jim-nielsen.com/2026/becoming/",
+   "published": "2026-12-09T19:00:00+00:00",
+   "basis": "short",
+   "brief_zh": "Jim Nielsen 认为,有了 LLM 后,“我能不能做出这个”已经不是个有用的问题,更好的问题是“做这个会让我成为什么样的人”。",
+   "background_zh": "LLM 让做软件和副业项目变得很容易,作者发现自己对各种想法都更容易说“好”,因为他知道 LLM 总能硬生生做出点东西来。",
+   "conclusion_zh": "作者的结论是,应该以做事过程中自己的成长为目标来取舍项目。",
+   "brief_en": "Jim Nielsen says that with LLMs, \"Can I make this?\" is no longer a useful question, and that \"What will making this help me become?\" is a better one.",
+   "background_en": "LLMs have made software and side projects easy to start. The author finds it easier to say yes to every idea, because he knows an LLM will always produce something.",
+   "conclusion_en": "The author concludes that he may as well optimize for what he becomes through making things, and choose projects on that basis.",
+   "points_zh": [
+    "LLM 改变了作者心里对项目的反应。以前他会觉得没时间、事情也不重要,就不做了。现在他会想“反正这么容易,发个 prompt 试试”,每个念头都变成“我可以做出来”。",
+    "作者因此不再问“能不能做出来”,而是问“做这个会帮我成为什么样的人”。他说这个问题更难,也很个人化,但用它来判断,他更容易对发 prompt 说“不”,因为能看清自己并不想把时间和注意力花在那上面。",
+    "他拿做软件比作堆沙堡:很有趣,但很快会被冲走,留下来的是做的过程中自己成长出来的东西。"
+   ],
+   "points_en": [
+    "LLMs have changed the author's inner response to project ideas. Before, he would say he lacked the time and that the idea was not important enough. Now he thinks he may as well fire off a prompt, and every idea becomes \"I could make that\".",
+    "He now asks what making a thing will help him become, not whether he can make it. He calls this question harder and more personal. It makes it easier for him to say no to a prompt, because it shows him he does not want to spend his time and attention that way.",
+    "He compares making software to making sandcastles. It is fun, but it gets washed away. What remains is what he became while making it."
+   ],
+   "topics": [
+    "LLMs",
+    "side-projects",
+    "personal-growth"
+   ]
+  },
+  {
+   "id": "3225147b06d7",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Completing a partial finite projective plane",
+   "url": "https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/",
+   "published": "2026-12-09T16:18:24+00:00",
+   "basis": "short",
+   "brief_zh": "任何有限的偏平面（任意两条线至多交于一点的点线结构）都可以嵌入某个有限射影平面，这个问题刚刚被证明，证明是借助 ChatGPT 找到的。",
+   "background_zh": "问题是：给定有限点集和一些“线”，若任意两条线至多交于一点，能否补充点和线，把它补成有限射影平面。Evans 在 1960 年、Welsh 在 1976 年、Erdős 在 1979 年先后独立提出，所以叫 Erdős-Evans-Welsh 问题。",
+   "conclusion_zh": "作者没有另下结论，只是转述了论文摘要：这个长期悬而未决的问题已经解决。",
+   "brief_en": "A finite partial plane, meaning points and lines where any two lines meet in at most one point, can always be embedded in a finite projective plane. The proof was found with ChatGPT.",
+   "background_en": "The question asks whether such a structure can always be completed to a finite projective plane by adding points and lines. Evans asked it in 1960, Welsh in 1976 and Erdős in 1979, so it is called the Erdős-Evans-Welsh problem.",
+   "conclusion_en": "The author adds no verdict of their own. The post reports the abstract and says the long-open question is now answered.",
+   "points_zh": [
+    "问题在三天前（文章写作时）得到肯定回答：每个有限偏平面都能嵌入有限射影平面。这是作者引用的论文摘要里的结论，该证明同时证实了 Moorhouse 和 Williford 在 2009 年提出的更强猜想。",
+    "摘要称证明是用 ChatGPT 找到的，用到了 Kantor 和 Williams 的 semifield 构造。",
+    "摘要还说，结合第一作者与 Kruckman 之前的工作，可以得到“存在闭射影平面理论”的一个 prime model。",
+    "作者顺带提到，这个问题以 Erdős 命名对 Evans 和 Welsh 不太公平，因为他们提出得更早。"
+   ],
+   "points_en": [
+    "The question was resolved three days before the post, with a positive answer. The post quotes the paper's abstract, which says every finite partial plane embeds in a finite projective plane. The proof also confirms a stronger conjecture of Moorhouse and Williford from 2009.",
+    "The abstract says the proof was found with ChatGPT and uses a semifield construction due to Kantor and Williams.",
+    "The abstract adds that, combined with earlier work of the first author and Kruckman, the result gives a prime model for the theory of existentially closed projective planes.",
+    "The author notes in passing that the Erdős name seems unfair to Evans and Welsh, who asked the question earlier."
+   ],
+   "topics": [
+    "combinatorics",
+    "finite geometry",
+    "AI-assisted proof"
+   ]
+  },
+  {
+   "id": "a486d10d750e",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Permanents and Products",
+   "url": "https://www.johndcook.com/blog/2026/12/09/permanents-and-products/",
+   "published": "2026-12-09T15:55:54+00:00",
+   "basis": "short",
+   "brief_zh": "对半正定 Hermitian 矩阵，行列式满足 det(A○B) ≥ det(A)det(B)，而 permanent 的 Chollet 猜想给出方向相反的不等式，该猜想在五天前（文章写作时）被证明。",
+   "background_zh": "这是上一篇讨论行列式与 permanent 相似性的文章的续篇，作者再介绍一个与 permanent 有关的最新结果。",
+   "conclusion_zh": "作者的落脚点是：行列式和 permanent 在这个不等式上方向相反，而 permanent 的版本要难得多。",
+   "brief_en": "For positive-semidefinite Hermitian matrices, determinants satisfy det(A○B) ≥ det(A)det(B), and the matching permanent inequality, Chollet's conjecture, runs the other way. It was proved five days before the post.",
+   "background_en": "This post follows an earlier one on the similarity between determinants and permanents. The author describes one more recent result about permanents.",
+   "conclusion_en": "The author ends with the contrast: the two inequalities point in opposite directions, and the permanent case was much harder to prove.",
+   "points_zh": [
+    "Oppenheim 不等式说，对两个 Hermitian 半正定矩阵 A 和 B，Hadamard 积（逐元素相乘）的行列式不小于行列式之积：det(A○B) ≥ det(A)det(B)。Oppenheim 在 1930 年证明了它。",
+    "Chollet 的 permanent 猜想在同样条件下给出相反方向：per(A○B) ≤ per(A)per(B)。猜想提出于 1982 年，据作者说刚在五天前被证明。",
+    "作者说 permanent 不仅计算上更难，理论上也更难处理，两个结果相隔约 90 多年可以作为例子。",
+    "脚注：Oppenheim 不等式有时也被称为 Hadamard 不等式，因为涉及 Hadamard 积。"
+   ],
+   "points_en": [
+    "Oppenheim's inequality says that for Hermitian positive-semidefinite matrices A and B, the determinant of the Hadamard product is at least the product of the determinants. Oppenheim proved it in 1930.",
+    "Chollet's conjecture says that under the same hypotheses, per(A○B) ≤ per(A)per(B). It was formulated in 1982 and, according to the author, was proved five days before the post.",
+    "The author says permanents are harder than determinants both to compute and to work with in theory. The gap between the two proofs is given as an example.",
+    "A footnote says Oppenheim's inequality is sometimes called Hadamard's inequality because it involves a Hadamard product."
+   ],
+   "topics": [
+    "linear algebra",
+    "permanent",
+    "matrix inequalities"
+   ]
+  },
+  {
+   "id": "c39f45be46e8",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Determinant, Permanent, Immanant",
+   "url": "https://www.johndcook.com/blog/2026/12/09/determinant-permanent-immanant/",
+   "published": "2026-12-09T13:59:50+00:00",
+   "basis": "full",
+   "brief_zh": "行列式和 permanent 的定义很像，计算难度却差很多，而 Curticapean 最近把 permanent 的最快算法从 O*(2^n) 略微改进到底数略小于 2。",
+   "background_zh": "作者从矩阵中“每行每列各取一个元素”的乘积讲起，说明行列式、permanent 和更一般的 immanant 之间的关系，并提到最近几周关于 permanent 的新进展。",
+   "conclusion_zh": "作者没有给出单独结论，文章落在：permanent 的复杂度是仍在活跃研究的微妙问题，最近的结果带来了理论上的新进展。",
+   "brief_en": "The determinant and the permanent have similar definitions but very different costs. Curticapean recently improved the fastest permanent algorithm from O*(2^n) to a base slightly below 2.",
+   "background_en": "The author starts from products that take one entry from each row and column of a matrix. The post then relates the determinant, the permanent and the more general immanant, and mentions recent results on the permanent.",
+   "conclusion_en": "The author draws no separate conclusion. The post ends by presenting the permanent's complexity as a subtle and active research area, with several recent results.",
+   "points_zh": [
+    "行列式和 permanent 都是对 n! 个排列对应的乘积求和。行列式给每项乘上排列的符号，permanent 不加权重。两者都是 immanant 的特例，immanant 的权重函数 χ(σ) 取对称群的任意不可约特征标。",
+    "两者的计算难度差别很大。行列式用带部分主元的高斯消元，时间为 O(n³)。permanent 比 O(n!) 快，但基本仍需约 2^n 的时间。",
+    "Curticapean 在几周前（文章写作时）把 permanent 的时间从 O*(2^n) 降到底数为 1.9999…（小数点后有很多个 9，仍略小于 2）的指数。作者称这是 AI 辅助的“galactic”结果，即只对大得不切实际的问题才有差别，但因为动摇了原有认识，仍有理论价值。",
+    "三周后，Anthropic 和 OpenAI 都在 GitHub 上发布了对 VP ≠ VNP 的证明，这是 P vs NP 的代数电路版本。如果证明正确，计算 permanent 属于 VNP 而不属于 VP。作者只说这些是“声称的证明”。"
+   ],
+   "points_en": [
+    "Both functions sum products over all n! permutations. The determinant weights each product by the sign of the permutation and the permanent gives every product weight 1. Both are special cases of the immanant, where the weight χ(σ) is any irreducible character of the symmetric group.",
+    "The computational cost differs greatly. The determinant takes O(n³) time by Gaussian elimination with partial pivoting. The permanent can be computed in less than O(n!) time but still needs essentially 2^n.",
+    "A few weeks before the post, Radu Curticapean lowered the time from O*(2^n) to an exponential with a base of 1.9999… (many nines), still just under 2. The author calls this an AI-assisted galactic result. It matters only for impossibly large problems, but it is still of theoretical interest.",
+    "Three weeks later Anthropic and OpenAI each posted claimed proofs of VP ≠ VNP on GitHub. VP ≠ VNP is the algebraic circuit analog of P vs NP. If correct, the permanent is in VNP but not in VP."
+   ],
+   "topics": [
+    "permanent",
+    "computational complexity",
+    "AI-assisted proof"
+   ]
+  },
+  {
+   "id": "8bf5b6493111",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Simple Self-Sovereign OpenBadges (V2)",
+   "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
+   "published": "2026-12-09T12:34:22+00:00",
+   "basis": "full",
+   "brief_zh": "只需在自己的域名下放几个 JSON 文件，就能免费发放符合 OpenBadges V2 标准的徽章，但这种做法没有签名等保障，有明显局限。",
+   "background_zh": "作者原本觉得 OpenBadges 太复杂，后来发现自托管一个最简版本很容易。他演示了 V2 的做法，并说明之后会再写文章介绍用 JSON Web Signatures 加密码学证明，以及 V3。",
+   "conclusion_zh": "作者认为这个办法足以简单地自行发放可验证的徽章，但缺点不少；他计划在本周晚些时候发文介绍用 JSON Web Signatures 增加密码学证明，同时讲 OpenBadges V3。",
+   "brief_en": "A few JSON files on your own domain are enough to issue free OpenBadges V2 badges. The method has real limits, such as no signatures.",
+   "background_en": "The author used to think OpenBadges were too complex, then found a very simple self-hosted setup. The post shows the V2 method. A later post will cover JSON Web Signatures and OpenBadges V3.",
+   "conclusion_en": "The author presents this as a simple way to issue verifiable badges, with the limits above. A later post this week will add cryptographic proof with JSON Web Signatures and cover OpenBadges V3.",
+   "points_zh": [
+    "发放徽章需要三个托管在自己域名上的 JSON 文档：Issuer（发放者信息）、BadgeClass（徽章本身，含名称、描述、图片、标准）和 Assertion（声明某位接收者获得该徽章）。每个文档的 id 必须与它所在的 URL 一致，还要上传一张通用徽章图片。整个过程免费，不必付钱给服务商。",
+    "接收者的邮箱以加盐 SHA-256 哈希的形式存放在 Assertion 里以保护隐私，验证者用邮箱加盐重新计算哈希来核对。也可以用接收者的 URL 或电话号码代替邮箱，但 URL 必须完全匹配，连结尾斜杠都不能少。验证类型用 hosted，即由发放者网站上的文档为准。",
+    "也可以做定制的徽章图片：在 PNG 的 iTXt 元数据里加一项小写的 openbadges，值是 Assertion 的 URL 或完整 JSON。作者给了 Python（用 Pillow 的 PngInfo）和 PHP（手动拼 chunk 并计算 CRC32）的示例，说明多数图像库不支持任意元数据，PHP 需要手动处理字节。作者用 virtualbadge.io、myopenbadge.com 和 badgecheck.io 的验证器做了测试。如果接收者把银色徽章改成金色，badgecheck.io 应显示服务器上保存的图片，而不是接收者提供的图片。",
+    "作者列出这种实现的几个缺点：没有密码学签名，发放者网站一旦失效就无法验证；没有接收者确认，任何人都可以给别人发徽章；没有认证机构，无法证明发放者是真正的牛津大学之类；无法更新接收者信息，比如换工作后失去工作邮箱；标识符拼写稍有出入就验证失败；没有持久性，发放者可以随时改动徽章的名称、图片和内容。"
+   ],
+   "points_en": [
+    "Issuing a badge needs three JSON documents hosted on your own domain: an Issuer, a BadgeClass (name, description, image, criteria) and an Assertion that a recipient earned the badge. Each document's id must match the URL where it is stored. A generic badge image must also be uploaded. The process is free and needs no paid provider.",
+    "The recipient's email is stored in the Assertion as a salted SHA-256 hash for privacy. A verifier recomputes the hash from the email and the salt. A URL or phone number can replace the email, but a URL must match exactly, including the trailing slash. The verification type is hosted, so the issuer's documents are the authority.",
+    "A custom badge image can carry a lowercase openbadges property in its PNG iTXt metadata, holding either the Assertion URL or the full JSON. The author gives a Python example using Pillow's PngInfo and a PHP example that builds the chunk by hand with a CRC32. Most image libraries do not allow arbitrary metadata. The author tested images in validators at virtualbadge.io, myopenbadge.com and badgecheck.io. If a recipient recolours a silver badge to gold, badgecheck.io should show the image stored on the server, not the one the recipient supplied.",
+    "The author lists the shortcomings. There are no cryptographic signatures, so verification fails if the issuer's site goes down. There is no opt-in, so anyone can be given a badge. There is no accreditation, so nothing shows that an issuer is genuine. Recipient details cannot be updated, for example after a change of job. Small misspellings in identifiers break verification. There is no persistence, because the issuer can change a badge's name, image and details at any time."
+   ],
+   "topics": [
+    "OpenBadges",
+    "verifiable credentials",
+    "web standards"
+   ]
+  },
+  {
+   "id": "bb42c6d4be03",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "VA Linux: The biggest dotcom IPO",
+   "url": "https://dfarq.homeip.net/va-linux-the-biggest-dotcom-ipo/?utm_source=rss&utm_medium=rss&utm_campaign=va-linux-the-biggest-dotcom-ipo",
+   "published": "2026-12-09T12:00:49+00:00",
+   "basis": "full",
+   "brief_zh": "VA Linux 在 1999 年 12 月 9 日创下当时最大的互联网泡沫 IPO 纪录，但它卖预装 Linux 电脑的生意撑不了多久，一年后股价就跌到 8.49 美元。",
+   "background_zh": "作者 David Farquhar 回顾 VA Linux 上市这件事。这家公司的商业模式在今天已经不存在了。",
+   "conclusion_zh": "作者认为 VA Linux 比许多同期的互联网公司做得好：它作为独立公司存活了 16 年，最终售价低于 1999 年的发行价，但远高于低谷时的 1.19 美元。",
+   "brief_en": "VA Linux set a record for the largest dotcom IPO on December 9, 1999, but its business of selling pre-installed Linux computers could not last, and the stock fell to $8.49 a year later.",
+   "background_en": "Author David Farquhar looks back at the VA Linux IPO. The company's business model no longer exists today.",
+   "conclusion_en": "The author says VA Linux did better than many of its dotcom peers. It survived as an independent company for 16 years and sold for less than its 1999 IPO price but well above its $1.19 low.",
+   "points_zh": [
+    "VA Linux 上市首日的表现创了纪录。股价从 30 美元涨到 239 美元，涨幅 698%，融资 1.32 亿美元，接近微软 IPO 融资额的两倍，市值达 95 亿美元，是微软上市后市值的 12 倍。当时公司还没有盈利。一年后股价只剩 8.49 美元。",
+    "公司的业务是卖预装 Linux 的工作站和服务器，高峰时占 Linux 硬件市场约 20%。创始人 Larry Augustin 早年买不起 Sun 工作站，自己花 2000 美元组了一台 486 电脑装上 Linux，之后和朋友 James Vera 在校园里卖电脑。1990 年代 Linux 的硬件支持参差不齐，企业多花几百美元买一台一定能用的整机，省下自己查邮件列表和 Usenet 的时间。客户包括 etoys.com。",
+    "作者认为这个模式有两个侵蚀来源。一是 Dell、HP 这类大厂只要用同样的硬件，提供 Windows 或 Linux 任选的机型，性能一样，价格还因为出货量大而更低。二是 Linux 的硬件支持本身在不断改善。作者说，当时懂 IT 硬件和 Linux 的人他认识的没有人买这只股票，他们本该做空，只是不知道怎么做。",
+    "VA Linux 2001 年 6 月放弃硬件业务，转型运营技术网站，后来先后改名 VA Software、SourceForge Inc 和 Geeknet。2002 年 12 月股价为 1.19 美元。2015 年 GameStop 宣布以每股 20 美元、共 1.4 亿美元收购 Geeknet，交易于 7 月 17 日完成。"
+   ],
+   "points_en": [
+    "The IPO set a record for its time. The share price rose from $30 to $239, a gain of 698%. The company raised $132 million, nearly double Microsoft's IPO, and reached a market capitalization of $9.5 billion, 12 times Microsoft's after its IPO. It had not yet made a profit. A year later the stock traded at $8.49.",
+    "The company sold workstations and servers with Linux pre-installed and held about 20 percent of the Linux hardware market at its peak. Founder Larry Augustin could not afford a Sun workstation, so he built a 486 PC for $2,000 and installed Linux. He then sold computers on campus with his friend James Vera. In the 1990s Linux hardware support was uneven, so businesses paid a premium of a couple of hundred dollars for a system that worked. Customers included etoys.com.",
+    "The author says the model was eroded from two sides. Larger vendors such as Dell and HP could build systems with the same hardware and offer a choice of Windows or Linux, and their volume would make them cheaper. Linux hardware support also improved over time. The author knows no one with real hardware or Linux knowledge who invested, and says they should have shorted the stock but did not know how.",
+    "VA Linux left the hardware business in June 2001 and became an operator of technical websites. It was later renamed VA Software, SourceForge Inc and Geeknet. The stock traded at $1.19 in December 2002. GameStop announced in June 2015 that it would buy Geeknet for $20 per share, or $140 million, and the deal closed on July 17, 2015."
+   ],
+   "topics": [
+    "dotcom",
+    "Linux",
+    "IPO"
+   ]
+  },
+  {
+   "id": "ce2e79d3eba8",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)",
+   "url": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
+   "published": "2026-12-09T10:24:35+00:00",
+   "basis": "full",
+   "brief_zh": "Cory Doctorow 认为，1998 年版权期限延长造成的文化损失正在被逐年修复，2027 年 1 月 1 日进入公共领域的作品尤其丰富。",
+   "background_zh": "Cory Doctorow 在介绍杜克大学公共领域研究中心每年发布的公共领域日（Public Domain Day）盘点，今年对应 2027 年将进入公共领域的作品。",
+   "conclusion_zh": "作者的态度是欢迎这批新作品，并建议读者准备好下载，迎接内容更丰富的公共领域。",
+   "brief_en": "Cory Doctorow argues that the cultural damage from the 1998 copyright extension is being repaired year by year, and that the works entering the public domain on January 1, 2027 are an especially rich group.",
+   "background_en": "Doctorow is introducing the annual Public Domain Day roundup from Duke University's Center for the Study of the Public Domain, this year covering works that enter the public domain in 2027.",
+   "conclusion_en": "The author welcomes the new works and says readers should get ready to download them and ring in the new year with an expanded public domain.",
+   "points_zh": [
+    "1998 年的 Sonny Bono 版权法把版权期限追溯性地延长 20 年，已经进入公共领域的作品也被重新纳入版权，将要进入的则被冻结。作者说，这些作品大多没有明确的版权持有人，很多只剩零星的残破拷贝，之后不少作品的最后拷贝已经消失。他说迪士尼是推动延长的主要力量，而早期米老鼠动画本身就受益于公共领域。",
+    "公共领域在 2019 年 1 月 1 日重新开始扩张，当年进入的是 1923 年的作品。作者说，这得益于多年的维权活动，让迪士尼和国会没有再次延长。此后每年都有一批新作品进入，且一年比一年丰富。杜克大学的 Jennifer Jenkins 和 James Boyle 从前每年写“本来能得到什么”的哀悼文章，现在改写“我们将得到什么”的庆祝文章。",
+    "2027 年 1 月 1 日进入公共领域的作品包括：Dracula、Frankenstein 和 Dr. Jekyll and Mr. Hyde 的经典电影改编；卓别林的 City Lights；Pearl S Buck、Virginia Woolf、Dorothy Parker、Agatha Christie、Dashiell Hammett、Noel Coward 和 F Scott Fitzgerald 的作品；Dr Seuss 最早的两本绘本；第一本 Babar 以及 The Joy of Cooking；The Public Enemy、Laurel and Hardy 的第一部长片和第一部 Pluto 动画；All of Me、As Time Goes By 等歌曲的作曲，以及 Louis Armstrong、Bing Crosby 等人的录音（1926 年）；Dali 的 Persistence of Memory、Kahlo 和 Kandinsky 的画作。电影和图书作品是 1931 年的，录音是 1926 年的。",
+    "作者推荐两项延伸阅读：Jenkins 2023 年解释米老鼠版权状况的文章，以及她的开放获取著作 Music Copyright, Creativity, and Culture，其第二版去年新增了关于 AI 的长篇章节，作者称其为他读过的最好的版权与 AI 论述。"
+   ],
+   "points_en": [
+    "The 1998 Sonny Bono Act extended copyright by 20 years retroactively. Works already in the public domain went back into copyright, and works about to enter it were frozen. The author says most of these works had no clear rights holder, and many survived only as a few decaying copies, some of which have since vanished. He names Disney as the main force behind the extension, and says early Mickey Mouse cartoons themselves owed a debt to the public domain.",
+    "The public domain began to grow again on January 1, 2019, with works from 1923. The author credits decades of activism for stopping a further extension by Disney and Congress. New works have entered every year since, and each year's group has been larger than the last. Jennifer Jenkins and James Boyle at Duke used to publish yearly posts on what could have been, and now publish celebrations of what is arriving.",
+    "The 2027 group includes classic film versions of Dracula, Frankenstein and Dr. Jekyll and Mr. Hyde, and Chaplin's City Lights. It includes work by Pearl S Buck, Virginia Woolf, Dorothy Parker, Agatha Christie, Dashiell Hammett, Noel Coward and F Scott Fitzgerald, Dr Seuss's first two illustrated books, the first Babar book and The Joy of Cooking. It also has The Public Enemy, the first Laurel and Hardy feature and the first Pluto cartoon. The music includes the compositions of All of Me and As Time Goes By, and 1926 recordings by Louis Armstrong and Bing Crosby. The art includes Dali's Persistence of Memory and works by Kahlo and Kandinsky. Films and books are from 1931 and sound recordings are from 1926.",
+    "The author recommends two further readings: Jenkins's 2023 explanation of the copyright status of Mickey Mouse, and her open access book Music Copyright, Creativity, and Culture. He says the second edition, published last year, has a long section on AI that is the best exploration of copyright and AI he knows of."
+   ],
+   "topics": [
+    "copyright",
+    "public domain"
+   ]
+  },
+  {
+   "id": "ac3d56eefca4",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "This Week in Source Control: 9 December 2026",
+   "url": "https://nesbitt.io/2026/12/09/this-week-in-source-control.html",
+   "published": "2026-12-09T10:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "本周源码管理圈的重点是后量子密码在 Git 和 SSH 上开始落地、HashiCorp 发布密钥被盗，以及 Git 2.98、GitHub 和 jj 等工具的一批更新。",
+   "background_zh": "Andrew Nesbitt 每周汇总版本控制工具和代码托管平台的新闻，来源包括各类发布订阅、Lobsters、Hacker News 和他在 Mastodon 上的转发。本期是 2026 年 12 月 9 日这一期。",
+   "conclusion_zh": "这是一期新闻汇总，没有统一结论。作者在文末请读者把下周的线索发给他的 Mastodon 账号。",
+   "brief_en": "This week's source control news centers on post-quantum cryptography arriving in Git and SSH, a theft of HashiCorp release keys, and a batch of updates to Git 2.98, GitHub, jj and other tools.",
+   "background_en": "Andrew Nesbitt compiles a weekly roundup of version control and forge news from release feeds, the Lobsters vcs tag, Hacker News and his Mastodon boosts. This is the issue of December 9, 2026.",
+   "conclusion_en": "The post is a news roundup with no single conclusion. The author ends by asking for links for next week at his Mastodon account.",
+   "points_zh": [
+    "后量子密码是本期最集中的话题。一篇文章记录了在 Git 和 SSH 上启用后量子的四个问题：Apple 的 Git 2.54.0 用 LibreSSL 3.3.6，不支持 X25519MLKEM768，作者改用 conda-forge 的 Git 2.56.1；Ubuntu 26.10 自带的 OpenSSH 10.5p1 只支持 ssh-mldsa44-ed25519 的早期实验版，两台机器都换成 10.6p2；后台同步服务用自己的 PATH，启动了 Apple Git；Apple 自带 SSH 客户端无法解析共享配置里的新算法名，作者把设置挪到独立配置文件。Tangled 支持 ssh-mldsa44-ed25519 和 ssh-mldsa87-p384；Pushin 在 2222 端口加了接受 mldsa44-ed25519 的 SSH 入口，并引用 NSA 12 月 2 日的建议；GitHub 自 9 月 22 日起提供 mlkem768x25519-sha256 密钥交换，但认证仍没有后量子密钥类型。",
+    "安全事件：Aikido 的 Oliver Smith 报告，12 月 5 日两个 HashiCorp 机器人账号向 12 个 hashicorp 仓库（包括 Vault、Packer 和 AWS、Google、Azure 的 Terraform provider）推送分支，其中的 GitHub Actions 工作流和 Go 测试把 CI 密钥和云身份令牌发往外部服务器。据 Aikido，至少六个仓库的凭据外泄，似乎包括 HashiCorp 的发布密钥和签名服务 Signore 的凭据。GitHub 的日志屏蔽只匹配原始值，base64 和十六进制编码的副本出现在公开日志中。Aikido 没有在默认分支、发布分支或发布版本中发现恶意代码，建议在 HashiCorp 确认轮换凭据前固定版本。另有 go-git v6.0.0-beta.2 加强了对 pack 索引、commit-graph 和 packfile 的校验，v5.19.4 更新了两个安全相关依赖。Git v2.98.0-rc1 修复了 git cvsexportcommit -W 中分支名里 shell 元字符的问题。",
+    "GitHub 的变化很多。私密漏洞报告功能 2026 年 1 至 8 月收到 85,520 份报告，是 2025 全年的 8.4 倍，待分类的报告从 6,256 份升到 40,440 份，8 月最活跃的 1% 报告者提交了 29.8%。SHA-256 仓库进入公开预览，创建时选择且不可更改，GitHub 称 Git 3.0 将默认使用 SHA-256。2027 年 1 月 5 日起，新注册的应用只发放会过期的用户令牌（8 小时），并开始实施组织、团队和用户数量的软硬限制，例如每个组织的用户数软限 25,000、硬限 50,000。此外，pull request 概览页、聚焦的 issue 时间线预览和重做的命令面板（Ctrl+K）也有更新。",
+    "Git 和 jj 的发布：Git v2.98.0-rc1 加入 HTTP 重试默认值与指数退避、git push --no-thin、git var GIT_COMMENT_STRING 等；Git Rev News 第 141 期讨论了让 git blame 默认读取 .git-blame-ignore-revs 的补丁，Junio Hamano 指出读取上游控制的文件是新的威胁面，后续版本限制了文件大小为 100 MB。jj v0.48.0 允许 bookmark 在有警告的情况下后移，jj git clone 沿用远端的对象格式，jj git push 增加确认和对 immutable 提交的检查。lazygit v0.67.0、Git for Windows v2.98.0-rc0、GitHub Desktop 3.7.2 和 Mercurial 7.2.6 也有发布。",
+    "新工具：GitVolt 2.0 改用 Zed 的 GPUI 框架替代 Chromium，.deb 包从 1.8 的 170 MB 降到 44 MB，启动时间和内存占用各降到 1.8.1 的四分之一到三分之一（据发布说明，同一台机器）。gitto 是可通过 SSH 打开远程仓库的桌面 Git 客户端，付费软件。meta 在多个仓库间批量执行 git 命令，已用 Rust 重写。forges v0.4.2 在传输层阻止不安全的跨源 URL，并增加建库和 fork 功能。Tangled 的私有仓库进入 alpha，Gitea Wrapped 是 Gitea 账号的年度回顾。",
+    "William Woodruff 谈 LLM 生成的 pull request 垃圾：GitHub 上的封禁只对单个账号或组织有效，被封的账号还能在维护者的其他组织里提 PR。他提出用可订阅的共享黑名单，每个名单由独立项目按自己的标准维护，并以 vouch 为目前最知名的单项目工具。他最担心的风险是没有人担保的新人被列入名单，被所有订阅的项目排除。"
+   ],
+   "points_en": [
+    "Post-quantum cryptography is the most concentrated topic. One write-up lists four problems with enabling it for Git and SSH. Apple Git 2.54.0 uses LibreSSL 3.3.6, which lacks X25519MLKEM768, so the author moved to the conda-forge Git 2.56.1. Ubuntu 26.10 ships OpenSSH 10.5p1, which supports only an early form of ssh-mldsa44-ed25519, so both machines got 10.6p2. A background sync service with its own PATH launched Apple Git. Apple's SSH client could not parse the new algorithm name in a shared config, so the settings moved to a dedicated file. Tangled accepts ssh-mldsa44-ed25519 and ssh-mldsa87-p384. Pushin added an SSH endpoint on port 2222 for mldsa44-ed25519 keys and cites the NSA's December 2 advisory. GitHub has offered mlkem768x25519-sha256 key exchange since September 22 but has no post-quantum key type for authentication.",
+    "On security, Oliver Smith of Aikido reports that on December 5 two HashiCorp bot accounts pushed branches to 12 hashicorp repositories, including Vault, Packer and the AWS, Google and Azure Terraform providers. The GitHub Actions workflows and Go tests in them sent CI secrets and cloud identity tokens to outside servers. According to Aikido, credentials left at least six repositories, and they appear to include HashiCorp's release keys and the credentials for its signing service Signore. GitHub's log masking matches only the original value, so base64 and hex copies showed up in public logs. Aikido found no malicious code on a default branch, release branch or release, and recommends pinning versions until HashiCorp confirms credential rotation. Separately, go-git v6.0.0-beta.2 validates pack indexes, commit-graph files and packfiles more strictly, and v5.19.4 updates two dependencies marked as security releases. Git v2.98.0-rc1 fixes shell metacharacter handling in branch names for git cvsexportcommit -W.",
+    "GitHub had many changes. Private vulnerability reporting received 85,520 reports from January to August 2026, 8.4 times the 2025 total. Reports waiting for triage rose from 6,256 to 40,440, and the top 1% of reporters submitted 29.8% of August reports. SHA-256 repositories are in public preview. The hash is chosen at creation and cannot be changed, and GitHub says SHA-256 will be the default in Git 3.0. From January 5, 2027, newly registered apps issue only expiring user tokens (eight hours), and soft and hard limits on users, teams and organisations take effect, for example 25,000 and 50,000 users per organisation. The post also covers updates to the pull request overview page, a focused issue timeline preview and the rebuilt command palette (Ctrl+K).",
+    "Among releases, Git v2.98.0-rc1 adds HTTP retry defaults with exponential backoff, git push --no-thin and git var GIT_COMMENT_STRING. Git Rev News 141 discusses the patch making git blame read .git-blame-ignore-revs by default. Junio Hamano noted that loading an upstream-controlled file is a new threat vector, and later versions capped the file at 100 MB. jj v0.48.0 lets bookmarks move backwards with a warning, makes jj git clone use the remote's object format, and adds confirmation and checks to jj git push. lazygit v0.67.0, Git for Windows v2.98.0-rc0, GitHub Desktop 3.7.2 and Mercurial 7.2.6 are also out.",
+    "New tools include GitVolt 2.0, which uses Zed's GPUI instead of Chromium. Its .deb is 44 MB against 170 MB for 1.8, and per the release notes it starts in a quarter to a third of the time and uses a quarter to a third of the memory on the same machine. gitto is a paid desktop Git client that opens repositories over SSH. meta runs git commands across many repositories and was rewritten in Rust. forges v0.4.2 blocks unsafe cross-origin fetches at the transport layer and adds repository creation and forking. Tangled has private repositories in alpha, and Gitea Wrapped is a year-in-review for Gitea accounts.",
+    "William Woodruff writes about LLM-generated pull request spam. A GitHub ban covers one account or organisation, so a banned account can still open pull requests in the maintainer's other organisations. He proposes shared blocklists that users and organisations subscribe to, each run as its own project with its own standards, and names vouch as the best known per-project tool. The risk he fears most is that newcomers without an advocate are added to a list and excluded from every subscribing project."
+   ],
+   "topics": [
+    "Git",
+    "post-quantum",
+    "GitHub"
+   ]
+  },
+  {
+   "id": "a61ed4a90f2c",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette 1.0a48",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "published": "2026-12-09T05:52:48+00:00",
+   "basis": "short",
+   "brief_zh": "Datasette 1.0a48 发布，新增表格筛选表单、受限 API token 界面、网页端创建受信任查询、拖放导入数据和 CORS 域名配置。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Datasette 1.0a48 adds a new table filter form, a better UI for restricted API tokens, trusted stored queries created in the web UI, drag and drop data import and a CORS domain allowlist.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是 Datasette alpha 系列的一次较大功能更新。新的表格筛选表单支持对外键和常见值做自动补全，受限 API token 的创建界面也大幅改进。拥有 trust-query 权限的用户现在可以在网页上创建受信任的存储查询，此前只能写在静态配置文件里；受信任查询是指即使用户没有底层表的权限也能执行的查询。用户可以把一个或多个 CSV、TSV、JSON 文件拖到数据库页面开始导入，或把单个文件拖到表上追加数据。现在还可以配置只允许特定域名的 CORS 请求。"
+   ],
+   "points_en": [
+    "This is a substantial feature release in the Datasette alpha series. The new table filter form has autocomplete for foreign keys and common values, and the UI for creating restricted API tokens is much improved. Users with the trust-query permission can now create trusted stored queries in the web UI, where before they could only be set in a static configuration file. Trusted queries can be run by anyone, even without permission on the underlying tables. Users can drop one or more CSV, TSV or JSON files onto the database page to start an import, or drop a single file onto a table to add data. Datasette can also be configured to allow CORS requests from a specific list of domains."
+   ],
+   "topics": [
+    "Datasette",
+    "release notes"
+   ]
+  },
+  {
+   "id": "5e48f40a83a8",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "★ Britches Resizing",
+   "url": "https://daringfireball.net/2026/12/britches_resizing",
+   "published": "2026-12-09T02:31:09+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 认为 Gurman 要求 Apple 抛弃 iOS、重做一个 AI 操作系统的主张站不住脚,论证前后矛盾,对 Federighi 的批评也不成立。",
+   "background_zh": "Bloomberg 的 Mark Gurman 在 Power On 专栏中呼吁 Apple 用某种 AI 操作系统整体取代 iOS,并把 Craig Federighi 的领导风格视为阻力。Gruber 在 Daring Fireball 上回应了这篇专栏,因为本周有多人问他的看法。",
+   "conclusion_zh": "Gruber 的立场是,Apple 不该抛弃 iOS,Gurman 的专栏论证不连贯。他赞同 Macomber 的看法:提出颠覆 Apple 平台战略的人,如果不能靠道理说服别人,就是还没想清楚。",
+   "brief_en": "Gruber argues that Gurman's call for Apple to replace iOS with an AI operating system is incoherent, and that the criticism of Federighi is unfounded.",
+   "background_en": "Mark Gurman of Bloomberg wrote a Power On column urging Apple to replace iOS with some form of AI operating system. He also named Craig Federighi's leadership style as an obstacle. Gruber replied on Daring Fireball because several people asked for his view that week.",
+   "conclusion_en": "Gruber's position is that Apple should not abandon iOS and that Gurman's column is not coherent. He agrees with Macomber that people who want to upend Apple's platform strategy have not yet got it right if they cannot persuade others on the merits.",
+   "points_zh": [
+    "Gruber 认为 iOS 不需要推倒重来,它的前景和 20 年前的 Mac 相似。他指出,Gurman 说起 Mac OS X 像在说已经过时的旧物,但 2026 年的 Mac 用户和销量都是历史最高,Mac 也比以往更好、更重要。他把「扔掉重来」的想法称为自己听过的最蠢的想法之一。",
+    "Gruber 指出 Gurman 的论证自相矛盾。Gurman 批评 Apple 把 AI 和 Siri 功能叠加在现有的 app 式系统之上,但在全文约 1,600 字、22 段之后,他自己又说 OpenAI、Google、Meta 和 Anthropic 正在 Apple 现有平台上构建相当于自己的操作系统。Gruber 说,这等于让对手做同样的事就成了对 Apple 的威胁,逻辑不通。他还提到,Gurman 18 个月前曾主张 Apple 花 150 亿到 200 亿美元收购 Perplexity。",
+    "Gruber 讽刺 Gurman 没有说清楚问题出在哪里。他说 Gurman 指出了一个讲不明白的架构缺陷,开出了一个描述不出来的重写方案,还诊断了对一个尚未想出的方案的内部阻力。",
+    "关于 Federighi,Gurman 写到,他太会辩论,以至于下属觉得不值得再挑战他,因此他听不到能让他转向的信号。Gurman 还说 Federighi 代表了公司内部的隐私与安全派,以及一批资历很深、财富已很丰厚、没有动力折腾的高管。Gruber 引用 SwiftUI 联合创作者 Kyle Macomber 的反驳:Craig 善于讲清楚自己立场背后的原则,所以团队才能说服他改主意。该担心的是说不清立场却死守不放的领导者。Gruber 对此表示认同。"
+   ],
+   "points_en": [
+    "Gruber holds that iOS does not need to be thrown out, and that its future resembles the Mac's 20 years ago. He says Gurman speaks of Mac OS X as a relic, yet in 2026 the Mac has more users and higher sales than ever, and is better and more essential. He calls the idea of starting over one of the dumbest he has heard.",
+    "Gruber says Gurman's argument contradicts itself. Gurman criticizes Apple for layering AI and Siri features onto its existing app-based system. About 22 paragraphs and 1,600 words later, he writes that OpenAI, Google, Meta and Anthropic are building what amount to their own operating systems on top of Apple's platforms. Gruber says this makes the same approach a threat when rivals use it, which is not coherent. He also notes that Gurman argued 18 months ago that Apple should spend $15 to 20 billion to buy Perplexity.",
+    "Gruber mocks Gurman for not saying what the problem is. In his words, Gurman has found an architectural flaw he cannot state, prescribed a rewrite he cannot describe and diagnosed resistance to a solution he has not conceived.",
+    "On Federighi, Gurman writes that he is such a good debater that people stop challenging him, so he may miss signals that could change his direction. Gurman adds that Federighi represents the privacy and security establishment and a generation of long-serving, wealthy executives with little incentive to shake things up. Gruber quotes Kyle Macomber, co-creator of SwiftUI, who replies that Craig explained the principles behind his positions well, which let the team change his mind. The leader to be wary of is one who cannot defend a position but clings to it. Gruber agrees."
+   ],
+   "topics": [
+    "Apple",
+    "iOS",
+    "AI strategy"
+   ]
+  },
+  {
+   "id": "a1a2256693ca",
+   "kind": "blog",
+   "source": "krebsonsecurity.com",
+   "source_url": "https://krebsonsecurity.com",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "published": "2026-12-09T00:42:14+00:00",
+   "basis": "full",
+   "brief_zh": "微软 12 月补丁日修复了 1,300 多个漏洞,是史上第二大补丁日,同时有一个尚无补丁的 Exchange 零日漏洞正被利用。",
+   "background_zh": "这是 2026 年最后一个微软补丁日(Patch Tuesday)。Krebs 汇总了本次补丁的规模、正在被攻击的漏洞,以及安全厂商的说法。",
+   "conclusion_zh": "文章没有给出总的结论,而是提醒管理员几件具体的事:逐台检查 Exchange 的缓解状态、轮换被窃取的 Azure API 凭据、在可能被入侵时轮换 ASP.NET machine key。Krebs 也提醒安装前先备份系统和数据。",
+   "brief_en": "Microsoft's December Patch Tuesday fixed more than 1,300 flaws, the second-largest ever, while an unpatched Exchange zero-day is being exploited.",
+   "background_en": "This was the last Microsoft Patch Tuesday of 2026. Krebs summarizes the size of the release, the vulnerabilities under attack and what security vendors said about them.",
+   "conclusion_en": "The article has no single conclusion. It points administrators to specific steps: check the Exchange mitigation status on each server, rotate stolen Azure API credentials and rotate ASP.NET machine keys if compromise is possible. Krebs also asks readers to back up their systems and data before installing the patches.",
+   "points_zh": [
+    "本月补丁规模很大,至少修复 1,326 个漏洞,其中 105 个被微软评为「严重」,即攻击者几乎不需要用户配合就能远程控制系统。微软把近几个月补丁数量暴增归因于 AI 的进步,以前一年的纪录现在成了月均数。Tenable 的 Satnam Narang 估计,若按近几个月每月约 1,269 个 CVE 的速度,2027 年会修复 12,000 到 15,000 个,但他也说已知被利用的漏洞数量相对较少,真正影响多数组织的 CVE 也要少得多。",
+    "Outlook Web Access 存在一个正被利用、尚未修复的严重跨站脚本漏洞(CVE-2026-145693)。微软 12 月 6 日披露。据 Rapid7 的 Adam Barnett 说明,攻击者向 Exchange Server 发送带恶意脚本的邮件,用户在 OWA 中查看后,攻击者就能以受害者身份读取或发送邮件。微软重新启用了 7 月那次 Exchange 零日(CVE-2026-42897)用过的临时缓解措施,没有给出永久修复日期。该缓解有副作用:无法打印 OWA 日历,内联图片可能不显示,已发布的日历可能返回 HTTP 500,OWACalendar.Proxy 健康检查可能显示异常。Ivanti 的 Chris Goettl 提醒,7 月之后管理员被告知移除过该缓解措施,被移除的措施不会自动恢复,所以要先逐台检查服务器的缓解状态。Exchange Server 2016 和 2019 不会得到修复,微软建议把它们视为永久存在漏洞。",
+    "Azure API Management 的 CVE-2026-139934(CVSS 9.8)已被利用,微软已发布修复。攻击者用它窃取了 API 凭据,受影响的组织需要轮换这些凭据。",
+    "SANS Internet Storm Center 提到 CVE-2026-145705,它修复的是所谓「iisbleed」漏洞,该漏洞让人很容易从 IIS 服务器取得 web.config 之类的机密文件。",
+    "文末更新(12 月 9 日):ASP.NET 的一个严重漏洞(CVE-2026-142748)出现大规模利用,允许未经认证的远程代码执行。CrowdStrike 报告称,攻击者用公开的利用代码获取 ASP.NET machine key,从而持久访问服务器。打补丁并不能阻止攻击者凭 machine key 重新进入,一旦发生或怀疑被入侵,应当轮换 machine key。"
+   ],
+   "points_en": [
+    "The release is very large. It fixes at least 1,326 vulnerabilities, 105 of them rated critical, which means attackers can take remote control with little or no help from users. Microsoft credits advances in AI for the recent run of huge Patch Tuesdays, and a former yearly record has become the monthly average. Satnam Narang of Tenable estimates that at about 1,269 CVEs per month, 2027 would see 12,000 to 15,000 patched. He adds that known exploited vulnerabilities are comparatively few, and that the CVEs affecting most organizations are far fewer than the total.",
+    "An actively exploited and still unpatched critical cross-site scripting bug affects Outlook Web Access (CVE-2026-145693). Microsoft disclosed it on December 6. Adam Barnett of Rapid7 explains that an attacker sends an email with a malicious script to an Exchange Server. When a user views it in OWA, the attacker can read or send mail as the victim. Microsoft has re-enabled the temporary mitigation used for the July Exchange zero-day (CVE-2026-42897) and has given no date for a permanent fix. The mitigation has side effects: printing OWA calendars stops working, inline images may not display, published calendars may return HTTP 500 and the OWACalendar.Proxy health check may show as unhealthy. Chris Goettl of Ivanti notes that admins were told to remove the mitigation after July's update, and a removed mitigation does not return on its own, so each server's status must be checked. Exchange Server 2016 and 2019 will get no fix, and Microsoft advises treating them as permanently vulnerable.",
+    "CVE-2026-139934 in Azure API Management has a CVSS score of 9.8 and is being actively exploited. Microsoft has issued a fix. Attackers have used it to steal API credentials, so affected organizations need to rotate them.",
+    "The SANS Internet Storm Center points to CVE-2026-145705, a patch for the so-called iisbleed vulnerability. It makes it easy to obtain secrets such as web.config from Microsoft IIS servers.",
+    "An update dated December 9 reports mass exploitation of a severe ASP.NET flaw (CVE-2026-142748) that allows unauthenticated remote code execution. CrowdStrike says attackers use a public exploit to obtain ASP.NET machine keys, which give persistent access to a server. Patching does not stop attackers from returning with those keys. CrowdStrike recommends rotating machine keys if a compromise occurs or is suspected."
+   ],
+   "topics": [
+    "Patch Tuesday",
+    "Exchange",
+    "Vulnerabilities"
+   ]
+  },
+  {
+   "id": "2ce880591c65",
+   "kind": "blog",
+   "source": "anildash.com",
+   "source_url": "https://anildash.com",
+   "title": "AI Makes Your Job a Gacha Game",
+   "url": "https://anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game/",
+   "published": "2026-12-09T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Anil Dash 认为,用 LLM 工作就像玩抽卡游戏,结果随机、成本不可预测,企业最终会转向确定性更强、成本可控的方案。",
+   "background_zh": "Anil Dash 观察到,很多人把 LLM 融入日常工作流,尤其是写代码时,要反复调整提示词、重新生成才能得到满意结果。他拿它和游戏里被玩家痛恨的 gacha(抽卡、开箱)机制作类比。",
+   "conclusion_zh": "作者认为,企业终将厌倦这种像转轮盘、拉老虎机的工作方式。控制风险靠的是记录完善、易于理解、结果可重复的流程,这些也是好的科学研究的特征,而大型 AI 公司的产品与这些可信企业的基本要求存在张力,这是它们最大的弱点之一。",
+   "brief_en": "Anil Dash argues that working with LLMs resembles a gacha game, with random results and unpredictable costs, and that businesses will eventually move to more deterministic, cost-controllable options.",
+   "background_en": "Dash observes that many people now build LLMs into their daily work, especially in coding, where they re-prompt and regenerate until the output is acceptable. He compares this to gacha mechanics, the loot boxes that gamers dislike.",
+   "conclusion_en": "The author expects businesses to tire of working like they are spinning a roulette wheel or pulling a slot machine. He says businesses control risk with well documented, well understood and repeatable processes, which are also traits of good scientific research. In his view, the big AI companies are in tension with these fundamentals, and this is one of their biggest weaknesses.",
+   "points_zh": [
+    "用 LLM 的方式和赌博机制很像。很多人的做法是先提示它生成东西,不满意就稍改提示词再来一次。奖励是间歇性的,时有时无,用户无法控制何时出现,而且要继续玩就得不停投入 token,具体要花多少没人说得清。作者说,提供方也有动力让用户一直玩下去。",
+    "AI 行业的收入结构和抽卡游戏相似。游戏里只占极小比例的「鲸鱼」玩家贡献了绝大部分利润;作者说,AI 公司的收入也由很小比例的公司贡献了不成比例的份额,而这些客户得到的结果往往不理想,却相信下一次就能中大奖,所以越投越多。他还提到,近来已有多起针对抽卡机制的监管尝试,因为它被认为容易上瘾且有误导性。",
+    "这种不可预测性对企业管理是个问题。作者说他无法想象 IT 经理或 CTO 如何为一群拿随机结果的员工做预算。可以投入把系统做得更确定,但大 AI 公司没有动力让用户做到这一点,而且那是在 token 费用之外的又一笔成本。",
+    "出路已经出现。作者说,越来越多的重度用户,从程序员开始,改用非 LLM 的系统去做以前过早交给 LLM 的任务。机器学习已有近 75 年历史,许多 AI 系统可以是确定的、可预测的、成本可控的。开发者也在用小型「决策模型」处理窄范围的选择,因为比问 LLM 便宜、快。对确实适合 LLM 的少数任务,他说几乎所有规模化的组织都开始在自己的基础设施上运行开源模型,这样虽然仍不可预测,但不会每次生成都在计费,还有数据隐私和主权方面的好处。"
+   ],
+   "points_en": [
+    "Using an LLM resembles gambling. Many people prompt it to make something, then change the prompt slightly and try again if the result is poor. The rewards are intermittent, users cannot control when they come, and continued play requires more tokens, with no clear idea of how many. The author says the provider has an incentive to keep users playing.",
+    "The revenue pattern in AI resembles that of gacha games. In games, a tiny share of players called whales produce most of the profit. The author says a very small share of companies likewise account for a disproportionate part of AI company revenue, and these customers usually see underwhelming results. They believe a jackpot is coming and keep spending more. He adds that there have been several recent efforts to regulate gacha mechanics because they are seen as addictive and misleading.",
+    "This unpredictability is a problem for business management. The author cannot imagine how an IT manager or CTO would budget for a workforce that gets randomized results. A company can invest in making the system more deterministic, but the big AI companies have an incentive to prevent that, and it would cost more on top of token fees.",
+    "The way out is already appearing. The author says more power users, starting with coders, are using non-LLM systems for tasks they delegated too hastily to LLMs. Machine learning is almost 75 years old, and many AI systems can be deterministic, predictable and manageable in cost. Developers also use small decision models for narrow choices because they are cheaper and faster than an LLM. For the small set of tasks that suit an LLM, he says nearly every organization at scale is adding open models on its own infrastructure. These remain unpredictable but have no meter running on each output, and they also help with data privacy and sovereignty."
+   ],
+   "topics": [
+    "LLMs",
+    "AI economics",
+    "Software industry"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-10T04:21:42.682245+00:00"
+}
