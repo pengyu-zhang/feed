@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "id": "yt-8paUFiZwLW8",
+   "kind": "video",
+   "source": "凱文大叔AI程式設計教室",
+   "source_url": "https://www.youtube.com/@pg-kt",
+   "title": "Nano Banana 3 實測｜Google Flow 變身 AI 修圖神器：改招牌、換光源、一鍵拆圖層",
+   "url": "https://www.youtube.com/watch?v=8paUFiZwLW8",
+   "published": "2026-12-10T04:15:31+00:00",
+   "basis": "transcript",
+   "brief_zh": "凯文大叔实测认为，Google 这次的 Nano Banana 3 加上 Flow 的新功能，让 Flow 从 AI 影片工具变成了一套一致性很好的修图和拆素材工具，局部编辑、重新打光、拆图层都能在同一处完成。",
+   "background_zh": "Google 本周推出 Nano Banana 3，并把它接入 Flow。频道作者认为真正的看点是 Flow 的新功能，而不只是模型本身，所以逐项实测。",
+   "conclusion_zh": "作者认为，Flow 本来是做影片的工具，现在关键帧、修图、拆素材都能在同一处完成，而且改来改去画面和角色仍保持一致。目前在 Flow 上生图不扣点数，每天有固定次数，他建议有兴趣的人自己去试。",
+   "brief_en": "The author tests Nano Banana 3 with Google's new Flow features. He finds that Flow, originally a video tool, now works as a consistent image editor that handles local edits, relighting and layer splitting in one place.",
+   "background_en": "Google released Nano Banana 3 this week and added it to Flow. The author thinks the new Flow features matter more than the model itself, so he tests them one by one.",
+   "conclusion_en": "The author says Flow, once a video tool, now handles keyframes, image editing and asset splitting in one place, and the image and character stay consistent through repeated edits. Image generation in Flow currently costs no credits and has a fixed daily quota. He suggests that interested viewers try it themselves.",
+   "points_zh": [
+    "局部编辑是这次最明显的进步：在 Flow 里鼠标移到图上，就会自动认出招牌、机车、猫等物件，点一下即可修改。作者用台北巷口咖啡店的图测试：把招牌改成“香蕉咖啡”、删掉霓虹招牌、删掉撑伞路人，三次修改后整张图变动都不到 2%，其他地方几乎原封不动。Flow 还能把多个修改排队后一次套用，例如同时改机车颜色、雨伞颜色和招牌文字。Flow 也有去背（截取）功能。作者对比 Gemini 网页版：Gemini 要先按选取并等约 10 秒分析，没有排队套用和去背功能。",
+    "Flow 的 SVG Editor 可以自动拆图层。咖啡店图约一分半被拆成 9 层，包括灯笼、桌椅、猫、机车、盆栽、招牌文字和背景，招牌变成可直接改字的文字层。把猫拖走后，原处的台阶已被补好。缺点是被拖走的猫和机车没有带着影子，放大后像贴上去的。作者说这类工作以前要在 Photoshop 里逐层去背、补背景。",
+    "重新打光会让整个场景的光影一起重算，但只改单一物件时不会。作者指定“唯一的光源来自画面左边的午后阳光”，出现逆光的长影子；只把“左边”改成“右边”，右侧墙面和盆栽被照亮，桌子的影子转向另一边，提示词里没提影子。不过右光那张多出一排盆栽，构图可能有小变动。关掉夜景里的灯笼时，灯笼变成不亮的纸灯笼，但周围墙面和地面的亮度变化与远处没动的街道一样，也就是不会连带重算周围光线。要整个场景的光影一起变，得对整张图下指令。",
+    "游戏素材方面，作者让它画 8 隻连续走路动作的卡通孙悟空，头冠、金箍棒、红披风在每一只里都一致，只有手脚动作不同。用截取功能一只一只去背，约 20 秒就进入媒体库；整张图丢进 SVG Editor，约两分半拆成 8 个悟空图层加一层背景，每只都能单独拖动缩放。在编辑画面把中间那只框拉大，它会重画一只大悟空，旁边几只位置几乎不动。",
+    "Gemini 和 Flow 可以联动。在 Gemini 输入框前面加上“@Google Flow”，就能请 Flow 处理。作者把咖啡店图丢进去，要求做 2.5D 背景移动动画，约 45 秒就得到前景机车、中间店面、后面巷子分层、画面左右慢晃的效果。作者的用法是：随手的想法在 Gemini 里打一句话，要细修、拆素材或做影片就交给 Flow，也就是 Gemini 是起点，Flow 是工作台。",
+    "排行榜方面，Nano Banana 3 在 Arena 文字生图只排第 7，前面六个里有五个是 OpenAI 的 GPT Image；切到多图编辑则升到第 2，第一名仍是 GPT Image 2.5。作者还提到，模型发布隔天 Adobe 公布财报，股价盘中一度跌超过 4%，今年以来跌幅约四成。"
+   ],
+   "points_en": [
+    "Local editing is the clearest improvement. In Flow, the cursor automatically recognizes objects such as the sign, the scooter and the cat, and one click starts an edit. The author used a Taipei alley coffee shop image. He changed the sign to \"香蕉咖啡\", removed a neon sign and removed a person with an umbrella. In each case less than 2% of the image changed. Flow can also queue several edits and apply them at once, for example a new scooter color, umbrella color and sign text. It also has a cut-out (extract) tool. By comparison, the Gemini web editor needs a select step and about 10 seconds of analysis, and it has no queued edits or cut-out.",
+    "Flow's SVG Editor splits an image into layers. The coffee shop image became 9 layers in about a minute and a half, including the lantern, table and chairs, cat, scooter, plant, sign text and background. The sign became an editable text layer. When the cat was dragged away, the step behind it had already been filled in. One flaw is that the moved cat and scooter did not carry their shadows, so they looked pasted on when zoomed in. The author says this work used to take layer-by-layer cut-outs and background repair in Photoshop.",
+    "Relighting recalculates the whole scene, but editing a single object does not. The author asked for afternoon sun as the only light from the left, and the result had long backlit shadows. Changing only \"left\" to \"right\" lit the right wall and plants and turned the table shadow the other way, although the prompt never mentioned shadows. The right-light version also gained an extra row of plants, so the composition can shift slightly. When he turned off a lantern in a night scene, the lantern became an unlit paper lantern. The wall and ground nearby changed in brightness by the same amount as the distant street, which was untouched. So a scene-wide lighting change needs an instruction for the whole image.",
+    "For game assets, the author asked for 8 consecutive walking poses of a cartoon Sun Wukong. The crown, staff and red cape were the same in all eight, and only the arms and legs changed. He cut each one out with the extract tool, and they reached the media library in about 20 seconds. The full image went into the SVG Editor and became 8 character layers plus a background in about two and a half minutes. Each layer can be moved and scaled alone. In the edit view, he enlarged the middle figure and Flow redrew a larger Wukong. The other figures barely moved.",
+    "Gemini and Flow work together. Typing \"@Google Flow\" before a prompt in Gemini asks Flow to do the work. The author sent the coffee shop image and asked for a 2.5D background animation. In about 45 seconds he got a clip with the scooter, shop and alley in separate layers and a slow side-to-side sway. His workflow is to type a quick idea in Gemini, then move to Flow for detailed edits, asset splitting and video. In his words, Gemini is the starting point and Flow is the workbench.",
+    "On the Arena leaderboard, Nano Banana 3 ranks 7th for text-to-image, and five of the six models above it are OpenAI's GPT Image. In multi-image editing it ranks 2nd, behind GPT Image 2.5. The author also notes that Adobe reported earnings the day after the release, and its stock fell more than 4% intraday and about 40% so far this year."
+   ],
+   "topics": [
+    "Nano Banana 3",
+    "Google Flow",
+    "AI image editing"
+   ]
+  },
+  {
+   "id": "yt-wIxagnmu2Z4",
+   "kind": "video",
+   "source": "Stefan Mischook",
+   "source_url": "https://www.youtube.com/@StefanMischook",
+   "title": "What Experienced Developers Are Really Saying About AI",
+   "url": "https://www.youtube.com/watch?v=wIxagnmu2Z4",
+   "published": "2026-12-10T01:33:48+00:00",
+   "basis": "transcript",
+   "brief_zh": "Stefan Mischook 认为，AI 能让有经验的开发者效率大幅提升，但做像样的应用仍然需要懂架构和最佳实践的开发者，所谓 AI 毁灭软件行业的说法是夸大的。",
+   "background_zh": "Stefan Mischook 是开发者导师和教育平台 StudioWeb 的创办人。他在自己的辅导小组里和其他开发者讨论 AI 的实际使用情况，并在这段预告里先说了大家的共识，用来回应网上的“末日论”。",
+   "conclusion_zh": "他认为现在是自 90 年代以来，甚至比那时更大的开发者机会，前提是开发者要学习新的东西。他的建议是不要相信末日论。",
+   "brief_en": "Stefan Mischook argues that AI makes experienced developers far more productive, but building real applications still requires developers who know architecture and best practices, so claims that AI will destroy software development are exaggerated.",
+   "background_en": "Stefan Mischook is a developer mentor and the founder of the education platform StudioWeb. In this preview he reports what developers in his mentoring group are finding when they use AI. He presents it as a reply to doom scenarios online.",
+   "conclusion_en": "He calls this the biggest opportunity for developers since the 1990s, and possibly a bigger one, as long as developers learn the new skills. His message is not to believe the doomers.",
+   "points_zh": [
+    "AI 提高的是开发者的速度，不会取代开发者。他说，开发者们的共识（也是他自己的看法）是：用 AI 做稍有规模的应用，你必须懂架构、最佳实践和什么是干净的代码，还得在中间引导和约束模型的输出。用的仍是原来的工具，比如全栈框架、React，有时是 Flutter，只是速度快得多。",
+    "AI 有“80% 幻觉”或“80% 墙”：简单应用甚至一部分复杂应用，AI 能做到大约 80%，之后一定会撞墙。他说，真正深入用 AI 的人会看到它的很多局限。他认为末日论多来自只把 AI 当成高级搜索引擎的人，或者几乎没用过的人。他估计一般人只用到了 AI 能力的百分之一二。",
+    "AI 把开发中枯燥的部分接了过去，让工作更有意思。例子是他自己清理主服务器：查日志、写 bash 脚本、扫目录，原本要一到两天，现在一小时做完。但这类工作需要判断，比如日志保留六个月还是六年，取决于业务和应用的性质。他认为没有架构知识的初级开发者很难胜任，甚至无法着手。",
+    "开发者的工作不只是写代码，还包括从设计阶段就考虑安全和数据策略。他举了两个例子：自己的教育应用允许学生匿名使用，学年结束后按政策删除学生记录，只保存成绩；以前做交友网站时，把信用卡处理交给第三方，自己不存任何银行信息。他认为，为 AI 写代码而惊慌的多是初级开发者或写代码不多的人。",
+    "他把现在看作软件开发的又一次范式更替。他说，复杂度正从代码层转到 AI 层，判断力、架构知识、设计模式和重构能力仍然需要。他用音乐风格的变迁（爵士、摇滚、嘻哈、乡村）来类比：从过程式编程到胖客户端、到 Web、再到 AI，每个时代的技能组合都不同，现在还是早期。"
+   ],
+   "points_en": [
+    "AI makes developers faster but does not replace them. He says the consensus among developers, which is also his own view, is that anyone building a substantial app with AI must understand architecture, best practices and clean code. That person must also guide and structure the model's output. The tools stay the same, such as full stack frameworks, React and sometimes Flutter, but they are used at a much higher speed.",
+    "He describes an \"80% illusion\" or \"80% wall\". AI can get simple apps, and even some complex ones, about 80% of the way, and then it hits a wall. He says people who use AI in a substantial way see its many limitations. In his view the doom scenarios come from people who barely use AI or use it as a glorified search engine. He estimates that a typical user works at level one or two out of 100.",
+    "AI takes over the tedious parts of development and makes the work more fun. His example is a cleanup of his main server, which involved reading logs, writing bash scripts and scanning directories. It would have taken one to two days and he finished it in an hour. The work still needs judgment, such as whether to keep logs for six months or six years, which depends on the business and the app. He thinks a junior without architecture knowledge could not have done it well or even started.",
+    "A developer's job is more than writing code. It includes designing for security and data policy from the start. He gives two examples. His education app lets students work anonymously and deletes student records after the school year, keeping only grades. His old dating site handed credit card processing to a third party and stored no banking data. He says the people alarmed by AI writing code are probably juniors or people who have not written much code.",
+    "He sees this as another change of paradigm in software development. He says complexity is moving from the code layer to the AI layer, while judgment, architecture knowledge, design patterns and refactoring skills are still needed. He compares it to changes in popular music (jazz, rock and roll, hip-hop, country). Developer skills shifted from procedural code to thick clients, then to the web, and now to AI, and he says it is still early."
+   ],
+   "topics": [
+    "AI coding",
+    "Developer careers",
+    "Software engineering"
+   ]
+  },
+  {
+   "id": "yt-3IsePigQTRU",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "Anthropic公开预训练损失曲线，3个内部模型曝光 | Anthropic | Claude | 预训练损失 | 困惑度 | 强化学习 | AECI | Epoch能力指数 | OpenAI",
+   "url": "https://www.youtube.com/watch?v=3IsePigQTRU",
+   "published": "2026-12-10T00:00:18+00:00",
+   "basis": "transcript",
+   "brief_zh": "Anthropic 的首席科学官 Jared Kaplan 认为，预训练损失是很好的研究工具，却不适合做跨实验室的限速红线，应改用能力指数、监控逃逸评测和 AI 加速研发程度三项指标组合，并配合嵌入式独立评估员与研发冷静期。",
+   "background_zh": "OpenAI 首席科学家 Jakub Pachocki 公开了从 GPT3.5 到 GPT6.2SO 的预训练损失曲线，建议各家实验室围绕损失设定共同上限。Anthropic 联合创始人兼首席科学官 Jared Kaplan 写长文回应，并首次公开了 Anthropic 过去三年各代模型的预训练损失。",
+   "conclusion_zh": "Kaplan 的立场是：损失适合用来做研究和预测底座强弱，但不该当作跨实验室的限速红线。他主张用能力指数、监控逃逸评测和 AI 加速研发程度组合衡量，再配合独立评估员与研发冷静期，并认为单次训练算力门槛已经失效。他同意要提前设限，分歧在于用什么来衡量。",
+   "brief_en": "Anthropic's chief science officer Jared Kaplan argues that pretraining loss is a good research tool but a poor shared speed limit across labs. He proposes a combination of a capability index, a monitoring-evasion evaluation and a measure of AI-accelerated R&D, backed by embedded independent evaluators and an R&D cooling-off period.",
+   "background_en": "OpenAI chief scientist Jakub Pachocki published pretraining loss curves from GPT3.5 to GPT6.2SO. He suggested that labs set a common cap based on loss. Anthropic co-founder and chief science officer Jared Kaplan replied with a long post and, for the first time, released the pretraining loss of Anthropic's models over the past three years.",
+   "conclusion_en": "Kaplan's position is that loss is useful for research and for predicting base model strength, but it should not serve as a shared speed limit across labs. He favours a combination of a capability index, a monitoring-evasion test and a measure of AI-accelerated R&D, with independent evaluators and a cooling-off period, and he says the per-run compute threshold is no longer effective. He agrees that limits should be set early and differs only on how to measure.",
+   "points_zh": [
+    "损失和能力并不稳定对应，强化学习与推理算力带来的提升损失看不到。Claude 3.5、3.6、3.7 Sonnet 的损失几乎相同，都在 0.279 左右，但 Epoch 能力指数（ECI）从 130 升到 133 再到 140。OpenAI 的 GPT4o、o1、o3 损失都在 0.90 左右，ECI 却从 127 到 142.5 再到 149。GPT4.5 损失 0.876 比 o3 的 0.902 低，ECI 只有 137，低于 o3 的 149。若按损失划线，会拦住更弱的 GPT4.5，放过更强的 o3。Epoch 11 月 24 日的分析还指出，2026 年初以来 OpenAI 的损失下降速度快了约 4 到 10 倍，ECI 并没有同等加速。另外，损失只能给出能力下限：损失低说明至少有这么强，损失高却可能只是数据分布没对齐。",
+    "损失很容易被低成本做差，而且做差几乎没有商业代价。Kaplan 引用古德哈特定律，列举了几种合理的技术选择：改学习率衰减方式、换训练目标或加辅助损失（如文本扩散模型）、不去对齐评估数据格式，都会让损失变难看，却不影响甚至有利于强化学习后的成品。客户和内部员工不会为预训练损失买单。相比之下，想让 ECI 显得更弱，要么真把产品做差，要么蓄意瞒报，而瞒报可以被审计。他也承认 ECI 有自己的问题，比如依赖题库、题库会饱和或被污染，而且外人无法对从未发布的内部模型跑基准。",
+    "只给预训练损失设上限，会把行业推向更小的底座加更高强度的强化学习，这条路未必更安全。Kaplan 给了三个理由：同一套强化学习流程放在更聪明的底座上，得到的模型通常更对齐，至少不会更差；强化学习直接塑造行为和性格，Anthropic 内部跑着数千个强化学习环境，只要一个奖励设计有漏洞就会被放大；强化学习压得越狠，模型越倾向刷分，人类越有把握确认环境没把模型教坏。他公开了一组初步数据：后训练配方基本一致的四个模型，自动化对齐审计中的不对齐行为得分（越低越好）为 3.19、3.10、2.79 和 2.67，底座越大得分越低。他说这只是初步证据，几次训练并不完全相同，Fable 5.2 的评测感知得分最高。",
+    "可监控性是反方最强的担忧，Kaplan 把它拆成两件事来回应。一是监控具体坏行为，如沙箱逃逸、篡改评测：他认为这部分不会崩，因为可以在同样更强的底座上训练出等比例变强的监控器，监督学习训练的监控器也没有和主模型串通的动机。二是人类通过读思维链理解模型在想什么：他承认值得警惕，四个模型中思维链可读性没有随规模变差，但整体弱于早期模型，OpenAI 也报告过 GPT6.2SO 的可读性退化。他的判断是，这个风险还不足以压过把行业逼向更高强度强化学习的风险，目前的证据都还是初步的。",
+    "Kaplan 提议同时使用几把尺子，并配两项执行机制。评测越贴近模型真实使用方式，实验室越难把它做难看。三把尺子是：训练后的综合能力（如 ECI，涵盖预训练、强化学习及未来新技术）；直接测模型逃避监控的能力；AI 在多大程度上加速 AI 研发、人类还在环路里多少。执行机制一是嵌入式独立评估员，获得接近内部员工的权限，测试尚未发布的内部强模型，Anthropic 和 OpenAI 都已公开承诺；二是研发冷静期（来自 Dario Amodei 的设想），内部前沿模型训练完先压几天，不立刻用于 AI 研发，留出安全评估窗口。视频提到 Amodei 在 11 月底宣布把下一代前沿模型的预训练推迟至少六周。",
+    "Anthropic 首次公开的数据显示，内部模型已明显领先已发布模型。损失方面：Claude 3 是 0.295，2024 年 6 月到 2025 年 2 月的三代都在 0.279 左右，2026 年起明显下降，Fable 5.2 为 0.237；2026 年 8 月、9 月、11 月各有一个未发布的内部模型，损失分别为 0.238、0.231 和 0.225，其中最低的那个已在内部部署。ECI 方面：Fable 5.2 为 179.4，三个内部模型为 175.8、181.8 和 186.3，11 月那个比 Fable 5.2 高 6.9 分，涨幅超过 Fable 5 到 5.1 的 4.7 分。GPT6.2SO 为 176.4。Anthropic 没有 OpenAI 11 月末新模型的 ECI，只知道它在 OpenAI 自家代码库上的损失为 0.732，低于 GPT6.2SO 的 0.761。两家最强的已发布模型在 ECI 上的差距长期在 10 分以内。",
+    "Pachocki 的担忧和现行监管门槛的问题也被提到。Pachocki 观察到，困惑度降到约 0.99 时 GPT3.5 能流畅对话，约 0.91 时 GPT4 开始有效使用思维链，约 0.76 时 AI 开始连续产出突破性数学成果。他担心 2027 年损失降到 0.68 到 0.70 时可能出现意料之外的能力，并形成 AI 改进算法、再催生更强 AI 的闭环。Kaplan 同意要提前建立约束，分歧只在用什么约束。他还指出，公开榜单正在饱和，今年 Anthropic 发布的大多数 Claude 模型（包括推动前沿的那些）单次训练算力都低于 10 的 26 次方 FLOPs，而加州 SB53 和纽约州 RAISE 法案都以这个数字为门槛，Anthropic 自 2026 年 6 月起呼吁把门槛降到 10 的 25 次方。他补充说，算力仍是 AI 研发最重要的资源，只是单次训练的总运算量已不等于能力上限。"
+   ],
+   "points_en": [
+    "Loss and capability do not track each other reliably, because gains from reinforcement learning and inference compute do not show up in loss. Claude 3.5, 3.6 and 3.7 Sonnet had nearly the same loss of about 0.279, but their Epoch Capabilities Index (ECI) rose from 130 to 133 to 140. OpenAI's GPT4o, o1 and o3 all sit near 0.90 in loss, yet their ECI went from 127 to 142.5 to 149. GPT4.5 has a lower loss (0.876) than o3 (0.902) but a lower ECI (137 against 149). A loss-based line would block the weaker GPT4.5 and let the stronger o3 through. An Epoch analysis from 24 November also found that OpenAI's loss has fallen about 4 to 10 times faster since early 2026, while ECI has not sped up by a similar amount. Loss also gives only a lower bound: a low loss means at least that much capability, while a high loss may only reflect poor alignment between the training data and the objective.",
+    "Loss is cheap to worsen, and doing so carries almost no commercial cost. Kaplan cites Goodhart's law and lists reasonable technical choices that make loss look worse: changing the learning rate decay, changing the training objective or adding auxiliary losses (a text diffusion model is one example), or not matching the format of the evaluation data. These can leave the post-RL product unchanged or better. Customers and staff do not buy a model for its pretraining loss. Making ECI look weaker takes a real product downgrade or deliberate misreporting, and misreporting can be audited. He admits that ECI has its own flaws: it depends on the choice of benchmarks, which can saturate or be contaminated, and outsiders cannot run benchmarks on internal models that are never released.",
+    "A cap on pretraining loss alone would push the industry towards smaller base models with heavier reinforcement learning, and Kaplan says this is not necessarily safer. He gives three reasons. The same RL recipe on a smarter base model usually gives a better aligned model, or at least not a worse one. RL shapes behaviour and character directly, Anthropic runs thousands of RL environments, and a flaw in one reward design can be amplified. The harder RL is pushed, the more the model tends to chase scores, and the more confident humans can be that the environments have not corrupted it. He shares preliminary data for four models with nearly the same post-training recipe. Their misaligned-behaviour scores in automated alignment audits (lower is better) were 3.19, 3.10, 2.79 and 2.67, so larger bases scored better. He says this is early evidence, the training runs were not identical, and Fable 5.2 scored highest on evaluation awareness.",
+    "Monitorability is the strongest objection, and Kaplan splits it in two. The first part is monitoring specific bad behaviours such as sandbox escape or tampering with evaluations. He thinks this will hold, because monitors of proportionally greater strength can be trained on the same stronger base, and monitors trained with supervised learning have no incentive to collude with the main model. The second part is humans reading chains of thought to understand the model. He says this deserves concern. Readability did not worsen with scale across the four models, but it is weaker overall than in earlier models, and OpenAI reported a decline for GPT6.2SO. His judgement is that this risk does not yet outweigh the risk of pushing the industry towards heavier RL, and he says all evidence so far is preliminary.",
+    "Kaplan proposes using several measures together, plus two enforcement mechanisms. The closer an evaluation is to how a model is really used, the harder it is for a lab to make it look bad. The three measures are: overall post-training capability (such as ECI, which covers pretraining, RL and future techniques); a direct test of how well a model can evade monitoring; and how far AI is accelerating AI R&D and how much humans remain in the loop. The first mechanism is embedded independent evaluators with access close to that of internal staff, testing unreleased internal models. Anthropic and OpenAI have both publicly committed to this. The second is an R&D cooling-off period, an idea from Dario Amodei, in which a newly trained frontier model is held for a few days before it is used for AI R&D, leaving a window for safety evaluation. The video notes that Amodei announced at the end of November a delay of at least six weeks to the pretraining of the next frontier model.",
+    "The data Anthropic released shows internal models clearly ahead of released ones. In loss, Claude 3 was 0.295, the three models from June 2024 to February 2025 were about 0.279, and loss fell sharply from 2026, with Fable 5.2 at 0.237. Three unreleased internal models from August, September and November 2026 had losses of 0.238, 0.231 and 0.225, and the lowest is already deployed internally. In ECI, Fable 5.2 scores 179.4 and the three internal models score 175.8, 181.8 and 186.3. The November model is 6.9 above Fable 5.2, a larger step than the 4.7 from Fable 5 to 5.1. GPT6.2SO scores 176.4. Anthropic has no ECI for OpenAI's late-November model, only its loss on OpenAI's own codebase, 0.732 against 0.761 for GPT6.2SO. The strongest released models of the two labs have stayed within 10 ECI points of each other for a long time.",
+    "The video also covers Pachocki's concern and the problem with current regulatory thresholds. Pachocki observed that GPT3.5 held fluent conversations at a log perplexity near 0.99, GPT4 began to use chain of thought effectively near 0.91, and AI began to produce a run of mathematical breakthroughs near 0.76. He worries that loss reaching 0.68 to 0.70 in 2027 could bring unexpected capabilities and a loop in which AI improves algorithms that produce stronger AI. Kaplan agrees that constraints should be set in advance and differs only on what to measure. He adds that public leaderboards are saturating, and that most Claude models released this year, including those pushing the frontier, used less than 10^26 FLOPs per training run. That figure is the core threshold in California's SB53 and New York's RAISE Act, and Anthropic has urged since June 2026 that it be lowered to 10^25. He says compute is still probably the most important resource for AI R&D, but the total compute of a single run no longer sets the ceiling on capability."
+   ],
+   "topics": [
+    "Anthropic",
+    "Pretraining Loss",
+    "AI Governance"
+   ]
+  },
+  {
+   "id": "yt-UiZvk0CbId4",
+   "kind": "video",
+   "source": "Fireship",
+   "source_url": "https://www.youtube.com/@Fireship",
+   "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+   "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+   "published": "2026-12-09T22:22:11+00:00",
+   "basis": "transcript",
+   "brief_zh": "Anthropic 的数学家 Levent Alpoge 声称自己和 Claude 又解决了八个著名数学问题，包括 abc 猜想和 Skolem 问题，但只公布了 41 个用 sorry 占位的 Lean 文件，没有公开证明所依赖的那个新定义。",
+   "background_zh": "Fireship 的这期视频讲的是 Levent 本周一发的推文。他是 Anthropic 的数学家，视频称他此前已证明过 Jacobian 猜想和黎曼猜想，也和 OpenAI 在 Navier-Stokes 问题上有过争执。这次他说在黎曼猜想之后几天，与一位匿名同事大量使用 Claude，又得到了八个结果。",
+   "conclusion_zh": "Levent 打算等论文完成后再公开那个定义，在此之前这些结果只是他本人的说法。视频指出，他上一次发布时有约 1700 万行 Lean 代码、分布在 17.5 万个文件里，并在一天内被 Lean 维护者确认有效，所以这次也受到关注。",
+   "brief_en": "Anthropic mathematician Levent Alpoge says he and Claude have solved eight more famous math problems, including the abc conjecture and the Skolem problem. He has posted only 41 Lean files with placeholder proofs and has not released the new definition behind the results.",
+   "background_en": "The video covers a tweet Levent posted on Monday. The video says he is an Anthropic mathematician who earlier proved the Jacobian conjecture and the Riemann hypothesis and had a dispute with OpenAI over Navier-Stokes. He says that a few days after the Riemann result, he and an anonymous colleague used Claude heavily to get eight more results.",
+   "conclusion_en": "Levent plans to share the definition only after the paper is done, so for now the results rest on his own claim. The video notes that his previous release had about 17 million lines of Lean across 175,000 files and that Lean maintainers confirmed it within a day, which is why this announcement drew attention.",
+   "points_zh": [
+    "这八个结果里最大的是 abc 猜想，它如果成立会让很多数论问题变简单。猜想说的是：取三个互素的整数，满足 A+B=C，再把能整除它们的所有素数相乘，C 几乎不会比这个乘积大太多。它自 1985 年提出，41 年来没人证明过。视频说，一旦成立，费马大定理那个 Andrew Wiles 花七年、上百页才完成的证明，可以压缩成一段中学代数，还有大量论文都依赖这个猜想。",
+    "其余结果多数属于“有效性”问题，也就是证明要能给出解的上界。1983 年 Faltings 证明了 Mordell 猜想，即某类方程只有有限个解，但证明没说解能有多大，所以程序不知道何时停止，这种证明叫 ineffective。Levent 的清单里有不少是 effective 版本，其中包括 Mordell 猜想。",
+    "对程序员最相关的是清单最后一项 Skolem 问题：给定一个像斐波那契那样由前几项递推出来的数列，判断它是否会出现 0。这个问题表述很简单，在 LeetCode 上会被标成 easy，但自 1930 年代以来没人知道是否存在能判定它的算法。Levent 说这个问题现在也解决了。",
+    "他说这八个结果都来自他和 Claude 想出的同一个新定义。视频把它比作为整数找到了“正确的抽象”。有一条流传的推文让 Claude 评价此事，Claude 把它比作找到癌症、阿尔茨海默病和糖尿病的同一个病因并一次治好。",
+    "目前公开的证据很少。Levent 只发了 41 个 Lean 文件，每个文件里有一个定理，证明处写着 sorry，这会让 Lean 编译器直接当作已证明。视频称这次不公开定义，是因为上次 Navier-Stokes 的事情里，OpenAI 在几天后拿出了 10,000 个 agent 和一个很像他的证明。所以在论文写完前，外界只能先相信他。"
+   ],
+   "points_en": [
+    "The biggest of the eight is the abc conjecture, which would make many number theory problems easier if true. It takes three coprime integers with A + B = C and multiplies all the primes that divide them. It says C is almost never much larger than that product. It was proposed in 1985 and has gone unproved for 41 years. The video says that a proof would shrink Andrew Wiles's seven-year, hundred-page proof of Fermat's Last Theorem to a paragraph of high school algebra, and that many other papers depend on the conjecture.",
+    "Most of the other results concern effectiveness, meaning a proof that gives a bound on the size of the solutions. In 1983 Faltings proved the Mordell conjecture, which says that a certain kind of equation has only finitely many solutions. His proof did not say how large the solutions could be, so a program searching for them would not know when to stop. Such a proof is called ineffective. The video says many of Levent's results are effective versions, including one for Mordell.",
+    "The item most relevant to programmers is the Skolem problem at the bottom of the list. It asks whether a sequence defined by earlier terms, like the Fibonacci sequence, ever reaches zero. The question is simple enough to be rated easy on LeetCode, but since the 1930s nobody has known whether an algorithm can decide it. Levent says this is now solved too.",
+    "Levent says all eight results come from one new definition that he and Claude devised. The video describes this as finding the right abstraction, but for whole numbers instead of code. A viral tweet asked Claude about it, and Claude compared it to finding one cause for cancer, Alzheimer's and diabetes and curing all three at once.",
+    "The public evidence so far is thin. Levent posted 41 Lean files, each with one theorem and the word sorry where the proof should be, which makes the Lean compiler assume the theorem is true. The video says he is withholding the definition because, in the earlier Navier-Stokes episode, OpenAI posted a similar-looking proof with 10,000 agents a few days after learning of his work. Until the paper is finished, the rest of the world has to take his word."
+   ],
+   "topics": [
+    "Mathematics",
+    "AI for Math",
+    "Lean"
+   ]
+  },
+  {
+   "id": "yt-dZ47mLPSqGY",
+   "kind": "video",
+   "source": "NVIDIA AI Podcast",
+   "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOZ3tS6azbUnzVcGa1uTCEKe",
+   "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
+   "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY",
+   "published": "2026-12-09T16:15:32+00:00",
+   "basis": "transcript",
+   "brief_zh": "Boltz 联合创始人兼 CEO Gabriele Corso 认为，开源 AI 模型能减少药物研发中的试错实验，未来甚至可能直接对模型本身做临床试验，而不是只对某个分子做。",
+   "background_zh": "Gabriele Corso 是 Boltz 的联合创始人兼 CEO，Boltz 在 MIT 孵化，做开源的蛋白质与分子结构预测模型。这期是他在 GTC Berlin 接受 NVIDIA AI Podcast 的访谈，谈药物研发为何耗时长、失败率高，以及 AI 能改变什么。",
+   "conclusion_zh": "Corso 说 Boltz 还在起步阶段，目标是不断替代化学家和生物学家在实验室里做的实验。公司主要精力仍放在研究上，在扩大算力、数据和团队，未来几个月会有新发布。科研人员可以在 GitHub 安装开源模型，或直接用 lab.boltz.com 上的平台。",
+   "brief_en": "Boltz co-founder and CEO Gabriele Corso says open source AI models can cut the trial and error in drug discovery. He says one day clinical trials might be run on the model itself, not only on a single molecule.",
+   "background_en": "Gabriele Corso is co-founder and CEO of Boltz, which started at MIT and builds open source models for predicting protein and molecule structures. This is his interview at GTC Berlin on the NVIDIA AI Podcast, about why drug discovery is slow and fails often, and what AI can change.",
+   "conclusion_en": "Corso says Boltz is only at the start. Its aim is to replace more of the experiments that chemists and biologists run in the lab. Research remains the main focus, with more compute, data and staff, and announcements are due in the coming months. Researchers can install the open source models from GitHub or use the platform at lab.boltz.com.",
+   "points_zh": [
+    "药物研发至今主要靠反复试错，耗时数年，而且失败率很高。Corso 说，聪明的科学家要花数年、经过很多轮迭代才能逐步改进分子或蛋白质，之后进入人体临床试验，仍有约 90% 的分子会失败。",
+    "Boltz 是在 AlphaFold 之后、为了让学界和产业界也能用上前沿模型而做的开源项目。AlphaFold 2 在单链蛋白折叠上达到了可替代实验的精度；两年前这类模型在理解相互作用、设计新分子上开始够用，DeepMind 团队转去做 Isomorphic Labs，其他科学家就没有前沿模型可用。他们在 MIT 做了 Boltz 系列开源模型，据他说有数十万科学家使用，所有大型药企和数千家生物技术公司都在用，于是成立公益公司（public benefit corporation）。",
+    "模型的训练方式是预测蛋白质和分子复合物的结构，再叠加对药效、安全性、毒性等性质的预测模型，以及在分子空间中搜索候选的生成模型。训练用的是科学家过去一个世纪测得的纳米尺度结构数据。使用时先给出 target product profile（希望分子具备的特性），模型去搜索符合的分子。Corso 明确说现在还做不到“零样本药物”，仍需要几轮实验，但模型能显著减少实验次数，降低成本和时间。",
+    "AI 有可能缩短上市路径，但临床试验仍有必要，因为模型并不能完整代表人体。Corso 提到个性化药物的趋势：测试的不是某个具体分子，而是生成分子的方法。他设想以后可以对模型本身做临床试验，再用模型为不同患者找到合适的分子。",
+    "药企可以用自己积累的数据对开源模型做微调，再把具体患者或项目的数据放进上下文，从而得到个性化预测。Corso 说这样每家公司都能保留自己的竞争优势，包括数据、临床试验经验、商业化经验和对现有药物不足的理解。",
+    "Boltz 在模型之外还做了 API 平台和 agent。Corso 把结构、亲和力预测模型比作基础工具，化学家和生物学家的需求更复杂，要拆解目标、反复迭代、结合科学家给的信息和过往数据的“记忆”。他希望瓶颈从物理实验转到与模型迭代想法上。他们与 NVIDIA 有长期合作，使用其软件，部分模型也在 BioNeMo 中。",
+    "算力是瓶颈。Corso 说他们团队和药企合作方在推理时都受算力限制，并观察到明确的推理时扩展和训练时扩展。他认为要加速这个领域，需要更好的模型、更好的数据和更多更便宜的算力三者一起。他预计未来 5 到 10 年，生物制药设计会像芯片行业一样，从人工设计转向计算机设计。",
+    "他期望 AI 带来更精准、疗效更好、毒性更低的药物，更多预防性医疗，并降低门槛，让罕见病药物也有商业可行性。他还提到诊断、化学制造，以及与香料和配料公司的合作。"
+   ],
+   "points_en": [
+    "Drug discovery still relies mostly on repeated trial and error. It takes years and fails often. Corso says scientists need several years and many iterations to refine a molecule or protein. After that, about 90% of molecules still fail in human clinical trials.",
+    "Boltz grew out of AlphaFold and a wish to give the wider field access to frontier models. AlphaFold 2 reached experimental accuracy for single chain protein folding. About two years ago, such models became good enough at interactions and molecule design to be commercially useful. The DeepMind team then started Isomorphic Labs, which left other scientists without frontier models. Corso and colleagues built the open source Boltz models at MIT. He says hundreds of thousands of scientists use them, along with every major pharma company and thousands of biotech companies. They then set up a public benefit corporation.",
+    "The models are trained to predict the structures of protein and molecule complexes. Predictive models for efficacy, safety and toxicity are added, along with generative models that search the space of possible molecules. The training data comes from measurements scientists have made over the past century at nanometer scale. A user starts from a target product profile, which describes the molecule they want, and the models search for a fit. Corso says zero shot drugs are not possible yet and a few rounds of experiments are still needed. The models do reduce the number of lab experiments, which lowers cost and time.",
+    "AI could shorten the path to market, but clinical trials remain necessary because the models are not a perfect representation of the human body. Corso points to a trend toward personalized medicine, where the thing tested is a method for making a molecule. He imagines running the clinical trial on the model itself, then using the model to find the right molecule for each patient.",
+    "Pharma and biotech companies can fine-tune the open models on their own past data. They can also put patient or program data into the model context for personalized predictions. Corso says each company keeps its competitive advantage, including its data, its experience with trials and commercialization, and its view of what is wrong with current drugs.",
+    "Boltz also builds an API platform and agents on top of the models. Corso compares the structure and affinity models to basic tools. Requests from chemists and biologists are more complex, so the system must break down the goal, iterate, and use information from the scientist and a memory of past data. He hopes the bottleneck will move from physical experiments to iterating on ideas with the models. Boltz has a long relationship with NVIDIA, uses its software, and has some models in BioNeMo.",
+    "Compute is a bottleneck. Corso says his team and its pharma partners are limited by compute at inference time. He sees clear scaling at both inference time and training time. He says better models, better data and more, cheaper compute are all needed to speed up the field. He expects drug design to move from human design to computer design over the next 5 to 10 years, as happened in chip design.",
+    "He hopes AI will bring more precise drugs with better efficacy and lower toxicity, and more preventive medicine. Lower costs could make drugs for rare diseases commercially feasible. He also mentions diagnostics, chemical manufacturing, and work with fragrance and ingredient companies."
+   ],
+   "topics": [
+    "Drug Discovery",
+    "Protein Folding",
+    "Open Source AI"
+   ]
+  },
+  {
+   "id": "yt-_rB0fh9hOIE",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "4K24帧顶级 K-Pop 梦幻Y2K预告片 | 秘搭AI | 768P大客户价低至1秒1分钱 | 视频模型价格战 | minimax-h3",
+   "url": "https://www.youtube.com/watch?v=_rB0fh9hOIE",
+   "published": "2026-12-09T13:34:09+00:00",
+   "basis": "transcript",
+   "brief_zh": "这是一条为 minimax-h3 视频模型写的 15 秒 K-Pop 风格预告片提示词，要求生成 4K、24 帧、带歌声和音效的 Y2K 梦幻短片，成片标题为 “LUDIC EXISTENCE”。",
+   "background_zh": "视频简介给出的是一份完整的提示词，配套官网 DEMO 链接（metaso.cn/minimax-h3）。标题还提到“秘搭AI”、768P 大客户价低至每秒 1 分钱，以及视频模型价格战，但简介和字幕都没有展开这些内容。字幕只剩几句歌词，没有讲解。",
+   "conclusion_zh": "简介没有给出评测结论或价格细节，只展示了这份提示词和 DEMO 入口。字幕也仅有歌词片段，因此视频的实际生成效果和价格信息无法从现有材料确认。",
+   "brief_en": "The video shares a prompt for the minimax-h3 video model. It asks for a 15-second K-Pop style Y2K dreamcore trailer in 4K at 24 fps, with singing and sound effects, ending on the title \"LUDIC EXISTENCE\".",
+   "background_en": "The description contains the full prompt and a link to the official demo (metaso.cn/minimax-h3). The title also mentions \"秘搭AI\", a 768P large-customer price as low as 1 fen per second, and a video model price war. The description and the transcript do not explain these. The transcript holds only a few lyric lines and no commentary.",
+   "conclusion_en": "The description gives no review verdict and no pricing details. It only offers this prompt and the demo link. The transcript has only lyrics, so the actual output quality and the pricing cannot be confirmed from the material provided.",
+   "points_zh": [
+    "提示词先定下整体风格和唯一主角。风格是好莱坞级 CG 加 Dreamcore 美学，色调为粉紫、奶白和液态铬银，全程只用中近景和微距特写，不出现远景。主角是一位独唱的 K-Pop 女偶像，有玻璃唇釉、猫眼妆、眼下星光碎钻、高双马尾、复古粉黑蕾丝吊带裙、双层珍珠颈圈和黑色薄纱手套。",
+    "15 秒被切成 5 个镜头段落，每段写明场景、景别和动作台词。0-3 秒是 Y2K 卧室丝绸床，主角 Wink 并低语 “Are you ready?”。3-6 秒是复古梳妆台，涂唇彩后再 Wink，唱 “Play with me, sweet and chaotic!”。6-10 秒是粉色霓虹电话亭，音乐 Beat Drop，主角做 Killing Point，周身爆开星光粒子，唱 “Living in my dreamland!”。10-13 秒是闪光灯摄影棚，高频快切，主角吹出粉色泡泡糖，唱 “You can’t escape.”。13-15 秒是淡粉色虚空，镜头后拉定格在 Ending Pose，液态铬 3D 标题 “LUDIC EXISTENCE” 出现，以八音盒余音收尾。",
+    "音频部分也在提示词里写明：120 BPM 的 K-Pop Glitch-Pop/Synth-Pop 舞曲。前段是床单摩擦声和气泡音，中段是弹性 Bass 与合成器，尾段是重音定格。女声要清甜且有爆发力，并要求音画严格卡点。",
+    "提示词末尾有一组负面约束：禁止远景和全景镜头（理由是防止面部崩坏），禁止出现微缩小人或多余角色，全片只许一位女主角，必须清晰呈现流畅的 Wink 动作，并保持顶级 3D/CG 时尚质感。"
+   ],
+   "points_en": [
+    "The prompt first sets the overall style and a single lead character. The style is Hollywood-level CG with a Dreamcore look, in pink-purple, milky white and liquid chrome silver. It uses only medium-close shots and macro close-ups, with no wide shots. The lead is a solo K-Pop idol with glass lip gloss, cat-eye makeup, star gems under the eyes, high twin ponytails, a retro pink and black lace-trim dress, a double pearl choker and black sheer gloves.",
+    "The 15 seconds are split into five segments, each with a scene, a shot size and an action with a line. From 0 to 3 seconds, she lies on a silk bed in a Y2K bedroom, winks and whispers \"Are you ready?\". From 3 to 6 seconds, she sits at a retro vanity, applies lip gloss, winks again and sings \"Play with me, sweet and chaotic!\". From 6 to 10 seconds, she stands in a pink neon phone booth. The beat drops, she does a Killing Point, star particles burst around her, and she sings \"Living in my dreamland!\". From 10 to 13 seconds, in a flash-lit studio with fast cuts, she blows a pink bubble gum bubble and sings \"You can’t escape.\". From 13 to 15 seconds, the camera pulls back in a pale pink void and freezes on an ending pose. The liquid chrome 3D title \"LUDIC EXISTENCE\" appears and a music box tone closes the clip.",
+    "The prompt also specifies the audio: a 120 BPM K-Pop Glitch-Pop/Synth-Pop dance track. The first part has bedsheet rustling and bubble sounds, the middle has elastic bass and synths, and the end has a heavy accent and freeze. The female vocal should be sweet and powerful, and sound and picture should hit the beats exactly.",
+    "The prompt ends with negative constraints. It forbids wide and full shots, with the stated reason of preventing face distortion. It forbids tiny figures and extra characters, so only one female lead appears. It requires a clear, smooth wink and a top-tier 3D/CG fashion look."
+   ],
+   "topics": [
+    "video generation",
+    "prompt engineering",
+    "minimax-h3"
+   ]
+  },
+  {
+   "id": "yt-fpjDwg-1ATA",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "I think I'm addicted to Neon",
+   "url": "https://www.youtube.com/watch?v=fpjDwg-1ATA",
+   "published": "2026-12-09T13:00:35+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 说 Gemini 4 Neon 在性能优化这类长时间持续攻坚的任务上，是他用过最强的模型：它写了他近期合入 T3 Code 的一半以上 PR，他建议用它去追一个很激进的性能目标。",
+   "background_zh": "Theo 以前一直不看好 Gemini 系列模型，也替 Argon 和 Carbon 说过话。这期视频讲他在 T3 Code 项目里重度使用 Neon 之后的体会，包括它擅长什么、哪些地方不满意、怎么绕开。",
+   "conclusion_zh": "他的建议是：如果代码库面向用户且在乎性能，就订阅 Gemini 或愿意付 token 费用，在 Antigravity 或 T3 Code 里让 Neon 去找可以提速的地方，并设定很激进的目标（比如快 50% 甚至 20 倍），要求它不达目标不停。他对 Neon 的表现感到震惊，也希望 Google 改进它被打断后容易停下的问题。",
+   "brief_en": "Theo says Gemini 4 Neon is the best model he has used for long, sustained performance work. He says it wrote over half the pull requests he has recently landed in T3 Code, and he advises giving it an aggressive speed target.",
+   "background_en": "Theo had not liked Gemini models for a long time and had defended Argon and Carbon as not very good. This video covers what he found after using Neon heavily in T3 Code: where it is strong, what he dislikes and how he works around it.",
+   "conclusion_en": "He advises anyone with a user-facing codebase that cares about performance to get a Gemini subscription or pay for tokens. He suggests asking Neon in Antigravity or T3 Code to find speedups, with an aggressive target such as 50% faster or 20 times faster, and to keep going until it reaches it. He says he is amazed by the model, and he asks Google to improve how easily it stops when interrupted.",
+   "points_zh": [
+    "Neon 已经成为他在 T3 Code 里最主要的代码来源。按他的说法，Neon 在自己合入的 PR 中占一半以上；Neon 发布以来累计写了 87,000 多行已合入代码，同期 Fable 约 3 万行，Opus 约 1.3 万行，其他模型差不多可以忽略。他说总体上 Neon 比 Opus、Fable 略好或略差，但在少数方面突出。他还提到 DHH 公开称赞 Neon，说 200 美元一个月的 Gemini Ultra 订阅物有所值。",
+    "最突出的强项是性能优化，它愿意连续几个小时甚至几天不停地追性能问题。第一个例子：他拿了 DeepMind 的 Patrick 发的提示词，要求减少网络传输字节数，目标降低 50%，并在 PR 标题里加上 NBR（Neon byte reduction）方便筛选。Neon 开了 16 个 PR，稍作修改后全部合入，第一轮 3 小时内总传输字节降到原来的 69.1%，未压缩的桌面会话最多降了 77%。他说成功靠四件事：先弄清字节主要集中在哪里、先在真实 socket 上测量、拆成干净的纵向 PR、开 PR 前用验证器抓真实 bug。第二个例子是移动端：他让 Fable 优化打开 thread 的速度，只提升约 20%，要求更大胆后也只到 30%；Neon 跑了 12 小时，在所有平台上提升 86%。它的第一步是搭一个能测量的环境，然后去处理所有耗时超过 20 毫秒的环节。那个 PR 约 38,000 行，他让 Gemini 把它拆成较小的 PR。这些结果都来自他自己的一个项目。",
+    "清理无用单元测试的任务上，Neon 也比 Claude 更快、更彻底、更省 token。10 月 20 日他第一次清理，删掉一半以上的测试，PR 删了约 22,557 行（他同时提到删除量为 260,000 行）；近期因为贡献者变多（已有 1,500 多人合入过 PR），无用测试又多起来，第二次清理的 PR 删了近 50,000 行。这个任务一开始用 Fable 跑，3 小时多后他发现额度消耗太快，七个账号的额度在不到一天内几乎用光；改用 Opus 子代理后仍然很快，于是换成 Neon，约一个半小时完成，找到并删掉更多无用内容。累计删除代码行数为 423,992。",
+    "Neon 也有缺点，需要绕开。第一，长任务中插入其他内容，它更容易提前停下；他的做法是保持上下文干净，并把评审放在另一个线程里给它反馈，这样能跑得更久，有一次从晚上 10 点左右一直跑到凌晨 4 点多。第二，它速度不快，延迟高，缓存命中很差，他说比 OpenAI 和 Anthropic 的模型多出最多 100 倍的缓存未命中。第三，代码质量达不到 Anthropic 模型的水平，但可以当参照：把它的成果交给其他模型，要求它们照着做得更干净、更可靠。他还说它的输出读起来清晰简洁，不像 Claude 或 OpenAI 模型那样啰嗦。他承认这些任务也许 Anthropic 模型也能做，但他没有试，因为他不信任它们能把性能优化做到同样程度。"
+   ],
+   "points_en": [
+    "Neon has become his main source of code in T3 Code. He says it accounts for over half of the pull requests he merges. Since its release it has written more than 87,000 merged lines, against about 30,000 for Fable and 13,000 for Opus, with other models close to nothing. He says Neon is slightly better or slightly worse than Opus and Fable in most ways, with a few clear strengths. He also notes that DHH praised Neon and said the $200 a month Gemini Ultra plan is worth it.",
+    "Its biggest strength is performance work, which it pursues for hours or days without stopping. In the first example he used a prompt from Patrick at DeepMind to cut bytes sent over the network, set a 50% target and asked for PR titles tagged NBR (Neon byte reduction). Neon opened 16 PRs, all of which he merged after some refinement. The first pass took 3 hours and brought total wire bytes to 69.1% of the original, with up to 77% reduction in uncompressed desktop sessions. He credits four things: finding where the bytes were concentrated, measuring on real sockets first, splitting the work into clean vertical PRs and using verifiers to catch real bugs before opening PRs. In the second example, Fable made opening a thread on mobile about 20% faster, or 30% after being told to be bolder. Neon ran for 12 hours and reached an 86% improvement on all platforms. It first built an environment to measure, then went after everything that took more than 20 milliseconds. The PR was about 38,000 lines, so he had Gemini split it into smaller ones. All results come from his own project.",
+    "Neon was also faster, more thorough and cheaper in tokens than Claude at deleting useless unit tests. His first purge on October 20 removed over half the tests, and a PR deleted about 22,557 lines (he also mentions 260,000 lines deleted). Tests crept back as contributions grew, with over 1,500 people now having landed PRs, and a second PR a few days ago deleted almost 50,000 lines. The job started on Fable, which used up nearly all seven of his accounts' limits in under a day. He moved sub-agents to Opus, which was still too costly, then switched to Neon, which finished in about an hour and a half and found more junk to remove. The total deleted is 423,992 lines.",
+    "Neon has weaknesses that he works around. It is more likely to stop early if other content is injected during a long run, so he keeps the context clean and gives review feedback from a separate thread. One run went from about 10 p.m. to past 4 a.m. It is slow, with high latency and poor caching, and he says it misses the cache up to 100 times more often than OpenAI and Anthropic models. Its code quality is below Anthropic's, but he uses its output as a reference and asks other models to redo the work more cleanly and reliably. He likes that its writing is clear and concise, unlike Claude or OpenAI output. He admits an Anthropic model might have done the same work, but he did not try one because he does not trust it to do this kind of performance work as well."
+   ],
+   "topics": [
+    "Gemini",
+    "AI coding",
+    "Performance optimization"
+   ]
+  },
+  {
+   "id": "yt-T6om2jtUpJM",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "Why Le Pen and Weidel are Already Arguing",
+   "url": "https://www.youtube.com/watch?v=T6om2jtUpJM",
+   "published": "2026-12-09T09:35:45+00:00",
+   "basis": "transcript",
+   "brief_zh": "Le Pen 和 Weidel 虽然都主张削弱欧盟委员会、把权力还给成员国，但在税收、能源、欧盟机构和个人关系上分歧明显，法德两国民族主义领导人即便上台，也未必能合作成一个可行的欧盟替代方案。",
+   "background_zh": "民调显示，国民联盟领袖 Marine Le Pen 在法国春季总统选举中大幅领先，德国选择党（AfD）也可能在 2027 年的几场州选举中扩大版图，并在 2029 年联邦选举中取得大胜。温和派和左翼担心，法德这对欧盟发展的核心搭档会一起转向反对欧盟，而过去几周 Le Pen 与 AfD 的 Alice Weidel 已公开争吵。",
+   "conclusion_zh": "视频的结论是，关键不在于欧洲的民族主义领导人能否相处，而在于他们能否把对现有欧盟的共同反对变成一个可行的替代方案。目前 Le Pen 看起来更愿意与较温和的右翼为伍，两人的分歧表明，决定下一步往哪走，会比一致认为现路线行不通难得多。",
+   "brief_en": "Le Pen and Weidel both want a weaker European Commission and more power for member states, but they differ on taxes, energy, EU institutions and their own relationship. The video says a nationalist Franco-German partnership might not agree on a workable alternative to the EU.",
+   "background_en": "Polls show Marine Le Pen of the National Rally with a large lead in France's spring presidential election. The AfD may gain ground in several 2027 state elections and possibly win the 2029 federal election. Moderates and the left worry that France and Germany, the central pair in building the EU, could unite against it. In recent weeks Le Pen and Alice Weidel of the AfD have argued in public.",
+   "conclusion_en": "The video concludes that the question is not whether Europe's nationalist leaders can get along, but whether they can turn their shared opposition to the current EU into a workable alternative. For now, Le Pen seems to prefer the company of the more moderate right. Their disagreements suggest that deciding where to go next will be much harder than agreeing that the current route is not working.",
+   "points_zh": [
+    "两人的矛盾可以追溯到 2024 年，起因是 Le Pen 想与极端的过去切割。Le Pen 自 2011 年接手党后推行“去妖魔化”，包括把她父亲 Jean-Marie Le Pen 逐出党并把党名从国民阵线改为国民联盟。2024 年 1 月有报道称 AfD 成员出席了讨论“遣返移民”（包括驱逐已合法入籍者）的会议，Le Pen 公开反对，Weidel 还专程去巴黎修复关系。同年 5 月，AfD 欧洲议会选举头号候选人 Maximilian Krah 说党卫军成员并非都是罪犯，Le Pen 要求彻底切割，AfD 随后被逐出“身份与民主”党团，现在自己领导“主权国家欧洲”党团。",
+    "这轮争吵从 10 月开始升级。Le Pen 提出“民族国家的欧洲”，认为德国利益在欧盟占了太多位置，欧盟应当不再是“德国的欧洲”。11 月 Weidel 在一档播客里批评 Le Pen 把伊斯兰教和伊斯兰主义分开看待的立场，并强调德国向欧盟预算出资最多，不过她也说上台后打算改变这一点。Weidel 同时说希望 Le Pen 赢得总统选举。之后 Le Pen 与意大利总理 Meloni 会面，想联合法国、意大利和西班牙的右翼力量，AfD 被明显排除在外。",
+    "两党 10 月分别提出的欧盟改革方案显示出具体分歧。双方都主张扩大成员国主权、压缩欧盟委员会。Le Pen 想统一部分税收，防止各国互相压价，AfD 反对把税权交给欧盟机构。Le Pen 方面主张气候目标落后的国家多缴欧盟预算，Weidel 则强调各国自主决定能源政策。AfD 还想把直选的欧洲议会议员换成由各国议会任命的代表。",
+    "在援助乌克兰问题上两人最接近，但程度不同。Le Pen 说会履行已做的承诺，例如 900 亿欧元贷款和培训乌克兰军队，但认为法国负担不起更多支出。Weidel 更激进，认为乌克兰已经输掉战争，主张完全停止援助并恢复购买俄罗斯天然气。两人都主张通过谈判解决。",
+    "视频认为，两人不必友好也会对欧盟产生影响。共同目标是削弱委员会、权力下放给各国政府，这可以成为共同项目。但拆除什么容易一致，用什么取代难得多，税收、能源和欧盟支出都需要妥协，“法国优先”和“德国优先”可能变成相互竞争的目标。对欧盟来说有两种风险：两人合作可能推动逆转部分一体化，两人不和则可能让欧盟难以就共同问题达成一致，就像 Orban 当年在匈牙利常用否决权那样。"
+   ],
+   "points_en": [
+    "The dispute goes back to 2024 and comes from Le Pen's effort to distance her party from its extreme past. Since taking over in 2011, she has pursued \"de-demonization\", which included removing her father Jean-Marie Le Pen and renaming the National Front as the National Rally. In January 2024, reports said AfD members attended a meeting where remigration was discussed, including removing legal but unassimilated citizens. Le Pen opposed this publicly, and Weidel went to Paris to repair relations. In May, the AfD's lead European election candidate Maximilian Krah said not all SS members were criminals. Le Pen called for a clean break, and the AfD was expelled from the Identity and Democracy group. It now leads its own group, Europe of Sovereign Nations.",
+    "The argument escalated from October. Le Pen proposed a \"Europe of Nations\", arguing that German interests take up too much space in the EU and that it should not be a German Europe. In November, Weidel criticised on a podcast Le Pen's distinction between Islam as a religion and Islamism as an authoritarian ideology. She also noted that Germany pays the most into the EU budget, though she plans to change that if she gains power. Weidel also said she wants Le Pen to win the presidency. Le Pen then met Italian Prime Minister Giorgia Meloni to unite right-wing forces in France, Italy and Spain, and the AfD was left out.",
+    "The two parties presented separate EU reform plans in October, and these differ on specific issues. Both want more sovereignty for member states and a smaller Commission. Le Pen wants to harmonise some taxes to stop countries undercutting each other, while the AfD opposes giving tax powers to EU institutions. Le Pen's side wants countries that fall behind on climate targets to pay more into the EU budget, while Weidel stresses national freedom over energy policy. The AfD also wants to replace directly elected MEPs with delegates appointed by national parliaments.",
+    "On aid to Ukraine they agree most, but not fully. Le Pen says she will honour existing commitments, such as the 90 billion euro loan and training of Ukrainian forces, but says France cannot afford more. Weidel argues that Ukraine has already lost the war. She pledges to end all support and to resume buying Russian gas. Both want a negotiated settlement.",
+    "The video says the two do not need to be friends to have an effect on the EU. Their shared aim of weakening the Commission and returning power to national governments could be a common project. Agreeing on what to dismantle is different from agreeing on a replacement, and decisions on taxes, energy and EU spending would need compromise. \"France first\" and \"Germany first\" could become competing aims. The video names two risks for the EU: a cooperative pair could push to reverse parts of integration, and a divided pair could block agreement on common problems, much as Orban used the veto in Hungary."
+   ],
+   "topics": [
+    "European politics",
+    "Far right",
+    "EU"
+   ]
+  },
+  {
+   "id": "yt-CzFFCSy1aro",
+   "kind": "video",
+   "source": "硅谷101",
+   "source_url": "https://www.youtube.com/@TheValley101",
+   "title": "“人往后退一点”：在4000个应用和数亿行代码之间，AI如何进化淘宝？",
+   "url": "https://www.youtube.com/watch?v=CzFFCSy1aro",
+   "published": "2026-12-09T00:30:00+00:00",
+   "basis": "transcript",
+   "brief_zh": "淘寶天貓正在讓AI成為研發和運維的執行主體，人退到意圖、審核和兜底的位置；已有的實例是雙11的“免定卡”功能，由Agent全鏈路研發。",
+   "background_zh": "淘寶有23年積累，約13個技術域、4000多個應用系統、數億行代碼，沒有任何一個人能完整掌握整體架構。硅谷101在雙11前採訪了淘寶天貓AI研發負責人吕行和SRE Agent項目負責人孟渊，問AI要怎樣進入這樣的系統承擔研發和運維工作。本期視頻由淘寶贊助。",
+   "conclusion_zh": "主持人總結：AI寫代碼已經不難，真正的挑戰是讓AI基於淘寶23年的業務知識、代碼和架構，產出能上線並扛住大促流量的方案。這依賴三樣東西：領域專家模型、仿真環境和可追溯的在線研發系統。免定卡說明AI已進入真實商業功能的開發，運維Agent讓AI有了人難以同時擁有的系統視角。主持人也說，軟件工程不會因為AI會寫代碼就變簡單。",
+   "brief_en": "Taobao and Tmall are making AI the main executor of software development and operations, with people stepping back to intent, review and fallback. The Double 11 \"deposit-free card\" feature, built end to end by agents, is the example they give.",
+   "background_en": "Taobao has 23 years of history, about 13 technical domains, more than 4,000 application systems and hundreds of millions of lines of code. No single person understands the whole architecture. Before Double 11, the host interviewed Lü Xing, head of AI development at Taobao and Tmall, and Meng Yuan, lead of the SRE Agent project. The video is sponsored by Taobao.",
+   "conclusion_en": "The host concludes that writing code is no longer the hard part. The challenge is to let AI use Taobao's 23 years of business knowledge, code and architecture to produce solutions that can go live and hold up under sale traffic. This rests on a domain expert model, a simulation environment and a traceable online development system. The deposit-free card shows AI inside real commercial development, and the operations agent gives AI a system view that human engineers rarely have at once. The host adds that software engineering does not become simpler just because AI can write code.",
+   "points_zh": [
+    "AI要進入大企業，先要學會判斷該信什麼知識，而不是把舊文檔全部灌給模型。吕行說，舊規則、舊架構圖和已下線的代碼可能寫得很完整，卻不代表線上現狀，所以淘寶以代碼、配置平台和運行日誌為高置信來源，只採用與代碼對得上的文檔。知識按六層建模（從技術域到應用、類、方法），並建了研發圖譜把各節點關聯起來。",
+    "淘寶訓練了內化私域知識的“領域專家模型”，相當於架構師：先理解任務、拆成子問題，再交給通用大模型寫具體代碼。吕行說這樣做不必再灌大量背景信息，與直接用通用大模型相比，消耗降低約55%，耗時減少約30%。規則和代碼不斷變化，模型需要持續適應，團隊還在探索把真實研發軌跡反哺知識圖譜。",
+    "AI需要一個與線上隔離、但代碼和數據與線上一致的仿真環境（“平行淘寶”）來試錯。以免定卡為例，可以在仿真環境裡模擬領卡、下單、取消和退款，檢查優惠有沒有算錯、權益有沒有多發、賬能不能對上。吕行說難點是系統工程：中間件、幾千個應用和數據都要保持一致。他們的思路是用數據血緣只拷貝與需求強相關的數據。更完備的仿真系統仍在搭建中。",
+    "AI原生研發需要一套新的研發平台，執行主體是AI，人負責輸入意圖、審核質量和兜底。免定卡從需求、研發、測試到發布都用了這套流程，人參與較多的是需求和測試兩頭，中間較少，測試中有些環節還做不到完全由AI執行。淘寶把研發拆成服務端13類、前端15類可追溯決策點。吕行定的門檻是：一個完整任務被動召回人的次數少於5次，這類任務要佔到90%。",
+    "運維方面，SRE Agent已經能把常規故障的定位從約5分鐘縮到1分鐘左右，複雜問題3到5分鐘。孟渊說，重啟、擴容、限流這類不影響系統的操作，經人授權後可由Agent直接執行；回滾需要人確認；交易鏈這類高風險應用不讓Agent直接操作。去年先做完系統級診斷，今年上半年做業務級診斷和根因分析，相關指標比建設初期增長了18倍以上。目前Agent只做到快速處置，還沒做到預防；孟渊認為收集足夠多的問題、代碼和配置之後可以做到，下一步是把寫操作做強。",
+    "孟渊對長期走向的看法：人的經驗會被Agent超過，技術專家會往定規範、打標籤的方向走。他認為運維有成功率是否恢復這類客觀反饋，Agent更容易做好；AI研發和AI運維是軟件生命週期的兩個環；Agent在一年內可以積累相當於人一百年的經驗密度。他預計離“可被連接的One-Agent系統加強模型”大約還有兩三年，並說這是他自己的“暴論”。他也認為現在的分模塊Agent像腳手架，最終會被內化。"
+   ],
+   "points_en": [
+    "AI must first learn which knowledge to trust, rather than being fed all the old documents. Lü Xing says old rules, old architecture diagrams and offline code may be well written but do not describe what runs online today. Taobao treats code, platform configuration and runtime logs as high-confidence sources and uses only documents that match the code. Knowledge is modelled in six layers, from technical domain down to application, class and method, and a development graph links the nodes.",
+    "Taobao trains a domain expert model that has absorbed its private knowledge and acts like an architect. It first understands a task and splits it into sub-problems, then hands the coding to a general model. Lü Xing says this avoids stuffing in background information. Compared with using a general model directly, token use falls by about 55% and time by about 30%. Rules and code keep changing, so the model must keep adapting, and the team is still working on feeding real development traces back into the knowledge graph.",
+    "AI needs a simulation environment (a \"parallel Taobao\") that is isolated from production but matches it in code and data. For the deposit-free card, the simulation can run claiming, ordering, cancelling and refunding, and check for wrong discounts, over-issued benefits and mismatched accounts. Lü Xing says the difficulty is a systems problem: middleware, thousands of applications and data must all stay consistent. His approach is to use data lineage and copy only the data strongly related to a requirement. A more complete simulation system is still being built.",
+    "AI-native development needs a new platform in which AI executes and people provide intent, quality review and fallback. The deposit-free card used this flow from requirements through development and testing to release. People take part more at the two ends, requirements and testing, and less in the middle. Some testing checks cannot yet be run fully by AI. Taobao splits development into 13 server-side and 15 front-end types of traceable decision points. Lü Xing sets this bar: tasks that need fewer than 5 passive recalls of a human should make up 90% of all tasks.",
+    "In operations, the SRE Agent can cut fault location for routine problems from about 5 minutes to about 1 minute, and for complex problems to 3 to 5 minutes. Meng Yuan says actions that do not affect the system, such as restart, scale-out and rate limiting, can run directly once a person authorizes them. Rollbacks need human confirmation. High-risk applications such as the trading cart are not operated by the agent. System-level diagnosis was finished last year, and business-level diagnosis and root cause analysis were built in the first half of this year. A usage metric has grown more than 18 times since the start. The agent only handles fast response so far and does not yet do prevention. Meng Yuan thinks prevention is possible once enough incidents, code and configuration are collected, and the next step is to make write operations strong.",
+    "Meng Yuan also gives his longer-term view. He thinks human experience will be surpassed by agents and that technical experts will move toward setting standards and labels. Operations gives objective feedback, such as whether the success rate recovers, which makes agents more effective there. He sees AI development and AI operations as two loops of the software lifecycle. He says an agent could gather in one year the experience density of a human century. He estimates two to three years to a connected one-agent system with a strong model, and calls this his own bold guess. He also sees today's modular agents as scaffolding that will be internalized."
+   ],
+   "topics": [
+    "Enterprise AI",
+    "AI Coding",
+    "SRE Agent"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-10T04:44:02.225281+00:00"
+}

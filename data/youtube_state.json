@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-09T00:19:05.371055+00:00",
+ "last_run": "2026-12-10T04:34:52.466413+00:00",
  "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
@@ -109,16 +109,29 @@
   "4eSV_0p7zq4": "2026-12-09",
   "z2m8RI1upl4": "2026-12-09",
   "9cAkSBXcPUk": "2026-12-09",
-  "sm2bIYDMwGM": "2026-12-09"
+  "sm2bIYDMwGM": "2026-12-09",
+  "kfk7RYQFB98": "2026-12-10",
+  "3IsePigQTRU": "2026-12-10",
+  "_rB0fh9hOIE": "2026-12-10",
+  "T6om2jtUpJM": "2026-12-10",
+  "wIxagnmu2Z4": "2026-12-10",
+  "fpjDwg-1ATA": "2026-12-10",
+  "UiZvk0CbId4": "2026-12-10",
+  "CzFFCSy1aro": "2026-12-10",
+  "8paUFiZwLW8": "2026-12-10",
+  "dZ47mLPSqGY": "2026-12-10"
  },
  "taken": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "channels": {
    "Best Partners TV": 2,
    "TLDR News EU": 1,
+   "Stefan Mischook": 1,
    "Theo - t3.gg": 1,
-   "Two Minute Papers": 1,
-   "废才俱乐部Club": 1
+   "Fireship": 1,
+   "硅谷101": 1,
+   "凱文大叔AI程式設計教室": 1,
+   "NVIDIA AI Podcast": 1
   }
  }
 }
