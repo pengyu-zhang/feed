@@ -86,6 +86,17 @@ def date_label(iso):
     return zh, en
 
 
+def theme_button(where):
+    """The theme toggle. It is in the page twice and style.css shows one of the two: `bar` at
+    the end of the tab bar, `side` in the side panel's header next to the language switch on
+    small screens, where the five tabs need the whole bar. The button holds both actions (icon +
+    hidden text); CSS shows the one that applies. No id: app.js binds every .theme-toggle."""
+    return (f'<button type="button" class="icon-btn theme-toggle theme-toggle--{where}">'
+            f'<span class="theme-toggle__action theme-toggle__action--dark">{MOON}{hidden("切换到暗色", "Switch to dark theme")}</span>'
+            f'<span class="theme-toggle__action theme-toggle__action--light">{SUN}{hidden("切换到亮色", "Switch to light theme")}</span>'
+            '</button>')
+
+
 def date_short(iso):
     """For the side panel: the English date with a short weekday, so that it fits one line."""
     d = Date.fromisoformat(iso)
@@ -141,8 +152,8 @@ def feed_side(active):
     on every page: the title (the page's h1, as the name is on the homepage), the language
     switch, what Feed is (for a visitor who lands here), and three links of equal rank: the
     latest day (the way back from the other pages), All days, Sources. The link of the page on
-    display is marked. On one-column screens it becomes a short header under the tab bar
-    (style.css)."""
+    display is marked. On one-column screens it becomes a short header under the tab bar, and
+    on small screens the theme toggle shows next to the language switch (style.css)."""
     # both languages stay visible in the button and the one in use is underlined: nothing in it
     # changes size or place when it is pressed
     lang_btn = ('<button type="button" class="lang-toggle"><span class="lang-toggle__opt" data-lang-opt="zh" lang="zh-CN">中文</span>'
@@ -156,7 +167,8 @@ def feed_side(active):
         cur = ' aria-current="page"' if href == active else ""
         links.append(f'<li><a href="{href}"{cur}>{label}</a></li>')
     return ('<div class="feed-side card">'
-            f'<div class="feed-side__top"><h1 class="feed-side__title">{stack("每日阅读摘要", "Daily digest")}</h1>{lang_btn}</div>'
+            f'<div class="feed-side__top"><h1 class="feed-side__title">{stack("每日阅读摘要", "Daily digest")}</h1>'
+            f'<div class="feed-side__controls">{lang_btn}{theme_button("side")}</div></div>'
             f'<p class="feed-side__intro">{stack(*INTRO)}</p>'
             f'<nav class="feed-side__pages" aria-label="Feed"><ul class="feed-side__links" role="list">{"".join(links)}</ul></nav></div>')
 
@@ -194,8 +206,8 @@ def page(title, active, body):
 <aside class="layout__left">{feed_side(active)}</aside>
 <main id="content" class="layout__center">
 <nav class="tabbar" aria-label="Primary">
-<ul class="tabbar__tabs">{site_tabs}</ul>
-<button type="button" id="theme-toggle" class="icon-btn theme-toggle"><span class="theme-toggle__action theme-toggle__action--dark">{MOON}{hidden("切换到暗色", "Switch to dark theme")}</span><span class="theme-toggle__action theme-toggle__action--light">{SUN}{hidden("切换到亮色", "Switch to light theme")}</span></button>
+<ul class="tabbar__tabs" role="list">{site_tabs}</ul>
+{theme_button("bar")}
 </nav>
 {body}
 </main>
@@ -385,7 +397,27 @@ def recent_counts(days, today):
     return counts
 
 
-def source_rows(sources, status, counts, connected=True):
+SHORT_DATE_DAYS = 335  # about eleven months
+
+
+def date_cell(iso, today):
+    """The date of a source's latest post, twice: in full, and short for a narrow card (a
+    phone), where the full date takes the room the names need: month and day for a post of the
+    last eleven months, the year alone for an older one. Eleven months, not twelve, so that a
+    month and day never looks like a date of this year that is still to come. style.css shows
+    one of the two; screen readers always get the full date."""
+    if not iso:
+        return ""
+    try:
+        age = (Date.fromisoformat(today) - Date.fromisoformat(iso)).days
+    except ValueError:
+        return escape(iso)
+    short = iso[5:] if age < SHORT_DATE_DAYS else iso[:4]
+    return (f'<time datetime="{escape(iso)}"><span class="date__full">{escape(iso)}</span>'
+            f'<span class="date__short" aria-hidden="true">{escape(short)}</span></time>')
+
+
+def source_rows(sources, status, counts, today, connected=True):
     rows = []
     for s in sources:
         st = status.get(s["name"], {})
@@ -403,7 +435,7 @@ def source_rows(sources, status, counts, connected=True):
         # a long name may break after a dot or a slash on a phone, never inside a word
         name = re.sub(r"[./]", lambda m: m.group(0) + "<wbr>", escape(s["name"]))
         rows.append(f'<tr><td><a href="{escape(href)}" target="_blank" rel="noopener"{lang_attr(s["name"], s["name"])}>'
-                    f'{name}</a></td><td class="date muted">{escape(last)}</td>'
+                    f'{name}</a></td><td class="date muted">{date_cell(last, today)}</td>'
                     f'<td class="num{" muted" if not n else ""}">{n}</td><td class="{cls}">{ok}</td></tr>')
     return "".join(rows)
 
@@ -419,7 +451,7 @@ def source_table(key, rows):
             f'<tbody>{rows}</tbody></table></div>')
 
 
-def sources_body(groups, status, video_status, counts):
+def sources_body(groups, status, video_status, counts, today):
     blogs, videos = groups.get("blogs", []), groups.get("youtube", [])
     of = lambda kind: {name: n for (k, name), n in counts.items() if k == kind}
 
@@ -428,9 +460,9 @@ def sources_body(groups, status, video_status, counts):
 
     return tab_card("feed-sources-tab", [
         ("src-blog", bi("博客", "Blogs"), len(blogs),
-         content("src-blog", source_rows(blogs, status, of("blog")), ("还没有博客来源。", "No blog sources yet."))),
+         content("src-blog", source_rows(blogs, status, of("blog"), today), ("还没有博客来源。", "No blog sources yet."))),
         ("src-video", "YouTube", len(videos),
-         content("src-video", source_rows(videos, video_status, of("video")),
+         content("src-video", source_rows(videos, video_status, of("video"), today),
                  ("还没有 YouTube 来源。", "No YouTube sources yet."))),
     ])
 
@@ -482,10 +514,11 @@ def main():
                      f'<p>{bi("第一次运行之后这里就有内容了。", "Content appears after the first run.")}</p></section>')
     (SITE / "index.html").write_text(index, encoding="utf-8")
     (SITE / "archive.html").write_text(page("Feed, all days", "archive.html", archive_body(days)), encoding="utf-8")
+    today = local_date(cfg)  # the Amsterdam date of the build
     (SITE / "sources.html").write_text(
         page("Feed, sources", "sources.html",
              sources_body(groups, load_json(STATUS_FILE, {}), load_json(VIDEO_STATUS_FILE, {}),
-                          recent_counts(days, local_date(cfg)))), encoding="utf-8")
+                          recent_counts(days, today), today)), encoding="utf-8")
     (SITE / ".nojekyll").write_text("")
     print(f"built {len(days)} day pages into {SITE}")
     return 0

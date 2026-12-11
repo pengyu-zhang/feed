@@ -14,17 +14,26 @@
   function osScheme() { return osDark.matches ? 'dark' : 'light'; }
   function asScheme(v) { return v === 'light' || v === 'dark' ? v : null; }
   function pinned() { return schemeMeta ? asScheme(schemeMeta.content) : null; }
+  var fadeTimer;
   function pin(scheme) {
     if (!schemeMeta || scheme === pinned()) return;
+    /* ease the page-wide brightness jump, as on the homepage: .theme-switching turns the colour
+       flip into a 200 ms cross-fade (style.css), then leaves */
+    clearTimeout(fadeTimer);
+    root.classList.add('theme-switching');
+    fadeTimer = setTimeout(function () { root.classList.remove('theme-switching'); }, 260);
     schemeMeta.content = scheme || 'light dark';
     if (window.syncThemeColor) window.syncThemeColor(scheme);
   }
-  var themeBtn = document.getElementById('theme-toggle');
-  if (themeBtn) themeBtn.addEventListener('click', function () {
-    var next = (pinned() || osScheme()) === 'dark' ? 'light' : 'dark';
-    var choice = next === osScheme() ? null : next;
-    pin(choice);
-    if (choice) save('theme', choice); else drop('theme');
+  /* the button is in the page twice (tab bar; side panel on small screens) and CSS shows one of
+     the two, so bind by class */
+  document.querySelectorAll('.theme-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var next = (pinned() || osScheme()) === 'dark' ? 'light' : 'dark';
+      var choice = next === osScheme() ? null : next;
+      pin(choice);
+      if (choice) save('theme', choice); else drop('theme');
+    });
   });
   window.addEventListener('storage', function (e) {
     if (e.key === 'theme' || e.key === null) pin(asScheme(e.newValue));

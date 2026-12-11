@@ -204,8 +204,17 @@ a {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
   text-decoration-color: var(--link-underline);
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
+
+/* A switch between dark and light is a 200 ms cross-fade, not a hard cut, as on the homepage:
+   app.js adds this class for 260 ms around the flip, so the blanket transition never lingers.
+   Not gated on reduced motion: softening a full-page brightness jump is the gentler option. */
+.theme-switching, .theme-switching *, .theme-switching *::before, .theme-switching *::after {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease,
+              box-shadow 0.2s ease, fill 0.2s ease, filter 0.2s ease !important;
+}
 
 /* language switch: both languages are in the page, the root attribute picks one */
 html:not([data-lang="en"]) [data-l="en"],
@@ -236,15 +245,18 @@ html[data-lang="en"] [data-l="zh"] { display: none; }
 .layout__left { grid-area: left; position: sticky; inset-block-start: 1.5em; }
 .layout__center { grid-area: center; min-width: 0; display: flex; flex-direction: column; gap: 1.5em; }
 
-/* content scrolling up dissolves into the page colour below the floating tab bar */
+/* A strip in the page colour over the top of the viewport, exactly as tall as the gap above the
+   floating tab bar: what scrolls up ends at the bar's top edge and never shows in the gap above
+   it. Solid on purpose (a fade let the text show through above the bar). The same as on the
+   homepage; the one-column height is with the fixed bar below. */
 body::after {
   content: "";
   position: fixed;
   inset-block-start: 0;
   inset-inline-start: 0;
   inset-inline-end: 0;
-  height: 2.2em;
-  background: linear-gradient(to bottom, var(--bg-page) 45%, transparent);
+  height: 1.5em;
+  background: var(--bg-page);
   z-index: 25;
   pointer-events: none;
 }
@@ -262,8 +274,8 @@ body::after {
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-float);
 }
-/* the glass sits on a pseudo-element: backdrop-filter on the bar itself would make it the
-   containing block of the small-screen fixed theme toggle */
+/* the glass sits on a pseudo-element, as on the homepage, so the bar's own box stays free of
+   backdrop-filter */
 .tabbar::before {
   content: "";
   position: absolute;
@@ -290,6 +302,7 @@ body::after {
   font-weight: 500;
   color: var(--text);
   text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
 }
 .tabbar__tab:hover { background: var(--hover-bg); color: var(--text); }
 /* What the browser scrolls into view in the content column (keyboard focus, a link target)
@@ -355,13 +368,18 @@ body::after {
   color: inherit;
   font: 500 0.9em/1.6 var(--font-label);
   cursor: pointer;
+  transition: background 0.15s ease;
 }
 .icon-btn:hover { background: var(--hover-bg); }
 
 /* The theme toggle has the homepage's size, so both tab bars are equally tall. It holds both
    actions, each an icon with its hidden text ("Switch to dark theme": moon; "Switch to light
    theme": sun); the one that fits the scheme in use shows, and display: none keeps the other
-   from screen readers, so the button's name is always the current action. */
+   from screen readers, so the button's name is always the current action.
+   The button is in the page twice (build.py) and one of the two shows: the one at the end of
+   the tab bar, or, on small screens (40em and less, where the five tabs need the whole bar),
+   the one in the side panel's header, right of the language switch. Nothing floats over the
+   text. */
 .theme-toggle {
   min-width: 2.4em;
   min-height: 2.4em;
@@ -372,6 +390,7 @@ body::after {
 .theme-toggle svg { display: block; width: 1.05em; height: 1.05em; }
 .theme-toggle__action--dark { display: var(--to-dark, contents); }
 .theme-toggle__action--light { display: var(--to-light, none); }
+.theme-toggle--side { display: none; }
 
 .card {
   background: var(--card-bg);
@@ -408,6 +427,8 @@ html:not([data-lang="en"]) .stack > [data-l="en"],
 html[data-lang="en"] .stack > [data-l="zh"] { display: block; visibility: hidden; }
 
 .feed-side__top { display: flex; align-items: baseline; justify-content: space-between; gap: 1em; }
+/* the language switch and, on small screens, the theme toggle */
+.feed-side__controls { flex: none; display: flex; align-items: center; }
 .feed-side__title { margin: 0; font-size: 1.25em; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
 /* language switch: both languages always show and the one in use is underlined, so the button
    keeps its size and place when pressed */
@@ -425,6 +446,7 @@ html[data-lang="en"] .stack > [data-l="zh"] { display: block; visibility: hidden
   font: 500 0.8em/1.6 var(--font-label);
   letter-spacing: 0.03em;
   cursor: pointer;
+  transition: background 0.15s ease;
 }
 .lang-toggle:hover { background: var(--hover-bg); }
 .lang-toggle__opt { padding: 0.6em 0.5em; }
@@ -448,6 +470,7 @@ html[data-lang="en"] [data-lang-opt="en"] {
   color: var(--text);
   font-weight: 500;
   text-decoration: none;
+  transition: background 0.15s ease;
 }
 .feed-side__links a:hover { background: var(--hover-bg); }
 /* the current page: heavier and underlined, not told by colour */
@@ -492,6 +515,7 @@ html[data-lang="en"] [data-lang-opt="en"] {
   padding: 0.55em 0.9em;
   border-radius: var(--radius-inner) var(--radius-inner) 0 0;
   cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
 }
 .seg [role="tab"]:hover { background: var(--hover-bg); color: var(--text); }
 .seg [aria-selected="true"] { color: var(--text); }
@@ -586,12 +610,13 @@ ol.points li { margin: 0 0 0.45em; font-size: 0.97em; line-height: 1.8; }
 }
 
 /* Sources: the name column takes the room that is left; a long name breaks after a dot or a
-   slash (build.py puts <wbr> there), the date and the count never break, the status and the
-   headings break only between words. The count of the last 30 days is right-aligned, in
-   figures of one width.
-   Narrow cards get narrower gaps, so the table fits a 320 px phone without scrolling sideways
-   (the wrapper still scrolls if it ever has to). The header row has no top line: the tab
-   row's line is right above it. */
+   slash (build.py puts <wbr> there), the date and the count never break, the status breaks
+   only between words. The count of the last 30 days is right-aligned, in figures of one width.
+   A wide card has room: the headings stay on one line each. A narrow card (a phone) gets
+   narrower gaps, headings that may wrap, and the date in its short form (month and day, or the
+   year of an older post; build.py writes both forms), which leaves the names the room they need:
+   the table fits a 320 px phone without scrolling sideways (the wrapper still scrolls if it
+   ever has to). The header row has no top line: the tab row's line is right above it. */
 table.sources { width: 100%; border-collapse: collapse; font-size: 0.92em; margin-block-start: 0.3em; }
 table.sources th, table.sources td { text-align: start; padding-block: 0.55em; padding-inline: 0 1em; border-block-start: 1px solid var(--border); vertical-align: top; }
 table.sources th:last-child, table.sources td:last-child { padding-inline-end: 0; }
@@ -603,8 +628,23 @@ table.sources td.date, table.sources td.num { white-space: nowrap; }
 table.sources .num { text-align: end; font-variant-numeric: tabular-nums; }
 /* the headings and the status break between words only, never between two Chinese characters */
 table.sources th, table.sources .status { word-break: keep-all; }
+table.sources .date__short { display: none; }
+@container (min-width: 30.0625em) {
+  table.sources th { white-space: nowrap; }
+}
 @container (max-width: 30em) {
   table.sources th, table.sources td { padding-inline-end: 0.6em; }
+  table.sources .date__short { display: inline; }
+  /* the full date stays for screen readers (the short one is aria-hidden) */
+  table.sources .date__full {
+    position: absolute;
+    clip-path: inset(50%);
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    white-space: nowrap;
+  }
 }
 table.sources th { font: 500 0.8em/1.6 var(--font-label); letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
 .table-scroll { overflow-x: auto; }
@@ -616,8 +656,7 @@ ul.days li { padding: 0.55em 0; border-block-start: 1px solid var(--border); dis
 /* Touch screens: every control is at least 44 px, the target size the guides ask for on touch
    (WCAG 2.5.5). Only heights grow; widths and labels stay as they are. */
 @media (pointer: coarse) {
-  /* the site's tab bar: the same rules as the homepage's _theme.scss (the floating toggle on
-     small screens is 2.6em, already more) */
+  /* the site's tab bar: the same rules as the homepage's _theme.scss */
   .tabbar__tab { display: flex; align-items: center; min-block-size: 44px; }
   .theme-toggle { min-inline-size: 44px; min-block-size: 44px; }
   .lang-toggle, .seg [role="tab"] { min-inline-size: 44px; min-block-size: 44px; }
@@ -654,12 +693,16 @@ ul.days li { padding: 0.55em 0; border-block-start: 1px solid var(--border); dis
   }
   .layout__left { position: static; }
   .tabbar { position: fixed; inset-block-start: 0.75em; inset-inline-start: 1.25em; inset-inline-end: 1.25em; }
+  /* the fixed bar sits 0.75em from the top: the strip covers that gap */
+  body::after { height: 0.75em; }
+  /* back-to-top floats over the content column here: the page ends with room for it, so the
+     footer's text stays clear of the button (as on the homepage) */
+  .site-footer { padding-block-end: 6em; }
 
   .feed-side {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: baseline;
-    gap: 0.4em 1em;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.4em;
     max-height: none;
     margin: -0.2em 0 -0.4em;
     padding: 0 0.35em;
@@ -667,12 +710,15 @@ ul.days li { padding: 0.55em 0; border-block-start: 1px solid var(--border); dis
     background: none;
     overflow: visible;
   }
-  /* first row: the title and the language switch; then the introduction; then the links */
-  .feed-side__top { display: contents; }
-  .feed-side__title { grid-column: 1; grid-row: 1; }
-  .lang-toggle { grid-column: 2; grid-row: 1; margin-block: 0; margin-inline: 0 -0.5em; }
-  .feed-side__intro { grid-column: 1 / -1; grid-row: 2; margin: 0; }
-  .feed-side__pages { grid-column: 1 / -1; grid-row: 3; margin: 0; padding: 0; border: 0; }
+  /* first row: the title and, at its right, the controls (language switch; theme toggle on
+     small screens); then the introduction; then the links. When the row is too narrow for the
+     title and the controls side by side (a large text size on a phone), the controls move to a
+     row of their own below the title, still at the right, instead of squeezing the title. */
+  .feed-side__top { flex-wrap: wrap; gap: 0 1em; }
+  .feed-side__controls { margin-inline-start: auto; }
+  .lang-toggle { margin-block: 0; }
+  .feed-side__intro { margin: 0; }
+  .feed-side__pages { margin: 0; padding: 0; border: 0; }
   .feed-side__links { display: flex; flex-wrap: wrap; gap: 0 1.4em; }
   .feed-side__links a { margin: 0; padding: 0.2em 0; text-decoration: underline; text-decoration-color: var(--link-underline); }
 }
@@ -682,38 +728,21 @@ ul.days li { padding: 0.55em 0; border-block-start: 1px solid var(--border); dis
   .layout { margin-block-start: max(5.6em, calc(var(--tabbar-block-size, 0px) + 1.5em)); }
 }
 
-/* 40em: five tabs and the toggle do not fit one row. The tabs get less padding and the theme
-   toggle leaves the bar for a floating glass button in the bottom-right corner, with
-   back-to-top one gap above it. At the default text size all five tabs fit one row down to
-   320 px; with a larger text size they wrap onto a second row instead of hiding behind a
-   sideways scroll, and the page's top margin follows the taller bar (app.js). */
+/* 40em: five tabs and the toggle do not fit one row. The tabs get less padding, and the theme
+   toggle leaves the bar: the one in the side panel's header shows instead, right of the
+   language switch. At the default text size all five tabs fit one row down to 320 px; with a
+   larger text size they wrap onto a second row instead of hiding behind a sideways scroll, and
+   the page's top margin follows the taller bar (app.js). */
 @media (max-width: 40em) {
   .tabbar__tab { padding: 0.5em 0.55em; }
-  .theme-toggle {
-    position: fixed;
-    inset-inline-end: 1.5em;
-    inset-block-end: 1.5em;
-    z-index: 40;
-    width: 2.6em;
-    height: 2.6em;
-    min-width: 0;
-    min-height: 0;
-    padding: 0;
-    background: var(--glass-bg);
-    -webkit-backdrop-filter: blur(20px) saturate(180%);
-    backdrop-filter: blur(20px) saturate(180%);
-    border: 1px solid var(--card-border);
-    border-radius: var(--radius-card);
-    box-shadow: var(--shadow-float);
-  }
-  .theme-toggle:hover { background: var(--card-bg); }
-  .back-to-top { inset-block-end: calc(1.5em + 2.6em + 0.6em); }
-}
-@media (max-width: 40em) and (prefers-reduced-transparency: reduce) {
-  .theme-toggle { background: var(--card-bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
-}
-@media (max-width: 40em) and (forced-colors: active) {
-  .theme-toggle { border-color: ButtonText; background: Canvas; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .theme-toggle--bar { display: none; }
+  .theme-toggle--side { display: inline-flex; }
+  /* the toggle is the last control now: it moves towards the edge of the header, so that its
+     icon, not its 44 px box, ends near the edge of the text; by no more than the header's own
+     padding (0.35em), so that the box stays inside the header */
+  .feed-side__controls { gap: 0.15em; }
+  .feed-side__controls .lang-toggle { margin-inline-end: 0; }
+  .theme-toggle--side { margin-inline-end: -0.3em; }
 }
 
 /* 30em: phones. Less padding everywhere, and the tabs shrink with the viewport between two
@@ -725,4 +754,21 @@ ul.days li { padding: 0.55em 0; border-block-start: 1px solid var(--border); dis
   .tabbar { inset-inline-start: 0.85em; inset-inline-end: 0.85em; padding: 0.3em; }
   .tabbar__tabs { gap: 0.2em; justify-content: space-between; }
   .tabbar__tab { padding: 0.5em 0.35em; font-size: clamp(0.68em, 3.4vw, 0.92em); }
+}
+
+/* Press feedback, as on the homepage: the control gives a little on pointer-down and eases back
+   on release. Only for visitors who have not asked for reduced motion; everything else on the
+   page that changes on hover or press is a colour, which stays. */
+@media (prefers-reduced-motion: no-preference) {
+  .tabbar__tab { transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease; }
+  .icon-btn, .lang-toggle { transition: background 0.15s ease, transform 0.15s ease; }
+  .tabbar__tab:active, .icon-btn:active, .lang-toggle:active {
+    transform: scale(0.97);
+    transition: transform 100ms ease-out;
+  }
+  /* back-to-top keeps its own translateY (this rule comes after .is-visible, so it wins) */
+  .back-to-top:active {
+    transform: translateY(0) scale(0.92);
+    transition: transform 100ms ease-out;
+  }
 }
