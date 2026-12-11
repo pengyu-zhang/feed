@@ -302,7 +302,24 @@
   "https://simonwillison.net/2026/Dec/9/datasette/": "2026-12-10",
   "https://daringfireball.net/2026/12/britches_resizing": "2026-12-10",
   "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/": "2026-12-10",
-  "https://anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game/": "2026-12-10"
+  "https://anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game/": "2026-12-10",
+  "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/": "2026-12-11",
+  "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/": "2026-12-11",
+  "https://simonwillison.net/2026/Dec/10/sqlite-utils/": "2026-12-11",
+  "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/": "2026-12-11",
+  "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/": "2026-12-11",
+  "https://idiallo.com/byte-size/where-is-open-source-ai": "2026-12-11",
+  "https://simplebits.com/n/flyrail-pre-release/": "2026-12-11",
+  "https://daringfireball.net/thetalkshow/2026/12/04/ep-459": "2026-12-11",
+  "https://svs.gsfc.nasa.gov/5190/": "2026-12-11",
+  "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/": "2026-12-11",
+  "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/": "2026-12-11",
+  "https://buttondown.com/hillelwayne/archive/formal-methods-theater/": "2026-12-11",
+  "https://www.construction-physics.com/p/the-structure-of-technological-search": "2026-12-11",
+  "https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/": "2026-12-11",
+  "https://dfarq.homeip.net/video-toaster-introduced-december-1990/?utm_source=rss&utm_medium=rss&utm_campaign=video-toaster-introduced-december-1990": "2026-12-11",
+  "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/": "2026-12-11",
+  "https://simonwillison.net/2026/Dec/10/claude-model-4/": "2026-12-11"
  },
  "seen_undated": [
   "http://www.paulgraham.com/13sentences.html",
@@ -660,5 +677,5 @@
   "xania.org",
   "xeiaso.net"
  ],
- "last_run": "2026-12-10T04:18:28.833455+00:00"
+ "last_run": "2026-12-11T06:41:21.687361+00:00"
 }
