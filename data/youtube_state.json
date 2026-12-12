@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-11T06:48:29.991418+00:00",
+ "last_run": "2026-12-12T06:46:18.856575+00:00",
  "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
@@ -129,14 +129,7 @@
   "iax2VonxCJA": "2026-12-11"
  },
  "taken": {
-  "date": "2026-12-11",
-  "channels": {
-   "Best Partners TV": 2,
-   "TLDR News EU": 1,
-   "Stefan Mischook": 1,
-   "Theo - t3.gg": 1,
-   "Two Minute Papers": 1,
-   "程序员老王": 1
-  }
+  "date": "2026-12-12",
+  "channels": {}
  }
 }
