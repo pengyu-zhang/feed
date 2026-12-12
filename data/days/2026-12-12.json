@@ -1,0 +1,540 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "id": "9d66665f419c",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "published": "2026-12-11T23:52:35+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-graphql 插件能给 Datasette 加上 GraphQL 接口，最新版本还能让 Datasette Agent 帮你写 GraphQL 查询。",
+   "background_zh": "这是作者 Advent 系列的第 11 天，用一段视频演示 datasette-graphql 与 Datasette Agent 的配合使用。",
+   "conclusion_zh": "",
+   "brief_en": "The datasette-graphql plugin adds a GraphQL endpoint to Datasette, and its latest release lets Datasette Agent help build GraphQL queries.",
+   "background_en": "This is Day 11 of the author's Advent series. A video demonstrates datasette-graphql working together with Datasette Agent.",
+   "conclusion_en": "",
+   "points_zh": [
+    "datasette-graphql 为 Datasette 增加 GraphQL 端点，可以直接对 SQLite 中的数据运行 GraphQL 查询。",
+    "插件最新版本支持 Datasette Agent，可以让 AI 协助构建 GraphQL 查询。",
+    "视频中有一个片段：作者的 pelican 数据被错误地反规范化了，新的 GPT-6.3 Astra 想出了一个有创意的变通办法。"
+   ],
+   "points_en": [
+    "datasette-graphql adds a GraphQL endpoint to Datasette, so GraphQL queries can run against data in SQLite.",
+    "The latest release of the plugin supports Datasette Agent, which gives AI assistance in constructing GraphQL queries.",
+    "In the video, the author's pelican data was denormalized by mistake, and the new GPT-6.3 Astra finds a creative workaround."
+   ],
+   "topics": [
+    "Datasette",
+    "GraphQL",
+    "AI agents"
+   ]
+  },
+  {
+   "id": "cdb713280ca9",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "GPT-6.3 Astra",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "published": "2026-12-11T22:30:41+00:00",
+   "basis": "full",
+   "brief_zh": "OpenAI 发布 GPT-6.3 Astra：按 OpenAI 自己公布的基准成绩很强，用量上限提高 3 倍，速度也更快，作者预计接下来几周会用它做很多事。",
+   "background_zh": "OpenAI 刚发布新模型 GPT-6.3 Astra，作者 Simon Willison 摘录了发布内容、第三方评测和自己的初步试用。",
+   "conclusion_zh": "作者认为 3 倍用量提升很重要，预计接下来几周会用新 Astra 完成很多工作。",
+   "brief_en": "OpenAI has released GPT-6.3 Astra. Its self-reported benchmarks are strong, usage limits rise 3x and serving is faster, and the author expects to get a lot done with it in the coming weeks.",
+   "background_en": "OpenAI has just released GPT-6.3 Astra. Simon Willison collects the announcement, third-party scores and his own first tests.",
+   "conclusion_en": "The author considers the 3x usage increase a big deal and expects to get a lot done with the new Astra over the next few weeks.",
+   "points_zh": [
+    "OpenAI 自己公布的基准成绩较好：在 Terminal-Bench 4.1 上，GPT-6.3 Astra 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每个任务的成本只有 Fable 的十分之一。这些是 OpenAI 自报的数据。",
+    "Artificial Analysis 的评测中，Fable 5.2 Max 仍比 GPT-6.3 Astra Max 高 1 分。但 Astra 比 GPT-6.2 Astra 提高 2 分，每个任务只多用约 4k 输出 token；Fable 为这 1 分的领先，每个任务比 Astra 多用约 230k 输出 token。",
+    "对订阅用户和 API 用户：ChatGPT Plus、Pro 和 Business 的 Astra 用量比 GPT-6.2 Astra 提高 3 倍；API 中标准和 fast 模式的速度提高 25%，OpenAI 称这是其最快的前沿模型。作者认为 3 倍用量提升很重要。",
+    "模型的多模态不限于图像输入。Responses API 可以直接发送音频，也可以用视频理解工具查看录像。视频理解基于工具：要么先把视频上传到 OpenAI，要么自己在客户端实现新的 video_read_call 工具，按请求返回 base64 编码的帧图像（例如 2fps、768x432）和 wav 音频数据。",
+    "persistent reasoning 模式支持很长的任务，在 Responses API 中设置 reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}}，可以让模型最多用 24 小时得出结论。",
+    "作者用 pelican 骑自行车的提示词测试了 low、medium、high、xhigh 和 max 五档。他喜欢这套插画风格；max 档的图层略有错误，后腿和踏板出现在后轮前面，但整体仍然很好。作者还提到 Twitter 上有很多用 Astra 生成 3D 场景的例子，他最喜欢 Sharif Shameem 重建的旧金山 Sutro Baths 视频。"
+   ],
+   "points_en": [
+    "OpenAI's self-reported benchmarks are strong. On Terminal-Bench 4.1, GPT-6.3 Astra scores higher than Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task. These figures come from OpenAI.",
+    "In Artificial Analysis's ranking, Fable 5.2 Max is still one point ahead of GPT-6.3 Astra Max. Astra gains 2 points over GPT-6.2 Astra for about 4k extra output tokens per task. Fable uses about 230k more output tokens per task than Astra for its 1-point lead.",
+    "For subscribers and API users, usage of Astra is 3x higher than GPT-6.2 Astra for ChatGPT Plus, Pro and Business. In the API, standard and fast modes are served 25% faster, which OpenAI calls its fastest frontier model. The author calls the 3x boost a big deal.",
+    "The model is multi-modal beyond image input. The Responses API accepts audio directly and offers a video understanding tool. Video understanding is tool-based: the user either uploads the video to OpenAI first or implements the new video_read_call tool on the client, which requests frames (for example 2fps at 768x432) and expects base64 frame images plus wav audio in return.",
+    "A persistent reasoning mode supports very long tasks. Setting reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}} in the Responses API gives the model up to 24 hours to reach a conclusion.",
+    "The author ran his pelican-riding-a-bicycle prompt at low, medium, high, xhigh and max. He likes the illustration style. The max image has a small layering error, with the rear leg and pedal in front of the back wheel, but he calls it a good effort. He also notes many 3D scene examples on Twitter, and his favorite is Sharif Shameem's recreated video of the Sutro Baths in San Francisco."
+   ],
+   "topics": [
+    "OpenAI",
+    "LLM release",
+    "Benchmarks"
+   ]
+  },
+  {
+   "id": "176d910dd271",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-graphql 3.2a0",
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "published": "2026-12-11T21:16:05+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-graphql 3.2a0 发布，新增与 Datasette Agent 的可选集成。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "datasette-graphql 3.2a0 is released with optional integration with Datasette Agent.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "如果把 datasette-graphql 和 Datasette Agent 装在一起，agent 就多了一些工具，可以帮助编写和测试 GraphQL 查询（issue #110）。这个功能在作者最新的 Advent 视频中有演示。"
+   ],
+   "points_en": [
+    "If datasette-graphql is installed alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries (issue #110). The feature is demonstrated in the author's latest Advent video."
+   ],
+   "topics": [
+    "Datasette",
+    "GraphQL"
+   ]
+  },
+  {
+   "id": "57affed5c70b",
+   "kind": "blog",
+   "source": "jeffgeerling.com",
+   "source_url": "https://jeffgeerling.com",
+   "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+   "url": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
+   "published": "2026-12-11T21:10:00+00:00",
+   "basis": "full",
+   "brief_zh": "刷入 NanoVNA-DipStick 固件后，同一块 NanoVNA-H4 硬件的界面好用了很多，开机、校准和测量都变得简单。",
+   "background_zh": "作者 Jeff Geerling 在 2024 年买了 NanoVNA-H4，用来测试射频天线和线缆，但因为界面像 90 年代的设计，又要懂业余无线电知识才能找到想要的图表，所以很少用。",
+   "conclusion_zh": "作者认为同样的硬件，只靠界面改进就有很大差别：NanoVNA 变得更好上手、更像一件顺手的工具。不过拨轮仍然难用，机身仍显得廉价塑料感，但功能不再藏在难懂的灰色菜单里。",
+   "brief_en": "After flashing the NanoVNA-DipStick firmware, the same NanoVNA-H4 hardware becomes much easier to use, with simpler startup, calibration and measurement.",
+   "background_en": "Jeff Geerling bought a NanoVNA-H4 in 2024 for RF antenna and cable testing. He used it rarely because the UI felt dated and needed ham radio knowledge to find the right chart.",
+   "conclusion_en": "The author finds that UI polish alone makes a large difference on identical hardware. The NanoVNA now feels approachable and more powerful. The jog selector is still hard to use and the device still feels cheap and plastic, but its features are no longer hidden in confusing menus.",
+   "points_zh": [
+    "原版界面的问题：切换模式和校准都很令人困惑；横向布局让线缆从左侧伸出；上下滚动要拨顶部左右的小拨轮开关；菜单也太复杂。换成 DipStick 固件后，开机、按需校准（屏幕上还用箭头指向要连接的 SMA 接口）和测量（比如测同轴线缆长度）都容易了很多。",
+    "刷机前先看时钟芯片：作者的 SeeSii NanoVNA-H4 拆开后是 MS5351M 时钟芯片。不同批次的芯片可能不同，会影响刷机后的频率生成，所以要注意。",
+    "刷机步骤（作者在 Mac 上操作）：从 DipStick Releases 页面下载固件（写作时为 NanoVNA-H4_DT-1.13.bin），用 Homebrew 安装 dfu-util；关机，按住拨轮不放再开机进入 DFU 模式，屏幕保持黑屏，用 dfu-util -l 确认能看到新的 USB 设备；先备份原固件（应为 262144 字节）；再用 dfu-util 刷入新固件，完成后会直接启动。",
+    "刷机后的设置：进入设置，把时钟芯片改为板子上实际的型号（作者是 MS5351，默认是 Si5351）；然后通过 Menu > Calibrate > HF all bands 按提示校准，作者说有 RF Demo Kit 会方便一些。"
+   ],
+   "points_en": [
+    "The stock UI had several problems. Switching modes and calibrating were confusing, the horizontal layout pushed cables out of the left side, scrolling needed a small jog switch at the top, and the menus were too complicated. With DipStick, powering on, calibrating when needed (an on-screen arrow points to the SMA port to connect) and measuring, for example coax cable length, are much easier.",
+    "Check the clock chip before flashing. The author's SeeSii NanoVNA-H4 has an MS5351M clock generator. Different production runs use different clock generators, and this affects frequency generation after flashing.",
+    "The flashing steps, done on a Mac: download the firmware from the DipStick Releases page (NanoVNA-H4_DT-1.13.bin at the time of writing) and install dfu-util with Homebrew. Turn the power off, hold the jog selector in and turn the power on to enter DFU mode, where the screen stays off. Confirm the USB device with dfu-util -l. Back up the existing firmware, which should be 262144 bytes. Then flash the new firmware, and the device boots into it.",
+    "After flashing, set the correct clock chip in settings (MS5351 for the author, while the default is Si5351). Then calibrate through Menu > Calibrate > HF all bands, following the instructions. The author finds an RF Demo Kit helpful for this step."
+   ],
+   "topics": [
+    "NanoVNA",
+    "Firmware",
+    "RF"
+   ]
+  },
+  {
+   "id": "f0d3c1d91784",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "‘Rebuild What, Exactly?’",
+   "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+   "published": "2026-12-11T20:29:45+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 认可 Sam Henri Gold 的文章：让人“彻底重做 iOS”不具备可操作性，而且手机上的智能体和滑块式的手动操作并不需要二选一。",
+   "background_zh": "Mark Gurman 写了一篇文章，呼吁苹果重新构建 iOS，其中花了不少篇幅批评应用网格一直没变。Sam Henri Gold 针对这篇文章写了回应，Gruber 转引并表示完全赞同。",
+   "conclusion_zh": "Gold 的立场是智能体和直接操控应该在同一部手机上共存。Gruber 称这篇文章精彩，并表示完全赞同。",
+   "brief_en": "Gruber endorses Sam Henri Gold's essay, which argues that \"rebuild iOS\" is not an actionable demand and that an agent on the phone and hands-on controls like sliders do not have to be mutually exclusive.",
+   "background_en": "Mark Gurman wrote an article that calls for rebuilding iOS and spends much of it criticizing the persistence of the app grid. Sam Henri Gold wrote a response, and John Gruber quotes it and says he agrees with all of it.",
+   "conclusion_en": "Gold's position is that an agent and direct manipulation should coexist on the same phone. Gruber calls the essay splendid and endorses it wholeheartedly.",
+   "points_zh": [
+    "“重新设计 iOS”这个要求太笼统，没法照着去做。Gold 打了个比方：这就像让人从根本上重新设计一家医院，得先说清楚是水电管道有问题，还是医疗本身有问题。Gurman 用小布什任期和 LeBron James 的早期职业生涯来说明应用网格（SpringBoard）的交互方式有多老，Gold 则说文本插入光标要老得多。",
+    "有些操作靠手直接拖动，比用语言描述更快、信息也更多。Gold 说，他的工作常常是把东西挪几个像素，或把粒子发射器的生命周期一秒一秒地调；动手之前他说不出要挪多远，边动边看才知道。照片应用里的“暖色”滑块也一样：拖到最右再慢慢拉回来，约两秒就能找到合适的位置，而用语言反复说“再暖一点，不对，没那么多”会让人抓狂。",
+    "Gold 想要的是两种方式并存：他希望手机上既有能力极强的智能体，也有“暖色”滑块这样的直接操控，并且预计自己在一个下午里两种都会用到。他不明白这两种计算方式为什么非得互相排斥。"
+   ],
+   "points_en": [
+    "The demand to rearchitect iOS is too vague to act on. Gold compares it to being told to rearchitect a hospital: one must first say whether the problem is the plumbing or the practice of medicine. Gurman cites George W. Bush's presidency and LeBron James' early career to show how old the app grid is. Gold replies that the text insertion cursor is much older.",
+    "Some tasks are faster and carry more information when done by hand than when described in words. Gold says his work often involves moving something a few pixels or adjusting a particle emitter's lifetime in one-second steps. He cannot say in advance how far to move it, and moving it is how he finds out. The warmth slider in Photos works the same way: he drags it fully right and slowly back in about two seconds, whereas dictating \"a little warmer, no, less than that\" would be maddening.",
+    "Gold wants both modes on one phone. He wants an extremely capable agent and also a warmth slider, and he expects to use both in a single afternoon. He cannot see why the two modes of computing must be mutually exclusive."
+   ],
+   "topics": [
+    "iOS",
+    "AI agents",
+    "UI design"
+   ]
+  },
+  {
+   "id": "7ebce7d43439",
+   "kind": "blog",
+   "source": "idiallo.com",
+   "source_url": "https://idiallo.com",
+   "title": "Loud",
+   "url": "https://idiallo.com/blog/loud",
+   "published": "2026-12-11T19:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，最吵的 AI 其实是在卖 AI 的人；真正做成的业务解决的是实际问题，AI 只在幕后用，客户看不见。",
+   "background_zh": "作者观察到，去年身边很多人在 LinkedIn 上自称 AI 创业者，周末用大模型做出个产品就开卖。这篇文章是他对这类现象的看法。",
+   "conclusion_zh": "作者的结论是，当有人说 AI 会改变一切时，如果问他有没有产品，他的产品通常只是在卖更多 AI，并没有解决什么真问题。",
+   "brief_en": "The author argues that the loudest AI voices are the ones selling AI, and that successful businesses solve a real problem and use AI invisibly behind the scenes.",
+   "background_en": "The author noticed that many people he knew last year called themselves AI entrepreneurs on LinkedIn. They built a product over a weekend by prompting an LLM and then sold it. This post gives his view of that pattern.",
+   "conclusion_en": "The author concludes that when someone says AI will change everything, and one asks whether they have a product, the product is usually just selling more AI and does not solve a real problem.",
+   "points_zh": [
+    "只是在“某个东西”上加 AI 的产品没有壁垒。这类产品大多是自动化工具或仪表盘，本质是给大模型套个壳；每隔几个月，前沿公司就会把同样的功能放进聊天界面，作者认识的人的生意就一个接一个撑不下去。作者的理由是，大家用的是同一批 AI，用 Claude 或 ChatGPT 默认界面就能做到同样的事，给模型加个聊天框没有什么特别。",
+    "能持续做下去的业务是先解决一个真实的商业问题，AI 只是流程的一部分，而且对客户不可见。作者举的用法包括：用 AI 更快地做内部工具、发现以前发现不了的错误、按用户偏好个性化界面。这类产品不需要在首页挂“AI-powered”的标签。",
+    "离物理世界越远，AI 的声音越大。涉及实体产品、供应链、真人打交道或硬件的服务，增长速度赶不上纯数字服务；作者说这时那些 AI 鼓吹者要么沉默，要么惨败，并举 rabbit r1 为例。他们能卖的往往是“如何用 AI 卖课”的课程。"
+   ],
+   "points_en": [
+    "A product that is just \"something, but with AI\" has no moat. Such products are mostly automation tools or dashboards, which are wrappers around a model. Every few months the frontier companies add the same features to their chat interfaces, and the author's acquaintances' businesses fail one by one. His reasoning is that everyone has access to the same AI, so anyone can do the same thing with Claude or the default ChatGPT interface. A chat box around a model adds nothing special.",
+    "Lasting businesses solve a real business problem and use AI as part of the process, in a way the customer cannot see. The author's examples are building internal tools faster, surfacing errors that could not be detected before, and personalizing each interface to the user's preferences. These products do not need an \"AI-powered\" badge on the front page.",
+    "The further a business is from the physical world, the louder the AI talk. Services that involve physical products, supply chains, real people or hardware grow more slowly than digital ones. The author says the AI promoters then go quiet or fail badly, and he cites the rabbit r1. What they can sell is often a course on using AI to sell courses."
+   ],
+   "topics": [
+    "AI hype",
+    "AI products",
+    "Business"
+   ]
+  },
+  {
+   "id": "1466d34ca73c",
+   "kind": "blog",
+   "source": "blog.jim-nielsen.com",
+   "source_url": "https://blog.jim-nielsen.com",
+   "title": "re: Infecting",
+   "url": "https://blog.jim-nielsen.com/2026/re-infecting/",
+   "published": "2026-12-11T19:00:00+00:00",
+   "basis": "short",
+   "brief_zh": "Jim Nielsen 认同 Chris Coyier 说的“感染”：AI 智能体的记忆就像有人把你随口提的小事变成你的标签，用久了会让人不想再分享。",
+   "background_zh": "Chris Coyier 谈到，他不会把“附近哪里能买到像样的陶瓷餐盘”这类琐碎问题交给自己的主力聊天机器人，怕它记住后以后乱用。Jim Nielsen 回应了这个说法，并用生活中的类比来解释。",
+   "conclusion_zh": "文章没有给出建议，只是表明 Nielsen 认同 Coyier 的看法，并用讽刺的语气指出智能体的记忆有时会让人觉得过头。",
+   "brief_en": "Jim Nielsen agrees with Chris Coyier's idea of \"infecting\": agent memory can feel like someone turning a passing detail into your identity, which makes you not want to share anything.",
+   "background_en": "Chris Coyier said he does not give trivial requests, such as where to buy decent ceramic dinner plates nearby, to his main chatbot. He worries that it will remember them and use them later. Jim Nielsen responds with an everyday comparison.",
+   "conclusion_en": "The post gives no advice. Nielsen agrees with Coyier and uses a sarcastic tone to say that agent memory can feel excessive.",
+   "points_zh": [
+    "Nielsen 把智能体记忆类比成人际交往：你向别人透露一件不重要的小事，对方就把它变成你的身份。他举自己为例，他喜欢做派，只是个小爱好，但如果同事记住后每周一都问“你烤派了吗”，感觉就会从“你还记得，真好”变成“这下我永远摆脱不掉了”，最后变成“我再也不跟你说任何事了”。",
+    "他认为智能体的记忆有时就是这种感觉。他假想了一个例子：你想要圣诞礼物里的奶酪刨，智能体给了推荐，接着又说“说到奶酪，你想做之前聊过的 RGB 转 P3 取色器吗？我们可以从黄橙色范围开始，因为我知道你喜欢奶酪”。他用“Super intelligent”来讽刺这种表现。"
+   ],
+   "points_en": [
+    "Nielsen compares agent memory to human interaction: you share a minor detail and the other person turns it into your identity. He uses himself as the example. He likes making pies, which is a small thing, but if a coworker remembers it and asks about pies every Monday, the feeling shifts from \"nice, you remembered\" to \"I will never live this down\" and then to \"I am never sharing anything with you again\".",
+    "He says agent memory sometimes feels like this. He gives an imagined case: you ask for a cheese grater as a Christmas gift, the agent suggests one, and then it brings up a color picker project from earlier and offers to start in the yellow and orange range because it knows you like cheese. He ends with a sarcastic \"Super intelligent\"."
+   ],
+   "topics": [
+    "AI agents",
+    "Memory",
+    "Chatbots"
+   ]
+  },
+  {
+   "id": "2994acc5e8a9",
+   "kind": "blog",
+   "source": "wheresyoured.at",
+   "source_url": "https://wheresyoured.at",
+   "title": "Premium: Did SoftBank Work With Alice Huang?",
+   "url": "https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/",
+   "published": "2026-12-11T17:39:12+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，公开文件显示 SoftBank 的资金确实流向过由 Alice Huang 出资的公司，SoftBank 对 SkyVault 的说法与文件不符，但他自己也说无法确定是否涉及芯片走私。",
+   "background_zh": "这是 Ed Zitron 的付费专栏，调查 SoftBank 与 Alice Huang、Megaspeed 以及一家叫 SkyVault 的公司之间的关系。起因是 ARM CEO Rene Haas 在 Fox Business 访谈中说，自己曾参加过一次 SoftBank 与 Megaspeed 的会议。文本在此处截断，文中预告的完整 SkyVault 关系图没有包含在内。",
+   "conclusion_zh": "作者说他无法确切说明发生了什么，也不能判断 SoftBank 或任何一家 SkyVault 是否参与了芯片走私，但认为 SoftBank 的资金在某个时点触及了由 Alice Huang 直接出资的公司。他接下来会借助他人报道和多国公开文件，画出整个 SkyVault 网络，这部分内容在摘录中被截断。",
+   "brief_en": "The author argues that public filings show SoftBank money reached companies funded by Alice Huang and that SoftBank's account of SkyVault conflicts with those filings, but he says he cannot tell whether chip smuggling was involved.",
+   "background_en": "This is a premium column by Ed Zitron that investigates links between SoftBank, Alice Huang, Megaspeed and a company called SkyVault. It began when ARM CEO Rene Haas said in a Fox Business interview that he attended a meeting between SoftBank and Megaspeed. The text is cut off here, so the full SkyVault network map that the author promises is not included.",
+   "conclusion_en": "The author says he cannot state exactly what is happening and cannot say whether SoftBank or either SkyVault took part in chip smuggling. He holds that SoftBank money touched companies directly funded by Alice Huang at some point. He says he will map the whole SkyVault network using others' reporting and public filings from several countries, and that part is cut off in the excerpt.",
+   "points_zh": [
+    "作者认为 SoftBank 与 Alice Huang 有过接触。Haas 在访谈中说，他只见过 Alice Huang 一次，是几年前在 SoftBank 的一次大会，主要谈 Megaspeed 的数据中心业务，并说“我们不与 Megaspeed 合作”。作者又查到 ARM 在 2026 年 9 月 30 日的文件：SoftBank 在 2026 年 9 月收购了一家与 ARM 有代理销售协议的科技公司，ARM 因此确认了 620 万美元收入和 1250 万美元应收账款。时间与 SkyVault 的收购时间吻合，但文件没有写明是哪家公司。ARM 对作者的提问只回了“no comment”，SoftBank 没有回复。",
+    "SkyVault 的美国、日本和中国实体之间有多处重叠。据 The Information，SoftBank 在 2026 年 9 月底前后完全收购 SkyVault AI LLC，7 月时持股 33%。上海的 SkyVault 据 Caixin 报道，从 Alice Huang 通过东京的 NeXPower Japan 获得约 150 万美元，并在 2025 年 12 月收购了由 7Road（Megaspeed 的母公司）和 NeXPower 持股的服务器设备公司。作者查日本公司登记后称，Yori Umatani 同时是 Tenkyu AI（SkyVault Japan）的董事和 NeXPower 的唯一董事，Tenkyu AI 的另一名董事 Ye Zhou 就是 SkyVault US 的 CEO Zhou Ye。作者认为 Ye Zhou 就是 ULSee 的 CEO Joe Ye，而 Umatani 的 LinkedIn 称她在 ULSee 工作过，他自己说“几乎可以确定”但属于他的推断。",
+    "作者逐条反驳了 SoftBank 通过 Bunshun 作出的说法。SoftBank 称与 SkyVault US 的关系只在 2026 年 7 月至 11 月，但 2026 年 4 月的游说文件已显示 SoftBank 持股 33.33%。SoftBank 称 Tenkyu AI 与 NeXPower 没有资本或公司关系，但两者共用一名董事，且 Tenkyu 成立（2025 年 2 月 4 日）比 NeXPower（2025 年 3 月 13 日）早一个多月。SoftBank 还说 SkyVault 是为了俄亥俄州 Lordstown 的数据中心概念验证项目而投资，但 SkyVault 的战略官 Andrew Schwabecher（曾在 SoftBank 工作近十年）的 LinkedIn 显示他 2025 年 4 月就已在 SkyVault，而他又在 2026 年 1 月 16 日（Umatani 辞职当天）成为 Tenkyu AI 的代表董事。SoftBank 对上海 SkyVault 只否认有关系，对 SkyVault US 没有这样说。"
+   ],
+   "points_en": [
+    "The author says SoftBank had contact with Alice Huang. Haas said in the interview that he met her once, at a large meeting at SoftBank some years ago about Megaspeed's data center activities, and that \"we don't engage with Megaspeed\". The author also found an ARM filing for the period ending September 30, 2026. It says SoftBank acquired a technology company that had an agency sales agreement with ARM, and ARM recognized $6.2 million in revenue and held $12.5 million in receivables from it. The timing matches the reported SkyVault acquisition, but the filing does not name the company. ARM replied \"no comment\" to his questions and SoftBank did not respond.",
+    "The US, Japanese and Chinese SkyVault entities overlap in several ways. According to The Information, SoftBank owned 33% of SkyVault AI LLC in July and wholly owned it by the end of September 2026. Per Caixin, Shanghai SkyVault received about $1.5 million from Alice Huang through NeXPower Japan in Tokyo, and in December 2025 it bought a server equipment firm owned by 7Road (Megaspeed's parent) and NeXPower. From Japanese corporate filings, the author says Yori Umatani is a director of Tenkyu AI (SkyVault Japan) and the only director of NeXPower. Tenkyu AI's other director, Ye Zhou, is the CEO of SkyVault US, named Zhou Ye. The author believes this person is Joe Ye, CEO of ULSee, where Umatani's LinkedIn says she worked. This is his own inference.",
+    "The author disputes several claims that SoftBank made to Bunshun. SoftBank said its relationship with SkyVault US ran from July to November 2026, but lobbying documents from April 2026 show a 33.33% stake. SoftBank said Tenkyu AI has no capital or corporate relationship with NeXPower, but they share a director, and Tenkyu was formed on February 4, 2025, more than a month before NeXPower on March 13, 2025. SoftBank said it invested for a data center proof-of-concept in Lordstown, Ohio. But SkyVault's chief strategy officer Andrew Schwabecher, who spent nearly a decade at SoftBank, lists SkyVault as his employer since April 2025 on LinkedIn. He also became a representative director of Tenkyu AI on January 16, 2026, the day Umatani resigned. SoftBank denied ties to Shanghai SkyVault but did not make the same denial for SkyVault US."
+   ],
+   "topics": [
+    "SoftBank",
+    "AI infrastructure",
+    "Investigative reporting"
+   ]
+  },
+  {
+   "id": "bf7b9fe766a7",
+   "kind": "blog",
+   "source": "filfre.net",
+   "source_url": "https://filfre.net",
+   "title": "This Week on The Analog Antiquarian",
+   "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/",
+   "published": "2026-12-11T16:43:50+00:00",
+   "basis": "short",
+   "brief_zh": "Jimmy Maher 在 The Analog Antiquarian 上发布了新文章《Opus 8: The Two Gentlemen of Verona》。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Jimmy Maher has published a new article on The Analog Antiquarian, titled \"Opus 8: The Two Gentlemen of Verona\".",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这篇帖子只是一则预告，发表于 2026 年 12 月 11 日，告诉读者新文章已在姊妹站 The Analog Antiquarian 上线，该站记录的是世界各地的奇观。帖子其余内容是赞助方式、电子书合集和订阅方式等站点导航，没有文章正文。"
+   ],
+   "points_en": [
+    "This post is only a pointer. It is dated December 11, 2026 and tells readers that the new article is on the companion site The Analog Antiquarian, which chronicles worldly wonders. The rest of the post is site navigation, such as ways to support the blog, ebook collections and subscription options. It contains no article text."
+   ],
+   "topics": [
+    "Link post",
+    "History"
+   ]
+  },
+  {
+   "id": "87dadec8d571",
+   "kind": "blog",
+   "source": "jeffgeerling.com",
+   "source_url": "https://jeffgeerling.com",
+   "title": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+   "url": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
+   "published": "2026-12-11T15:00:00+00:00",
+   "basis": "short",
+   "brief_zh": "Jeff Geerling 介绍 Dragon Labs CR-8：这是一款只能接收的 8 通道 SDR，做相位对齐的相干接收，适合射频测向、分集接收等射频实验。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Jeff Geerling presents the Dragon Labs CR-8, a receive-only 8-channel SDR built for phase-aligned coherent reception, which suits RF direction finding, diversity reception and other RF experiments.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "CR-8 目前在 Crowd Supply 上众筹，售价 650 美元（众筹有风险，需自行留意），Dragon Labs 几个月前寄来一块板子让他测试。他还提醒，刚接触 SDR 的人应先买 RTL-SDR，亚马逊上带一台电台的入门套装约 50 美元，即使以后不玩了也不会后悔，因为这东西本身很有用。文本在此处截断，后面的测试内容没有给出。"
+   ],
+   "points_en": [
+    "The CR-8 is on Crowd Supply for $650, with the usual crowdfunding caveats, and Dragon Labs sent him a board a few months ago to test. He also advises newcomers to SDR to start with an RTL-SDR. A starter kit with one radio costs about $50 on Amazon, and he says buyers will not regret it if they lose interest, since the device is very useful. The text is cut off here, so the rest of the review is not available."
+   ],
+   "topics": [
+    "SDR",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "548024698358",
+   "kind": "blog",
+   "source": "krebsonsecurity.com",
+   "source_url": "https://krebsonsecurity.com",
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+   "published": "2026-12-11T13:07:34+00:00",
+   "basis": "full",
+   "brief_zh": "被英国制裁的加密货币交易所 Cryptomus 正在进行第五次改名，换成 Enigmoss，并搭起一套类似僵尸网络的基础设施，域名被查封或制裁后能迅速换掉面向客户的网站和品牌。",
+   "background_zh": "英国在 10 月 8 日制裁了 Cryptomus，理由是它处理的付款使俄罗斯政府和银行受益。Brian Krebs 追踪了制裁之后这家公司的域名、代码和商户变动，并采访了长期调查它的区块链分析师 Richard Sanders。",
+   "conclusion_zh": "文章没有给出明确结论，结尾引用了 Sanders 的说法：他认为真正有意义的制裁执法工作，如今是由一名记者和一名志愿调查员在做，而不是靠大型分析公司或政府。",
+   "brief_en": "The sanctioned crypto exchange Cryptomus is rebranding for the fifth time, as Enigmoss, and has built botnet-like infrastructure that can swap in a new storefront and brand quickly if its domains are seized or sanctioned.",
+   "background_en": "The U.K. sanctioned Cryptomus on October 8 for processing payments that benefit Russian banks and the Russian government. Brian Krebs traced the domain, code and merchant changes after the sanctions and interviewed Richard Sanders, a blockchain analyst who has investigated the company for a long time.",
+   "conclusion_en": "The article states no explicit conclusion. It ends with Sanders saying that the more meaningful sanctions enforcement work is being done by a journalist and a volunteer investigator, not by large analytics firms or the government.",
+   "points_zh": [
+    "新的 SDK 内置了自动切换机制。Enigmoss 的 SDK 在 GitHub、Packagist、npm 和 PyPI 上发布，11 月 13 日 Namecheap 冻结 heleket[.]com 后不到 48 小时，所有 SDK 都加入了备用域名 tavrion[.]org。一旦支付 API 或域名被查封或封锁，使用该平台的商户服务器会在几秒内向 tavrion[.]org 请求一个带签名的替换 API 域名，同时换掉结账页面上的品牌。这个备用域名和 Heleket 其他新域名一样，停放在俄语的 HQClouds 上。",
+    "改名的证据链来自域名和代码。制裁前后，Heleket 通过 Global Domain Group LLC 成批注册了几十个支付相关域名，包括 enigmoss[.]com、rootpeek[.]com、noctapay[.]com 等，大部分指向同一个 IP，DomainTools 显示它对应波兰的一台服务器。11 月 2 日至 3 日，GitHub 上新建的 Enigmoss 账号提交了四个 SDK，文件名与 Heleket 的四个 SDK 一致。11 月 9 日前后 Heleket 开始暂停提现，官方 Telegram 称是“技术问题”。11 月 14 日 heleket[.]hk 在 Eranet International 注册，Cryptomus 也用这家注册商。新域名上的 API 文档与 heleket[.]hk 逐字相同，时区都设为莫斯科时间。MistSMS 和 eSIMgrove 等商户的 DNS 记录仍留有 Heleket 的痕迹，但网站已改用 Enigmoss 收款。",
+    "Cryptomus 这几年反复改名，原因是不断被处罚。它 2022 年出现，曾叫 Xeltox Enterprises 和 Certa Payments。去年加拿大因反洗钱违规对它罚款 1.76 亿加元，创下纪录，它随后改名 Heleket，并并行推出继续免 KYC 的服务。TRM Labs 在 2026 年 4 月发现它自 2022 年以来处理了超过 70 亿美元交易，引入 KYC 后交易量大幅下降。Xeltox 已向加拿大联邦法院上诉，主张自己只是向巴拿马公司 Padel West S.A. 获得平台许可，与 Cryptomus 并非“功能上的同一实体”。",
+    "Tavrion 这个名字是否与此有关，文章没有定论。英国有一家 Tavrion Ltd，在加拿大罚款后 12 天成立，自称是北爱尔兰的 UX/UI 设计公司。英国公司注册处记录显示它 2025 年 10 月成立，唯一董事是一名 20 岁的乌克兰女性，页面上有因申报信息可能虚假而启动除名的通知。Cryptomus 旧网站 certa-pay[.]com 名义上的负责人也是一位 20 多岁的乌克兰女性。Tavrion 及其董事没有回应置评请求。",
+    "Sanders 认为，制裁要有效，必须有人持续盯着被制裁对象的下一步，办法是向可疑交易所做小额测试转账，看资金流向。他说大型链上分析公司不愿向可能与受制裁实体有关的钱包转账，因为故意这样做可能面临重罚，所以难以确认某个商户是不是换了名字的受制裁实体。他本人曾在迪拜花数周时间和几千美元自费调查，之后收到美国财政部 OFAC 的行政传票，并于 2026 年 2 月申请许可。OFAC 近期以 9 月 10 日起实行的新政策为由拒绝了申请，该政策对涉伊朗的特别许可申请默认拒绝，上诉也未获通过。"
+   ],
+   "points_en": [
+    "The new SDKs contain an automatic failover. The Enigmoss SDKs are published on GitHub, Packagist, npm and PyPI. Less than 48 hours after Namecheap suspended heleket[.]com on November 13, all of them added a fallback domain, tavrion[.]org. If a payment API or domain is seized or blocked, merchant servers query that domain within seconds, pull a signed replacement API domain and swap the checkout brand. The fallback domain is parked at the Russian-language provider HQClouds, where Heleket's other new domains also sit.",
+    "The evidence for the rebrand comes from domains and code. Around the sanctions, Heleket registered several dozen payment-related domains through Global Domain Group LLC, including enigmoss[.]com, rootpeek[.]com and noctapay[.]com. Most point to one IP address, which DomainTools maps to a server in Poland. On November 2 and 3, a new Enigmoss GitHub account committed four SDKs with the same names as Heleket's four. Around November 9, Heleket began halting withdrawals and cited a \"technical issue\" on Telegram. On November 14, heleket[.]hk was registered at Eranet International, the registrar Cryptomus also uses. The API documentation on the new domains matches heleket[.]hk word for word and is set to Moscow Time. Merchants such as MistSMS and eSIMgrove still carry Heleket traces in their DNS or HTML but now say they process payments through Enigmoss.",
+    "Cryptomus has changed names repeatedly under regulatory pressure. It appeared in 2022 and has been called Xeltox Enterprises and Certa Payments. After Canada fined it a record CAD 176 million last year for anti-money laundering violations, it became Heleket and ran a parallel no-KYC service. TRM Labs found in April 2026 that it had processed more than $7 billion since 2022 and that volume fell sharply after it introduced KYC. Xeltox has appealed to Canada's Federal Court. It argues that it only licenses the platform from the Panama-based Padel West S.A. and is not \"functionally the same entity\" as Cryptomus.",
+    "The article does not settle whether Tavrion is linked. A U.K. company, Tavrion Ltd, was incorporated 12 days after the Canadian fine and describes itself as a Northern Ireland UX/UI design firm. Companies House lists a 20-year-old Ukrainian woman as sole director and carries a notice that steps have been taken to strike the firm off over possibly false filing information. The former Cryptomus site certa-pay[.]com was also nominally headed by a Ukrainian woman in her 20s. Tavrion and its director did not respond to requests for comment.",
+    "Sanders argues that sanctions enforcement needs someone to keep watching what sanctioned entities do next. He says this requires small test transactions with questionable exchanges to see where funds go. He says the large blockchain analytics firms are reluctant to make such transactions with wallets that may belong to sanctioned entities, because willful violations can bring steep fines. As a result, it is hard to learn whether a vendor is a sanctioned entity under a new name. He spent weeks in Dubai and several thousand dollars of his own money mapping flows to Iranian exchanges. He then received an OFAC administrative subpoena in December 2025 and applied for a license in February 2026. OFAC denied it, citing a policy from September 10, 2026 that presumes denial for Iran-related license applications, and it did not change its answer on appeal."
+   ],
+   "topics": [
+    "Cybercrime",
+    "Sanctions",
+    "Cryptocurrency"
+   ]
+  },
+  {
+   "id": "25ed2aa69877",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Simple Self-Sovereign OpenBadges (V3)",
+   "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
+   "published": "2026-12-11T12:34:23+00:00",
+   "basis": "full",
+   "brief_zh": "作者演示了如何用 JWT 和 did:web 以很少的依赖生成带签名的 OpenBadges V3 徽章，做出的徽章能通过验证器，但可信度最终仍取决于大型机构和注册表。",
+   "background_zh": "OpenBadges 是一种可验证凭证，由颁发者（如教育机构）向接收者（如学生）颁发徽章。作者想自己签发徽章，目前做出的徽章有效，但还不能导入 Credly 这类数字钱包。",
+   "conclusion_zh": "作者的结论是，自己签发的徽章在技术上可以完全合规，但要被广泛承认，仍绕不开注册表和大机构。他自己也说这个结尾有些令人失望。",
+   "brief_en": "The author shows how to produce a signed OpenBadges V3 badge with few dependencies, using JWT and did:web, and says that wider recognition still depends on registries and large organisations.",
+   "background_en": "OpenBadges are a type of Verifiable Credential, where an issuer such as a school awards a badge to a recipient such as a student. The author's badges are currently valid, but they cannot yet be imported into wallets like Credly.",
+   "conclusion_en": "The author concludes that a self-issued badge can be technically compliant, but wide recognition still depends on registries and large organisations. He calls this a disappointing end.",
+   "points_zh": [
+    "签名本身并不复杂，核心是 JWT。先生成一对公私钥，公钥编码成 JWK；JWT 由 header、payload 和签名三部分组成，各自做 Base64URL 编码后用 . 连接。Base64URL 与普通 Base64 的区别是 + 换成 -，/ 换成 _，并去掉 =。因为同一份 JSON 可能被调整顺序或空白而逻辑不变，签名前要先重新编码并压缩 JSON。文中给出一段 PHP 示例，作者提醒它不保存私钥，不能用于生产。生成的 JWT 可以用 jwt.io 检查，也可以写进 PNG 的 openbadgecredential iTXt 元数据，再到 badge-validator.org 验证。",
+    "只有签名还不够，因为它只能证明同一把私钥签了不同声明，无法把密钥和身份联系起来。网上很多资料说要把凭证包进 JWT VC Presentation Profile 的 vc 字段，但作者发现这样做 Credly 会判为无效，所以把凭证字段直接放在 JWT 顶层。JWT 里的 iss 要写明颁发者 URL，以便验证方去该地址取公钥比对，不一致就是伪造；规范还要求 iss 与凭证里 issuer 的 id 完全一致。",
+    "规范没有说明如何从可信位置取公钥，作者在 Mike Coats 的帮助下用 DID 解决。形如 did:web:example.com#key-123 的标识符，按 web 方法解析为 example.com/.well-known/did.json，该文件列出服务使用的公钥（含 JWK）。作者给出一段 Python 概念验证脚本，依赖 python-jose 和 Pillow，读入 v3.png，签名后把徽章写入 v3baked.png。他强调脚本不安全地处理密钥，只能用于学习。按步骤做完，上传到 vc.1ed.tech 或 badge-validator.org，可以看到合规的 V3 OpenBadge。",
+    "技术上能签并不等于别人会信。作者说，他可以颁发“有资格一边跳伞一边做手术”的凭证，但自己既不是医学院也不是跳伞教练，毫无意义，评估者最终要判断颁发者是否可信。多数展示徽章的网站只接受经过验证或受信任的机构，所以多数 OpenBadge 提供方要通过 Credential Engine 这类注册表证明身份。Credential Engine 也提供开源沙盒可供尝试。可验证凭证在理论上是去中心化的，实际上仍要靠大型机构愿意互相配合。"
+   ],
+   "points_en": [
+    "The signing itself is simple and rests on JWT. The author generates a keypair and encodes the public key as a JWK. A JWT has a header, a payload and a signature, each Base64URL encoded and joined with dots. Base64URL replaces + with -, replaces / with _ and removes =. The same JSON can be reordered or reformatted without changing its meaning, so the author re-encodes and minifies it before signing. The post gives a bare-bones PHP example and warns that it does not store the private key and is not for production. The resulting JWT can be checked at jwt.io, or stored in the openbadgecredential iTXt metadata of a PNG and verified at badge-validator.org.",
+    "A signature alone is not enough. It only shows that the same private key signed different claims and does not tie the key to an identity. Many sources say the credential must be wrapped in a vc claim under the JWT VC Presentation Profile, but the author found that Credly then marks it invalid. He puts the credential fields at the top level of the JWT instead. The iss claim names the issuer's URL, so a verifier can fetch the public key from there and compare it. A mismatch means a fake. The spec also requires iss to match the credential's issuer id exactly.",
+    "The spec does not say how to fetch a public key from a trusted location. With help from Mike Coats, the author solved this with DIDs. An identifier such as did:web:example.com#key-123 resolves under the web method to example.com/.well-known/did.json, which lists the service's public keys, including a JWK. He supplies a Python proof-of-concept that uses python-jose and Pillow. It signs a badge and bakes it into v3baked.png from v3.png. He stresses that it handles secrets unsafely and is for education only. The result passes vc.1ed.tech and badge-validator.org as a compliant V3 OpenBadge.",
+    "Being able to sign does not make others trust the badge. The author notes that he could issue a credential saying someone is qualified to practise surgery while skydiving, but he is neither a medical school nor a skydiving instructor. The person assessing a claim must decide whether the issuer is trustworthy. Most sites display badges only from verified or trusted organisations, so most OpenBadge providers register with a body like Credential Engine, which also offers an open source sandbox. Verifiable Credentials are decentralised in theory, but they still rely on large players being willing to work with each other."
+   ],
+   "topics": [
+    "OpenBadges",
+    "JWT",
+    "Verifiable Credentials"
+   ]
+  },
+  {
+   "id": "5063f8b484d6",
+   "kind": "blog",
+   "source": "matduggan.com",
+   "source_url": "https://matduggan.com",
+   "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+   "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "published": "2026-12-11T12:01:05+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，GitHub 已经成了 CI/CD、身份、镜像仓库等一切的单点依赖，而微软好坏交替的老毛病让这很危险，所以应该把 forge 拆开，让厂商只做“视图提供者”。",
+   "background_zh": "作者 Mat Duggan 是长期做运维的工程师。最近 GitHub 经常宕机，LLM 又带来大量 PR 和自动修复，大家私下都在讨论要不要离开 GitHub，却没有共识该去哪。",
+   "conclusion_zh": "作者认为现在是重新设计的时机：GitHub 等 forge 保留擅长的部分，把不擅长的交出去，forge 就从“开发便利工具”变成它实际上已经是的关键基础设施。",
+   "brief_en": "The author argues that GitHub has become a single point of dependency for CI/CD, identity, registry and more, that Microsoft's good-then-bad cycle makes this risky, and that the forge should be split up so the vendor only supplies the view.",
+   "background_en": "The author, Mat Duggan, is a long-time infrastructure engineer. GitHub has been going down often, and LLMs add many more pull requests and automated fixes. People discuss leaving GitHub in private but cannot agree on where to go.",
+   "conclusion_en": "The author says now is the time to redesign. Forges keep what they do well and hand off the rest, and the forge becomes what it already is in practice: load-bearing infrastructure.",
+   "points_zh": [
+    "微软有固定的“好一版、坏一版”循环，等它变好不可靠。作者举 Exchange 2010 的 Database Availability Groups 大幅提升了可用性，而 Exchange 2013 一发布就问题不断：内存需求大增，Managed Availability 过于激进导致宕机，Client Access 架构破坏高可用设计，与 2010 共存要到 2013 年 4 月的 CU1 才正常，SP1 在 15 个月后才让它可用。他认为现在的微软只看下一个季度，GitHub 的好状态也不会持续。",
+    "大家把 GitHub 放进了所有关键路径，宕机就等于生产冻结。作者说他用 GitHub 做合规部署检查、安全扫描、提交验证、CI/CD、容器镜像仓库和依赖来源，从仓库到 Actions 再到 GitHub OIDC 身份，层层依赖，一次安全问题就会变成供应链事故。",
+    "LLM 让 PR 的数量和体量没有上限，原来“人来把关”的流程撑不住。过去一天一两个 PR，PR 是信任的单位；现在不清楚该不该审非人写的 PR，也不清楚能否让另一个 LLM 审。作者见过三个“LLM 夜间自动修复并合并”的演示，它们又多加了一层对 GitHub 的关键依赖，而且凌晨三点自动合并的改动，他无从审查。",
+    "直接换成别的 forge 或自建行不通。Forgejo、GitLab 等都有同样的问题；自建在代码洪流和安全问题的双重压力下没人想运维，迁移也是个跨季度的大工程。作者说自己在约 3000 人的公司自建过 GitLab，不想再来一次。",
+    "作者的方案是把 forge 拆成几层，让厂商从“房东”降为“视图提供者”。Git 数据（objects 和 refs）放在自己拥有的 bucket 里，协作层（PR、issue、评审状态）可租用可替换，CI/CD 可以用任何 runner，身份和密钥由自己持有并联合认证，UI 则是谁的都行。作者认为这对厂商也有利：他们仍可靠 UI、协作层、CI 算力和 LLM 产品赚钱，而 git 操作因 S3 出问题时就不再是他们的责任。"
+   ],
+   "points_en": [
+    "Microsoft follows a fixed cycle of one good release and one bad one, so waiting for it to improve is unreliable. The author's example is Exchange. Exchange 2010 Database Availability Groups greatly improved uptime. Exchange 2013 launched with problems: much higher memory use, an over-aggressive Managed Availability that caused outages, a Client Access design that broke HA, and coexistence with 2010 that only worked from CU1 in April 2013. It was unusable until SP1 15 months later. He says today's Microsoft looks only at the next quarter, so GitHub's good periods will not last.",
+    "Teams have put GitHub into every hot path, so an outage becomes a production freeze. The author uses GitHub for compliance deployment checks, security scanning, commit verification, CI/CD, the container registry and the source of dependencies. The chain runs from repository to Actions to GitHub OIDC identity, so one security issue becomes a supply chain incident.",
+    "LLMs remove the upper limit on the number and size of pull requests, and human gating no longer holds up. Before, one or two PRs a day was normal and a PR was a unit of trust. Now it is unclear whether to review a PR that a person did not write, or whether another LLM should. The author saw three demos of LLMs that fix and merge changes overnight. Each adds another critical dependency on GitHub, and he says he cannot review a change merged at 3 AM.",
+    "Switching to another forge or self-hosting does not solve this. Forgejo, GitLab and the others have the same problem. Self-hosting under the code flood and the stream of security issues is something no team wants to run, and migration is a multi-quarter project. The author self-hosted GitLab at a company of about 3000 people and would not do it again.",
+    "The author proposes splitting the forge into layers and demoting the vendor from landlord to view supplier. Git data (objects and refs) sits in a bucket you own. Coordination (PRs, issues, review state) is rentable and swappable. CI/CD runs on any runner fleet. Identity and keys are held by you and federated. The UI is whichever view you prefer. He argues vendors also gain: they still earn from the UI, coordination, CI compute and LLM products, and they are not blamed when git operations fail because of an S3 problem."
+   ],
+   "topics": [
+    "GitHub",
+    "Infrastructure",
+    "LLM"
+   ]
+  },
+  {
+   "id": "a5f55a8f0aed",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
+   "url": "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more",
+   "published": "2026-12-11T12:00:22+00:00",
+   "basis": "full",
+   "brief_zh": "65c816 是 6502 的 16 位扩展，效率很高，但来得太晚，也没有 32 位后继，最终只在 Apple IIgs 和 SNES 上取得主要成功，而且两者都被降频压住了性能。",
+   "background_zh": "作者 David Farquhar 写复古电脑多年。这篇文章借 65c816 在 1983 年 12 月第二周发布的时间点，介绍这颗不太受关注的 CPU。",
+   "conclusion_zh": "作者认为 65c816 虽是一颗从未成为最好或最便宜的“弱者”CPU，但仍有看点，并且至今在嵌入式领域继续生产。",
+   "brief_en": "The 65c816 is a 16-bit extension of the 6502 that was efficient but arrived late and had no 32-bit successor. Its main successes were the Apple IIgs and the SNES, and both ran it at reduced clock speeds.",
+   "background_en": "The author, David Farquhar, has written about retro computers for many years. He uses the chip's introduction in the week of December 12, 1983 as the occasion to describe this less noticed CPU.",
+   "conclusion_en": "The author presents the 65c816 as an underdog that was never the best or cheapest CPU, but is interesting and still in production for embedded work.",
+   "points_zh": [
+    "65c816 把 6502 扩展成完整的 16 位架构，并保持兼容。Bill Mensch 离开 MOS 后创办 Western Design Center，做出了它。上电时处于兼容模式，行为接近 65C02；原生模式下有 24 位地址空间，可寻址 16MB，不用像 6502 那样分页处理超过 64K 的内存。WDC 还有引脚与 6502 相同的 65c802，只能寻址 64K，但有 65816 新增的 105 条指令。",
+    "它的优点是效率高、易上手，缺点是来得晚且没有后路。作者说同频率下，8 MHz 的 65c816 比 68000 或 80286 更快，三者都是 24 位地址空间；熟悉 6502 的人过渡也容易。但 x86 和 68000 系列都出了 32 位版本，65c816 的 32 位版本从未量产，只在今天作为 FPGA 核存在。它到 1985 年底才大量出货，所以 Commodore 的 C-128 要赶 1985 年初上市，没法用它。",
+    "采用它的产品不多，成功的只有 Apple IIgs 和任天堂 SNES。Apple 直接用芯片，任天堂把它的核放进定制芯片。WDC 同时给 Atari 送过样品，作者推测 Atari 没用，是因为 Jack Tramiel 收购公司后想做基于 68000 的电脑。Commodore 65 也考虑过用它，但设计太晚，原型机在 1993 年底公司财务困难时被卖掉。",
+    "IIgs 和 SNES 都把 CPU 频率压低了。SNES 跑 3.58 MHz，作者认为这还说得过去，因为正好是所需 1.79 MHz 时钟的两倍。IIgs 跑 2.8 MHz，作者认为是 Apple 不想让它比 Mac 更有吸引力：比 Apple IIe 快，但速度不到 Mac 的一半。针对 IIgs、早期 Apple II 和 Commodore 64 的加速卡用了更快的 65c816，价格太高不能走量，但显示出 IIgs 本来的潜力。",
+    "65c816 今天仍在生产，用作微控制器和工业、嵌入式场景。主流计算早已不用它，但它为人熟悉、开发工具齐全、价格很低，适合这些专门用途。"
+   ],
+   "points_en": [
+    "The 65c816 extends the 6502 to a full 16-bit architecture and stays compatible. Bill Mensch built it at Western Design Center, the company he founded after leaving MOS. It powers up in a compatibility mode close to the 65C02. In native mode it has a 24-bit address space and can address 16 megabytes, so it needs no bank tricks for memory above 64K as the 6502 does. WDC also made the 65c802, which has the same pinout as a 6502 and addresses only 64K, but has the 105 extra 65816 opcodes.",
+    "Its strengths were efficiency and ease of transition, and its weaknesses were late arrival and a dead end. The author says an 8 MHz 65c816 was faster than a 68000 or 80286 at the same speed, and all three had 24-bit address spaces. It was an easy move for 6502 programmers. But x86 and 68000 got 32-bit versions, while a 32-bit 65c816 never reached volume production and exists today only as an FPGA core. It shipped in quantity only in late 1985, which is why Commodore, needing the C-128 out in early 1985, could not use it.",
+    "Few products used it, and only the Apple IIgs and the Nintendo SNES were successful. Apple used the chip as it was, and Nintendo used its core in a custom chip. WDC sent samples to Atari at the same time. The author guesses Atari did not use them because Jack Tramiel had bought the company and wanted a 68000-based computer. Commodore considered it for the Commodore 65, but the design was late and the prototypes were sold in late 1993 when the company was in financial trouble.",
+    "Both the IIgs and the SNES ran the CPU slowly. The SNES ran at 3.58 MHz, which the author calls defensible because it is exactly double the 1.79 MHz clock needed. The IIgs ran at 2.8 MHz, which the author says was because Apple did not want it to be too attractive next to the Mac. It was faster than an Apple IIe but under half the speed of a Mac. Upgrade products with faster 65c816 chips existed for the IIgs, earlier Apple IIs and the Commodore 64. They were too expensive for the mass market but showed what the IIgs could have been.",
+    "The 65c816 is still in production for microcontroller, industrial and embedded uses. Mainstream computing dropped it long ago, but it is familiar, has good development tools and is very cheap, which suits those uses."
+   ],
+   "topics": [
+    "Retro computing",
+    "CPU",
+    "History"
+   ]
+  },
+  {
+   "id": "9b918397d576",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+   "url": "https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html",
+   "published": "2026-12-11T12:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "FOSDEM 2027 的 Package Management devroom 日程已定，共 9 场演讲，涵盖包管理器和注册中心的安全、签名、补丁、求解器测试和支持策略。",
+   "background_zh": "作者 Andrew Nesbitt 和 Wolf Vollprecht、Vlad Miricioiu、Travis Hathaway 一起从征稿中选出了这些演讲。devroom 在 2027 年 1 月 31 日（周日）13:15 至 16:55 举行，地点是 H.1301（Cornil）房间，可坐 189 人，是他们用过最大的房间。",
+   "conclusion_zh": "作者最后写道：1 月 31 日布鲁塞尔见。",
+   "brief_en": "The schedule for the Package Management devroom at FOSDEM 2027 is set, with nine talks on security, signing, patching, solver testing and support policies for package managers and registries.",
+   "background_en": "The author, Andrew Nesbitt, picked the talks from the call for participation together with Wolf Vollprecht, Vlad Miricioiu and Travis Hathaway. The devroom runs on Sunday 31 January 2027 from 13:15 to 16:55 in room H.1301 (Cornil). The room seats 189 and is the biggest they have had.",
+   "conclusion_en": "The author closes by saying he will see attendees in Brussels on January 31st.",
+   "points_zh": [
+    "有几场讲注册中心面临的安全问题。William Woodruff 讲 tar 和 ZIP 的解析差异如何让攻击者做出能通过扫描、解包后却是恶意文件的压缩包，并给出防御办法。Adam Harvey 回顾 crates.io 十二个月的钓鱼事件，包括哪些是新手法、哪些可自动化处理。Mike Fiedler 说 PyPI 2026 年平均每月收到超过 270 份恶意软件报告，只有一名全职安全工程师；Quarantine 可在保留文件的情况下阻止安装，并可撤销，信誉好的报告者触发后自动执行，超过一半的报告在人工查看前就已处理。攻击者已从 typosquat 转向劫持热门项目的发布，PyPI 因此支持隔离单个版本，并在 14 天后禁止给旧版本加新文件。",
+    "有几场讲签名、补丁和支持策略。Zach Steindler 介绍 npm 自 2023 年起对包签名，以及在 NIST 建议的 2030 年前迁移到抗量子算法的计划，并说明 Sigstore 已覆盖多少工作。Jess Izen 讨论 Rust 生态中共享安全补丁的标准方法，包括 Cargo 对补丁版本的支持。Mikaël Barbero 展示一种实验性格式，用 latest-major:2 这样的短表达式，基于注册中心已有的版本和发布日期，解析出哪些版本仍有修复，各生态的配置还是初稿，他在找维护者来纠正。",
+    "其他几场讲基础设施和工具。Dave Verwer 和 Paul LeMarquand 介绍 Swift Package Index：它做了六年独立社区项目，2026 年 6 月加入 Apple，提供超过 12,000 个包的元数据，每月跑数十万次兼容性构建，并通过对每个新 Swift 版本构建开源包集合来发现语言回归。Agriya Khetarpal 讲 conda 在 2026 年 11 月把默认求解器换成基于 Rust 的 rattler，并介绍 pytest-conda-solvers：208 个 YAML 场景，其中 24 个至少有一个求解器需要不同的预期结果，有些差异是 bug，libmamba 有一个结果约每 800 次运行会变一次。mhoye 的 Spex 基于 SELF（把 SQLite 做成 ELF 可执行文件），探讨可扩展的可执行格式能否让软件更容易部署和审计。"
+   ],
+   "points_en": [
+    "Several talks cover security problems that registries face. William Woodruff explains how parser differentials in tar and ZIP let an attacker build an archive that passes a scanner but unpacks to malicious files, and he ends with defences. Adam Harvey reviews twelve months of phishing incidents on crates.io, including which were novel and which could be automated. Mike Fiedler says PyPI averaged over 270 malware reports a month in 2026 with one full-time security engineer. Quarantine blocks installs while keeping files, and it can be undone. Reports from trusted observers trigger it automatically, and that handled more than half of reports before a human looked. Attackers have moved from typosquats to hijacked releases of popular projects, so PyPI now quarantines single releases and closes releases to new files after 14 days.",
+    "Several talks cover signing, patching and support policy. Zach Steindler presents npm's signing, which has run since 2023, and its plan to move to quantum-resistant algorithms ahead of the NIST 2030 recommendation, including how much Sigstore already handles. Jess Izen discusses work in the Rust ecosystem on a standard way to share security patches, including Cargo support for patched versions. Mikaël Barbero presents an experimental format where a short expression such as latest-major:2 resolves from versions and release dates a registry already has to the versions that still get fixes. The ecosystem profiles are first drafts, and he is looking for maintainers to correct them.",
+    "The other talks cover infrastructure and tooling. Dave Verwer and Paul LeMarquand describe the Swift Package Index, which ran as an independent community project for six years and joined Apple in June 2026. It serves metadata for more than 12,000 packages and runs hundreds of thousands of compatibility builds a month, and it finds language regressions by building the open source package set against each new Swift release. Agriya Khetarpal covers conda's switch to the Rust-based rattler solver in November 2026 and presents pytest-conda-solvers, with 208 YAML scenarios. Of these, 24 needed a different expected result for at least one solver, and one libmamba result changes in about 1 in 800 runs. mhoye presents Spex, built on SELF, a SQLite-as-ELF executable, and asks whether an extensible executable format could make software easier to deploy and audit."
+   ],
+   "topics": [
+    "Package management",
+    "FOSDEM",
+    "Software security"
+   ]
+  },
+  {
+   "id": "547a8cf0eae8",
+   "kind": "blog",
+   "source": "berthub.eu",
+   "source_url": "https://berthub.eu",
+   "title": "Maar waarom toch niet onze cloud?",
+   "url": "https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/",
+   "published": "2026-12-11T10:45:00+00:00",
+   "basis": "short",
+   "brief_zh": "Bert Hubert 在一场近一小时的演讲中说，大型企业和政府采购云服务时几乎从不选欧洲供应商，每次都落到美国公司身上。",
+   "background_zh": "作者 Bert Hubert 于 12 月 8 日在荷兰云行业协会 Dutch Cloud Community 做了这场演讲。荷兰和欧洲的云公司在坚持并略有增长，但即使最大的欧洲供应商也只有 Amazon Web Services 的约百分之一。",
+   "conclusion_zh": "",
+   "brief_en": "In a talk of nearly an hour, Bert Hubert says that large companies and governments almost never buy cloud services from European providers and each time end up with American ones.",
+   "background_en": "The author, Bert Hubert, gave the talk on 8 December to the Dutch Cloud Community, the trade association of the Dutch cloud and internet sector. Dutch and European cloud companies are holding on and growing a little, but even the largest European providers are about 100 times smaller than Amazon Web Services.",
+   "conclusion_en": "",
+   "points_zh": [
+    "荷兰和欧洲云公司仍在增长，但规模差距很大。作者说，最大的欧洲服务商也比 AWS 小约 100 倍，所以“我们”还能撑住是件不寻常的事。",
+    "演讲的主题是大型企业和政府怎么采购服务，以及为什么很少向欧洲公司买。按作者的说法，他们几乎总是回到美国供应商。页面只给出这个简介，具体原因要看音频和幻灯片，原文摘录里没有展开。"
+   ],
+   "points_en": [
+    "Dutch and European cloud companies keep growing, but the size gap is large. The author says even the largest European providers are about 100 times smaller than AWS, so it is unusual that \"we\" remain standing for now.",
+    "The talk covers how large companies and governments buy services and why they rarely buy from European firms. In the author's words they almost always end up with Americans. The page gives only this summary, and the reasons are in the audio and slides, which the excerpt does not describe."
+   ],
+   "topics": [
+    "Cloud",
+    "Europe",
+    "Procurement"
+   ]
+  },
+  {
+   "id": "6e30fdad958f",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "published": "2026-12-11T08:30:19+00:00",
+   "basis": "short",
+   "brief_zh": "Trail of Bits 在 orjson 里发现了严重漏洞，但没能让维护者发布补丁版本；处理不可信 JSON 的人应尽快移除 orjson 或换用 meteorjson 分支。",
+   "background_zh": "orjson 是一个 Python/C 写的 JSON 解析库，常被用来处理来自不可信来源的 JSON。Trail of Bits 发现了它的严重漏洞，却无法推动维护者发布修复版本。",
+   "conclusion_zh": "作者的建议是：只要用 orjson 处理不可信来源的 JSON，现在就该行动，移除它或改用 meteorjson，同时排查自己的依赖链里有没有它。",
+   "brief_en": "Trail of Bits found critical vulnerabilities in orjson and could not get the maintainer to release a patch. Anyone parsing untrusted JSON with it should remove it or switch to the meteorjson fork.",
+   "background_en": "orjson is a Python/C JSON parsing library that is often used on JSON from untrusted sources. Trail of Bits found critical flaws in it but could not get the maintainer to ship a fix.",
+   "conclusion_en": "The author advises anyone using orjson on untrusted JSON to act now by removing it or moving to meteorjson. They also advise checking whether other dependencies pull in orjson.",
+   "points_zh": [
+    "漏洞尚未修复，风险直接落在用 orjson 解析不可信 JSON 的人身上。Trail of Bits 发现了这些严重漏洞，但没能让维护者发布补丁版本；作者说这类场景在该库的用法里很常见，建议马上处理。",
+    "可行的应对办法有两个：把 orjson 完全移除，或者换用新的 meteorjson 分支（fork）。",
+    "还要检查自己用的软件和库是否间接依赖 orjson。据 gitranks，orjson 是 PyPI 上第 155 热门的包，月下载量 2.27 亿次，依赖它的包括 vLLM、AutoGPT、Streamlit、DSPy 等。"
+   ],
+   "points_en": [
+    "The vulnerabilities are unpatched, so users who parse untrusted JSON with orjson carry the risk. Trail of Bits found the flaws but could not get a patched release. The author says this use case is very common for the library and advises acting now.",
+    "There are two good options: remove orjson entirely or switch to the new meteorjson fork.",
+    "Readers should also check whether software or libraries they use depend on orjson. According to gitranks, it is the 155th most popular PyPI package with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit and DSPy."
+   ],
+   "topics": [
+    "security",
+    "Python",
+    "supply chain"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-12T06:41:40.155295+00:00"
+}

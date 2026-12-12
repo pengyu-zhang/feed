@@ -319,7 +319,24 @@
   "https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/": "2026-12-11",
   "https://dfarq.homeip.net/video-toaster-introduced-december-1990/?utm_source=rss&utm_medium=rss&utm_campaign=video-toaster-introduced-december-1990": "2026-12-11",
   "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/": "2026-12-11",
-  "https://simonwillison.net/2026/Dec/10/claude-model-4/": "2026-12-11"
+  "https://simonwillison.net/2026/Dec/10/claude-model-4/": "2026-12-11",
+  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "2026-12-12",
+  "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": "2026-12-12",
+  "https://simonwillison.net/2026/Dec/11/datasette-graphql/": "2026-12-12",
+  "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/": "2026-12-12",
+  "https://samhenri.gold/blog/20261209-rebuild-what-exactly/": "2026-12-12",
+  "https://idiallo.com/blog/loud": "2026-12-12",
+  "https://blog.jim-nielsen.com/2026/re-infecting/": "2026-12-12",
+  "https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/": "2026-12-12",
+  "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/": "2026-12-12",
+  "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/": "2026-12-12",
+  "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/": "2026-12-12",
+  "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/": "2026-12-12",
+  "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/": "2026-12-12",
+  "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more": "2026-12-12",
+  "https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html": "2026-12-12",
+  "https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/": "2026-12-12",
+  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": "2026-12-12"
  },
  "seen_undated": [
   "http://www.paulgraham.com/13sentences.html",
@@ -677,5 +694,5 @@
   "xania.org",
   "xeiaso.net"
  ],
- "last_run": "2026-12-11T06:41:21.687361+00:00"
+ "last_run": "2026-12-12T06:38:21.457795+00:00"
 }
