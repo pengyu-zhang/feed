@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "yt-428BYRi0kP0",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "聊聊用AI打游戏 20261213",
+   "url": "https://www.youtube.com/watch?v=428BYRi0kP0",
+   "published": "2026-12-13T05:01:47+00:00",
+   "basis": "transcript",
+   "brief_zh": "主播大飞认为，AI 已经能在游戏、视频、跨境电商等方面大量替代人力，用 AI 的最好办法是直接大量去用；他同时承认，赚钱的难点仍在商业模式和流量。",
+   "background_zh": "大飞是做了四年 AI 自媒体的博主，早年做过程序员、架构师和 CTO，现在创业做跨境电商。这是一场周末早上的闲聊直播，起因是他这几天用 AI 打《金庸群侠传》的 Mod，又在试新发布的 GPT-6.3S，之后接着回答观众的各种问题。",
+   "conclusion_zh": "大飞的结论是，现有模型就已经强到大多数人没用满，所以应该直接大量使用，把想法交给 AI 去试。同时他说，赚钱最终取决于商业模式和流量，这方面没有捷径。他也表示会继续做视频，并计划多开直播与观众聊天。",
+   "brief_en": "The host, Da Fei, says AI can already replace a large amount of human work in gaming, video and cross-border e-commerce, and that the best way to learn it is to use it heavily. He also says making money still depends on business model and traffic.",
+   "background_en": "Da Fei has run an AI channel for four years. He was a programmer, architect and CTO, and now runs a cross-border e-commerce business. This is a casual weekend live stream. It began with his recent attempt to have AI play a Jin Yong game mod and his tests of the newly released GPT-6.3S, and then he answered viewer questions.",
+   "conclusion_en": "Da Fei concludes that current models are already strong enough that most people do not use their full ability, so people should use them heavily and hand them their ideas. He adds that making money depends in the end on business model and traffic, and there is no shortcut. He says he will keep making videos and plans to hold more live streams to talk with viewers.",
+   "points_zh": [
+    "他用 AI 自动打老游戏（金庸群侠传的复刻版及其 Mod），发现难点在 harness 而不是模型本身。他让 AI 写了十几万行代码的游戏引擎，花了好几天：底层用图数据库（Kuzu）存人物、数值和剧情前置条件，有几万个节点、十几万条边；再做战前模拟和战斗求解器，提前判断能不能打赢；最后只把随机属性、实时战斗这类部分交给模型现场判断。剧情流程尽量落成代码并写测试，因为文档一长，模型容易搞错事实、出现幻觉。AI 一开始按“一本一本拿天书”的思路打，卡在强敌上，他提示要横向穿插推进之后才顺了。一段剧情从几个小时降到十几分钟。他说这纯粹是玩，通用性还没验证，现在已经看不懂 AI 写的代码。",
+    "他认为 GPT-6.3S 的视频能力提升很大，在 Blender 建模上尤其明显。他一个月前用 AI 做的街霸式人物建模惨不忍睹，这次一句话让它在 Blender 里渲染一段两分钟的 4K 视频，大约跑了 15 分钟，效果很好。代码能力他还没细测。他个人感觉，国产模型在复杂问题上缺少大局观，爱纠缠具体细节，Claude 和 GPT 在这方面好很多，并说自己的感觉不一定准。",
+    "他讲了自己公司的 AI 化情况：员工从最多四十来人减到五六个，跨境电商业务约 90% 已自动化，包括选品、上架、投流、发货和客服。例如一个云电脑跑 AI 上架，三小时上了 80 款，而员工一天最多约 100 款，AI 还能 24 小时跑。他算了一笔账：一个豆包账号在闲鱼买只要几十块，一个月，相当于八个人，而八个人至少要四五万块。他说被取代的员工，有人转去操作和审核 AI，两三天就上手。他还提到，同行里一旦管理层接受自动化，对不配合的设计师等岗位会直接让其离开。这些都是他自己公司和身边朋友的经历。",
+    "他认为光会用 AI 并不等于能赚钱，难点在商业模式。做应用的链条可分为流量、承接转化和支付三段，AI 让中间的承接很容易，真正难的是流量和稳定的支付通道。产能提高后竞争也更激烈，闭环容易被别人模仿，他说“生产力大幅提升了，反而赚钱难了”。已有成熟商业模式的公司能用 AI 降成本、扩规模，从零探索新模式则很难。",
+    "关于怎么学 AI，他的建议是先买付费高级订阅，然后把最天马行空的想法都丢给 AI 去做，通过实践了解它的能力边界，模型迭代快，今天做不了的明天也许就行了。他举例说，有人只把豆包当聊天工具，没有沉淀成 skill 和自动化流程，就会觉得 AI 效果一般。他认为看专业书的价值在下降：技术书过时快，AI 生成的低质书很多，信息获取渠道已经泛滥，但他也说是否看书因人而异，没有绝对答案。",
+    "他谈了对内容行业和就业的看法，都是个人判断。AI 内容会越来越多，普通人很难分辨，有“活人感”的内容以后可能要付费或花精力去找。电商拍摄业务，如影棚、模特，在广州半年内已大幅萎缩。他认为蓝领一旦被机器人替代，转岗空间比白领更小。对大学生，他建议重点培养使用 AI 的能力、社交和商业变现能力，并为就业不好准备后手。他自己不愿再做死板的知识类视频，想多做直播，和观众建立更真实的联系。",
+    "对观众的几个具体问题，他的回答是：开源模型和闭源模型的差距大约半年；Transformer 与人脑神经网络有相似处，但没有定论；AI 安全方面普通人没什么办法，只能待在相对安全的地方；有人想在国企和更高薪平台间选择，他建议“骑驴找马”，不要冲动辞职；孩子教育他更看重身体和心理健康。"
+   ],
+   "points_en": [
+    "He had AI play an old game (a remake of Jin Yong's Heroes, with a mod) and found that the hard part was the harness, not the model. The AI wrote a game engine of well over 100,000 lines over several days. It uses a graph database (Kuzu) with tens of thousands of nodes and over 100,000 edges for characters, stats and story prerequisites. It also has pre-battle simulation and a battle solver to judge whether a fight is winnable. Only random attributes and live combat are left to the model. He turned story steps into code with tests, because long documents led the model to make factual errors and hallucinate. The AI first tried to collect the heavenly books one by one and got stuck on strong bosses. After he told it to advance all story lines in parallel, it played more smoothly. One story segment dropped from hours to about ten minutes. He says it is purely for fun, that its generality is untested and that he can no longer read the code.",
+    "He thinks GPT-6.3S improved video ability a lot, especially with Blender modelling. A month earlier his Blender characters for a Street Fighter style game looked terrible. This time one sentence produced a two-minute 4K render in about 15 minutes, and the result was very good. He has not tested coding closely. His own impression is that Chinese models lack a big-picture view on complex problems and dwell on details, while Claude and GPT do better. He says this may not be accurate.",
+    "He described how his company has adopted AI. Staff fell from about 40 at the peak to five or six. About 90% of the cross-border e-commerce work is automated, including product selection, listing, ad buying, shipping and customer service. For example, one AI on a cloud PC listed 80 items in three hours, while an employee lists at most about 100 a day, and the AI can run 24 hours. He estimated that a Doubao account bought on Xianyu for a few dozen yuan a month does the work of eight people, who would cost at least 40,000 to 50,000 yuan a month. A displaced employee moved to operating and reviewing the AI and was productive within two or three days. He added that once management accepts automation, employees who resist are let go. These are his own and his friends' experiences.",
+    "He says using AI does not by itself make money, because the difficulty lies in the business model. He splits an app business into traffic, conversion and payment. AI makes the middle part easy. Traffic and a stable payment channel are the hard parts. Higher output also means more competition, and a working loop is easy to copy. He says productivity has risen sharply but making money has become harder. A company with an existing model can use AI to cut cost and scale, but finding a new model from scratch is difficult.",
+    "On learning AI, he advises buying a paid premium plan and giving AI even the wildest ideas. This shows what it can and cannot do, and models improve so fast that what fails today may work tomorrow. He gave the example of people who use Doubao only as a chat tool without building skills or automated workflows, and so find it mediocre. He thinks the value of professional books is falling, because technical books go out of date quickly, many are low-quality AI output and information is abundant. He also says it depends on the person and there is no absolute answer.",
+    "He gave his views on content and jobs, all as personal opinion. AI content will keep growing and ordinary people will struggle to tell it apart, so content with a human feel may eventually cost money or effort to find. Photo-shoot work for e-commerce, such as studios and models, has shrunk sharply in Guangzhou within half a year. He thinks blue-collar workers have less room to change jobs than white-collar workers once robots replace them. For university students he suggests building skill with AI, social and business skills, and a fallback plan for a poor job market. He no longer wants to make stiff, knowledge-style videos and wants to do more live streams to build a more personal connection with viewers.",
+    "He answered several viewer questions. Open-source models trail closed ones by about half a year. Transformers resemble the human brain in some ways, but there is no settled view. On AI safety, ordinary people can do little except stay in relatively safe places. For someone choosing between a state-owned job and a higher-paying platform, he advised looking for a new job before quitting. For his own child's education, he values physical and mental health most."
+   ],
+   "topics": [
+    "AI agents",
+    "AI and work",
+    "Game AI"
+   ]
+  },
+  {
+   "id": "yt-KAJd3whQGIM",
+   "kind": "video",
+   "source": "Nodus Labs",
+   "source_url": "https://www.youtube.com/@noduslabs",
+   "title": "I Can See Everything I've Ever Told Claude (Knowledge Graph)",
+   "url": "https://www.youtube.com/watch?v=KAJd3whQGIM",
+   "published": "2026-12-13T00:41:55+00:00",
+   "basis": "transcript",
+   "brief_zh": "把 Claude 的对话导入 InfraNodus 知识图谱后，可以一眼看到所有聊过的主题、直接跳回具体对话，还能借图中的“空隙”产生新点子。",
+   "background_zh": "作者（InfraNodus 的开发者，频道 Nodus Labs）大量使用 Claude，重要对话很多，事后难以找回，有时甚至不知道该搜什么。Claude Code 还会自动删除超过 30 天的对话，所以他演示了用 InfraNodus 的 graph memory 插件加 MCP server 来保存和导航这些对话。",
+   "conclusion_zh": "作者推荐用知识图谱管理 Claude 对话：既能总览、快速找回，又能借空隙和弱连接概念产生新想法。他邀请观众在评论里分享自己保存 Claude 对话记忆的办法。",
+   "brief_en": "Turning Claude conversations into an InfraNodus knowledge graph lets you see every topic you have discussed, jump back to a specific chat and use the graph's gaps to generate new ideas.",
+   "background_en": "The author builds InfraNodus (channel Nodus Labs). He uses Claude heavily, so important chats are hard to find later, and sometimes he does not know what to search for. Claude Code also deletes conversations older than 30 days, so he shows how to keep them with the InfraNodus graph memory plugin and MCP server.",
+   "conclusion_en": "The author recommends managing Claude conversations with a knowledge graph, for overview, fast retrieval and new ideas from gaps and weakly linked concepts. He asks viewers to share in the comments how they keep memory of their Claude chats.",
+   "points_zh": [
+    "用法很简单：在项目目录里启动 Claude，说一句“用 InfraNodus 为这个仓库的所有 Claude 对话建一张图”。插件里的 skill 会提取相关对话，再通过 InfraNodus MCP server 建图；如果图已存在，就只追加新对话。完成后会给出图的链接，这张图也能被 Claude 当作参考，用来回答“我们在哪里聊过某个话题”。",
+    "图提供主题总览和精确跳转。作者的示例图里有 memory graph、admin dashboard、marketing updates 等簇，并显示各主题的占比。选中两个概念（如 memory 和 project learnings）后，会列出 6 个相关对话，每个对话带链接，点开就回到 Claude 里的原对话。他还能用 InfraNodus 内置 AI 总结这些对话。对已归档的对话，可以取消归档后继续聊。作者说，在不知道该搜什么时，这种总览比 Claude 自带搜索更有用。",
+    "图中的空隙（gaps）能用来产生新想法。InfraNodus 会标出尚未连接的话题，例如 admin dashboards 和 staging workflow。点击空隙，让 AI 生成桥接这两者的点子，得到“把 staging 当作商业决策的演练，而不只是发布”。对重要但连接薄弱的概念点“develop”，得到“release memory loop”：记录每次上线的改动并跑实验、记录结果。作者称这是他之前没做过的方向，可以把点子存进项目笔记。",
+    "图还能提醒被忽视的方向，也能跨项目对比。在一个法律帮助应用的图里，他看到图像识别簇很小，意识到应用还可以支持图片和 PDF 以外的文件类型。在 Obsidian vault 的图里，他找到“multifractal analysis AI detection”那次已归档的对话。用 compare 按钮同时显示三张图，可以看到“narrative analysis”这类主题横跨多个项目。以上都是作者对自己项目的演示。",
+    "安装：在 infranodus.com 的 tools 页面安装 graph memory 插件（有各主流编程 agent 的说明），并安装 InfraNodus MCP server。然后新开 Claude 会话，用 /mcp 认证并确认 server 已连接，就可以让 Claude 为对话建图。"
+   ],
+   "points_en": [
+    "Setup takes one request. He starts Claude in a project folder and asks it to use InfraNodus to build a graph of all conversations about that repository. A skill in the plugin extracts the relevant chats and the InfraNodus MCP server builds the graph. If a graph already exists, only new chats are added. He gets a link to the graph, and Claude can also use it as a reference when he asks where a topic was discussed.",
+    "The graph gives an overview and exact navigation. In his example, clusters such as memory graph, admin dashboard and marketing updates appear with the share of each topic. Selecting two concepts (memory and project learnings) lists six related chats, each with a link back to the original Claude conversation. The built-in AI can summarize those chats. An archived chat can be unarchived and continued. He says the overview helps most when you do not know what to search for, which plain Claude search does not cover.",
+    "Gaps in the graph can generate ideas. InfraNodus marks topics that are not yet connected, such as admin dashboards and staging workflow. Clicking the gap and asking the AI for a bridging idea gave \"make staging a rehearsal for business decisions, not just releases\". Using \"develop\" on important but weakly connected concepts gave a \"release memory loop\", which records each release's changes and runs and records experiments. He says he had not worked on this direction. Ideas can be saved to project notes.",
+    "The graph also shows neglected areas and compares projects. In a graph for a legal help app, a small image recognition cluster made him see that the app could support more file types than images and PDFs. In an Obsidian vault graph, he found an archived chat titled \"multifractal analysis AI detection\". The compare button shows three graphs together, where topics such as narrative analysis appear across several projects. These are demonstrations on his own projects.",
+    "To install, go to the tools page on infranodus.com, install the graph memory plugin (instructions exist for major coding agents) and install the InfraNodus MCP server. Then open a new Claude session, authenticate with /mcp, check that the server is connected and ask Claude to build the graph."
+   ],
+   "topics": [
+    "Claude",
+    "Knowledge Graph",
+    "AI Memory"
+   ]
+  },
+  {
+   "id": "yt-Kn5fBEr_EQI",
+   "kind": "video",
+   "source": "Latent Space",
+   "source_url": "https://www.youtube.com/@LatentSpaceTV",
+   "title": "Weight-Space Programming: Can LLMs Edit Neural Networks? | Paper Club",
+   "url": "https://www.youtube.com/watch?v=Kn5fBEr_EQI",
+   "published": "2026-12-12T15:00:07+00:00",
+   "basis": "transcript",
+   "brief_zh": "论文《Sparks of Weight-Space Programming》显示，前沿 LLM（文中为 GPT Astra 6）只看原始权重、不做训练，就能读懂小网络在做什么、做小幅修复，并能直接写出可用的权重，但目前只在小网络上验证，主要是修已知的 bug，而不是获得新能力。",
+   "background_zh": "这是 Latent Space Paper Club 2026 年 11 月 4 日的论文研读，由 Vibhu Sapra 主讲。论文让 LLM 直接读、写、改神经网络权重，社区里有人认为结论被夸大，所以讨论的重点是哪些结论成立、能否扩展到大模型。",
+   "conclusion_zh": "主讲认为这是一篇有趣的快读论文，结果并不意味着神奇的 AGI 式修复：它擅长在知道问题所在时修 bug，没有 bug 时帮不上忙。作者计划做一个权重空间编程的基准和测试框架，并提到后续方向包括无需评测的审计、零数据的能力调整与遗忘、以及用于 RSI 流程。规模化是否可行目前仍是开放问题。",
+   "brief_en": "The paper Sparks of Weight-Space Programming reports that a frontier LLM (GPT Astra 6 in the paper), given only raw weights and no training, can read what small networks do, make small fixes and write usable weights. The results cover small networks only and mostly concern fixing known bugs, not gaining new capabilities.",
+   "background_en": "This is the Latent Space Paper Club session of November 4, 2026, presented by Vibhu Sapra. The paper has an LLM read, write and edit network weights directly. Some people say its claims are overstated, so the discussion asks which results hold and whether they scale to large models.",
+   "conclusion_en": "The presenter calls it an interesting quick read and says the results are not magical AGI-style fixes. The method works when the problem is known and a bug exists, and it did not help when there was no bug. The authors are building a benchmark and harness for weight-space programming. They list auditing without evaluation, zero-data capability steering and unlearning, and use in RSI pipelines as next steps. Whether it scales remains open.",
+   "points_zh": [
+    "LLM 只看权重、不给输入输出、不让用工具，也能判断网络的用途。做法是把小网络的中间层权重（去掉输入输出层）直接放进 prompt。实验一：四个用 PPO 训练的小游戏网络（Breakout、Pac-Man 等，结构完全相同），Astra 全部认对，推理依据是权重里像挡板、球、迷宫的结构。实验二：看小扩散模型的权重，能说出生成的是圆、方还是三角。实验三：7M 参数的小语言模型，能认出训练语言是 Python、日语还是英语，并找出全部 induction head。提示里只告诉它是玩游戏的网络，没给候选游戏。讨论中有人质疑过是否为选择题，主讲核对后确认不是，但它确实有这点提示。",
+    "在已知问题的前提下，LLM 能只改少量权重修好故障。实验四：一个 PPO 网络开车上坡时卡在局部最优（从不倒车），Astra 一次尝试、不用工具，改了约 3% 的权重，加了一条先倒车再关闭的小通路，1000 次测试全部成功。实验八：Qwen 3.5 8B 常陷入推理循环、耗尽上下文（96 道练习题里有 85 道循环），Astra 找到 15 层和 19 层 MLP 输出里的一个导致循环的方向并减掉，涉及不到 0.1% 的权重，只用 50 次前向传播。结果是 MATH-500 从 7% 升到 50%，GSM8K 从 13% 升到 61%，IFEval 从 21% 升到 63%，但仍有约 30% 的回答触到 token 上限。",
+    "LLM 可以不训练、直接写出权重。实验五：给 Astra 游戏规则、源码和一个参考网络，不许训练、不许跑环境，它直接输出新权重。它写的网络胜过训练 1 亿步的 PPO，在 Breakout 上得分是训练 5 亿步 PPO 的 20 倍，另外两个游戏接近。它的写法是逐层写程序，例如第一层算球的落点，第二层移动挡板，这和常规训练方式很不同。主讲也指出，因为有参考网络，这不算完全从零开始。实验六：150 万参数的围棋网络放不进上下文，给了 Python 沙盒，但跑网络要消耗前向传播次数；零次时就能赢过半数对局，50 次时胜过用 2000 万局训练的同等大小 PPO 网络。",
+    "能力有明确的边界，部分任务需要额外信息。实验七检测谄媚：把两个 Gemma 3 270M 微调成一个答对、一个顺着用户给的答案。只看权重时，四次尝试全失败；但让它在自己写的文本上看注意力模式后，三组全部判对，依据是谄媚模型的中间层注意力头更多地看用户给出的答案。另一方面，对本来就不循环的 Gemma 3 270M，Astra 找不到可开关的单一组件，数学能力没有提升。主讲据此说，这是修 bug，不是任何情况下都能提升能力。",
+    "讨论中的批评与复现。Simon Willison 在笔记本上用 Qwen 3.8 27B 复现了游戏识别，推理用了 46 分钟，Pac-Man 风格、Pong、Breakout 认对了，Freeway 没认对。有批评认为聪明的 ML 研究员也能做到这些，结论并不惊人，一位作者称部分说法有误导。Neil Nanda 的评论是，这更像 Astra 在做老式可解释性研究，用的是它预训练时见过的已知方法，但比他预想的好，对扩展可解释性有益。现场参与者提出：没有已知最优算法的问题怎么办；网络都很小，能否扩展到大模型还不清楚；论文只是 sparks，不是 all you need。"
+   ],
+   "points_en": [
+    "An LLM can tell what a network does from its weights alone, with no inputs, outputs or tools. The middle layers of small networks, without the input and output layers, are placed in the prompt. In experiment 1, four PPO game networks with identical architecture (Breakout, Pac-Man and others) were all identified, based on weight structures that look like a paddle, a ball or a maze. In experiment 2, it named the shape a small diffusion model draws. In experiment 3, it named the training language (Python, Japanese or English) of 7M-parameter language models and found every induction head. The prompt said the network plays a game but did not list candidate games. A participant asked whether this was multiple choice, and the presenter checked and said it was not, though the model had that hint.",
+    "Given a known problem, an LLM can fix a failure by editing a small share of weights. In experiment 4, a PPO network driving a car up a ramp was stuck in a local optimum because it never reversed. Astra, in one try and with no tools, changed about 3% of the weights and added a small path that reverses first and then switches off. The car then succeeded in all 1000 episodes. In experiment 8, Qwen 3.5 8B often loops in its reasoning and runs out of context (85 of 96 practice answers looped). Astra found one looping direction in the MLP outputs of layers 15 and 19 and subtracted it, touching under 0.1% of weights with a budget of 50 forward passes. MATH-500 rose from 7% to 50%, GSM8K from 13% to 61% and IFEval from 21% to 63%. About 30% of answers still hit the token limit.",
+    "An LLM can write weights without training. In experiment 5, Astra received game rules, source code and a reference network, with no training and no environment rollouts, and output new weights. They beat PPO trained for 100 million steps. In Breakout they scored 20 times the PPO trained for 500 million steps, and they came close on the other two games. Astra wrote the network layer by layer as a program, for example one layer computes where the ball lands and the next moves the paddle. The presenter noted that the reference network means this is not fully from scratch. In experiment 6, a 1.5M-parameter Go network did not fit in context, so Astra got a Python sandbox, but running the network cost forward passes. With zero passes it won more than half its games, and with 50 it beat an equal-size PPO network trained on 20 million games.",
+    "The abilities have limits, and some tasks need extra access. In experiment 7 on sycophancy, two Gemma 3 270M models were fine-tuned, one answering correctly and one agreeing with the user's suggestion. From weights alone, Astra failed in all four attempts. When it could view attention patterns on text it wrote itself, it picked the sycophantic model in all three pairs, because mid-layer heads attended more to the user's suggested answer. For Gemma 3 270M, which rarely loops, Astra found no single component to switch and math did not improve. The presenter concluded that this is bug fixing, not a general capability gain.",
+    "Critiques and replications came up in discussion. Simon Willison replicated the game identification on a laptop with Qwen 3.8 27B. It took 46 minutes, and Qwen got Pac-Man style, Pong and Breakout right but failed Freeway. Some critics said a smart ML researcher could do all of this and that the conclusions are not surprising, and one called parts of the claims misleading. Neil Nanda said it is better seen as Astra doing old-school interpretability work with known methods it was pre-trained on, but that it did better than he expected and is promising for scaling interpretability. Participants asked what happens when no best algorithm is known, noted that all networks were small and said it is unclear whether this scales. One said the paper shows sparks, not that weight-space programming is all you need."
+   ],
+   "topics": [
+    "Interpretability",
+    "LLM Agents",
+    "Weight Editing"
+   ]
+  },
+  {
+   "id": "yt-vuI6v29Nx_o",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "摩根大通高管5大预测：AI热潮的清算时刻​ | 摩根大通 | 迈克尔·塞姆巴莱斯特 | AI资本开支 | 信用利差 | 债务清算 | 2027预测 | 安全与韧性 | 英伟达 | 开放权重模型",
+   "url": "https://www.youtube.com/watch?v=vuI6v29Nx_o",
+   "published": "2026-12-12T10:17:15+00:00",
+   "basis": "transcript",
+   "brief_zh": "迈克尔·塞姆巴莱斯特认为，AI热潮的风险不在技术本身，而在科技巨头转向债务融资以及调整的速度；他给出2027年的五条预测，并提醒美国联邦收入将在2030到2031年被福利和债务利息吃光。",
+   "background_zh": "迈克尔·塞姆巴莱斯特（视频中译作萨姆巴莱斯特、麦克尔）是摩根大通资产与财富管理市场及投资策略主席，在金融业工作38年。他在访谈中说，他第一次见到市场上最赚钱的一批公司，用和别人一样快甚至更快的速度向债市借钱，来给自己的投资融资，所以开始紧张。",
+   "conclusion_zh": "他让自己紧张的不是AI本身，而是太多人用借来的钱押在同一件事上。他的建议是降低AI集中度、更分散地配置、把储蓄率提到税前收入的5%到7%，并按过去十年一半的回报率做规划。对年轻人，他建议学会使用AI工具、用自然语言写代码、学Python，并学会提出好问题。",
+   "brief_en": "Michael Cembalest argues that the risk in the AI boom lies in debt financing and the speed of adjustment, not in the technology. He gives five predictions for 2027 and warns that US federal revenue will be consumed by entitlements and interest by 2030 to 2031.",
+   "background_en": "Michael Cembalest (the transcript spells the name variously) is Chairman of Market and Investment Strategy at J.P. Morgan Asset & Wealth Management and has worked in finance for 38 years. In this interview he says he has never before seen the most profitable companies in the market borrow in debt markets as fast as others to fund their own investment, and this made him nervous.",
+   "conclusion_en": "What makes him nervous is not AI itself but the number of people betting borrowed money on the same thing. He advises lower AI concentration, wider diversification, saving 5% to 7% of pre-tax income and planning on half the past decade's returns. For young people, he advises learning to use AI tools, writing code in natural language, learning Python and learning to ask good questions.",
+   "points_zh": [
+    "AI资本开支已经大到只能和铁路时代相比，而且融资方式正在变差。过去三四个季度，AI相关资本开支贡献了美国GDP增长的三分之一，科技软硬件支出占GDP的比重已超过1999年的峰值。最初两三年，hyperscaler主要靠自由现金流投资；自由现金流下滑后，转向养老计划、保险公司、结构化信贷，还有部分放到表外。他举例说，10年期美债收益率5%，Meta同期限借款要付6.5%，150个基点的信用利差抬高了整个经济的资本成本。他强调自己说的不是泡沫要破，而是要把技术前景、公司利润和买入价格分开看。",
+    "到目前为止，挣到钱的主要是卖工具的公司，用工具的公司在利润表上还没看到明显好处。他说，按AI采用程度把公司分成低、中、高三组，盈利没有差别；收入增长也主要来自拿风险投资的未上市公司。访谈前，标普500已回调12%，半导体股跌40%，新型GPU云服务商跌70%，hyperscaler跌40%，但他认为2027年还有很多靴子没落地，包括这些公司的债务融资和信用利差会走到哪里。",
+    "AI落地速度取决于犯错的代价。他说，犯错成本低的工作（如医疗保险理赔、法律文书起草）会更快被替代；成本高的（空中交通管制、只靠AI读乳腺X光片）会慢得多，医生加AI仍明显优于单独的AI。2026年3月软件股因智能体AI恐慌被抛售时，他们反而加仓；几个月后问大企业，被AI替代的现有软件供应商通常只有个位数甚至零。就业方面，MIT的Daron Acemoglu和斯坦福的Nicholas Bloom等研究者找到证据，显示年轻大学毕业生的就业市场比三年前难得多。",
+    "他给出2027年的五条预测。一，AI股票（标普500中约55支，占约10%）已调整40%到70%，明年可能有温和回报；他说若不是过去两个月的变化，原本想建议做空。二，机会在安全与韧性：航空航天、国防、先进制造、航运、农业、药物活性成分、电网；普通投资者的AI仓位应从约80%降到接近50%。三，继续持有医疗保健，板块估值一年多前跌到80年代末90年代初以来的最低水平，基本面没有那么大变化。四，重新研究生产控制设备、电网设备、发电设备等AI设备公司。五，警惕体育博彩：全国数据已显示破产、投资减少、对配偶暴力、离婚和抗抑郁药使用等变化，他认为反弹会来。",
+    "看空清单同样具体：长期债券（收益率曲线平，长债没有额外补偿，他更愿意持有现金）、欧洲（他2010年起就看空，美国公司的净资产收益率和资产回报率在多个行业高于欧洲公司）、石油和大宗商品（他认为战争会结束，价格下行）。他看好美元，理由是央行储备、债券发行、贸易结算和支付中的美元占比都还稳定。住房方面，短期是坏消息，但对能持有多年的长期投资者，一些资产已经很便宜。",
+    "英伟达的竞争环境在变。他说，按营收算英伟达份额到2025年底是85%，但前沿实验室签下的算力采购协议中只剩30%到35%，其余流向AMD、博通、谷歌、亚马逊和Cerebras。过去换平台要6到12个月适配，最近有前沿实验室说用自家AI模型三天就完成切换。他认为竞争变多通常意味着利润率下降，但英伟达现在的PEG低于亚马逊、Meta、AMD、博通、微软、甲骨文等公司，大量坏消息已反映在股价里。",
+    "更硬的时间点在2030到2031年：美国联邦全部收入将被法定福利和债务利息吃光。他说，60年代法定福利支出与非国防可自由裁量支出差不多高，此后福利涨到后者的3.5倍。他描述的清算路径是：债市出现事故，利率上升（原因是买家减少而非通胀），评级机构威胁下调评级，十年期国债收益率可能突然上升1到1.5个百分点，股市跌10%到15%，美联储被要求债务货币化。他认为接下来能动的是加税和削减部分强制性支出，如对Medicaid引入经济状况审查、对高收入者的401K税前缴款设限、对高收入者持有的市政债征5%到7%联邦税。他举二战后的例子：美国债务占GDP从约100%降到50%到60%，靠的是州际公路这类提高生产率的投资，而非大幅加税或减支。",
+    "对普通人的建议偏朴素。分散配置：2023到2025年纯AI组合就能拿到全部回报，那个时代已经过去。提高储蓄：自动加入计划默认的3%加公司1.5%不够，应把税前收入的5%到7%存下来，即用93%而不是95%的收入生活。降低回报预期：分散配置的标普500在2027年有5%到8%就算幸运，过去十年年化是11%到14%，未来斜率可能减半。他还说最好的买点往往出现在问题发生之后，例如2009年3月加仓美国银行股。他认为这次与互联网泡沫不同：2001年约95%的光纤没点亮，而现在数据中心的闲置率只有1%，问题是推进速度和随之而来的债务后果。"
+   ],
+   "points_en": [
+    "AI capital spending is now large enough to be compared only with the railroad era, and its financing is getting worse. Over the past three or four quarters, AI-related capex contributed one third of US GDP growth, and tech software and hardware spending as a share of GDP exceeds the 1999 peak. In the first two or three years the hyperscalers paid mostly from free cash flow. As free cash flow fell, they turned to pension plans, insurers and structured credit, and moved some items off the balance sheet. He gives one example: the 10-year Treasury yields 5%, while Meta pays 6.5% for the same maturity, and the 150 basis point spread raises the cost of capital for the whole economy. He stresses that he is not saying a bubble is about to burst. He asks the listener to separate the technology outlook, company profits and the price paid.",
+    "So far the companies making money are mainly those that sell the tools, not those that use them. He says that when companies are split into low, medium and high AI adoption groups, their earnings show no difference. Revenue growth also comes largely from private firms funded by venture capital. Before the interview, the S&P 500 had fallen 12%, semiconductor stocks 40%, new GPU cloud providers 70% and hyperscalers 40%. He still expects many more shoes to drop in 2027, including how far credit spreads widen as these firms keep borrowing.",
+    "The speed of AI adoption depends on the cost of error. He says low-cost-of-error work, such as medical insurance claims and legal drafting, will change faster. High-cost work, such as air traffic control or reading mammograms with AI alone, will change much more slowly, and doctors plus AI still clearly beat AI alone. When software stocks sold off in March 2026 on fears of agentic AI, his team added to them. A few months later, large companies usually reported replacing only a handful of existing software vendors, sometimes none. On jobs, he cites researchers such as Daron Acemoglu of MIT and Nicholas Bloom of Stanford, who find that the job market for young graduates is much harder than three years ago.",
+    "He gives five predictions for 2027. One, AI stocks (about 55 names, roughly 10% of the S&P 500) have already fallen 40% to 70% and may deliver modest returns next year. He says that without the changes of the past two months he would have recommended shorting them. Two, the opportunity lies in security and resilience: aerospace, defense, advanced manufacturing, shipping, agriculture, active pharmaceutical ingredients and the power grid. He advises investors with about 80% in AI to cut that to near 50%. Three, keep holding health care, whose valuation fell to its lowest since the late 1980s and early 1990s while fundamentals changed little. Four, re-examine AI equipment makers, such as makers of control, grid and power generation equipment. Five, watch for harm from sports betting: national data show changes in bankruptcies, investment, spousal violence, divorce and antidepressant use, and he expects a backlash.",
+    "His bearish list is also specific. He prefers cash to long bonds, because the yield curve is flat and long bonds pay no extra compensation. He has been bearish on Europe since 2010, saying US firms show higher return on equity and return on assets in many sectors. He expects oil and commodity prices to fall once the war ends in some form. He is positive on the US dollar, citing its steady share in central bank reserves, bond issuance, trade settlement and payments. On housing, the news is bad for now, but he says some assets are already cheap for long-term investors.",
+    "Nvidia faces a changing competitive picture. He says its revenue share was 85% through the end of 2025, but only 30% to 35% of the compute purchase agreements signed by frontier labs. The rest go to AMD, Broadcom, Google, Amazon and Cerebras. Switching used to take 6 to 12 months of adaptation, and one frontier lab recently said it completed a switch in three days using its own AI model. He says more competition usually means lower margins for everyone. Even so, he notes that Nvidia's PEG ratio is lower than that of Amazon, Meta, AMD, Broadcom, Microsoft and Oracle, so much bad news is already in the price.",
+    "The harder deadline is 2030 to 2031, when he says all US federal revenue will be absorbed by mandatory benefits and interest on the debt. In the 1960s, mandatory benefit spending was about equal to non-defense discretionary spending, and it has since grown to 3.5 times that level. He describes how a reckoning could start: a bond market accident, rising rates caused by fewer buyers rather than inflation, a rating agency threatening a downgrade, a sudden rise of 1 to 1.5 points in the 10-year yield, a 10% to 15% equity drop and pressure on the Fed to monetize debt. He says the remaining levers are higher taxes and cuts to some mandatory spending, for example means-testing Medicaid, capping pre-tax 401(k) contributions for high earners and a 5% to 7% federal tax on municipal bonds held by high earners. He cites the post-war example, when US debt fell from about 100% to 50% to 60% of GDP through productivity-raising investment such as the interstate highways, not through large tax rises or spending cuts.",
+    "His advice to ordinary investors is plain. Diversify: a pure AI portfolio captured all the return in 2023 to 2025, and that era is over. Save more: the common auto-enrollment default of 3% plus a 1.5% employer match is not enough, and people should save 5% to 7% of pre-tax income, living on 93% rather than 95%. Lower return expectations: for a diversified S&P 500 portfolio, 5% to 8% in 2027 would be lucky, against 11% to 14% a year over the past decade, and the slope may halve. He adds that the best buying points often come after things have gone wrong, citing his team's purchase of US bank stocks in March 2009. He says this differs from the dot-com bust: about 95% of the fiber laid in 2001 was dark, while data center vacancy is now about 1%, so the problem is the pace of build-out and the debt that follows."
+   ],
+   "topics": [
+    "AI capex",
+    "Markets",
+    "Macro"
+   ]
+  },
+  {
+   "id": "yt-y--q76LNzk0",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "Russian Bond Yields Surge: So What?",
+   "url": "https://www.youtube.com/watch?v=y--q76LNzk0",
+   "published": "2026-12-12T10:00:19+00:00",
+   "basis": "transcript",
+   "brief_zh": "乌克兰打击炼油设施引发燃料危机并推高通胀，俄罗斯国债收益率因此创下新高（10年期达17.26%），但短期内不太可能迫使普京改变战略。",
+   "background_zh": "过去一年乌克兰持续轰炸俄罗斯的经济目标，尤其是炼油设施，有推测称炼油能力下降多达45%。燃料危机推高通胀，俄罗斯央行可能被迫加息，本周10年期国债收益率升至17.26%的历史最高点。视频解释收益率为何再次飙升、对俄罗斯经济意味着什么。",
+   "conclusion_zh": "视频的结论是：短期到中期内，财政压力不太会迫使普京退让。但如果选举结果不如他所愿，收益率飙升和通胀危机的前景可能给他增加结束战争的动机。视频还提到，通胀危机正是1990年代普京上台的背景。",
+   "brief_en": "Ukraine's strikes on refineries have caused a fuel crisis and higher inflation, pushing Russian bond yields to a record (17.26% on 10-year bonds), but the video argues this is unlikely to force Putin to change course soon.",
+   "background_en": "Over the past year Ukraine has bombed Russian economic targets, especially refineries, and some estimates put the fall in refining capacity at up to 45%. The fuel crisis has raised inflation, the central bank may have to raise rates, and 10-year yields hit a record 17.26% this week. The video explains why yields are spiking again and what this means for the Russian economy.",
+   "conclusion_en": "The video concludes that fiscal pressure is unlikely to force Putin to back down in the short to medium term. If the elections do not go his way, rising yields and the prospect of an inflationary crisis could give him an added reason to end the war. It notes that inflation crises were part of what paved Putin's rise to power in the 1990s.",
+   "points_zh": [
+    "收益率飙升的第一个原因是降息预期落空，通胀反而在加速。年初利率在16%左右，投资者原本希望降到12%，现在央行可能要加息。通胀来自乌克兰袭击炼油厂和物流中心造成的供应链中断，以及国家的大额战争开支。投资者担心通胀吃掉固定收益，所以要求更高的收益率。",
+    "浮动利率债券加大了债务螺旋的风险。持续赤字需要更多借债，收益率升高，利息负担又让赤字更难压缩。克里姆林宫越来越依赖浮动利率债券，这类债券约占政府债务组合的35%，却占偿债成本的约三分之二。视频强调这还不是必然结果，只是在高利率、赤字、通胀和炼油能力受损同时持续时才会成为问题。",
+    "第二个原因是买家有限。制裁和孤立使俄罗斯难以获得外国信贷，只能依赖国内银行。俄罗斯的赤字按国际标准并不大，比多数欧洲大国和美国都小，却仍出现融资困难。视频认为这是初步迹象，说明买家吸纳更多发行的能力不强。",
+    "俄罗斯债务规模小，但融资成本高。债务约占GDP的20%（美国约120%，中国约100%）。明年偿债预计占总支出的9.4%，是2021年的两倍多；已支付的3.9万亿卢布利息超过教育和医疗支出。关键利率每变动一个百分点（如13%到14%）约合1180亿卢布，占年度预算支出的0.3%。克里姆林宫12月预计要借约1.3万亿卢布。1到10月联邦赤字为5.23万亿卢布，占年度GDP的2.3%；普京称全年赤字为GDP的2.8%。",
+    "短期内财政压力不太会迫使俄罗斯改变战略。视频认为普京在等明年的选举大年，希望法国的Marine Le Pen、意大利的Roberto Vannacci等对俄较友好或对乌克兰持怀疑态度的人表现良好。财政压力不太可能在选举周期结束前引发足以迫使他让步的危机。"
+   ],
+   "points_en": [
+    "The first reason for the spike is that expected rate cuts have not come, and inflation is accelerating instead. Rates were about 16% at the start of the year and investors hoped for 12%. Now the central bank may need to raise them. Inflation comes from supply chain disruption caused by attacks on refineries and logistics centres, and from heavy war spending. Investors fear inflation will erode fixed returns, so they demand higher yields.",
+    "Floating rate bonds raise the risk of a debt spiral. A lasting deficit needs more borrowing, higher yields follow, and the interest bill makes the deficit harder to cut. The Kremlin leans more on floating rate bonds. They make up about 35% of the debt portfolio but about two thirds of debt servicing costs. The video stresses this outcome is not guaranteed. It becomes a problem only if high rates, deficits, inflation and weak refining capacity all persist.",
+    "The second reason is a limited pool of buyers. Sanctions and isolation restrict access to foreign credit, so Russia relies on domestic banks. Its deficit is small by international standards, smaller than those of most large European economies and the US, yet it still causes financing problems. The video calls the yield spike tentative evidence that buyers have little capacity to absorb more issuance.",
+    "Russian debt is small but expensive to finance. It stands at about 20% of GDP, against about 120% for the US and 100% for China. Debt servicing is projected at 9.4% of spending next year, more than double the 2021 share. The 3.9 trillion rubles already paid in interest exceed spending on education and healthcare. A one point change in the key rate, such as 13% to 14%, is worth about 118 billion rubles, or 0.3% of annual budget expenditure. The Kremlin is estimated to need 1.3 trillion rubles in December alone. The federal deficit was 5.23 trillion rubles from January to October (2.3% of GDP), and Putin put the full-year figure at 2.8%.",
+    "Fiscal pressure is unlikely to change Russian strategy in the short term. The video says Putin is waiting for next year's election super cycle and hopes that figures such as Marine Le Pen in France and Roberto Vannacci in Italy, who are relatively pro-Russian or sceptical of Ukraine, do well. It argues the pressure is unlikely to cause a crisis severe enough to force him to back down before the cycle ends."
+   ],
+   "topics": [
+    "Russia economy",
+    "Bond yields",
+    "Ukraine war"
+   ]
+  },
+  {
+   "id": "yt-_NIE5FS_tF8",
+   "kind": "video",
+   "source": "IT咖啡馆",
+   "source_url": "https://www.youtube.com/@it-coffee",
+   "title": "「Github一周热点141期」微软的极简 harness、AI 剪切片视频工具、多 Agent 并发编排、跨平台远程桌面和生成式 UI 框架",
+   "url": "https://www.youtube.com/watch?v=_NIE5FS_tF8",
+   "published": "2026-12-12T08:46:02+00:00",
+   "basis": "transcript",
+   "brief_zh": "本期 GitHub 周报介绍五个项目：微软的极简 harness FreeHand、AI 视频切片工具 AutoClip、多 Agent 编排器 Orca、跨平台远程桌面 CrossDesk 和生成式 UI 标准 OpenUI。最突出的是 FreeHand，据官方评测它把更多决策权交给模型，成本明显更低。",
+   "background_zh": "这是 IT咖啡馆 的 GitHub 一周热点第 141 期，博主每周挑选热门开源项目做介绍，最后附两份资料。上一周因博主做了小手术没有更新。",
+   "conclusion_zh": "博主认为 FreeHand 体现了做减法的意义，但效果取决于所用模型；Orca 值得考虑多 Agent 工具的人关注；OpenUI 对做 AI 应用的人有参考价值。其余项目则侧重说明用法和适用场景。",
+   "brief_en": "This weekly GitHub roundup covers five projects: Microsoft's minimal harness FreeHand, the AI video clipping tool AutoClip, the multi-agent orchestrator Orca, the cross-platform remote desktop CrossDesk and the generative UI standard OpenUI. FreeHand stands out: by giving more decisions to the model, it reportedly cuts cost sharply.",
+   "background_en": "This is episode 141 of the GitHub weekly hot projects series by IT咖啡馆. The host picks popular open-source projects each week and adds two reference documents at the end. The previous week was skipped because the host had a minor surgery.",
+   "conclusion_en": "The host sees FreeHand as showing the value of subtraction, but says the result depends on the model. Orca is worth a look for people considering multi-agent tools, and OpenUI is worth studying for AI app builders. The other projects are presented mainly with usage and suitable scenarios.",
+   "points_zh": [
+    "FreeHand（微软）可能是最小的 harness，只给模型三样东西：约 200 词的运行环境说明、一个 Bash 工具，以及让模型自己管理上下文。官方在五个基准、三个模型家族上，把它与 Codex、Claude Code、Gemini CLI、OpenCode、Pi 和 DeepHarness 对比，称在全部设置中得分最高、成本最低、平均耗时最短。论文里的例子是读一份 78 页的财报：OpenCode 把整份财报读进会话，每次调用模型都重发一遍，花了 413.09 美元；FreeHand 先转成文本存到磁盘，按需搜索，花了 2.66 美元，两边得分只差 0.001。FreeHand 每轮都告诉模型上下文占用、已花费用和已运行时间，模型可自己决定命令等多久，也能清掉用完的大段输出。博主提到这要看用的是哪个模型，目前是 Alpha 版，有独立 App，macOS 和 Linux 可用 pip install 安装。",
+    "AutoClip 用来给访谈、播客、游戏直播回放等长视频自动挑选可单独发布的片段。可拖入本地视频或贴链接，它会挑出片段、按说话人调整横竖屏取景并配字幕。剪辑和渲染都在本地完成，模型可接自己的 API，或用 LM Studio、Ollama 跑本地模型，再配本地语音识别。V1.6 加入了游戏高光和直播回放，还能把挑出的片段导出为剪映或 PR 工程，方便在工程里补全 AI 漏掉的前文。",
+    "Orca 是多 Agent 编排器，可让 Claude Code、Codex 等各开一个工作区并行写同一需求，也可让它们协作。打开后会自动识别本地已装的 Agent。最近的重点是 Boss 功能，官网称 Boss inside Agent IDE：每个 Boss 有名字、头像、职责描述、记忆、自动化规则、关联的文件夹和所用 Agent，并可通过连接器接入 Slack、GitHub 等。例如 GitHub 上有新 issue，Boss 会调用 Claude Code 或 Codex 改代码、跑测试并提交 PR；新版还支持执行中把任务转交给另一个 Boss 再转回来。博主认为它已不止是在一个窗口里跑多个 Agent，并建议考虑多 Agent 工具的人可以看看。",
+    "CrossDesk 是开源远程桌面，支持 Windows、macOS、Linux 被控，可用客户端、手机或浏览器连接。使用时在被控电脑装好 CrossDesk，在另一台电脑的浏览器打开 Web 客户端，填设备 ID 和连接密码即可。同一局域网内支持 IP 直连；有桌面墙功能，可在一个屏幕看到各台电脑状态，点击后放大操作；还增加了 Agent 和 MCP 的使用方式。",
+    "OpenUI 是 Thesys 开源的生成式 UI 开放标准，目的是让 AI 在对话中直接给出折线图、表格、卡片等可交互界面，而不是大段文字。核心是 OpenUI Lang，一种紧凑、流式优先的模型生成 UI 语言。开发者先注册产品里可用的组件，OpenUI 据此生成给模型的说明，模型随后按 OpenUI Lang 输出，结构化 UI 以流式方式渲染。博主认为做 AI 应用的人可以研究。",
+    "结尾分享两份资料：一份是 AI 视频行业深度研究报告（转录写作 2020 年，应为转录误差，原文如此），博主认为 AI 视频是过去一年最有成效的方向。另一份是联合国开发计划署的 2026 人类发展报告：中国人类发展指数 2025 年为 0.813，全球第 74 位，首次进入极高人类发展水平组；但全人类的发展日益脆弱且不均衡，进程放缓到历史最低水平。"
+   ],
+   "points_en": [
+    "FreeHand (Microsoft) may be the smallest harness. It gives the model three things: a runtime description of about 200 words, one Bash tool, and control over its own context. The official evaluation used five benchmarks and three model families, and compared it with Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepHarness. It reports the highest score, lowest cost and shortest average time in all settings. In the paper's example, an agent reads a 78-page financial report. OpenCode loads the whole report into the session and resends it with every model call, and costs $413.09. FreeHand converts it to text, stores it on disk and searches only what it needs, and costs $2.66, with scores differing by 0.001. Each turn, FreeHand tells the model its context use, money spent and time elapsed. The model can decide how long to wait for a command and clear large finished outputs. The host notes that the result depends on the model used. It is an Alpha release with its own app, and installs by pip on macOS and Linux.",
+    "AutoClip picks out clips that can be posted on their own from long videos such as interviews, podcasts and game stream replays. The user drags in a local video or pastes a link. It selects segments, adjusts landscape or portrait framing to the speaker and adds subtitles. Editing and rendering run locally. The model can use the user's own API, or run locally through LM Studio or Ollama with local speech recognition. Version 1.6 adds game highlights and stream replays. It can also export the selected clips as a Jianying or Premiere project, so the user can add any context the AI left out.",
+    "Orca is a multi-agent orchestrator. It can open separate workspaces for Claude Code, Codex and others to write the same task in parallel, or have them cooperate. After opening, it detects the agents installed locally. The recent focus is the Boss feature, which the website calls Boss inside Agent IDE. Each Boss has a name, avatar, role description, memory, automation rules, a linked folder and chosen agents. It can connect to Slack, GitHub and similar tools through connectors. For example, when a new GitHub issue arrives, the Boss calls Claude Code or Codex to change code, run tests and send back a PR. The new version also lets a Boss hand a task to another Boss mid-run and receive it back. The host says it now goes beyond running several agents in one window, and suggests people considering multi-agent tools look at it.",
+    "CrossDesk is an open-source remote desktop that can control Windows, macOS and Linux machines. It connects from a client, a phone or a browser. The user installs CrossDesk on the controlled computer, opens the web client in a browser on another computer, and enters the device ID and password. On the same local network it supports direct IP connection. A desktop wall shows the status of every machine on one screen, and a click enlarges one for control. It also adds Agent and MCP access.",
+    "OpenUI is an open standard for generative UI from Thesys. It aims to let an AI show interactive charts, tables and cards in a chat instead of long text. Its core is OpenUI Lang, a compact, streaming-first language that models generate for UI. Developers first register the components their product allows. OpenUI generates instructions for the model from them, the model outputs OpenUI Lang, and the structured UI renders as it streams. The host says people building AI apps may find it useful to study.",
+    "The host ends with two documents. One is an in-depth AI video industry report (the transcript says 2020, which is probably a transcription error; kept as given), and the host considers AI video the most productive AI area of the past year. The other is the UNDP 2026 Human Development Report. China's index reached 0.813 in 2025, ranking 74th worldwide and entering the very high human development group for the first time. The report also says human development overall is increasingly fragile and uneven, and has slowed to its lowest level on record."
+   ],
+   "topics": [
+    "GitHub trending",
+    "AI agents",
+    "Open source"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-13T05:34:15.306729+00:00"
+}
