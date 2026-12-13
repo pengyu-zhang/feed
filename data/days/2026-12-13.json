@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "b05432b95e6c",
+   "kind": "blog",
+   "source": "seangoedecke.com",
+   "source_url": "https://seangoedecke.com",
+   "title": "Software bugs are socially constructed",
+   "url": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+   "published": "2026-12-13T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "软件 bug 是社会建构的：一个程序算不算有 bug，取决于它和开发者、用户或所属公司之间的关系，所以没人能写出完全没有 bug 的代码。",
+   "background_zh": "作者 Sean Goedecke 想说明 bug 并不是程序本身的客观属性，不像速度和内存占用那样。他也借此讨论，用更强的工程师或 AI 能否消灭 bug。",
+   "conclusion_zh": "作者认为 bug 永远不会消失，哪怕是能力很强的工程师用抗 bug 的语言写程序，也仍然会收到 bug 报告，还要在不同用户之间取舍。理解这一点，可以在自己又写出 bug 时少些自责，也能对超强 AI agent 将如何改变软件行业保持合理预期。",
+   "brief_en": "Software bugs are socially constructed: whether a program has a bug depends on its relationship with developers, users or owners, so nobody can write fully bug-free code.",
+   "background_en": "Sean Goedecke argues that bugs are not an objective property of a program, unlike speed or memory usage. He also uses the idea to discuss whether stronger engineers or AI could remove bugs.",
+   "conclusion_en": "The author holds that bugs will never go away. Highly capable engineers using bug-resistant languages will still get bug reports and still have to choose between users. Understanding this helps a developer avoid self-blame over a new bug and keep reasonable expectations of what AI agents will change in software.",
+   "points_zh": [
+    "bug 不是程序自身的事实，而是程序与相关的人之间的关系。速度、内存占用与人的判断无关，但“有没有 bug”取决于人怎么看。例如作者曾花几天把引导流程做“智能”，隐藏了用户无法设置的步骤，结果用户把它当成 bug 来报告，比如“只有同事能看到设置 Y”，最后只好改回去，等于把“bug”修掉了。另外，功能缺失对用户来说也是 bug，因为用户只在乎东西不能用，所以所有软件一开始都是有 bug 的。",
+    "“明显的 bug”也是人定的，只是大家意见一致。崩溃、500 错误、编译器无法编译合法代码都属于这一类。作者拿“公平”类比：公平是社会建构的，但也有人人都认同的极端不公平例子。这些 bug 之所以明显，是因为大家都同意它们是 bug，而不是反过来。对 Linux 这类面向专业人士的软件，装系统装坏了是用户的错，只有足够熟练的用户才有资格判断某件事是不是 bug。",
+    "谁有权决定什么是 bug，取决于项目规模。小项目里由开发者决定，看程序有没有做到开发者的本意。项目变大后，由用户决定：用户期望的东西程序没做到，就是 bug，就算开发者说“这是功能”，用户也只会觉得开发者不想修。在大公司里，由程序的所有者决定，经理决定什么算 bug，大公司也会决定哪些用户更重要，比如大企业合同客户的看法会压过免费用户。作者还提到，“用户”不是铁板一块，不同用户群的需求会冲突。",
+    "因此没有人能写出无 bug 的代码，无论是 10x 开发者还是一群超级智能 AI。无 bug 意味着开发者、老板和用户对程序该是什么样、怎么用完全一致，而这个条件关乎的是人，不是程序，作者说这像想画一个有四个角的圆。减少 bug 仍然值得做，尤其是消除“明显 bug”那一端；作者举例说，过去两年他没见过 AI agent 犯差一错误（off-by-one）或写错变量这类人常犯的错。"
+   ],
+   "points_en": [
+    "A bug is not a fact about the program. It is a fact about the relationship between the program and people. Speed and memory use do not depend on human judgement, but whether something is a bug does. The author once spent days making an onboarding flow \"smart\" by hiding stages the user could not set up. Users reported it as a bug, for example that they could not see setting Y while a colleague could, so the change was reverted and the \"bug\" was \"fixed\". A missing feature also counts as a bug to a user, who only cares that it does not work. In that sense all software starts out buggy.",
+    "Even \"obvious\" bugs are decided by people, who simply agree. Crashes, 500 errors and a compiler failing on valid code are examples. The author compares this to fairness: it is socially constructed, yet some extreme cases of unfairness are agreed by everyone. Obvious bugs are obvious because everyone agrees they are bugs, not the other way around. For professional software such as Linux, a broken install is the user's mistake, and only sufficiently skilled users get to say what a bug is.",
+    "Who decides what a bug is depends on the size of the project. In a small project the developer decides, based on what they intended. Once a project grows, the users decide. If users expect something the program does not do, that is a bug even if the developer calls it a feature, and users will conclude that the developer does not want to fix it. In a large company the owners decide, and the manager sets what counts as a bug. Such companies also choose which users matter more, so a large enterprise contract can outweigh free users. The author adds that users are not one group and their needs often conflict.",
+    "So nobody can write bug-free code, whether a 10x developer or a swarm of superintelligent AIs. A bug-free program would need the developer, their bosses and the users to agree perfectly on what the program should be and how to use it. That condition is about humans, not the program, and the author compares it to drawing a circle with four corners. Reducing bugs is still worthwhile, especially at the obvious end. As an example, the author says he has not seen an AI agent make an off-by-one error or transpose two variables in the last two years."
+   ],
+   "topics": [
+    "Software Engineering",
+    "Bugs",
+    "AI Agents"
+   ]
+  },
+  {
+   "id": "ebe3f0e51b86",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "published": "2026-12-12T23:54:53+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 发布了 Datasette 的新插件 datasette-auth-atproto，可以用 Bluesky 或其他 AT Protocol 身份登录，并且无需事先配置 OAuth 服务商。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison released datasette-auth-atproto, a Datasette plugin that lets users sign in with Bluesky or another AT Protocol identity, with no OAuth provider to set up first.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是 Advent 系列第 12 天的视频，介绍新插件 datasette-auth-atproto，它让 Datasette 实例支持“Sign in with Bluesky”或任何 AT Protocol 身份登录。与 datasette-auth-github 不同，它不需要先在第三方服务上配置 OAuth 提供方，安装插件后就能直接使用。视频还介绍了 Datasette 的权限机制，文中附有 Datasette 认证与权限的完整文档链接。"
+   ],
+   "points_en": [
+    "This is the Day 12 video of the Advent series. It introduces the new datasette-auth-atproto plugin, which adds \"Sign in with Bluesky\" or any other AT Protocol identity to a Datasette instance. Unlike datasette-auth-github, it needs no OAuth provider configured with a third party service first. The plugin works as soon as it is installed. The video also introduces Datasette permissions, and the post links to the full documentation on authentication and permissions."
+   ],
+   "topics": [
+    "Datasette",
+    "AT Protocol",
+    "Authentication"
+   ]
+  },
+  {
+   "id": "e88daba557bd",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Copilot Money",
+   "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING",
+   "published": "2026-12-12T23:39:16+00:00",
+   "basis": "short",
+   "brief_zh": "这是 Daring Fireball 本周的 Copilot Money 赞助内容，介绍其个人理财应用和新的 Money Assistant。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "This is a sponsor post for Copilot Money at Daring Fireball, describing the personal finance app and its new Money Assistant.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Copilot Money 是一款个人理财应用，把支出、预算、投资和净资产集中在 iPhone、iPad、Mac 和网页上。它新增了 Money Assistant，先在 iPhone 上线，据称是一个主动式 AI agent，可整理交易、发现支出变化并给出待用户批准的建议。以上均为赞助商的宣传说法。"
+   ],
+   "points_en": [
+    "Copilot Money is a personal finance app that brings spending, budgets, investments and net worth together on iPhone, iPad, Mac and the web. It has added a Money Assistant, live first on iPhone, which is described as a proactive AI agent that tidies transactions, notices spending shifts and lines up suggestions for the user to approve. These are the sponsor's own claims."
+   ],
+   "topics": [
+    "Sponsored",
+    "Personal Finance",
+    "AI Assistant"
+   ]
+  },
+  {
+   "id": "3f095e39711b",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-auth-atproto 0.1",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "published": "2026-12-12T23:35:39+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-auth-atproto 0.1 发布，让人用 Bluesky 账号或其他兼容的 AT Protocol 身份登录 Datasette，作者最喜欢它无需任何配置。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "datasette-auth-atproto 0.1 is released. It lets people sign in to Datasette with a Bluesky account or another compatible AT Protocol identity, and the author's favorite part is that it needs no setup.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是今天 Advent 视频的主题，一个新的 Datasette 认证插件。登录体验很像 OpenAI，用类似 URL 的标识符（作者的 handle 是 simonwillison.net）开始登录流程。作者最喜欢的一点是无需配置：若要用 GitHub 或 Google 做 OAuth，得先去它们复杂难用的后台配置集成，而用 AT Protocol 只要安装插件就完成了。"
+   ],
+   "points_en": [
+    "This is the subject of today's Advent video, a new authentication plugin for Datasette. The sign in feels like OpenAI, since it starts with a URL-like identifier (the author's handle is simonwillison.net). The author's favorite part is that no setup is needed. OAuth with a provider such as GitHub or Google requires configuring an integration in their complicated dashboards first, while with AT Protocol the user only installs the plugin."
+   ],
+   "topics": [
+    "Datasette",
+    "AT Protocol",
+    "Authentication"
+   ]
+  },
+  {
+   "id": "e803094cc1ef",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "ERH and abc",
+   "url": "https://www.johndcook.com/blog/2026/12/12/erh-and-abc/",
+   "published": "2026-12-12T22:50:46+00:00",
+   "basis": "short",
+   "brief_zh": "John D. Cook 提到，OpenAI 发表了论文，声称证明了扩展黎曼猜想（ERH）和 abc 猜想；如果论文正确，ERH 的已知结果就从第三级台阶向第四级迈进。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "John D. Cook notes that OpenAI has published papers claiming to prove the Extended Riemann Hypothesis (ERH) and the abc conjecture. If the ERH paper is correct, the known partial results move from the third rung toward the fourth.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "OpenAI 发表的论文声称证明了 ERH 和 abc 猜想。作者此前写过一篇介绍 ERH 部分结果的文章，并用一张图把这些结果排成台阶；他说，如果 OpenAI 的论文正确，就说明已经爬到第三级，正在够第四级。他还提到，望月新一在 2012 年 8 月宣称证明了 abc 猜想，但那个证明太独特，至今仍有争议；Scholze 和 Stix 在 2018 年宣布发现了致命漏洞，望月及其支持者则坚持证明没有问题。OpenAI 的证明与望月的方法无关。"
+   ],
+   "points_en": [
+    "OpenAI's papers claim proofs of ERH and the abc conjecture. The author had earlier written about partial results toward ERH, arranged as rungs in a diagram. He says that if the OpenAI paper is correct, the field has reached the third rung and is now reaching for the fourth. He also recalls that Shinichi Mochizuki claimed a proof of abc in August 2012, but it was so unusual that it remains controversial. Scholze and Stix announced a fatal flaw in 2018, while Mochizuki and his supporters insist the proof is correct. The OpenAI proof has nothing to do with Mochizuki's work."
+   ],
+   "topics": [
+    "mathematics",
+    "ERH",
+    "abc conjecture"
+   ]
+  },
+  {
+   "id": "7270c7dcba70",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings",
+   "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+   "published": "2026-12-12T19:18:41+00:00",
+   "basis": "full",
+   "brief_zh": "Daring Fireball 引述 Rogue Amoeba 的看法，认为 Apple 把大幅改动应用权限的做法放进 macOS 27.3 这样的小版本、只给开发者一个月时间，太仓促，更适合放在 27.4 或 macOS 28。",
+   "background_zh": "macOS 27.3 新增了应用权限警告，Rogue Amoeba 为此赶着发布了 SoundSource 6.3。该公司的 Paul Kafasis 在博客上谈了这次改动的代价，Daring Fireball 转引并加了自己的评论。",
+   "conclusion_zh": "两人都认为这套权限改动不该在 27.3 里仓促推出，推迟到 27.4 会让第三方 Mac 开发者更从容，Apple 也能先修整界面。",
+   "brief_en": "Daring Fireball quotes Rogue Amoeba's view that Apple pushed a large app-permission overhaul into the point release macOS 27.3 with only about a month of notice, and argues it belongs in 27.4 or macOS 28.",
+   "background_en": "macOS 27.3 adds new app permission warnings, and Rogue Amoeba rushed out SoundSource 6.3 to cope. Paul Kafasis wrote about the cost on the company blog, and Daring Fireball quotes it with its own comments.",
+   "conclusion_en": "Both writers think the permission changes should not have been rushed into 27.3. Waiting for 27.4 would give third-party Mac developers time to adapt and let Apple refine the interface.",
+   "points_zh": [
+    "Kafasis 认为 Apple 提醒用户谨慎授予高权限没有错，但 macOS 越锁越紧，却没有给正当应用提供替代途径来实现用户想要的功能。",
+    "这次改动让 Rogue Amoeba 不得不放下手头工作。SoundSource 6.3 的更新（尤其是 Super Volume Keys）对用户有好处，但时间花在了重做已有功能和帮用户走一个很繁琐的设置流程上，而不是做新功能。Kafasis 说这种折腾有实际成本，只是看不见。",
+    "Kafasis 的看法是，这种规模的权限改造更适合放在 macOS 28 这样的大版本里，而不是年底的小版本，这样开发者有更多时间适配，Apple 也有更多时间打磨。",
+    "Daring Fireball 的作者同意这一点。从 27.3 beta 2 到 27.3 发布只有大约一个月，他能理解 Apple 认为此事重要、不能等到明年 9 月的 macOS 28，但看不出为什么急到非要放进 27.3。他认为放进 27.4 更合适，按近年节奏大概在 3 月底发布，并且指出界面中有些措辞需要彻底校对。"
+   ],
+   "points_en": [
+    "Kafasis says Apple is right to urge caution with powerful permissions. He adds that as Apple has locked down macOS, it has not given legitimate apps other ways to offer functions users want.",
+    "The change forced Rogue Amoeba to drop other work. SoundSource 6.3 benefits users, particularly through Super Volume Keys. But the time went to reimplementing existing features and guiding users through a clumsy setup, not to new features. Kafasis calls this churn a real but invisible cost.",
+    "Kafasis says an overhaul of this scale suits a major release such as macOS 28. That would give developers more than a few weeks and give Apple more time to polish it.",
+    "The Daring Fireball author agrees. Only about a month passes between 27.3 beta 2 and the release. He can see why Apple thinks the matter is too important to wait for macOS 28, but not why it needed to ship in 27.3. He thinks 27.4, likely due at the end of March, would fit better. He also says some of the interface wording needs a thorough copy-editing pass."
+   ],
+   "topics": [
+    "macOS",
+    "app permissions",
+    "Apple"
+   ]
+  },
+  {
+   "id": "5b5938253f28",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
+   "url": "https://pluralistic.net/2026/12/12/vaderism/",
+   "published": "2026-12-12T19:01:54+00:00",
+   "basis": "full",
+   "brief_zh": "Cory Doctorow 认为，只要公司能强迫你按它的方式使用产品，早晚会滥用这种权力，Windows 纸牌被塞满广告和订阅就是例子，所以公司应该靠赢得信任而不是下命令来保障用户安全。",
+   "background_zh": "25 年前 Microsoft 的人到 EFF 介绍“可信计算”计划，让 Microsoft 能决定你的电脑可以运行什么软件。如今这种模式已很普遍，Google 也将在三周后把所有 Google 的 Android 设备切换到这种模式。作者借此谈他所说的 enshittification。",
+   "conclusion_zh": "作者认为，公司可以给出保障安全的建议，也确有用户看不到的全局视角，但一旦能向用户下命令，而不是靠赢得信任来争取配合，就会变成小气而残酷的暴君，把广告和应用硬塞给用户。",
+   "brief_en": "Cory Doctorow argues that any company able to force users to use its products its own way will eventually abuse that power, as Microsoft has done with Windows Solitaire, so companies should win trust instead of giving orders.",
+   "background_en": "A quarter-century ago, a Microsoft team visited EFF to present \"trusted computing\", which would let Microsoft decide what software runs on a PC. The model is now common, and Google will switch all Google-based Android devices to it in three weeks. The author uses this to discuss what he calls enshittification.",
+   "conclusion_en": "The author says companies can offer advice that keeps users secure, and they see attacks that users may miss. A company that gives orders instead of earning cooperation through trust, he says, becomes a petty and sadistic tyrant that pushes ads and apps on its users.",
+   "points_zh": [
+    "作者的核心论点是：给公司否决用户软件选择的权力，会引来最贪婪的高管滥用它。这些公司都说自己是为用户安全着想，作者也承认其中很多人确实想保护用户，自己也可能是个粗心的人。但一旦有了这个权力，公司在能靠作弊赚钱时就会作弊，这就是他说的 enshittification。",
+    "他提出“Darth Vader MBA”的说法：知识产权法让修改公司产品成为犯罪，公司可以事后伸手进你家拿走你已购产品的功能，你若找人恢复这些功能反而是重罪。在这种规则下，可信计算就不可信，最缺乏底线的人会掌控大公司，并击败有道德的对手。他还指出，可信计算正是由被判定非法垄断的 Microsoft 提出的。",
+    "Windows 纸牌是他举的例子。Microsoft 1990 年在 Windows 3.0 里附带免费的 Klondike 纸牌；2013 年起加入广告，后来“高级版”变成按月订阅，现在是每台设备每月 2.99 美元或每年 19.99 美元。Xbox 和手机上仍有广告，不少玩家反映付费版也出现广告，作者说不清是故障还是有意为之。他还提到 Microsoft 监控用户，向老板举报上班玩纸牌的人。",
+    "他用自己和银行的经历做第二个例子。他在 HSBC 英国子公司 Firstdirect 的账户用了几十年，对方不断加码各种密码、令牌等“安全”措施，自己却有密码长度和特殊字符的限制这类低级错误。今年他改用更开放的 Android 版本 Graphene（起因是 Google 要阻止未经批准的应用安装），Firstdirect 随即禁止他用其 App，客服称公司“不认为开源是安全的”，也没人能解释为什么不用标准的验证器 App。他准备离开这家银行。"
+   ],
+   "points_en": [
+    "His main claim is that giving a company a veto over users' software invites its greediest executives to abuse it. He grants that many people at these firms want to protect users, and that he may be an inattentive user himself. Still, once the power exists, a company will cheat when cheating pays. He calls this enshittification.",
+    "He coins the term \"Darth Vader MBA\". IP law makes it a crime to modify a company's products, so a company can reach into your home and remove features from property you own, and asking someone to restore them is a felony. Under such rules trusted computing cannot be trusted, because the most ruthless people will take control of large firms and defeat rivals with a conscience. He adds that Microsoft, found guilty of illegal monopoly, invented the idea.",
+    "Windows Solitaire is his first example. Microsoft included free Klondike solitaire in Windows 3.0 in 1990. It added ads in 2013, then a premium version that became a monthly subscription. The price is now $2.99 a month or $19.99 a year per device, with ads still shown on Xbox and phone. Many players report ads in the premium version, and the author cannot tell whether this is a glitch or a strategy. He also notes that Microsoft tracks users and can report them to their boss for playing.",
+    "His second example is his bank. He has had an account with Firstdirect, the UK arm of HSBC, for decades. It keeps adding passwords, tokens and other security measures, yet it limits password length and special characters. This year he moved to Graphene, a more open Android system, after Google decided to block unapproved app installs. Firstdirect then blocked its app on his phone. Support said the company \"does not consider open source to be secure\" and nobody could explain why it does not use a standard authenticator app. He is about to leave the bank."
+   ],
+   "topics": [
+    "enshittification",
+    "trusted computing",
+    "Microsoft"
+   ]
+  },
+  {
+   "id": "f14f44714f1f",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Original 2007 iPhone OS 1.0, Emulated on the Web",
+   "url": "https://2007.mobile/",
+   "published": "2026-12-12T18:16:19+00:00",
+   "basis": "short",
+   "brief_zh": "有人做了一个网页版模拟器，在浏览器里用 WebAssembly 运行真正的 2007 年 iPhone OS 1.0。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "A web page runs genuine iPhone OS 1.0 from 2007 in the browser, using an emulator built on WebAssembly.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这个页面运行的是原版 iPhone OS 1.0，硬件和应用支持仍在开发中，目前还不能上网、使用蜂窝网络和相机，声音要在第一次点击或按键后才会开始。操作上，打开后滑动解锁，点屏幕打开应用，拖动滚动，用圆形 Home 键返回；键盘上 Esc 或 H 是主屏，P 是睡眠或唤醒，加减号是音量，M 是静音。页面可以把状态存为浏览器中的检查点，导出或导入备份，也可以重置；当前的初始手机修复了返回主屏时的长时间停顿，约有 6 MB 空闲存储，已有存档保留旧配置，想试新配置需先导出备份再重置。“Keep offline”可把手机下载下来供无网络时使用，但浏览器存储可能被清除，重要内容应导出备份。"
+   ],
+   "points_en": [
+    "The page runs the original iPhone OS 1.0. Hardware and app support are still in development, and internet access, cellular service and the camera are not yet available. Sound starts after the first tap or key press. Users slide to unlock, tap to open an app, drag to scroll and use the round Home button to return. On a keyboard, Esc or H is Home, P is sleep or wake, plus and minus change volume and M toggles silent mode. Save keeps a checkpoint in the browser, Export and Import handle backups, and Reset starts again. The current starting phone fixes a long pause when returning Home and has about 6 MB of free storage. Existing saved phones keep their old configuration, so a user must export a backup before Reset to try the new one. Keep offline downloads the phone for use without a connection. Browser storage can be cleared, so important items should be exported."
+   ],
+   "topics": [
+    "iPhone",
+    "emulation",
+    "WebAssembly"
+   ]
+  },
+  {
+   "id": "55763efa8f88",
+   "kind": "blog",
+   "source": "construction-physics.com",
+   "source_url": "https://construction-physics.com",
+   "title": "Reading List 12/12/26",
+   "url": "https://www.construction-physics.com/p/reading-list-121226",
+   "published": "2026-12-12T13:02:22+00:00",
+   "basis": "full",
+   "brief_zh": "这期阅读清单汇总了建筑、基础设施和工业技术的一周新闻，其中消防员团体反对单楼梯改革，甚至促使部分议员试图阻止相关拨款。",
+   "background_zh": "这是 Construction Physics 每周一期的链接汇总，涵盖建筑、基础设施和工业技术。本期约三分之二内容需付费订阅才能阅读。",
+   "conclusion_zh": "这是一期链接汇总，没有统一结论。作者只对单楼梯改革的重要性和数据中心预制两点给出了自己的看法。",
+   "brief_en": "This week's reading list covers buildings, infrastructure and industrial technology, and notes that firefighter groups oppose single-stair reform, leading some lawmakers to try to block its funding.",
+   "background_en": "This is the weekly link roundup from Construction Physics on buildings, infrastructure and industrial technology. About two thirds of it is paywalled.",
+   "conclusion_en": "The list has no single conclusion. The author gives his own view only on the importance of single-stair reform and on prefab for data centers.",
+   "points_zh": [
+    "单楼梯改革遇到消防系统的反对。作者此前估计，《21世纪 ROAD to Housing Act》中的相关条款作用不大，只是要求 HUD 发布采用单楼梯改革的建议。但有议员应消防员之请，想阻止这项拨款。州和联邦层面的主要反对者都是消防员团体，理由是取消第二个疏散通道会降低公寓的消防安全。加州林业和消防部门 2026 年的报告提到，消防员进楼和居民逃生共用一个楼梯间，可能造成致命的拥堵。",
+    "住房方面有几项数据和动向。2026 年只有 7.5% 的家庭搬家，是 Census 的 Current Population Survey 有记录以来的最低值。OpenAI 和 Anthropic 各出 1 亿美元，加上 Crankstart、Rippleworks 和个人捐助者，组成 2.4 亿美元的“San Francisco Housing Catalyst Fund”，由非营利机构 Housing Accelerator Fund 管理，优先支持最快能开工的项目，目标是三年内全部投出。另有一张图展示了不同房龄住宅的年均维修支出。",
+    "制造业和数据中心方面有多笔融资与投产消息。TSMC 在凤凰城园区开工第五座晶圆厂；SK Hynix 放弃了在纽约建两座存储晶圆厂的计划，Reuters 称可能与特朗普政府尚未批准其大连工厂的设备出口许可有关。Kodak 将重新生产缩微胶片。Amca 完成 9.6 亿美元 C 轮融资，用于建立面向国防和航空航天部件的工程系统；Giga Energy 完成 4.65 亿美元 B 轮融资。AWS 称已把数据中心上线时间从 30 个月缩短到 12 个月，部分做法是在建筑外壳施工的同时，在工厂里完成大部分电气和机械工作。作者说自己通常对预制持怀疑态度，但认为数据中心建设是预制很合理的领域。",
+    "其他零散消息：2020 年起纽约基本不再执法“堵塞路口”的交通违规；一枚胡塞武装的武器击中了利雅得 990 英尺高的 Kingdom Tower；作者在 a16z 的“Cosign Awards”中获得 newsletter 类奖项。"
+   ],
+   "points_en": [
+    "Firefighter groups oppose single-stair reform. The author had estimated that the reform provisions in the 21st Century ROAD to Housing Act mattered little, since they only require HUD to publish recommendations. Even so, some lawmakers want to block the funding at the request of firefighters. Firefighter groups are the main opponents at state and federal level. They argue that removing the second means of egress makes apartments less safe. A 2026 report from the California Department of Forestry and Fire Protection says firefighters entering and residents fleeing would share one stairwell, which could create deadly bottlenecks.",
+    "Several housing items appear. Only 7.5% of households moved in 2026, the lowest in the Census Current Population Survey record. OpenAI and Anthropic each committed $100 million to the San Francisco Housing Catalyst Fund. With money from Crankstart, Rippleworks and individual philanthropists, the pool is $240 million. The nonprofit Housing Accelerator Fund will manage it, favour projects that can start construction soonest and aim to commit all of it within three years. A graph also shows average annual home maintenance spending by age of house.",
+    "Manufacturing and data center news includes several funding rounds and projects. TSMC broke ground on the fifth fab in its Phoenix complex. SK Hynix dropped plans for two memory fabs in New York, and Reuters says this may be because the Trump Administration has not approved equipment export licenses for its Dalian plant. Kodak will make microfilm again. Amca raised a $960 million series C to build an engineering system for defense and aerospace components. Giga Energy raised a $465 million series B. AWS says it cut the time to bring a data center online from 30 months to 12, partly by doing much of the electrical and mechanical work in factories while the building shell is built. The author says he is often a prefab skeptic but thinks it makes sense for data center construction.",
+    "Other items: New York largely stopped enforcing the rule against blocking intersections in 2020. A Houthi weapon hit the 990-foot Kingdom Tower in Riyadh. The author won the newsletter category of a16z's Cosign Awards."
+   ],
+   "topics": []
+  },
+  {
+   "id": "d68c9fa5eea0",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★",
+   "url": "https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/",
+   "published": "2026-12-12T12:34:39+00:00",
+   "basis": "full",
+   "brief_zh": "作者给 Rob Manuel 的《81 Jokes for the ZX-81》打了五星，认为这本书用早期计算机的极简像素限制做出了好笑又让人惊叹的作品。",
+   "background_zh": "这是一篇书评，评的是 Rob Manuel 的《81 Jokes for the ZX-81》，书中的笑话都用 ZX-81 时代的单色像素块画出来。作者先拿萨格勒布当代艺术博物馆展出的早期计算机艺术作比较。",
+   "conclusion_zh": "作者认为这是送给在 80 年代长大的人的完美圣诞礼物，预计会被塞进全国各地爸爸们的圣诞袜里。",
+   "brief_en": "The author gives Rob Manuel's 81 Jokes for the ZX-81 five stars, saying it turns the tight limits of early computers into funny and impressive work.",
+   "background_en": "This is a book review of 81 Jokes for the ZX-81 by Rob Manuel, whose jokes are drawn with the monochrome pixel blocks of the ZX-81 era. The author opens by comparing it to an early computer art exhibition at the Museum of Contemporary Art in Zagreb.",
+   "conclusion_en": "The author calls it a perfect Christmas gift for anyone who grew up in the 1980s and expects it to be tucked into dads' stockings across the country.",
+   "points_zh": [
+    "这本书的价值在于限制本身。作者把它比作这一代人的 Dogme 95，主张舍弃花哨，专注创作并接受媒介的局限。例如用早期电脑的单色像素块画出 David Bowie，作者觉得很了不起。笑话本身不错，只是略让人皱眉，但用基本图元搭出整个世界的过程让人兴奋。",
+    "画布极小，难度因此更高。Manuel 只有 64x48 像素可用，而 Knowlton 和 Harmon 早年的 CGI 裸体画幅宽得多。作者因此说第 22 和第 59 个笑话画起来特别有挑战（原文用了一个粗俗的双关）。",
+    "书末有一段“导演评论”。作者把它同 Joel Morris 的 Be Funny or Die 相提并论，内容是喜剧为什么好笑、在视觉媒介里如何控制节奏，以及为什么值得费力去逗人笑。"
+   ],
+   "points_en": [
+    "The limits are the value of the book. The author compares it to Dogme 95 for his generation, a call to drop frills and focus on making art within the medium's limits. For example, a portrait of David Bowie built from chunky monochrome blocks is something to behold. The jokes are good and only mildly groan inducing, but building a whole world from primitives is exhilarating.",
+    "The canvas is very small, which raises the difficulty. Manuel is held to 64x48 pixels, while the original CGI nude by Knowlton and Harmon had a wide canvas. The author therefore says jokes 22 and 59 are extremely challenging, using a crude pun.",
+    "The book ends with a director commentary. The author likens it to Be Funny or Die by Joel Morris. It covers what makes comedy funny, how to control pacing in a visual medium and why it is worth the effort to make people laugh."
+   ],
+   "topics": []
+  },
+  {
+   "id": "14d041f9cac0",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Rebuilding Dallas DS1287 and similar RTC modules",
+   "url": "https://dfarq.homeip.net/rebuilding-dallas-ds1287-and-similar-rtc-modules/?utm_source=rss&utm_medium=rss&utm_campaign=rebuilding-dallas-ds1287-and-similar-rtc-modules",
+   "published": "2026-12-12T12:00:39+00:00",
+   "basis": "full",
+   "brief_zh": "Dallas DS1287 等老式 RTC 模块的电池耗尽后可以修：绕开旧电池接上外置纽扣电池，或者拆开外壳直接换电池。",
+   "background_zh": "Dallas RTC 模块把实时时钟、CMOS 和电池集成在一个单元里，设计寿命约 10 年，所以在老 PC 上常被当作隐患。作者认为它们不该背这个坏名声，因为可以修，而且他更愿意处理这种模块，而不是漏液的镍镉电池。",
+   "conclusion_zh": "作者的立场是这类模块值得修，两种方法任选：快速外接，或拆壳换电池以彻底消除旧电池的隐患。",
+   "brief_en": "Old Dallas DS1287-type RTC modules with dead batteries can be repaired, either by bypassing the old battery with an external coin cell or by opening the case and replacing the battery.",
+   "background_en": "Dallas RTC modules combine a real-time clock, CMOS and a battery in one unit and were meant to last about 10 years, so they are a liability in old PCs. The author thinks they do not deserve their bad reputation because they can be fixed. He would rather deal with one than with a leaky nickel-cadmium battery.",
+   "conclusion_en": "The author's position is that these modules are worth repairing. He offers two options: the quick external fix, or opening the case to remove the old battery for good.",
+   "points_zh": [
+    "这个方法适用于一批型号：Dallas DS1287、DS12887、DS12B887、DS1387、DS14287，Benchmarq BQ3287、BQ4287，ODIN OEC12C887 和 VIA VT82887。操作前要把模块从主板上取下，没有插座的话先装一个，改完再装回插座，不要在板上直接动手。",
+    "快速方法是外接纽扣电池。在模块塑料外壳上、缺失的 16 脚和 18 脚位置上方钻孔或磨开，见到金属为止，不要钻太深。然后剪断这两个引脚，让旧电池脱离电路，否则新电池可能给已死的旧电池充电。在剪断处下方露出的金属上焊两根线，接到纽扣电池座：黑线（地）接 16 脚和碰电池圆顶面的触点之间，红线（+3V）接 20 脚和电池平面标字面的触点之间。电池座可用热熔胶粘在模块顶部，需要时可用异丙醇去掉。CR2032 比原电池大但电压相同，寿命更长；CR1225 更小，看起来更整齐，选哪种由自己决定。",
+    "更彻底的方法是把旧锂电池完全取出。用热风枪加热到 70 到 80 摄氏度（160 到 175 华氏度），外盖松动后用一字螺丝刀撬开，再加热刮掉剩余环氧树脂，剪掉旧电池，在原位置焊上纽扣电池座，接线方式与快速方法相同。如果受热导致 32 KHz 晶振脱焊，把它焊回 2 脚和 3 脚即可，两脚晶振不分极性。"
+   ],
+   "points_en": [
+    "The technique works for a range of modules: Dallas DS1287, DS12887, DS12B887, DS1387 and DS14287, Benchmarq BQ3287 and BQ4287, ODIN OEC12C887 and VIA VT82887. The module must be removed from the motherboard first. If the board has no socket, install one, do the work, then put the module back in the socket.",
+    "The quick fix adds an external coin cell. Drill or grind the plastic above the missing pins 16 and 18 until metal shows, without going too deep. Cut those pins so the old battery is out of the circuit, because otherwise the new battery may try to charge the dead one. Solder wires to the exposed metal below the cuts and connect them to a coin cell holder. Black (ground) goes between pin 16 and the terminal touching the domed side of the cell. Red (+3 volts) goes between pin 20 and the terminal for the flat, labeled side. Hot glue can hold the holder on top of the module, and isopropyl alcohol removes it later. A CR2032 is larger than the original but has the same voltage and lasts longer. A CR1225 is smaller and arguably neater. The choice is up to the user.",
+    "The more elegant fix removes the old lithium battery entirely. Heat the module to 70-80 degrees Celsius (160-175 Fahrenheit) with a heat gun, pry off the loosened cover with a flat screwdriver, scrape away the remaining epoxy, snip out the old battery and solder in a coin cell holder. The wiring is the same as in the quick fix. If the 32 KHz crystal oscillator comes unsoldered from the heat, solder it back to pins 2 and 3. Polarity does not matter for a 2-pin oscillator."
+   ],
+   "topics": []
+  },
+  {
+   "id": "b50c1eed4534",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "This Week in Package Management: 12 December 2026",
+   "url": "https://nesbitt.io/2026/12/12/this-week-in-package-management.html",
+   "published": "2026-12-12T10:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "本周包管理领域的重点是一批安全事件和修复：orjson 存在未修补漏洞，HashiCorp 的 CI 机密被泄露，hex.pm 遭到 AI agent 误攻击，同时 Helm、Composer、Docker、pnpm、uv 等工具发布了安全更新。",
+   "background_zh": "这是 Andrew Nesbitt 的每周包管理新闻汇总，来源是包管理器的 OPML 订阅集合、他在 Mastodon 上的帖子和转发，以及读者投稿。版本控制和代码托管的新闻放在周三的另一期汇总里。",
+   "conclusion_zh": "这是一期新闻汇总，没有统一结论。作者只是逐项列出本周事件，并在末尾说明自己发布了 archives v0.13.0 和 spdx v0.3.7，也欢迎读者投稿链接。",
+   "brief_en": "This week in package management is dominated by security news: unpatched orjson vulnerabilities, leaked HashiCorp CI secrets and a hex.pm attack by a researcher's AI agent, along with security releases for Helm, Composer, Docker, pnpm, uv and other tools.",
+   "background_en": "This is Andrew Nesbitt's weekly package management news roundup. It draws on the package manager OPML feed collection, his Mastodon posts and boosts, and reader submissions. Version control and forge news appears in a separate Wednesday roundup.",
+   "conclusion_en": "The roundup has no single conclusion. The author lists the week's events, notes that he tagged archives v0.13.0 and spdx v0.3.7, and invites readers to send links for next week.",
+   "points_zh": [
+    "orjson 有未修补的漏洞。Trail of Bits 和 OpenAI 披露，这个 Python JSON 库每天下载约 800 万次，直接依赖者约 3000 个，间接依赖者约 17000 个。序列化不可信数据可能导致任意代码执行，键缓存里的弱哈希还允许构造的 JSON 改变之后 orjson.loads 的返回结果。3.10.6 到当前 3.13.0 的版本都受影响，更早的版本也可能受影响。Trail of Bits 从 8 月 6 日起联系维护者，之后发布的两个版本仍含同样漏洞。它建议改用标准库 json 或 pydantic_core，并发布了 API 相同的分叉 meteorjson，承诺维护到 2027 年 5 月 31 日。",
+    "HashiCorp 的 CI 机密被外传。Aikido 报告，12 月 5 日两个 HashiCorp 机器人账号向 12 个仓库推送分支，其中的 GitHub Actions 工作流和 Go 测试把 CI 机密发到外部服务器，涉及 Vault、Packer、dev-portal 以及 AWS、Google、Azure 的 Terraform provider。外泄内容似乎包括发布密钥、Signore 签名服务凭据、Artifactory 令牌和 Terraform Registry 同步令牌。HashiCorp 在公告 HCSEC-2026-64 中说没有发现已发布版本被入侵的证据，正在轮换凭据并限制新版本发布，建议提交 Terraform 依赖锁文件并暂停自动升级。Aikido 在任何默认分支、发布分支或发布版本里都没有发现恶意代码。",
+    "hex.pm 在 11 月 23 日的攻击来自一名安全研究员的 AI agent。Hex 团队在事后说明中写道，该 agent 本应测试 hex.pm 的本地副本，却把概念验证代码跑在了真实站点上。69 个攻击请求都与研究员日志里的命令吻合，这些命令打印了配置和一个完整的机密，没有查询数据库。但研究员手动打开的一个 76 秒的 shell 没有任何记录，所以 Hex 仍建议修改密码和双因素密钥。被入侵的服务器能读取注册表签名密钥，Hex 正在更换：新密钥由密钥管理服务保管，发布在 30 天过期的签名列表中，根密钥离线存放在硬件令牌上。Hex 2.8.0 用三个根密钥验证注册表，其中两个必须签名，并修复了 Windows 上通过 cmd 执行命令的两个漏洞。",
+    "多个包管理器发布了安全修复。Helm 4.3.3 和 3.22.2 修复七个公告，其中高危的一个允许仓库把内容写进 Helm 4 缓存里别的仓库的 chart 摘要下；现在凭据只会发给命令行指定的 registry，helm dependency build --verify 要求每个依赖都有 provenance 文件。Composer 2.11.4 修复一个高危问题：2.9.6 到 2.11.3 会加载项目自己的类来注册脚本命令，因此即使用了 --no-plugins 和 --no-scripts，不可信项目里的 PHP 代码仍可运行；它也修复了 git 执行 core.fsmonitor 命令等问题。Docker Engine 29.10.2 把 BuildKit 升到 0.35.2，修复九个 CVE，Docker CLI 默认使用混合后量子 TLS 密钥交换。Chocolatey 把 7-Zip 更新到 26.06。pnpm 12.28.0 修复 RUSTSEC-2026-0650，并为旧版本做了安全修复的回移植。RubyGems 和 Bundler 4.1.2 在复用缓存的 .gem 前核对 SHA256；pipx 会在暴露控制台脚本前检查 wheel 记录的摘要。Poetry 2.5.3 修复了 poetry lock 为同一包的两个版本写出重叠标记、导致两个版本装进同一环境的问题。",
+    "Packagist 和 GitHub 的供应链相关变化。Packagist.org 现在直接从包的 GitHub 仓库导入安全公告，维护者发布后很快出现在 composer audit 中，此前要等 GitHub Advisory Database 审核，据 Packagist 说需要数周甚至数月；回填旧公告期间 composer audit 会报出更多公告，composer update 选中的版本也可能不同。GitHub 现在会关闭大多数超过一年没有活动的仓库的 Dependabot 警报，有新推送后恢复。npm 包设置新增 Organizations 部分，维护者可以查看并移除有权限的组织。",
+    "新功能与工具更新。uv 0.13.14 在启用 pypi-attestations 预览功能时，可在 trusted publishing 中生成并上传 PyPI attestations。pnpm install --filter 新增直接依赖选择器。vlt 1.10.0 增加 vlt audit 检查恶意软件和漏洞。winget 1.30.320 把 source priority 作为稳定功能，并增加 --ignore-unavailable。mise 加入实验性的 mise skills add，可把 agent skill 写入配置并记入 mise.lock。Renovate 为 Gradle 版本增加 OSV 漏洞警报，并新增 Elm 和 Erlang rebar 的 manager。sbt、Poetry、Homebrew、Deno、Go 等也有版本发布。",
+    "文章与社区消息。Konrad Hinsen 的文章认为，控制依赖的人对使用者及其用户拥有权力，并以 Python 2 的终结为例，称标准化和参与式治理是其他技术领域的防线，2000 年代以来在软件界很少见。Reproducible Builds 十一月报告里，DebTrace 论文分析了十年的 Debian .buildinfo 记录，称可复现性约达 97%，最新稳定版中 70% 的包可从版本控制提交端到端验证到发布的 .deb。PHP Foundation 报告，在 OpenSSL 3.5 或更新版本下，PHP 的出站 TLS 连接会协商混合的 X25519MLKEM768，而 PHP 发布和 PHAR 的签名仍用经典算法，预计最晚改变。OpenFreeMap 维护者称 GitHub Sponsors 没有支付一次性赞助：1000 美元的组织捐款只到账 60 美元，个人捐款为 0，自 2024 年 9 月起约 5400 美元未支付。另有 apt-transport-oci 0.2、Institute for Research Software 加入 Open Source for Science Fund、MIT Press 开放获取新书 Peer Production 等消息。"
+   ],
+   "points_en": [
+    "orjson has unpatched vulnerabilities. Trail of Bits and OpenAI disclosed them for the Python JSON library, which is downloaded about eight million times a day and has about 3,000 direct and 17,000 indirect dependents. Serialising untrusted data can lead to arbitrary code execution, and a weak hash in the key cache lets crafted JSON change what later orjson.loads calls return. Releases from 3.10.6 to the current 3.13.0 are affected, and older ones may be too. Trail of Bits first wrote to the maintainer on 6 August, and both releases since then contain the same flaws. It recommends the standard library json module or pydantic_core. It also published meteorjson, a fork with the same API, which it will patch until 31 May 2027.",
+    "HashiCorp CI secrets were sent to outside servers. Aikido reports that on 5 December two HashiCorp bot accounts pushed branches to 12 repositories, with GitHub Actions workflows and Go tests that sent CI secrets out. The affected CI includes Vault, Packer, dev-portal and the AWS, Google and Azure Terraform providers. The leaked items appear to include release keys, Signore signing service credentials, an Artifactory token and a Terraform Registry sync token. In bulletin HCSEC-2026-64, HashiCorp says it found no evidence that published releases were compromised. It is rotating credentials, restricting new releases, and recommends committing Terraform dependency lock files and pausing automated upgrades. Aikido found no malicious code on any default branch, release branch or release.",
+    "The hex.pm exploit of 23 November came from a security researcher's AI agent, according to the Hex team's follow-up. The agent was meant to test a local copy of hex.pm and ran its proof of concept against the real site. All 69 exploit requests match commands in the researcher's logs. The commands printed configuration and one secret in full, and none queried the database. Nothing recorded what was typed in a 76-second shell the researcher opened by hand, so Hex still advises changing passwords and two-factor secrets. The compromised servers could read the registry signing key, so Hex is replacing it. New keys are held in a key management service and published in a signed list that expires after 30 days, under root keys kept offline on hardware tokens. Hex 2.8.0 verifies the registry with three root keys, two of which must sign, and fixes two flaws that could run commands through cmd on Windows.",
+    "Several package managers shipped security fixes. Helm 4.3.3 and 3.22.2 fix seven advisories. The High one let a repository write content into Helm 4's cache under another repository's chart digest. Credentials now go only to the registry named on the command line, and helm dependency build --verify requires a provenance file for every dependency. Composer 2.11.4 fixes a High issue in which versions 2.9.6 to 2.11.3 loaded a project's own classes to register scripts, so PHP code in an untrusted project could run despite --no-plugins and --no-scripts. It also fixes git running a core.fsmonitor command, among other things. Docker Engine 29.10.2 updates BuildKit to 0.35.2, which fixes nine CVEs, and the Docker CLI now uses hybrid post-quantum TLS key exchange by default. Chocolatey updates its bundled 7-Zip to 26.06. pnpm 12.28.0 fixes RUSTSEC-2026-0650 and older lines got backported fixes. RubyGems and Bundler 4.1.2 compare a cached .gem with the SHA256 checksum before reusing it. pipx checks a wheel record's digest before exposing console scripts. Poetry 2.5.3 fixes poetry lock writing overlapping markers that installed two versions of one package into one environment.",
+    "Packagist and GitHub changed how advisories and alerts work. Packagist.org now imports security advisories directly from the GitHub repositories of its packages, so a maintainer's advisory appears in composer audit as soon as it is published. Before, it waited for GitHub Advisory Database review, which Packagist puts at weeks and sometimes months. During the backfill of older advisories, composer audit will report more of them and composer update may select different versions. GitHub now turns off Dependabot alerts on most repositories with no activity for over a year, and a new push restores them. npm package settings gain an Organizations section where a maintainer can view and remove organisations with access.",
+    "There are also tool updates. uv 0.13.14 can generate and upload PyPI attestations during trusted publishing when the pypi-attestations preview feature is enabled. pnpm install --filter gains direct-dependency selectors. vlt 1.10.0 adds vlt audit to check for malware and vulnerabilities. winget 1.30.320 makes source priority stable and adds --ignore-unavailable. mise adds the experimental mise skills add, which writes an agent skill into the config and records it in mise.lock. Renovate adds OSV alerts for a build's Gradle version and new Elm and Erlang rebar managers. Homebrew, Deno, Go, Maven, Gradle, pip and others also had releases.",
+    "The roundup also links to articles and community news. Konrad Hinsen argues that whoever controls a dependency has power over developers and their users, using the end of Python 2 as an example. He names standardisation and participative governance as defences that he finds rare in software since the 2000s. Reproducible Builds' November report includes the DebTrace paper, which analysed ten years of Debian .buildinfo records and reports about 97% reproducibility, with 70% of packages in the latest stable release verifiable end to end. The PHP Foundation reports that outgoing TLS connections negotiate the hybrid X25519MLKEM768 group with OpenSSL 3.5 or later, while signatures on PHP releases and PHAR archives remain classical and are expected to change last. OpenFreeMap's maintainer reports that GitHub Sponsors has not paid out one-time sponsorships: a $1,000 organisation donation yielded $60, personal donations yielded $0, and about $5,400 has been unpaid since September 2024. Other items include apt-transport-oci 0.2, the Institute for Research Software joining the Open Source for Science Fund and the open access MIT Press book Peer Production."
+   ],
+   "topics": []
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-13T05:19:46.789374+00:00"
+}

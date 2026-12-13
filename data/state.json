@@ -336,7 +336,19 @@
   "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more": "2026-12-12",
   "https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html": "2026-12-12",
   "https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/": "2026-12-12",
-  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": "2026-12-12"
+  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": "2026-12-12",
+  "https://seangoedecke.com/software-bugs-are-socially-constructed/": "2026-12-13",
+  "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/": "2026-12-13",
+  "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING": "2026-12-13",
+  "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/": "2026-12-13",
+  "https://www.johndcook.com/blog/2026/12/12/erh-and-abc/": "2026-12-13",
+  "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/": "2026-12-13",
+  "https://pluralistic.net/2026/12/12/vaderism/": "2026-12-13",
+  "https://2007.mobile/": "2026-12-13",
+  "https://www.construction-physics.com/p/reading-list-121226": "2026-12-13",
+  "https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/": "2026-12-13",
+  "https://dfarq.homeip.net/rebuilding-dallas-ds1287-and-similar-rtc-modules/?utm_source=rss&utm_medium=rss&utm_campaign=rebuilding-dallas-ds1287-and-similar-rtc-modules": "2026-12-13",
+  "https://nesbitt.io/2026/12/12/this-week-in-package-management.html": "2026-12-13"
  },
  "seen_undated": [
   "http://www.paulgraham.com/13sentences.html",
@@ -694,5 +706,5 @@
   "xania.org",
   "xeiaso.net"
  ],
- "last_run": "2026-12-12T06:38:21.457795+00:00"
+ "last_run": "2026-12-13T05:17:28.497910+00:00"
 }
