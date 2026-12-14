@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "id": "01f05f3dd467",
+   "kind": "blog",
+   "source": "abortretry.fail",
+   "source_url": "https://abortretry.fail",
+   "title": "A Brief History of Modern AI Systems",
+   "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+   "published": "2026-12-14T03:24:44+00:00",
+   "basis": "short",
+   "brief_zh": "这篇文章只有标题和副标题可见：《现代 AI 系统简史》，副标题提到 Frank Rosenblatt 与感知机，正文是付费内容，无法得知作者的结论。",
+   "background_zh": "原文在 abortretry.fail 上发布于 2026 年 12 月 14 日，仅对付费订阅者开放，抓取到的文本里没有正文。",
+   "conclusion_zh": "",
+   "brief_en": "Only the title and subtitle of this post are visible: a brief history of modern AI systems, with a subtitle naming Frank Rosenblatt and the Perceptron. The body is paywalled, so the author's conclusion is unknown.",
+   "background_en": "The post appeared on abortretry.fail on 14 December 2026 for paid subscribers only. The captured text contains no body.",
+   "conclusion_en": "",
+   "points_zh": [
+    "可见内容只有标题《A Brief History of Modern AI Systems》和副标题“Frank Rosenblatt and the Perceptron”，说明这一篇从感知机讲起。正文被付费墙挡住，具体论述无从得知。"
+   ],
+   "points_en": [
+    "The visible text gives only the title \"A Brief History of Modern AI Systems\" and the subtitle \"Frank Rosenblatt and the Perceptron\", which suggests this installment starts with the Perceptron. The paywall hides the body, so the argument cannot be reported."
+   ],
+   "topics": [
+    "AI history",
+    "Perceptron"
+   ]
+  },
+  {
+   "id": "69ba45fb06ba",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Bound a function, bound its series coefficients",
+   "url": "https://www.johndcook.com/blog/2026/12/13/krzyz/",
+   "published": "2026-12-14T01:32:00+00:00",
+   "basis": "short",
+   "brief_zh": "John D. Cook 报告说，证明 Krzyż 猜想的文章今天发布在 Hexagon 上：若 f 在单位圆盘内全纯、|f|≤1 且处处不为零，则其泰勒系数满足 |aₙ|≤2/e。",
+   "background_zh": "如果 f 在单位圆盘 D 内全纯且 |f(z)|≤1，容易证明所有系数满足 |aₙ|≤1。Krzyż 在 1968 年提出猜想：再加上 f 在 D 内没有零点，这个界可以改进到 2/e。",
+   "conclusion_zh": "文章没有展开讨论，只是指出证明已经发布，并给出了界与取等的函数。",
+   "brief_en": "John D. Cook reports that a proof of Krzyż's conjecture was posted today on Hexagon. If f is holomorphic on the unit disk with |f| ≤ 1 and no zeros, its Taylor coefficients satisfy |aₙ| ≤ 2/e.",
+   "background_en": "If f is holomorphic on the unit disk D with |f(z)| ≤ 1, it is easy to show that every coefficient satisfies |aₙ| ≤ 1. In 1968 Krzyż conjectured that the bound improves to 2/e when f also has no zeros in D.",
+   "conclusion_en": "The post does not discuss the result further. It states that the proof has been posted and gives the bound and the extremal function.",
+   "points_zh": [
+    "猜想的内容是：当 f 在 D 内全纯、|f(z)|≤1 且 f(z)≠0 时，对 n≥1 有 |aₙ|≤2/e。这比无零点条件下的普通界 1 更紧。",
+    "作者说，一份证明今天发布在 Hexagon 上。他在文中没有介绍证明的方法，也没有评价其是否已被验证。",
+    "等号成立的条件是：对每个 n，当且仅当 f(z)=exp(−(1+zⁿ)/(1−zⁿ))，或者它的旋转形式，即 z 或 f 乘以一个模为 1 的常数。",
+    "文末附了一篇相关文章，讲 Bieberbach 猜想，它现在已成为 de Branges 定理。"
+   ],
+   "points_en": [
+    "The conjecture says that for n ≥ 1, |aₙ| ≤ 2/e when f is holomorphic on D, |f(z)| ≤ 1 and f(z) ≠ 0. This is tighter than the general bound of 1.",
+    "The author says a proof was posted today on Hexagon. He does not describe the method or say whether the proof has been checked.",
+    "For each n, equality holds if and only if f(z) = exp(−(1 + zⁿ)/(1 − zⁿ)) or a rotation of it. A rotation means multiplying z or f by a constant of absolute value 1.",
+    "The post links to a related post on Bieberbach's conjecture, which is now de Branges' theorem."
+   ],
+   "topics": [
+    "complex analysis",
+    "Krzyż conjecture"
+   ]
+  },
+  {
+   "id": "01e948f56401",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "published": "2026-12-13T23:45:15+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 说，他为 shot-scraper 加了 video 命令，用 YAML 描述对网站的一连串操作并录成视频，格式设计成方便 AI agent 编写。",
+   "background_zh": "这是 Datasette Advent 系列第 13 天的链接博文。Simon 今年早些时候给他的命令行工具 shot-scraper 加了 shot-scraper video 命令，这篇文章是介绍它的。",
+   "conclusion_zh": "这是一条简短的链接博文，没有给出进一步的结论，只说明了这个命令的用途和设计目标。",
+   "brief_en": "Simon Willison says the shot-scraper video command records a video of a scripted sequence of actions on a website, described in YAML that is easy for agents to write.",
+   "background_en": "This is a link post for Day 13 of Datasette Advent. Earlier this year Simon added the shot-scraper video command to his shot-scraper CLI tool.",
+   "conclusion_en": "The post is a short link post. It states what the command does and what it is designed for, and it draws no further conclusion.",
+   "points_zh": [
+    "shot-scraper video 用 YAML 格式描述一系列要对网站执行的操作，并在执行时录制视频。shot-scraper 本来就是在终端里截图和操作网页的命令行工具。",
+    "这个格式是为 agent 设计的：agent 先读 shot-scraper video --help 的输出学会语法，然后就能自己写出 YAML。目的是让 agent 能给自己的工作录视频。"
+   ],
+   "points_en": [
+    "shot-scraper video takes a YAML description of actions to run against a website and records a video while they run. shot-scraper is already a CLI tool for taking screenshots and interacting with web pages from the terminal.",
+    "The format is designed for agents. An agent reads the output of shot-scraper video --help to learn the syntax and can then write the YAML itself, so that it can make videos of its own work."
+   ],
+   "topics": [
+    "shot-scraper",
+    "AI agents"
+   ]
+  },
+  {
+   "id": "6204f561d93e",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "Everything Will Be Okay. It’s Inevitable.",
+   "url": "https://www.joanwestenberg.com/p/everything-will-be-okay-its-inevitable",
+   "published": "2026-12-13T22:29:03+00:00",
+   "basis": "full",
+   "brief_zh": "Joan Westenberg 认为事情最终会“okay”，因为人几乎总能挺过去，而相信自己能应对，会让人敢于行动、少些防御。",
+   "background_zh": "作者想回应人们对未来的恐惧。他说的“okay”不是“好”，只是“你会活下来、还是你自己”，并不是给人虚假的希望。",
+   "conclusion_zh": "作者的结论是：这周就挑一件害怕的事，迈出最小的一步，比如写邮件、发半成品、投申请，亲自验证自己还在。事情会出大错，但你会适应得比预期快，人一直如此，你也一样。",
+   "brief_en": "Joan Westenberg argues that things will turn out okay because people almost always cope, and that believing you will cope makes you more willing to act and less defensive.",
+   "background_en": "The author responds to fear about the future. By \"okay\" he does not mean \"good\". He means you survive and remain recognizably yourself, and he says he is not offering false hope.",
+   "conclusion_en": "The author's advice is to pick one frightening thing this week and take the smallest first step, such as writing the email, posting a half-finished piece or sending an application, and see that you are still here. He says things will go badly wrong at times, but people adapt faster than they expect, as they always have.",
+   "points_zh": [
+    "“okay”的意思是你能熬过去，不是结果一定好。作者说，每个人都挺过了以前所有看似致命的处境，恐惧的预测一向很不准。他建议回头列出过去十年自认撑不住的时刻，看实际结果。他还说，临床医生常见到失去肢体、伴侣、工作或财产的人，起初很难熬，几年后多数形容生活还算满意。这些是作者的观察和泛泛的说法，文中没有给出具体研究。",
+    "相信自己能应对，会带来四个变化：更敢行动，比如敢去谈客户、发文章、要求加薪或辞职创业；少把注意力花在想象灾难上；少做防御、更愿意放手冒险；决策时能更平衡地权衡风险与收益。",
+    "对付恐惧的练习：把你害怕的事按“现实中最坏的情况”写下来，再写下第二天你会做什么，比如打给谁、住哪里、怎么赚钱、舍弃什么，不写感受。作者自己做时，发现答案又短又无聊，比如找两个朋友、接点自由职业、卖些东西、暂时搬去便宜的地方，灾难就不那么吓人。还可以再写：如果不去做，一年后处境仍然一样糟或更糟，你会怎么办。这份清单往往更长，却很少被写下来。",
+    "事情变好并不是命运安排，而是人在出事后一步步自救：起床、泡茶、写道歉邮件、找新工作、投简历，反复做下去。作者举了人们重建广岛、伦敦和里斯本的例子。所以不必先想清楚一切，只需知道明天早上做什么。",
+    "作者自己过去把焦虑当作保险，但回头看，担心从未阻止过任何灾难，只是让他少活了一部分人生。他认为不焦虑的人更能听进会议内容、发现机会、更有创造力。更好的问题是：不用保卫现有位置，你想用人生做什么？很多现状（工作、住处）其实是出于恐惧替你做的决定。",
+    "作者建议去做害怕的事，哪怕失败：认真尝试后失败，学到的比多年谨慎不动更多；做过一次创作的人更不怕未来，因为每次都为“我能再来一次”留下证据。"
+   ],
+   "points_en": [
+    "\"Okay\" means you get through it, not that the outcome is good. The author says everyone has survived every past situation that felt fatal, and that fear is a poor predictor. He suggests listing the crises of the last ten years and checking how they ended. He also says clinicians often see people who lose limbs, partners, jobs or money go through a hard first period and then describe their lives as reasonably satisfactory a couple of years later. These are the author's observations and general claims, and he cites no specific study.",
+    "Believing you will cope changes four things. You act more often, for example by pitching a client, publishing an article, asking for a raise or starting a business. You spend less attention imagining disasters. You act less defensively and take more chances. You also weigh risks and rewards in a more balanced way.",
+    "He offers an exercise for fear. Write down the realistically worst outcome of the thing you fear, then what you would do the next day: who you would call, where you would live, how you would earn money and what you would go without. Leave out feelings. When he does this himself, his answers are short and dull, such as ringing two friends, taking freelance work, selling some things or moving somewhere cheaper for a while. The catastrophe then looks smaller. He adds a second exercise: write what you would do if you avoided the thing and a year later things were as bad or worse. That list is often longer, but people rarely write it.",
+    "Things turn out all right because people sort themselves out, not because fate decrees it. They get up, make tea, write the apologetic email, look for a new job and send applications, and repeat. He cites the rebuilding of Hiroshima, London and Lisbon. So you do not need to know everything that will happen. You only need to know what you will do tomorrow morning.",
+    "The author used to treat worry as a kind of insurance. He now says worrying has never prevented a disaster for him and has only stopped him from living part of his life. He says people who are not stressed hear more in meetings, spot opportunities and think more creatively. He suggests asking what you want to do with your life that does not involve defending your current position. He says many current choices, such as job and home, were made for you by fear.",
+    "He recommends doing the frightening thing even if it fails. Failing at something tried honestly teaches more than a decade of cautious inaction. People who have created something once fear the future less, because each attempt adds evidence that they can do it again."
+   ],
+   "topics": [
+    "resilience",
+    "fear",
+    "decision-making"
+   ]
+  },
+  {
+   "id": "ae819e39d3f5",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published": "2026-12-13T22:16:51+00:00",
+   "basis": "full",
+   "brief_zh": "Simon Willison 认为 OpenAI 新发布的 GPT-6.3 Astra 在 2D/3D 动画和建模上很强，他的实验显示它能靠写代码加调用图像模型做出完整的视频和游戏改进，但 3D 写实任务仍有瑕疵。",
+   "background_zh": "GPT-6.3 Astra 正式上线约 48 小时，社交网络上已出现大量它做的动画和 3D 作品。作者想亲自试试，并弄清楚在 OpenAI 已停用 Sora 的情况下，它是怎么做出视频的。",
+   "conclusion_zh": "作者认为 Astra 在动画和 3D 上令人印象深刻，Twitter 上也满是类似作品，并转贴了几个他书签里的例子。他自己的 3D 鹦鹉实验仍有不足，他认为加上视频参考可能改善。",
+   "brief_en": "Simon Willison finds that OpenAI's new GPT-6.3 Astra is very strong at 2D and 3D animation and modeling. In his tests it made a full video and improved a game by writing code and calling an image model, but a realistic 3D task still had flaws.",
+   "background_en": "GPT-6.3 Astra had been generally available for about 48 hours, and many animation and 3D projects made with it were already appearing online. The author wanted to try it himself and to find out how it makes video now that OpenAI has retired Sora.",
+   "conclusion_en": "The author finds Astra impressive for animation and 3D, and says Twitter is full of similar projects, a few of which he shares from his bookmarks. His own kakapo test still has flaws, and he thinks video references could improve it.",
+   "points_zh": [
+    "Astra 做视频的办法是写代码，再配合静态图像模型。作者用 ChatGPT iOS app 的 Work 会话和 Ultra 模式，输入“做一个你能做出的最 AI-slop 的视频”。Astra 先用 image_gen 工具生成六张参考图（每张是三格的 triptych），再专门写了一个 C++ 动画引擎来做这段 30 秒视频。整个项目约 1,635 行 C++、660 行 Python、158 行 JavaScript。",
+    "这个视频由许多独立的代码模块拼成。tears.h 是眼泪的流体模拟，money.h 纯靠代码生成旋转的硬币和飘动的钞票，cycling.h 把鹈鹕图像的腿部拆出来再变形，做出骑车的效果。旁白用 CMU 的 Flite 语音合成，配乐用 Python 驱动 FluidSynth 加 TimGM6mb.sf2 音色库生成，字幕由 Node 脚本渲染。作者说 Astra 是他用过的第一个明显爱用 C++ 的模型。",
+    "视频里出现“骑自行车的鹈鹕”，是 ChatGPT 的记忆功能在作者没有要求的情况下，把他以往对话中的个人背景悄悄注入了会话。Astra 事后解释，这是特意为他留的彩蛋，因为它知道鹈鹕骑自行车是他常用的图像生成基准。作者说他仍然不喜欢这个功能。",
+    "在游戏项目上，作者让 Codex（Ultra 模式）在他主要由 Claude Opus 5.5 搭起来的 Battle Drones RTS 项目里新开一个 worktree 分支，大胆改进玩法和画面。结果加了 Afterglow“街机模式”（操控单个 Goliath）、坦克留下的新履带印等画面升级，并重做了启动界面。作者认为游戏变得更好玩了，但还没有合并分支。他还提到 David Cramer 的游戏项目也由 Astra 做成，外观相似，Cramer 说当天见过很多类似的，作者据此认为 Astra 对游戏项目有明显固定的审美偏好。",
+    "3D 写实任务的效果参差。作者让 Codex 用 Blender 做一段极其写实的 kākāpō 鹦鹉短视频。首帧的羽毛很出色，但播放时脸部动作和身体不协调。Blender 文件有 130MB，Astra 只建了镜头里会出现的部位。作者推测，如果让它先找 kākāpō 的视频参考并用视频分析能力，结果会更好。",
+    "关于用量，作者用的是每月 200 美元的 OpenAI 套餐，6.3 的用量额度是 6.2 的 3 倍，他的大部分实验默认使用 Ultra 模式，仍远在额度之内。"
+   ],
+   "points_en": [
+    "Astra makes video by writing code and combining it with a still-image model. The author used a ChatGPT iOS app Work session in Ultra mode with the prompt \"Make the most AI-slop video you possibly can\". Astra first used the image_gen tool to create six reference images, each a three-panel triptych. It then wrote a custom C++ animation engine for the 30-second video. The project came to about 1,635 lines of C++, 660 of Python and 158 of JavaScript.",
+    "The video is built from many separate code modules. tears.h is a fluid simulation for the tears. money.h generates spinning coins and fluttering banknotes entirely in code. cycling.h extracts the legs from a pelican image and deforms them to look like cycling. The narration uses CMU's Flite speech synthesis. The music is composed in Python with FluidSynth and the TimGM6mb.sf2 sound font. A Node script renders the captions. The author says Astra is the first model he has used that is keen to use C++.",
+    "The pelican on a bicycle came from ChatGPT's memory feature, which inserted personal context from earlier conversations into the session without his asking. Astra later said it was a deliberate Easter egg, because it knew a pelican on a bicycle is his usual image-generation benchmark. The author says he still dislikes this feature.",
+    "On a game project, the author told Codex (Ultra mode) to start its own worktree branch in his Battle Drones RTS, which was mainly built by Claude Opus 5.5, and to be ambitious in improving the fun and the graphics. It added an Afterglow \"arcade mode\" where the player controls a single Goliath, new tire tracks left by tanks and other graphics upgrades, and it redesigned the launch screen. The author thinks the game is more fun now, but he has not merged the branch. He also notes that David Cramer's Astra-made game looks similar and that Cramer had seen half a dozen like it that day. From this the author concludes that Astra has a clear preferred look for games.",
+    "Results on realistic 3D were mixed. The author asked Codex to use Blender to make a short, extremely realistic video of a kakapo parrot. The first frame had impressive feathers, but when played, the face moved in a way that did not connect with the body. The Blender file was 130MB, and Astra had built only the parts of the bird visible in the shot. The author expects a better result if Astra looks at kakapo videos and uses its video analysis.",
+    "On usage, the author is on the $200/month OpenAI plan. Version 6.3 has 3x the usage allowance of 6.2, and he says that defaulting to Ultra mode still keeps him well within his credit budget."
+   ],
+   "topics": [
+    "GPT-6.3 Astra",
+    "3D and animation",
+    "Codex"
+   ]
+  },
+  {
+   "id": "ace75653ce0e",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "RSS to LinkedIn",
+   "url": "https://shkspr.mobi/blog/2026/12/rss-to-linkedin/",
+   "published": "2026-12-13T12:34:17+00:00",
+   "basis": "full",
+   "brief_zh": "作者用一个每天由 cron 运行的 Python 脚本，把博客 RSS 里的新文章自动发到 LinkedIn，只需要一个自建的 LinkedIn 应用和一个 Bearer Token。",
+   "background_zh": "作者的博客已经自动发布到 Mastodon、BlueSky、Threads 等平台，现在加上了 LinkedIn。他按 IndieWeb 的 POSSE（在自己的站点发布，再分发到别处）思路来做，并写下简短笔记供自己备忘，不提供技术支持。",
+   "conclusion_zh": "作者的做法是用这个小脚本加定期更新 token，让博客文章自动同步到 LinkedIn。他提醒这些只是备忘笔记，细节需要读者自己补全。",
+   "brief_en": "The author posts new blog entries from his RSS feed to LinkedIn automatically. A Python script run daily by cron does it, and it needs only a self-made LinkedIn app and a Bearer Token.",
+   "background_en": "The author's blog already posts automatically to Mastodon, BlueSky, Threads and other sites, and he has now added LinkedIn. He follows the IndieWeb idea of POSSE (publish on your own site, syndicate elsewhere). He wrote short notes to help himself remember and offers no support.",
+   "conclusion_en": "The author's setup is a small script plus a token renewed on a schedule, which syndicates his blog posts to LinkedIn. He notes that these are only memory notes and that readers must fill in the gaps themselves.",
+   "points_zh": [
+    "先要建一个只给自己用的 LinkedIn 应用。隐私政策、logo 等可以随便填。所需的 OAuth2 权限范围只有 w_member_social，即代表你创建、修改和删除帖子、评论和回应。",
+    "Bearer Token 通过 LinkedIn 开发者工具里的 token generator 授权账号生成，有效期 5,184,000 秒（两个月）。作者建议设个日历提醒，大约每 50 天更新一次，并发现在隐身窗口里更新比较可靠。",
+    "脚本每天由 cron 通过 uv 运行一次。它读取 RSS，找出两小时内发布且没发过的新条目，向 LinkedIn 的 ugcPosts 接口发一条带标题、摘要和链接的公开帖子，再把条目的 GUID 记到 seen_guids.txt，避免重复发布。依赖是 requests、feedparser、beautifulsoup4 和 python-dotenv，BEARER 和 URN 从 .env 读取。作者说脚本是从网上零散片段拼起来的，太简单所以没有正式授权，想当作 AGPLv3 也可以。",
+    "如果想发成文章链接而不是纯文本，可以把 shareMediaCategory 设为 ARTICLE，并在 media 里给出 originalUrl 和标题。"
+   ],
+   "points_en": [
+    "First create a LinkedIn app for your own use only. The privacy policy, logo and similar fields can be filled in loosely. The only OAuth2 scope needed is w_member_social, which allows creating, modifying and deleting posts, comments and reactions on your behalf.",
+    "Generate a Bearer Token by authorizing your account in LinkedIn's developer token generator. It is valid for 5,184,000 seconds (two months). The author suggests a calendar reminder to renew it about every 50 days, and he found that renewing works more reliably in a private window.",
+    "Cron runs the script once a day through uv. It reads the RSS feed, finds entries published within the last two hours that have not been shared, and sends a public post with the title, summary and link to LinkedIn's ugcPosts endpoint. It then saves the entry's GUID in seen_guids.txt so it is not shared twice. The dependencies are requests, feedparser, beautifulsoup4 and python-dotenv, and BEARER and URN are read from a .env file. The author says he put the script together from snippets found online, considers it too trivial to license formally, and says readers may treat it as AGPLv3.",
+    "To post a link as an article instead of plain text, set shareMediaCategory to ARTICLE and give an originalUrl and a title in the media field."
+   ],
+   "topics": [
+    "RSS",
+    "LinkedIn API",
+    "POSSE"
+   ]
+  },
+  {
+   "id": "b84a67a80dc1",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Connect electric train track easily with simple tools",
+   "url": "https://dfarq.homeip.net/connect-electric-train-track-easily-with-simple-tools/?utm_source=rss&utm_medium=rss&utm_campaign=connect-electric-train-track-easily-with-simple-tools",
+   "published": "2026-12-13T12:00:24+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，用一把锤子和一小块木头就能把 Lionel 等电动火车的管状轨道敲紧，效果接近曾经卖 120 美元的 T Tracker 工具。",
+   "background_zh": "连接 Lionel、American Flyer、Marx、Menards 等品牌的管状轨道比想象中费劲。T Tracker 曾是专门的辅助工具，价格 120 美元，现在似乎已买不到。",
+   "conclusion_zh": "作者的建议是不必花 120 美元买专用工具，用锤子和木块就能得到差不多的结果。他同时承认，这不如机床工具那么精致。",
+   "brief_en": "The author says a hammer and a small block of wood can tap Lionel and similar electric train tubular track together tightly, with results close to the $120 T Tracker tool that was once sold.",
+   "background_en": "Connecting tubular track from Lionel, American Flyer, Marx, Menards and similar makers is harder than it needs to be. The T Tracker was a tool for this job. It cost $120 and no longer seems to be available.",
+   "conclusion_en": "The author's advice is to skip the $120 tool and use a hammer and a block of wood for a similar result. He admits that this is not as elegant as a machine tool.",
+   "points_zh": [
+    "先把木块切到合适的厚度，让它刚好碰到轨道的接头销。做法是把一段轨道放在桌上，把木块放在销旁边，用铅笔标出高度，再照标记切。O27 轨道约 4mm，O31、Standard Gauge 和 American Flyer S 轨道约 8mm。橡木或枫木等硬木比普通白木 2×4 耐压，但只用一次的话，手边有什么用什么。切割用斜切锯或手锯加斜切导轨都行，后者更安全但更慢。",
+    "连接时先把第一段轨道用螺丝固定牢。直轨接直轨约两颗螺丝就够，弯轨需要约四颗，之后可以边铺边拆掉多余的螺丝。接下一段时，让开口对准已有轨道的销，用手先推进去一点，再把木块抵在端部，用锤子敲木块，通常几下就能让两段紧密合拢，然后用螺丝固定再接下一段。",
+    "如果敲 4mm 高的木块不好使力，可以把小木块切到和销一样长，再用一块更大的木块抵住它，尽量在低处敲。",
+    "把轨道拉紧而不是靠手随便推，电接触更好，也减少对馈电线的需要。有些人仍会焊接轨道接头，作者说这个办法能减少焊接的必要。"
+   ],
+   "points_en": [
+    "First cut the wood block to a thickness that just touches the track pins. Lay a piece of track on the table, set the block beside the pins, mark the height with a pencil and cut to the mark. About 4mm suits O27 track, and about 8mm suits O31, Standard Gauge and American Flyer S gauge track. Hardwood such as oak or maple holds up better than ordinary whitewood 2×4, but if you will use the block once, use what you have. A miter saw works, and a miter box with a hand saw is safer but slower.",
+    "Fasten the first piece of track down securely with screws. Two screws are usually enough when joining straights, and curves need about four. You can remove extra screws as you work around the table. To join a piece, line the openings up with the pins, push the pieces together by hand to start, set the block against the end and tap the block with the hammer. A few taps usually draw the pieces together tightly. Then screw the piece down and move on.",
+    "If tapping a 4mm block is difficult, cut the small block flush with the length of the pins. Then hold a larger block against it and tap on that, as low as you can.",
+    "Drawing the track together tightly gives a better electrical connection than joining it by hand and reduces the need for feeder wires. Some people solder track joints anyway, and the author says this trick reduces the need for that."
+   ],
+   "topics": [
+    "Model trains",
+    "Lionel track",
+    "DIY"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-14T04:29:42.577434+00:00"
+}
