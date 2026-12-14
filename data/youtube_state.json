@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-13T05:23:12.295656+00:00",
+ "last_run": "2026-12-14T04:36:12.618797+00:00",
  "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
@@ -132,16 +132,15 @@
   "y--q76LNzk0": "2026-12-13",
   "Kn5fBEr_EQI": "2026-12-13",
   "KAJd3whQGIM": "2026-12-13",
-  "_NIE5FS_tF8": "2026-12-13"
+  "_NIE5FS_tF8": "2026-12-13",
+  "5t7r3hXhvLQ": "2026-12-14",
+  "irkRdTQ0JSk": "2026-12-14"
  },
  "taken": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "channels": {
-   "Best Partners TV": 2,
-   "TLDR News EU": 1,
-   "Latent Space": 1,
-   "Nodus Labs": 1,
-   "IT咖啡馆": 1
+   "Best Partners TV": 1,
+   "Temporal Graph Learning": 1
   }
  }
 }

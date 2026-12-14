@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "id": "yt-irkRdTQ0JSk",
+   "kind": "video",
+   "source": "Temporal Graph Learning",
+   "source_url": "https://www.youtube.com/@TGL_RG",
+   "title": "Are Language Models Good Temporal Graph Leaners?",
+   "url": "https://www.youtube.com/watch?v=irkRdTQ0JSk",
+   "published": "2026-12-14T02:35:08+00:00",
+   "basis": "transcript",
+   "brief_zh": "TG-Talker 框架不做任何训练，只靠提示词让现成的大语言模型做时序图链接预测，效果超过多数 TGNN，还能给出人类标注者认为基本可信的文字解释。",
+   "background_zh": "演讲者是 Shenyang Huang（牛津大学博士后，研究时序图学习）和 Emma Kondrup（McGill 与 Mila 的研究实习生），在时序图学习读书会上介绍他们的合作论文。起因是社交网络、交易网络等时序图规模极大，他们想知道未经微调的预训练大语言模型能否直接理解真实的时序图数据，为将来的时序图基础模型探路。",
+   "conclusion_zh": "作者的立场是：不经训练的 LLM 已能在真实时序图的链接预测上超过多数 TGNN，并提供对人类而言合理的解释，这是 TGNN 做不到的。他们强调解释只是「可信」，并不能证明就是模型真正的决策原因。他们还认为图基础模型有两条路，即改造 LLM 和设计新架构，将来可能是两者结合。",
+   "brief_en": "TG-Talker uses only prompts, with no training, to make off-the-shelf LLMs predict temporal links. It beats most TGNNs and gives explanations that human annotators found largely sound.",
+   "background_en": "The speakers are Shenyang Huang (postdoc at Oxford, temporal graph learning) and Emma Kondrup (research intern at McGill and Mila), presenting their joint paper at the Temporal Graph Learning Reading Group. Real temporal graphs such as social and transaction networks are very large. The authors wanted to know whether pre-trained LLMs can understand them without fine-tuning, as a step toward temporal graph foundation models.",
+   "conclusion_en": "The authors conclude that LLMs with no training can already beat most TGNNs on real temporal link prediction and can give explanations that look reasonable to humans, which TGNNs cannot do. They stress that the explanations are only plausible and do not prove the real reason for a prediction. They also say graph foundation models have two paths, adapting LLMs and designing new architectures, and the future may combine both.",
+   "points_zh": [
+    "TG-Talker 把时序图和查询都转成文字，交给预训练大语言模型，一次调用预测目标节点，再调用一次生成解释。输入由四部分组成：背景集（最近 300 条边）、示例集（默认 5 个问答对，即 in-context learning）、查询集（每批约 200 条边）和时序邻居（默认每个源节点取最近 2 个）。解释那次调用会把第一次的预测结果当作上下文，所以解释针对的是模型自己的预测，不一定是正确答案。",
+    "在 5 个数据集（边数从约 1 万到超过 100 万，surprise 指标从 0.06 到 0.5）上，TG-Talker 的链接预测成绩都进入前三，其中 3 个数据集进入前两。包括 surprise 最高的 UCI。它超过了大多数 TGNN（TGN、GraphMixer、GCN 等），但不如 TNCN，原因是后者用了源节点和目标节点的共同邻居信息。开源模型整体比 GPT-4.1 mini 好，参数多的更好，例如 Qwen 8B 总是优于 1.7B。比较时有两点差别：TG-Talker 只输出一个最可能的目标节点，而且只能看到图的近期一小部分。",
+    "消融实验显示时序邻居是最关键的部分。去掉它，wiki 上的性能明显下降，Reddit 上变差约 5 倍。只加 1 个邻居就有很大提升，从 2 个增加到 10 个，在 wiki 上提升不到 1%，所以默认取 2 个。只有背景集时模型不如 TGNN，加上时序邻居后才超过多数 TGNN。去掉全部组件则性能暴跌。",
+    "LLM 生成的解释可分为 10 类，多数对应已有的启发式规则，比如最近一次交互、最频繁的历史目标节点，也出现了「序列或交替」这类现有启发式没有建模的模式。演讲者观察到：只有一个近期候选时，模型多用「最近交互」；有多个候选时，多用「最频繁目标」。模型没有头绪时会退而预测最常见的节点。这些是作者自己的观察，不是系统性结论。",
+    "人工评估：3 位标注者在 TGBL-wiki 和 UCI 上各评 50 条预测正确的链接。标注者与 LLM 的类别一致率超过 75%，标注者之间的类别一致率超过 60%。正确性按 1 到 3 打分，两个数据集平均都在 2.8 以上。被标为幻觉的比例在 wiki 上是 2%，UCI 上是 6.6%。演讲者说，模型找不到依据时更容易幻觉，例如两个全新节点第一次连边。这个评估没有真实标签，只检查解释是否与图中出现的模式相符。",
+    "问答中的补充：规模上，上下文窗口有限，但对链接预测只需最近几百条边加邻居即可；推理耗时多数数据集约 1 到 2 小时，大的要一天，查询可以并行。提示词的写法对性能有影响，要明确说明输入格式。目前没有编码节点和边特征，文本特征可直接加进提示词，数值特征还没有明确方法。他们试过 chain of thought，小的开源模型上没有明显帮助，有时会陷入循环，更大的模型可能不同。预测和解释分两次调用，是为了模块化，单次调用没有测试过。少样本示例里不含解释，因为没有可靠的解释真值。"
+   ],
+   "points_en": [
+    "TG-Talker converts the temporal graph and the query into text and gives them to a pre-trained LLM. One call predicts the destination node and a second call explains the prediction. The input has four parts: a background set (the 300 most recent edges), an example set (5 question-answer pairs by default, used as in-context learning), a query set (batches of about 200 edges) and temporal neighbors (the 2 most recent per source node by default). The explanation call receives the model's own prediction as context, so it explains a prediction that may be wrong.",
+    "On five datasets (about 10 thousand to over 1 million edges, surprise from 0.06 to 0.5), TG-Talker ranks in the top three on every dataset and in the top two on three of them, including UCI, which has the highest surprise. It beats most TGNNs (such as TGN, GraphMixer and GCN) but not TNCN, which uses common-neighbor information from the source and destination nodes. Open-source models do better than GPT-4.1 mini overall, and larger models do better; for example, Qwen 8B always beats 1.7B. Two differences affect the comparison: TG-Talker outputs only one destination, and it sees only a recent part of the graph.",
+    "The ablation study shows temporal neighbors matter most. Removing them lowers performance on wiki and makes it about five times worse on Reddit. One neighbor already gives a large gain. Going from 2 to 10 neighbors adds less than 1% on wiki, so the default is 2. With only the background set, the LLM is worse than TGNNs; with temporal neighbors it beats most of them. Removing all components makes performance collapse.",
+    "The explanations fall into 10 categories, and many match known heuristics, such as most recent interaction and most frequent past destination. A sequence or alternation pattern also appears, which existing heuristics do not model. The speakers observe that with one recent candidate the model tends to cite the most recent interaction, and with several candidates it tends to cite the most frequent destination. When the model has no clue, it predicts the most common node. These are the authors' own observations, not systematic findings.",
+    "In the human evaluation, three annotators rated 50 correctly predicted links each on TGBL-wiki and UCI. Agreement with the LLM's categories was above 75%, and agreement among annotators on categories was above 60%. Correctness was scored from 1 to 3, and the average was above 2.8 on both datasets. Annotators flagged 2% of explanations as hallucinations on wiki and 6.6% on UCI. The speakers say the model hallucinates more when the context holds no basis for an answer, for example when two new nodes connect for the first time. There is no ground truth, so annotators only checked whether the explanation matched patterns in the graph.",
+    "The Q&A added further details. The context window is limited, but link prediction needs only a few hundred recent edges plus neighbors. Inference takes about 1 to 2 hours on most datasets and up to a day on the largest, and queries can run in parallel. The prompt wording affects performance, and the input format should be stated explicitly. Node and edge features are not encoded yet. Text features can be added to the prompt, and there is no clear method for numeric ones. Chain of thought did not help much with small open-source models and sometimes looped; larger models may differ. Prediction and explanation use two calls for modularity, and a single call was not tested. The few-shot examples contain no explanations because there is no reliable ground truth for them."
+   ],
+   "topics": [
+    "Temporal Graphs",
+    "LLM",
+    "Link Prediction"
+   ]
+  },
+  {
+   "id": "yt-5t7r3hXhvLQ",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "四维空间是什么样 | GPT 6.3 Astra 25分钟直出",
+   "url": "https://www.youtube.com/watch?v=5t7r3hXhvLQ",
+   "published": "2026-12-13T05:30:25+00:00",
+   "basis": "transcript",
+   "brief_zh": "标题和简介说，这个视频展示用 GPT 6.3 Astra 在约25分钟内直接生成一段基于 Blender 的四维空间体验视频；但给出的字幕内容与此无关，讲的是邮件主题行写法和一段励志演讲，所以视频的实际内容无法从字幕确认。",
+   "background_zh": "频道 Best Partners TV 在简介里只留了一条提示词：“带我体验一下四维空间，基于Blender做个视频”。标题把它描述为 GPT 6.3 Astra 25分钟直出的结果。",
+   "conclusion_zh": "字幕与标题明显不符，可能是字幕抓取有误或视频本身没有相关口述。要了解四维空间演示的实际内容，只能看视频画面本身，这里无法给出可靠的总结。",
+   "brief_en": "The title and description say the video shows GPT 6.3 Astra producing a Blender-based 4D space experience in about 25 minutes. The transcript is unrelated, covering email subject lines and a motivational talk, so the real content cannot be confirmed.",
+   "background_en": "The channel Best Partners TV left only one prompt in the description: \"Take me through an experience of four-dimensional space and make a video based on Blender.\" The title presents the video as the result, produced directly by GPT 6.3 Astra in 25 minutes.",
+   "conclusion_en": "The transcript clearly does not match the title. The captions may have been captured wrongly, or the video may have no relevant narration. The actual 4D demonstration can only be judged from the video itself, so no reliable summary of it can be given here.",
+   "points_zh": [
+    "标题和简介只能说明视频的设定：用一条中文提示词，让 GPT 6.3 Astra 基于 Blender 制作一段带观众体验四维空间的视频，标题称耗时25分钟、一次直接输出。字幕里没有任何关于四维空间、Blender 或该模型的内容，生成效果、方法和细节都无从得知。",
+    "字幕前半段是一段讲邮件营销的内容：说平均打开率是20%，目标是翻倍；主题行决定收件人是否打开邮件；第一条建议是主题行要短，尽量不超过50个字符。这段话没有讲完五条建议。",
+    "字幕后半段是一段励志演讲，劝人找到自己的热情并投入其中，按自己的标准而不是社会标准定义成功，从今天起每天花一点时间做喜欢的事，结尾转到要思考我们对地球和彼此的影响。这与标题主题没有关联。"
+   ],
+   "points_en": [
+    "The title and description give only the setup. One Chinese prompt asks GPT 6.3 Astra to make a Blender-based video that takes the viewer through 4D space, and the title says it took 25 minutes in a single pass. The transcript has nothing on 4D space, Blender or the model, so the quality of the result and the method are unknown.",
+    "The first part of the transcript is about email marketing. It says the average open rate is 20% and the aim is to double it. It says the subject line decides whether a recipient opens the email. The first tip is to keep subject lines short, under 50 characters if possible. The five tips are not completed.",
+    "The second part of the transcript is a motivational talk. It urges the listener to find a passion and pursue it, to define success by personal standards and to spend a little time on it each day. It ends by turning to the impact people have on the planet and on each other. This has no link to the title."
+   ],
+   "topics": [
+    "GPT",
+    "Blender",
+    "4D visualization"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-14T04:37:51.084067+00:00"
+}
