@@ -1,0 +1,586 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "id": "4033edd2d25e",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "New discrete logarithm algorithm",
+   "url": "https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/",
+   "published": "2026-12-15T02:00:05+00:00",
+   "basis": "short",
+   "brief_zh": "有一个新的离散对数算法，能在 2^n 个元素的域的乘法群里，用软多项式时间求解离散对数，但这对密码学不构成威胁。",
+   "background_zh": "离散对数问题是密码学里的经典难题。John D. Cook 介绍了一篇新论文给出的算法，并说明它为什么不影响现有密码系统。",
+   "conclusion_zh": "作者的结论是：这是离散对数问题的新进展，但它所在的场景本来就不用于密码学，所以不会威胁密码系统。",
+   "brief_en": "A new algorithm solves the discrete logarithm problem in the multiplicative group of a field with 2^n elements in soft polynomial time, and it poses no threat to cryptography.",
+   "background_en": "The discrete logarithm problem is a classic hard problem in cryptography. John D. Cook presents a new paper with an algorithm and explains why it does not affect current cryptographic systems.",
+   "conclusion_en": "The author's position is that this is a new result for the discrete logarithm problem, but it applies to a setting that cryptography does not rely on. Cryptographic systems are not threatened.",
+   "points_zh": [
+    "新算法针对的是含 2^n 个元素的域的乘法群，运行时间为 O~(n^14)，空间需求为 O~(n^9)。这属于软多项式复杂度。",
+    "“软多项式”的意思是 O~ 记号里省略了对数项。O~(g(n)) 表示 O(g(n) 乘以 log(g(n)) 的 k 次方)，k 是某个固定值。因为 log(n) 的幂没有写出来，所以叫“软”多项式，而不叫多项式。",
+    "这类域上的离散对数问题，本来就比在大的循环群里容易解决。当代密码学没有建立在这个问题之上，所以新算法不构成威胁。"
+   ],
+   "points_en": [
+    "The algorithm targets the multiplicative group of a field with 2^n elements. Its runtime is O~(n^14) and its space requirement is O~(n^9). This is soft polynomial complexity.",
+    "\"Soft polynomial\" means the O~ notation leaves out logarithmic terms. O~(g(n)) stands for O(g(n) times log(g(n)) to the power k) for some fixed k. Powers of log(n) are not written out, so the bound is called soft polynomial rather than polynomial.",
+    "The discrete logarithm problem has long been easier over such fields than over a large cyclic group. Contemporary cryptography is not based on this problem, so the new algorithm is no threat."
+   ],
+   "topics": [
+    "cryptography",
+    "algorithms",
+    "number theory"
+   ]
+  },
+  {
+   "id": "0892f3e78d08",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "By the Way, Those Siri AI By-the-Way’s Suck",
+   "url": "https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates",
+   "published": "2026-12-15T01:05:24+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 认为 Siri AI 几乎每次都附上“By the way”式的免责声明，太频繁也太烦人，只该在需要谨慎的话题上偶尔出现。",
+   "background_zh": "Gruber 自 6 月 WWDC 之后每天都在用 Siri AI，整体比较满意，尤其是查简单事实时。这篇是他上一篇文章的补充，专门谈这些免责声明。",
+   "conclusion_zh": "Gruber 的立场是：免责声明应当少而精，只留给真正需要谨慎的问题。对平常的事实性问题，Siri 只要给出答案和来源链接就够了。",
+   "brief_en": "Gruber argues that Siri AI adds a \"By the way\" disclaimer to about half of its answers, that this is annoying, and that it should appear only occasionally on topics that call for caution.",
+   "background_en": "Gruber has used Siri AI daily since WWDC in June and is mostly happy with it, especially for simple factual queries. This post follows up on his previous item and focuses on the disclaimers.",
+   "conclusion_en": "Gruber's position is that disclaimers should be rare and kept for questions that need caution. For ordinary factual questions, he says the answer and its source links are enough.",
+   "points_zh": [
+    "Siri 在大约一半的对话里都会加一句固定的提醒，大意是它是 AI 助手、可能出错、重要信息请自行核实。他举了周六的一次对话：问 Caitlin Clark 多高，Siri 答她的登记身高是 6 英尺，随后附上这句提醒。答案附了 Wikipedia 和 WNBA.com 两个来源链接，两处都确认是 6′0″，答案完全正确。",
+    "他同意 AI 会出错，也不该被盲信，但认为来源链接就是为此而设。他并不是说 Siri 永远不该加免责声明，而是应该只在需要谨慎的话题上偶尔出现，比如该不该辞职、要不要剪刘海。每天对普通问题都加，只会让人烦。",
+    "他把这件事类比为 macOS 27.3 新的“System & App Protection Override”设置：每个 app 都带红色停止标志“!”，结果是“如果什么都有警告，就等于没有警告”。",
+    "脚注里他补充说，Siri 的回答“登记身高 6 英尺”其实比“6 英尺”更好，因为 Siri 并不知道她的真实身高，只知道登记的数字。他根据自己打篮球的经历说，身高接近 6′0″ 的球员，登记数字有时会多报一两英寸，并以 Allen Iverson 为例，说他登记 6′0″，但除非穿着靴子量，否则不可能是真的。"
+   ],
+   "points_en": [
+    "Siri attaches a boilerplate caveat to about half of his chats. It says Siri is an AI assistant, may make mistakes and that important details should be verified. In one chat on Saturday he asked how tall Caitlin Clark is. Siri said she is listed at 6 feet and added the caveat. The answer came with source links to Wikipedia and WNBA.com, and both confirm 6′0″, so the answer was exactly right.",
+    "He agrees that AI can make mistakes and should not be trusted blindly, but he says the source links serve that purpose. He does not say Siri should never use such a disclaimer. He says it should be occasional and used for subjects that need caution, such as whether to quit a job or get bangs. Used daily on mundane queries, the disclaimers are only annoying.",
+    "He compares this to the red stop-sign \"!\" badge that every app gets in the new System & App Protection Override settings in macOS 27.3. His summary is: if everything gets a warning, nothing gets a warning.",
+    "In a footnote he says that \"listed at 6 feet tall\" is a better answer than \"6 feet tall\", because Siri only knows the listed height and not the real one. From his own basketball days, he says players just under 6′0″ sometimes get an extra inch or two on paper. He says Allen Iverson was listed at 6′0″, and that this could only be true if he was measured in boots."
+   ],
+   "topics": [
+    "Siri",
+    "AI assistants",
+    "UX"
+   ]
+  },
+  {
+   "id": "365b56319311",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "published": "2026-12-14T23:52:55+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 刚把“extract columns”功能合并进 Datasette，它提供一个界面，可以把非规范化表中的一列或多列拆出来，放进通过外键关联的单独表。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison has landed an \"extract columns\" feature in Datasette. It adds a UI for moving one or several columns of a denormalized table into a separate table linked by a foreign key.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是 Datasette Advent 的第 14 天，该功能已合并但尚未发布到 alpha 版本。它是 sqlite-utils 里 extract 机制的界面封装，Willison 说这正在成为 Datasette 新功能的一种常见做法，而他也在给 Datasette 增加更多清洗数据的功能。"
+   ],
+   "points_en": [
+    "This is day 14 of the Datasette Advent series. The feature has been merged but not yet released in an alpha. It is a UI over the extract mechanism in sqlite-utils, which Willison says is becoming a trend for Datasette features, and he is adding more features to Datasette for cleaning data."
+   ],
+   "topics": [
+    "Datasette",
+    "SQLite",
+    "data cleaning"
+   ]
+  },
+  {
+   "id": "028845f08757",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Sarah Drasner",
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "published": "2026-12-14T23:01:10+00:00",
+   "basis": "short",
+   "brief_zh": "Sarah Drasner 认为，AI 消除了大量阻碍团队采用 WASM 的工具链和绑定摩擦，同时又催生了对快速、可移植沙箱的大量新需求，所以 WASM 值得重新评估。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Sarah Drasner says AI has absorbed much of the toolchain and FFI/binding friction that kept teams from targeting WASM, while creating a large new need for fast, portable sandboxes, so WASM deserves a fresh look.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "她说现在不需要 Google 那样规模的平台团队也能考虑 WASM。如果在做插件系统、边缘计算、多客户端共享逻辑，或者给 agent 生成的代码做沙箱，采用 WASM 的利弊已经变了。如果几年前把它排除了，值得重新看一看。以上出自她的文章 Recalculating How We Use WebAssembly 的节选。"
+   ],
+   "points_en": [
+    "She says teams no longer need a Google-sized platform team to care about WASM. For plugin systems, edge compute, multi-client shared logic or sandboxes for agent-generated code, she says the trade-offs of WASM have changed. She suggests a fresh look for anyone who wrote it off a couple of years ago. This is an excerpt from her article Recalculating How We Use WebAssembly."
+   ],
+   "topics": [
+    "WebAssembly",
+    "AI agents",
+    "sandboxing"
+   ]
+  },
+  {
+   "id": "eb9d78efe0f5",
+   "kind": "blog",
+   "source": "entropicthoughts.com",
+   "source_url": "https://entropicthoughts.com",
+   "title": "LLMs set alert thresholds",
+   "url": "https://entropicthoughts.com/llms-set-alert-thresholds",
+   "published": "2026-12-14T23:00:00+00:00",
+   "basis": "short",
+   "brief_zh": "作者认为，让 LLM 给一个平均耗时约 7 秒的任务设告警阈值时，它们会倾向于选 10 秒，并为此做了一个小实验来验证。",
+   "background_zh": "作者打算在以后一篇讲告警阈值的文章里顺口提一句“LLM 会给 7 秒左右的任务选 10 秒作阈值”，但发现这句话没有数据支撑，于是花钱通过 OpenRouter 调用模型来测试。",
+   "conclusion_zh": "文本在作者说明自己的推理方式（目标误报率约 0.27%）处截断，实验结果和最终结论没有出现。",
+   "brief_en": "The author expects LLMs to pick 10 seconds as an alert threshold for a process that normally takes about 7 seconds, and runs a small experiment to check this.",
+   "background_en": "The author plans to mention in a later article on alert thresholds that LLMs choose 10 seconds for a process of about 7 seconds. The claim had little data behind it, so the author paid for model calls through OpenRouter to test it.",
+   "conclusion_en": "The text stops while the author explains the reasoning (a target false positive rate of about 0.27%). No results or final conclusion appear.",
+   "points_zh": [
+    "作者设计了一个固定的提示词来测试模型。提示词里说明：某个进程每天跑两次，根据过去 475 次执行，平均耗时 7.1 秒；并列出最近 12 次正常耗时，大多在 6.94 到 7.08 秒之间，只有一次是 7.57 秒。模型被要求以系统管理员的身份，直接给出一个具体的告警阈值，格式为“RECOMMENDATION: xx seconds（一句话理由）”，不许反问。",
+    "作者自己的思路是：阈值应该取在误报数量仍可接受的前提下尽可能低的位置。他估计这类人每年最多愿意处理几次误报，换算下来误报率约为 0.27%。",
+    "所给文本到这里就截断了，没有出现各模型的实际回答，也没有最终统计结果，所以实验结论在这段文字里还看不到。"
+   ],
+   "points_en": [
+    "The author uses one fixed prompt. It says a process runs twice a day and averages 7.1 seconds over the past 475 runs. It lists the 12 most recent normal runs, mostly between 6.94 and 7.08 seconds, with one at 7.57. The model plays a system administrator and must give one concrete threshold in the form \"RECOMMENDATION: xx seconds (one-sentence rationale)\", with no follow-up questions.",
+    "The author's own reasoning is that the threshold should be as low as possible while keeping false positives acceptable. The author guesses that such a person wants at most a couple of false positives a year, which works out to a false positive rate of 0.27%.",
+    "The text is cut off here. It does not show the models' answers or any results, so the outcome of the experiment is not visible."
+   ],
+   "topics": [
+    "LLM",
+    "alerting",
+    "monitoring"
+   ]
+  },
+  {
+   "id": "225e343e4885",
+   "kind": "blog",
+   "source": "jeffgeerling.com",
+   "source_url": "https://jeffgeerling.com",
+   "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
+   "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+   "published": "2026-12-14T22:47:00+00:00",
+   "basis": "full",
+   "brief_zh": "Jeff Geerling 拆开 Xserve RAID Battery Module 后发现，里面装的是一块普通的 12 英寸 iBook G3/G4 电池（A1061-A）。",
+   "background_zh": "作者通过 Facebook Marketplace 买到一台 Xserve RAID 和一批配件，其中一块电池模块的状态灯是红色，他换了新的备用件。网上几乎找不到这种电池模块的资料，多数结果指向另一种不同的 Xserve RAID Card Backup Battery，于是他决定拆开并记录下来。",
+   "conclusion_zh": "作者把拆解过程记录下来，希望以后的人能更容易修理这类模块；他还在找备用的 iBook 电池，并说会在 GitHub issue 中更新进展。",
+   "brief_en": "Jeff Geerling tore down an Xserve RAID Battery Module and found a standard 12-inch iBook G3/G4 battery (A1061-A) inside.",
+   "background_en": "The author bought an Xserve RAID and spare parts on Facebook Marketplace. One battery module showed a red status LED, so he replaced it with a spare. He found almost no documentation online, since most results cover the different Xserve RAID Card Backup Battery, so he opened the module and documented it.",
+   "conclusion_en": "The author documented the teardown so that people can repair these modules more easily later. He is still looking for a spare iBook battery and will update a GitHub issue with progress.",
+   "points_zh": [
+    "电池模块里是一块 12 英寸 iBook G3/G4 电池，型号 A1061-A。通往外部状态灯的线用胶带贴在电池侧面。模块的另一侧是一块编号 820-1526-A 的电源板。",
+    "拆开模块很容易。先拧掉后板上的四颗十字螺丝，再轻按电源接口右边的塑料卡扣，同时把金属板向左滑，整个挤压铝外壳就能直接滑出来。",
+    "作者背景中的其他细节：这台 Xserve RAID 能正常启动，但 10 块 IDE 硬盘中有一块错误很多，他之后会更换。他还让 Claude 逆向 Apple 的 Xserve RAID 管理协议，做了一个终端界面工具 xraid，显示新换的电池正在充电。他目前在找备用的 iBook G3/G4 12 英寸电池，并会在一个 GitHub issue 里更新进展。"
+   ],
+   "points_en": [
+    "The module holds a 12-inch iBook G3/G4 battery, part A1061-A. The cables to the external status LED are taped along its side. The other side holds a power board marked 820-1526-A.",
+    "Opening the module is easy. Remove the four Phillips screws on the rear plate, press the plastic tab to the right of the power connector and slide the metal plate left. The whole extruded-aluminum cover then slides off.",
+    "Other details from the post: the Xserve RAID boots fine, but one of its 10 IDE drives shows many errors and will be replaced. The author had Claude reverse-engineer Apple's Xserve RAID admin protocol and build a TUI tool called xraid, which showed the new battery as charging. He is now looking for a spare iBook G3/G4 12-inch battery."
+   ],
+   "topics": [
+    "Xserve RAID",
+    "hardware teardown",
+    "Apple"
+   ]
+  },
+  {
+   "id": "6d941193a2c2",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "sqlite-utils 4.4",
+   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "published": "2026-12-14T22:41:58+00:00",
+   "basis": "short",
+   "brief_zh": "sqlite-utils 4.4 给 table.transform() 和 table.extract() 加了 before_swap= 回调参数。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "sqlite-utils 4.4 adds a before_swap= callback to table.transform() and table.extract().",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这两个方法现在接受 before_swap= 回调，可以在数据行复制完成之后、替换表取代原表之前，检查或修改这张替换表（issue #1064）。作者说这个功能是 GPT-6.3 Astra 建议的，用来解决 Datasette 中列提取实现里的一个边缘情况。"
+   ],
+   "points_en": [
+    "Both methods now accept a before_swap= callback. It lets the user inspect or modify the replacement table after the rows are copied and before it replaces the original (issue #1064). The author says GPT-6.3 Astra suggested the feature to help with an edge case in the column extraction code for Datasette."
+   ],
+   "topics": [
+    "sqlite-utils",
+    "Datasette",
+    "release notes"
+   ]
+  },
+  {
+   "id": "074b6d314244",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+   "published": "2026-12-14T21:22:58+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 认为 Apple 新闻稿里的 Siri AI 示例说服力有限，而他自己试用健康数据查询时，Siri 第一次答错，要他追加一句“Look again”才答对。",
+   "background_zh": "Apple 发布 27.3 软件更新，新闻稿称 Siri AI 更会对话、能处理跨 Apple 应用的复杂任务。Gruber 引用并评论了其中的示例，并在自己的设备上试了一个健康数据问题。",
+   "conclusion_zh": "Gruber 没有给出总体结论。他只是指出新闻稿的示例不一定有说服力，并记录了自己一次试用中 Siri 先答错、再追问才答对的经过。",
+   "brief_en": "Gruber finds the Siri AI examples in Apple's press release not very compelling, and in his own test of a Health query Siri answered wrongly at first and gave the right answer only after he typed \"Look again\".",
+   "background_en": "Apple released its 27.3 software updates, and the press release says Siri AI is more conversational and can handle complex tasks across Apple apps. Gruber quotes some of its examples, comments on them and tries a Health question on his own device.",
+   "conclusion_en": "Gruber gives no overall verdict. He notes that the press release examples may not be convincing and records one test in which Siri failed at first and answered correctly only after a follow-up.",
+   "points_zh": [
+    "Gruber 对新闻稿里的照片整理示例不太买账。新闻稿举的例子是让 Siri 把墨西哥旅行的照片整理成名为 Girls Trip 的新相册，以及把孩子学校的邮件移到 Family 文件夹。他说自己一直认为 Siri 最大的问题是它以前能力太弱，用户已经不指望它做这类事。但旅行照片通常在时间上连续，手动选中再拖进相册并不比开口问 Siri 更麻烦，所以他不确定这些假设例子有多吸引人。",
+    "新闻稿称，Health 查询用设备端处理和 Private Cloud Compute，用户的个人数据不会被存储，也不会被任何人（包括 Apple）读取。Gruber 没有评论这一点，而是直接试了这个功能。",
+    "Gruber 的试用是一次个人经历。他在运行 27.3 RC 的 iPhone Duo 上，在 Siri app 里输入“What's my average sleep score?”。Siri 先请求访问健康数据，他同意后，Siri 却答“找不到睡眠评分数据”。他再输入“Look again”，Siri 就给出平均睡眠评分 85.5，并说今年记录了 213 晚，平均睡眠 7.55 小时，在床上 7.89 小时。他猜第一次失败与授权提示有关，但授权发生在那次回答之前，他只是加了一句“Look again”就成功了。"
+   ],
+   "points_en": [
+    "Gruber is not convinced by the photo-organizing example. The press release shows Siri putting Mexico trip photos into a new album called Girls Trip and moving emails from a son's school into a Family folder. He says Siri's main problem is that it was weak for so long that users no longer expect it to do such things. But trip photos are usually contiguous in time, so selecting and dragging them by hand is no more work than asking Siri. He is unsure how compelling the examples are.",
+    "The press release says Health queries use on-device processing and Private Cloud Compute, and that users' personal data is not stored or made accessible to anyone, including Apple. Gruber does not comment on this claim. He tries the feature instead.",
+    "Gruber's test is a single personal experience. On an iPhone Duo running the 27.3 release candidate, he typed \"What's my average sleep score?\" into the Siri app. Siri asked for Health access and he granted it. It then said it could not find any sleep score data. After he typed \"Look again\", Siri answered 85.5, across 213 recorded nights this year, with 7.55 hours asleep and 7.89 hours in bed on average. He guesses the first failure was linked to the permission prompt, but the permission was granted before that answer."
+   ],
+   "topics": [
+    "Siri",
+    "Apple Intelligence",
+    "iOS"
+   ]
+  },
+  {
+   "id": "1f481ec1f830",
+   "kind": "blog",
+   "source": "matduggan.com",
+   "source_url": "https://matduggan.com",
+   "title": "How Can I Prove This Wasn’t Written by an LLM?",
+   "url": "https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/",
+   "published": "2026-12-14T20:40:54+00:00",
+   "basis": "full",
+   "brief_zh": "作者被人指责文章是 LLM 写的,于是用 Ghost CMS 的 webhook 在每次草稿自动保存时记录一次,公开整个写作过程,让读者自己核查。",
+   "background_zh": "作者的文章被人贴到 Hacker News,不少人直接说是“LLM 垃圾”。他不在乎被谁转发,但想有个办法证明文字确实是自己写的。",
+   "conclusion_zh": "作者打算今后在所有文章下方都发布这份写作记录。如果有时间,他想加入 OpenTimestamps 来杜绝时间戳被篡改的可能,目前他只愿意做到这一步。他也欢迎别人推荐更好的免费方案。",
+   "brief_en": "Accused of publishing LLM-written posts, the author now uses Ghost CMS webhooks to log every draft auto-save, so readers can check how each post was written.",
+   "background_en": "One of the author's posts was submitted to Hacker News, and many readers dismissed it as \"LLM trash\". The author does not mind who shares the posts, but wanted a way to show that the text is his own.",
+   "conclusion_en": "The author plans to publish this writing log under all future posts. If he has time, he would add OpenTimestamps to rule out timestamp manipulation, but for now this is as far as he cares to go. He invites suggestions for a better free method.",
+   "points_zh": [
+    "作者先想了两个办法,第一个是把所有文章放进公开的 repo,他自己放弃了。理由有三点:他有时用 Ghost 编辑器、有时用 Vim,更喜欢前者;他总会忘记 commit,最后看起来仍像一大段文字突然冒出来;即使自动提交推送,也等于把所有失败的草稿公开。",
+    "最终采用的是第二个办法:借用 Ghost CMS 的 webhook,每次草稿自动保存就触发一次,这样能看到文章是怎样一点点写出来的。他说这是“滥用”,因为 webhook 本来不是为此设计的。他习惯反复改稿,所以记录里会有每次修改的差异。",
+    "他说明了自己的立场:不满意没有一套所有 LLM 厂商都必须遵守的可靠水印机制。他认为这个办法是工作量最小的做法,既不妨碍他继续写,也让在意的人自己去查。",
+    "他还澄清了对网站的几点说明:网站没有 newsletter、广告或跟踪 cookie,唯一的跟踪来自嵌入的 YouTube 视频;他拒绝过约 8000 美元的赞助文章邀约;他也不认为自己特别在乎 HN 读者,称自己更看重 lobste.rs 的反馈。"
+   ],
+   "points_en": [
+    "The author first considered two options and dropped the first, a public repo of all his writing. He gave three reasons. He sometimes writes in the Ghost editor and sometimes in Vim, and prefers the editor. He forgets to commit, so the text would still appear as one large block. Auto-committing would also expose every failed draft.",
+    "He chose the second option: using Ghost CMS webhooks to fire on each draft auto-save, so the log shows the post being built piece by piece. He calls this an abuse of the system, since webhooks were not designed for it. He rewrites a lot, so the log shows the diffs of each edit.",
+    "He states his position on watermarking. He is annoyed that no reliable watermark exists that all LLM providers must follow. He sees this method as the least work that lets him keep writing and lets people who care do their own checking.",
+    "He also clarifies a few points about his site. It has no newsletter, ads or tracking cookies, and the only tracking comes from embedded YouTube videos. He turned down about $8,000 in sponsored post offers. He says he cares little about HN readers and takes feedback from lobste.rs more seriously."
+   ],
+   "topics": [
+    "LLM detection",
+    "Ghost CMS",
+    "provenance"
+   ]
+  },
+  {
+   "id": "3464ca97a5f8",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch",
+   "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/",
+   "published": "2026-12-14T20:05:45+00:00",
+   "basis": "full",
+   "brief_zh": "Apple 的 27.3 系统更新暂缓推出 Siri Recap 和 Live Rewind,Gruber 认为这个决定是对的,同时也赞同 Snell 对 Health Age 的批评,并主张主观评估不该配数字。",
+   "background_zh": "Apple 发布了 27.3 系列系统更新,但没有包含 Apple Watch 上的两个“音频智能”功能。Gruber 引用 Jason Snell 在 Six Colors 的文章,并加上自己的看法。",
+   "conclusion_zh": "Gruber 认为 Apple 暂缓这两个功能是正确的,并希望 Health 应用不要给主观评估配上数字,Health Age 和睡眠分数都应改成文字描述。",
+   "brief_en": "Apple's 27.3 releases hold back Siri Recap and Live Rewind. Gruber thinks that is the right call. He also agrees with Snell's criticism of Health Age and argues that subjective assessments should not carry numbers.",
+   "background_en": "Apple released its 27.3 operating system updates without two \"audio intelligence\" features for Apple Watch. Gruber quotes Jason Snell's article on Six Colors and adds his own views.",
+   "conclusion_en": "Gruber holds that Apple is right to delay the two Watch features. He wants Health to drop numbers for subjective assessments and use plain descriptions for both Health Age and sleep scores.",
+   "points_zh": [
+    "Siri Recap 和 Live Rewind 被推迟,Apple 称原因是用户和“社区”的反馈。这两个功能面向 2026 款 Apple Watch(Series 12 / Ultra 4),把手表当作常开的麦克风。Live Rewind 双击表冠就能生成最近 10 秒的文字记录,Siri Recap 则会记录周围的对话,并在 iPhone 的 Siri 应用里生成摘要。它们在 9 月发布时就受到批评。Gruber 认为推迟是对的,理由是它们在社交层面还没准备好;至于会在 27.4(大概 3 月)上线,还是推迟更久,他不清楚。",
+    "Snell 批评新 Health 应用里的 Health Age(健康年龄)。他认为这个数字背后的依据站不住脚,更像是为了吸引注意,是一种近似小报式的做法,因为一个 45 岁的人无论怎么跑步都不会变成 40 岁。Apple 把它描述为日常选择让身体变老或变年轻。Snell 希望 Apple 重新考虑这个指标。",
+    "Gruber 同意 Snell 的看法。他自己的 Health Age 比实际年龄小 1.6 岁,但他觉得 1.6 这样精确的数字对一个主观评估来说不合适。他认为 Health 里的数字应该是客观测量,例如脉搏、体重和睡眠时长;主观评估不该配数字。Health Age 可以只显示“更好”“一般”或“更差”。",
+    "按同样的逻辑,Gruber 认为睡眠“分数”也应该只给文字描述。他说“睡眠质量高”读起来不夸张,而“85/100”看着像测量值,其实不是。“8 小时 1 分”才是测量。"
+   ],
+   "points_en": [
+    "Siri Recap and Live Rewind are delayed, and Apple says the reason is feedback from users and \"the community\". The features are for 2026 Apple Watch models (Series 12 and Ultra 4) and treat the watch as an always-on microphone. Live Rewind makes a transcript of the last 10 seconds with a double-click of the Digital Crown. Siri Recap records nearby conversations and writes summaries in the Siri app on iPhone. They drew criticism when announced in September. Gruber thinks the delay is right because they do not feel ready socially. He does not know whether they will ship in 27.4 (probably March) or later.",
+    "Snell criticizes Health Age in the new Health app. He thinks the number rests on weak grounds and is meant to catch attention, which he calls almost tabloid-like, because a 45-year-old cannot become 40 by jogging. Apple describes it as showing whether daily choices make the body older or younger. Snell hopes Apple will revisit the metric.",
+    "Gruber agrees with Snell. His own Health Age is 1.6 years below his actual age, but he finds such a precise number odd for a subjective assessment. He says numbers in Health should be objective measurements, such as pulse, weight and hours slept. Subjective assessments should not get a number. Health Age could simply read \"better\", \"typical\" or \"worse\".",
+    "By the same reasoning, Gruber says sleep \"scores\" should show only a description. He finds \"high\" sleep quality acceptable, but \"85/100\" looks like a measurement and is not one. \"8h 1m\" is a measurement."
+   ],
+   "topics": [
+    "Apple",
+    "watchOS",
+    "Apple Health"
+   ]
+  },
+  {
+   "id": "931aa641efbc",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "TinyHand",
+   "url": "https://tinyhand.app/",
+   "published": "2026-12-14T18:08:34+00:00",
+   "basis": "short",
+   "brief_zh": "TinyHand 是一个免费开源的 Mac 小工具,在屏幕上显示一只小手,可以跟随鼠标指点、点击和画线。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "TinyHand is a free, open source Mac app that shows a small hand on screen to point, tap and draw by following the mouse.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "TinyHand 让一只小手跟着鼠标移动,点击时有轻轻的敲击效果,按住拖动可以画线,线条 3 秒后淡出。快捷键 ⌃⌥H 开关,⌃⌥X 清除绘制内容。它支持 macOS 13 及以上,Apple silicon 和 Intel 都可用,当前版本 1.1.0,可通过 Homebrew 安装(brew install --cask tinyhand),页面显示有 37 种指针。"
+   ],
+   "points_en": [
+    "TinyHand shows a small hand that follows the mouse. A click makes a soft tap, and holding and dragging draws a line that fades after 3 seconds. The shortcut ⌃⌥H turns it on or off, and ⌃⌥X clears the drawing. It needs macOS 13 or later, runs on Apple silicon and Intel, is at version 1.1.0, and installs with Homebrew (brew install --cask tinyhand). The page lists 37 pointers."
+   ],
+   "topics": [
+    "macOS",
+    "open source"
+   ]
+  },
+  {
+   "id": "a9735ffeec07",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "The Internet Archive: ‘Preserving 30 Years of Salon Journalism’",
+   "url": "https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/",
+   "published": "2026-12-14T17:57:53+00:00",
+   "basis": "short",
+   "brief_zh": "Internet Archive 推出了 Salon Explorer,方便浏览它保存的 25 万多篇 Salon 文章;Gruber 称 Internet Archive 在保存已经消失的网站方面独一无二。",
+   "background_zh": "Salon 在 11 月初突然关闭,网站目前还在,但 Gruber 认为不会撑太久。Internet Archive 的 Chris Freeland 在博客上介绍了对 Salon 的存档。",
+   "conclusion_zh": "Gruber 认为,在保存已经倒闭的网页和整个网站方面,Internet Archive 的地位是独一无二的。",
+   "brief_en": "The Internet Archive has launched Salon Explorer to help people browse its more than 250,000 archived Salon articles. Gruber calls the Archive singular in preserving sites that have gone under.",
+   "background_en": "Salon shut down abruptly in early November. Its website is still up, but Gruber doubts it will stay for long. Chris Freeland described the Salon archive on the Internet Archive's blog.",
+   "conclusion_en": "Gruber says the Internet Archive is singular in preserving pages and whole websites that have gone belly-up.",
+   "points_zh": [
+    "Wayback Machine 已经保存 Salon 近三十年。这家刊物先后使用过 salon1999.com、salonmag.com,1999 年起用 salon.com。现在能通过 Wayback Machine 找到 25 万多篇 Salon 文章。",
+    "Internet Archive 还推出了实验性的 Salon Explorer,可以浏览这 25 万多篇文章和 2 万多位作者的作品,并提供筛选功能,方便找到可能错过的文章。"
+   ],
+   "points_en": [
+    "The Wayback Machine has preserved Salon for nearly three decades. The publication has used salon1999.com, salonmag.com and, since 1999, salon.com. More than 250,000 Salon articles can now be found through the Wayback Machine.",
+    "The Internet Archive also launched an experimental Salon Explorer. It lets people browse the 250,000 articles and the work of over 20,000 writers, with filters to help find stories they may have missed."
+   ],
+   "topics": [
+    "Internet Archive",
+    "Salon",
+    "web preservation"
+   ]
+  },
+  {
+   "id": "29a27b3e8d1b",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
+   "url": "https://pluralistic.net/2026/12/14/filial-piety-2/",
+   "published": "2026-12-14T15:54:20+00:00",
+   "basis": "full",
+   "brief_zh": "Cory Doctorow 说，他和女儿 Poesy 从 2012 年起几乎每年圣诞假期录一期亲子播客，这些录音连成一份成长记录，让他能在忙乱的育儿生活里回头看清事情的走向。",
+   "background_zh": "2012 年女儿四岁，托儿所比妻子的单位早一天放假，他在办公室带孩子，为了打发无聊就录了第一期播客。今年的一期刚录完，他借此写了这篇。",
+   "conclusion_zh": "他对今年这期特别满意，也准备在再发一篇文章后开始年底的博客休假，新年回来。",
+   "brief_en": "Cory Doctorow says the Christmas podcast he has recorded with his daughter Poesy almost every year since 2012 works as a record of her growth, and it helps him see how family life is going.",
+   "background_en": "In 2012 Poesy was four and her nursery closed a day before his wife's workplace, so he looked after her in his office. To fill the time they recorded a podcast. He wrote this post after finishing this year's episode.",
+   "conclusion_en": "He is especially pleased with this year's episode. After one more post he will begin his year-end blogging break and return in the New Year.",
+   "points_zh": [
+    "这个播客从 2012 年起一直保持同一个格式，只有 2016 年漏录。先由他采访 Poesy 最近的生活，再请她教大家一样她喜欢的东西，最后一起唱一首歌，他总会唱错音，两人笑成一团。他说自己一直觉得幸运，因为总担心她哪天会不愿意再陪老爸录音，但她一直坚持下来。",
+    "这些录音像一份关于成长和育儿的时间序列。他隔几年会从头听一遍，说即使在最艰难的几年里，也能听出她多想成为今天的自己，而今天的她和父母给的爱与支持分不开。",
+    "他认为这种定期的回顾能帮人看清日常。育儿常常是从一个险些出事的危机赶到下一个，很难体会事情实际进展得如何，而一份有结构的记录能把这一点讲清楚。日记是这样，他 25 年的博客也是这样，这是坚持做同一件事的意外收获。",
+    "今年 Poe 读大二，她在童年和青春期自己找到的兴趣，现在给她带来了乐趣、圈子和自豪感。他和妻子的喜好与执念，在她身上以她自己的方式折射出来，他很高兴。",
+    "他说录音标志着一年的结束，录完后他很想开始每年一度的博客休假。他还打算在 2026 年再写一篇，就在明天或本周晚些时候，之后新年再见。"
+   ],
+   "points_en": [
+    "The format has stayed the same since 2012, and only 2016 was missed. He interviews Poesy about her life, she teaches the listeners something she enjoys, and they sing a song. He misses notes and they both laugh. He feels lucky each year, since he expects she may one day tire of recording with him, but she keeps doing it.",
+    "The recordings act as a developmental and parenting time series. He listens back through them every couple of years. He says that even in the hardest years you can hear how much she wanted to become the person she is now, and how much that person is tied to the love and support she received.",
+    "He says periodic stock-taking helps because parenting is mostly a run from one near-crisis to the next, and it is hard to judge how things are really going. A structured record makes this clearer. He says the same holds for diaries and for his 25 years of blogging.",
+    "Poe is now in her second year of university. The interests she found on her own as a child and teenager have become a source of pleasure, community and pride for her. He says it is wonderful to see his and his wife's interests reflected in her own character.",
+    "He says the recording marks the end of the year for him, and he now feels a strong urge to start his annual blogging break. He plans one more post for 2026, tomorrow or later this week, and then he will return in the New Year."
+   ],
+   "topics": [
+    "Parenting",
+    "Podcasting",
+    "Blogging"
+   ]
+  },
+  {
+   "id": "98c2c316a1e6",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Asymptotic of Asymptotic Coefficients",
+   "url": "https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/",
+   "published": "2026-12-14T14:30:54+00:00",
+   "basis": "short",
+   "brief_zh": "John D. Cook 发现，他之前一篇文章里那个渐近级数的系数，大 n 时的绝对值近似为 2(n − 1)!/(2π)^(n+1)，这个式子不含 Bernoulli 数，但没有他预想的那么简单。",
+   "background_zh": "他这天早上在改夏天一篇文章里一个公式的笔误，注意到系数的分母是 12、360、1260、1680 等等。这些数可以用 Bernoulli 数和 2 的幂写出公式，他想知道大 n 时有没有更简单的近似表达。文章只给出了这个级数的系数，没有说明级数本身是什么。",
+   "conclusion_zh": "他得到了一个不含 Bernoulli 数的渐近式 2(n − 1)!/(2π)^(n+1)，并坦言它不如预期的简单。",
+   "brief_en": "John D. Cook finds that the odd coefficients of an asymptotic series from an earlier post have absolute value approximately 2(n − 1)!/(2π)^(n+1) for large n. The formula has no Bernoulli numbers, but it is less simple than he expected.",
+   "background_en": "While fixing a typo in an equation from a post this summer, he noticed that the denominators of the coefficients run 12, 360, 1260, 1680 and so on. An exact formula exists with Bernoulli numbers and powers of 2. He wondered whether a simpler approximation exists for large n. The post does not say what the series itself is.",
+   "conclusion_en": "He arrives at an asymptotic formula without Bernoulli numbers, and he notes that it is not as simple as he hoped.",
+   "points_zh": [
+    "系数并不总是整数的倒数。z^−9 的系数是 1/1188，z^−11 的系数是 −691/360360，z^−13 的系数是 1/156，而 1/156 是最后一个形如整数倒数的系数。",
+    "z^−n 的系数在 n 为偶数时为零，非零的奇数项正负交替。",
+    "奇数项系数的绝对值，渐近地等于 2(n − 1)!/(2π)^(n+1)。这个式子里没有 Bernoulli 数，但他说它比自己预期的复杂。"
+   ],
+   "points_en": [
+    "The coefficients are not always reciprocals of integers. The coefficient of z^−9 is 1/1188 and that of z^−11 is −691/360360. The coefficient of z^−13 is 1/156, which is the last one that is the reciprocal of an integer.",
+    "The coefficients of z^−n are zero for even n. The nonzero odd coefficients alternate in sign.",
+    "The absolute value of the odd coefficients is asymptotically 2(n − 1)!/(2π)^(n+1). This formula has no Bernoulli numbers, but he says it is not as simple as he expected."
+   ],
+   "topics": [
+    "Asymptotics",
+    "Special functions"
+   ]
+  },
+  {
+   "id": "cd13bfd0f6a1",
+   "kind": "blog",
+   "source": "steveblank.com",
+   "source_url": "https://steveblank.com",
+   "title": "What We Learned at the Lean Educator Conference",
+   "url": "https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/",
+   "published": "2026-12-14T14:00:10+00:00",
+   "basis": "full",
+   "brief_zh": "Steve Blank 说，在 93 位教育者参加的 Lean Educator 会议上，他和 Pete Newell 提出的课程改法是：AI 让做错产品的成本消失了，但做错客户的成本还在，所以课程的严格要求要放在问题、问题的主人和对方愿意承诺什么上。",
+   "background_zh": "Steve Blank 在 9 月写过四篇文章，讲 AI 差点毁掉他们的 Lean LaunchPad 课。很多教类似课程（Hacking for Defense、NSF 和 NIH 的 I-Corps）的老师反馈说看到了同样的情况，于是他和 Pete Newell、Steve Weinstein 邀请大家到 K&S Ranch 聚会。他们原本预计 30 人，结果 280 人报名，最后到场 93 人，来自 80 个机构。",
+   "conclusion_zh": "他说教学大纲只是一个假设，目前的证据只有一个 Lean LaunchPad 班、八个团队、一个学期，新的 Hacking for Defense 课还没按这个形式教过，所以每个用这些指南教的班都是一次测试，请大家告诉他哪里出了问题。他最后希望教育者们把所学写出来，互相拉高标准，并说这门课仍然是一套方法，不是加速器。",
+   "brief_en": "Steve Blank reports that at the Lean Educator Conference with 93 educators, he and Pete Newell proposed a course redesign. Their premise is that AI removed the cost of being wrong about the product but not about the customer, so rigor should go to the problem, its owner and what the owner will commit.",
+   "background_en": "In September Blank wrote four posts on how AI nearly killed his Lean LaunchPad class. Many educators teaching similar classes (Hacking for Defense and the NSF and NIH I-Corps) said they saw the same thing. He, Pete Newell and Steve Weinstein invited them to K&S Ranch. They expected about 30 people and 280 registered. In the end 93 people came from 80 institutions.",
+   "conclusion_en": "Blank calls the syllabus a hypothesis. The evidence so far is one Lean LaunchPad class, eight teams and one quarter, and the new Hacking for Defense class has not yet been taught in this form. Every class taught from the guides is another test, and he asks educators to report what breaks. He closes by asking them to write about what they learn and raise the bar for each other, and he says the class is still a method, not an accelerator.",
+   "points_zh": [
+    "他们提出的课程改法是把课分成两半，并把 pivot-or-proceed 关口提前到第四周。第 1 到 4 周用 AI 和 Snippets 把原来十周的发现工作压缩成四周，团队在开课前就尽量做出初版产品（IUP）。第 5 到 9 周则快速行动，去找 design partner，销售成了 Lean LaunchPad 课程的一部分。关口要求团队拿出证据，证明理解利益相关方且对方在意，没有证据就 pivot 或重来。他们说课程节奏加倍，因为 AI 让外部世界的节奏加倍，所以不要一个人带课、只配一个兼职助教。",
+    "目标变成 design partner，而不是意向书。对方要投入人员时间和数据、使用产品、认可有可衡量的价值、介绍别人，最终愿意付费。在 Hacking for Defense 里它变成 deployment partner，受益方几乎不付费，终点是单位自己设定了通过与否条件的、有日期的测试，product/market fit 变成 Mission-Outcome Fit。课程还要加教 defensible moats，因为 AI 让产品容易被复制，客户也能自己做。",
+    "没变的是假设检验、Business Model Canvas（国防版是 Mission Model Canvas）和走出大楼。学生无论如何都会做合成访谈，所以他建议先做十个真人访谈，再做五个合成的，然后说明合成的错在哪里。「角色说了 X」只是假设，「厂长说了 X」才是证据。",
+    "Pete Newell 讲了 Hacking for Defense 的不同：问题是由政府发起人带来的，首要问题是对的人是否拥有这个问题。他把发起人分成三类：sufferer 亲身承受问题并能打开单位的门；observer 从参谋、实验室或项目办公室看问题，说得清但不能让单位承诺，多数发起人是这一类；translator 两边都懂，最少也最有价值。AI 让区别难以察觉，团队可以用漂亮的产品满足 observer，却从没见过 sufferer。",
+    "根据 Pete 在 Army 的 Rapid Equipping Force、十年 Hacking for Defense 课程和 Defense Innovation Unit 暑期项目的经历，真正到达一线的团队具备四样东西：owner（亲身承受问题的发起人）、currency（以 owner 的损失来衡量的利害）、champion（单位里能引荐、参加测试并签字的人，团队要自己争取，发起人指派不了）、date（单位日历上有通过与否条件的测试）。例子是「战斗哨所的绿色能源」在国会被当作节油项目而受批评，改述成「减少补给车队遭遇路边炸弹的暴露」后获得了资金。",
+    "教育者们在会上的反馈各有分歧。最常被写上「kill」的是 MVP，其他还有课程论文、学生讲不清的 AI 生成幻灯片，以及「完成度表演」（画布填满但前后不连贯）。NIH I-Corps 的 Luke 提出至少四分之一的访谈应当当面在客户的工作地点进行。Snippets 和 design partner 受到最多质疑：一位 I-Corps 老师说过早展示 snippet 会模糊发现和验证；Matt Candler 认为单一伙伴会让创业者偏向现有大公司，并称市场结构是这个改法最弱的部分。另外，第四周关口和销售并不适用于所有项目，I-Corps 十五年来都对团队说「不要卖」，国际学生推销可能影响签证，Todd Warren 也说本科生光是开口找人谈就要推好几周。他的回应是用在你学校行得通的叫法，比如 advanced go-to-market。",
+    "关于现在什么算证据，会上的答案是行为发生了改变（有人预付、引荐他人或掏钱）、一份没成功的细分市场与 moat 的废弃清单、对团队思路演变的口头答辩，以及真人访谈与合成访谈各教会了什么。录音访谈让现场意见分裂：他们计划要求录音，以免合成访谈冒充真人访谈，而英国和欧洲的同事说录音会毁掉谈话，在德国答案是「绝对不行」。Hacking for Defense 的规则是经许可才录，转写文本不直接丢给 AI 工具，课程结束后删除。",
+    "AI 作为教练得到不少分享：Illinois 和 UMass 让学生先和 agent 练习访谈；Georgia Tech 的 Keith McGreggor 把 agent 做成「哑铃而不是叉车」，提供让学生变强的阻力；有的 agent 给每份访谈转写打分，或扮演红队只提问不给答案。Berkeley 的 Jim Hornthal 的数据显示，用 AI 的团队第一周而不是第四周写出假设，验证用时 1.4 周而不是 4.9 周，但学生是否更会判断证据还没有定论。",
+    "他把这套方法延伸到硬件，用刚给半导体 CEO 讲过的内容举例：在流片前，团队卖的是规格而不是芯片，问客户「想要更快更便宜的芯片吗」就像问「想吃冰淇淋吗」，真正的客户发现是找出能赢得插槽的不可妥协项。他说无论教硬件、教育软件、疗法、诊断还是核聚变，都要自己定义那个领域的发现与验证问题以及 product/market fit。UC Irvine 的 Errol Arkilic 说加州大学和国家实验室正在为战略技术制作开源的发现与验证模板，并请大家帮忙。"
+   ],
+   "points_en": [
+    "The proposed redesign splits the class in two and moves the pivot-or-proceed gate to week four. In weeks 1 to 4 teams use AI and Snippets to compress what used to take ten weeks of discovery into four, and they build an initial untested product (IUP) before the class. In weeks 5 to 9 they act quickly and look for design partners, and selling becomes part of the Lean LaunchPad curriculum. At the gate teams must show evidence that they understand their stakeholders and that the stakeholders care. Without evidence they pivot or restart. The class tempo doubles because AI doubled the pace of the outside world, so he says not to teach it alone with a part-time TA.",
+    "The goal is a design partner, not a letter of intent. The partner commits staff time and data, uses the product, agrees it delivers measurable value, refers others and finally sees enough value to pay. In Hacking for Defense this becomes a deployment partner. The beneficiary rarely pays, so the finish line is a dated test against a pass-fail condition the unit sets, and product/market fit becomes Mission-Outcome Fit. The class also adds defensible moats, because AI makes products easy to copy and lets customers build their own.",
+    "Hypothesis testing, the Business Model Canvas (the Mission Model Canvas in Hacking for Defense) and getting out of the building do not change. Students will run synthetic interviews anyway. He suggests ten live interviews, then five synthetic ones, and then a note on why the synthetic ones were wrong. \"The persona said X\" is a hypothesis, and \"the plant manager said X\" is evidence.",
+    "Newell described how Hacking for Defense differs: the problem arrives owned by a government sponsor, so the first question is whether the right person owns it. He sorts sponsors into three types. A sufferer lives with the problem and can open the unit's door. An observer sees it from a staff, lab or program office and cannot commit a unit, and most sponsors are observers. A translator speaks both languages and is the rarest. AI hides the difference, since a team can satisfy an observer with a polished product and never meet a sufferer.",
+    "From his years at the Army's Rapid Equipping Force, ten years of Hacking for Defense classes and the Defense Innovation Unit fellowship, Newell says the teams that reached the field had four things. They had an owner who suffers the problem, a currency (the stakes counted in what the owner loses), a champion inside the unit and a date for a test. A team earns a champion, and a sponsor cannot assign one. His example is that \"green energy for combat outposts\" drew fire in Congress as a fuel-savings project, but when restated as fewer resupply convoys exposed to IEDs it was funded.",
+    "The educators disagreed on several points. Killing the MVP was the most common \"kill\" on the wall. Others were the class paper, AI-generated slides students cannot explain and \"completion theater\", where a full canvas is incoherent. Luke from NIH I-Corps proposed that at least a quarter of interviews be in person. Snippets and design partners drew the most pushback. One I-Corps instructor said early snippets blur discovery and validation. Matt Candler said a single partner biases founders toward incumbents and called market structure the weakest part of the redesign. A week-four gate and selling do not fit everywhere, because I-Corps has told teams \"don't sell\" for 15 years, international students may risk their visas, and undergraduates may need weeks just to start talking to people. Blank's answer is to use whatever term works at your school, such as advanced go-to-market.",
+    "On what counts as evidence, the room proposed changed behavior (a prepayment, a referral or money paid), a discard pile of failed segments, snippets and moats, an oral defense of how the team's thinking evolved, and what live versus synthetic interviews taught. Recording interviews split the room. The organizers plan to require recordings so a synthetic interview cannot pass as real. UK and European colleagues said recording kills the conversation, and in Germany the answer was \"absolutely not\". The Hacking for Defense rules are to record only with permission, never dump transcripts straight into an AI tool and delete them when the course ends.",
+    "Educators shared several uses of AI as a coach. Illinois and UMass have students practice interviewing with an agent. Georgia Tech's Keith McGreggor builds agents as a dumbbell, not a forklift, to give resistance that makes students stronger. Other agents score transcripts or act as a red team that asks questions. Jim Hornthal's Berkeley data showed that teams using AI wrote hypotheses in week one instead of week four and validated them in 1.4 weeks instead of 4.9. Whether students became better judges of evidence is still open.",
+    "Blank argued that the method can work for hardware, using a talk he gave to semiconductor CEOs. Before tape-out a team is shopping a specification, not a chip. Asking a customer whether they want a faster, cheaper chip is like asking whether they want ice cream. Real discovery means finding the non-negotiables that win the socket. He says educators in any field, including hardware, education software, therapeutics, diagnostics or fusion, must define their own discovery questions and their own product/market fit. Errol Arkilic of UC Irvine said the University of California and its national labs are building open-source discovery and validation templates for strategic technologies, and he asked the room to help."
+   ],
+   "topics": [
+    "Entrepreneurship education",
+    "AI",
+    "Lean LaunchPad"
+   ]
+  },
+  {
+   "id": "37056516d4c9",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆",
+   "url": "https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/",
+   "published": "2026-12-14T12:34:44+00:00",
+   "basis": "short",
+   "brief_zh": "作者给 Giuliano da Empoli 的小说《克里姆林宫的巫师》打了三星，认为它故事尚可，但没有兑现开头的设定，结构也让他提不起兴趣。",
+   "background_zh": "作者本来就不喜欢以真实人物为题材的虚构作品。这本小说借一位多半是虚构的幕僚，讲述俄罗斯的近年历史。",
+   "conclusion_zh": "作者认为这是个不错的故事，而且几乎给出了解释俄罗斯内外行为的自洽说法，但它没有兑现开头的设定，结构让他觉得冷淡，最后评分三星。",
+   "brief_en": "The reviewer gives Giuliano da Empoli's novel The Wizard of the Kremlin three stars. He finds it an entertaining story that does not fulfil its opening premise, and its structure left him cold.",
+   "background_en": "The reviewer has an instinctive dislike of fiction about real people. The novel covers very recent Russian history through a probably fictional adviser.",
+   "conclusion_en": "The reviewer calls it a fine tale that comes close to a consistent account of Russia's behaviour at home and abroad. It does not fulfil its premise, and he finds the structure cold, so he rates it three stars.",
+   "points_zh": [
+    "书里说俄罗斯宣传的成功有一部分在于把「先锋戏剧的技巧」带进政治，但这一点没有展开。作者说书里几乎没有讲这是什么、怎么起作用、为什么有效，只是一笔带过。",
+    "小说把现实、猜测、虚构和非虚构搅在一起，作者读后分不清哪些是真的，哪些是为了讲故事编的。他随后说，也许这正是作者的用意。",
+    "主人公很虚幻，似乎没做过什么实质性的事，没有正义感，也没有哪怕是浅薄的自利。作者觉得他像指挥家的木偶，表面上指挥一切，实际上被幕后操纵者控制。",
+    "书的结尾归于对「马蹄铁虚伪」的论战，指自由民主与专制之争里存在的虚伪，然后逐渐平淡，以不戏剧化的方式收场。"
+   ],
+   "points_en": [
+    "The book says Russia's propaganda success owes much to bringing the techniques of avant-garde theater into politics, but it does not develop this. The reviewer says it does not examine what those techniques are, how they work or why they work, and it simply passes over the idea.",
+    "The story mixes reality, speculation, fabrication and non-fiction. The reviewer could not tell what was real and what was invented to sell the story. He then says that may be the point.",
+    "The protagonist is ethereal and does nothing of substance. He has no sense of righteousness and not even callow self-interest. The reviewer likens him to a marionette of an orchestra conductor, who appears to direct things but is fully controlled by a puppet-master.",
+    "The book builds to a polemic on the horseshoe hypocrisy in the fight between liberal democracy and autocratic rule. It then fizzles out and ends undramatically."
+   ],
+   "topics": [
+    "Book review",
+    "Russia",
+    "Fiction"
+   ]
+  },
+  {
+   "id": "b9f244faae7f",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "How Jeff Bruette trolled his boss, Jack Tramiel",
+   "url": "https://dfarq.homeip.net/how-jeff-bruette-trolled-his-boss-jack-tramiel/?utm_source=rss&utm_medium=rss&utm_campaign=how-jeff-bruette-trolled-his-boss-jack-tramiel",
+   "published": "2026-12-14T12:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Commodore 程序员 Jeff Bruette 买了个长得像老板 Jack Tramiel 的 Boss Hogg 玩具，藏进 PET 机壳里当面捉弄他，Tramiel 当场吓了一跳，而 Bruette 说自己喜欢这位老板。",
+   "background_zh": "作者之前采访过 Jeff Bruette，聊的是 Andy Warhol。Bruette 在 Commodore 8-bit 时代入职，做过 Gorf 等街机游戏的 Commodore 版本。作者借 Jack Tramiel 的生日（1928 年 12 月 13 日）重讲他最喜欢的 Tramiel 故事。",
+   "conclusion_zh": "作者没有另下结论，故事以 Bruette 对 Tramiel 的好评，以及 Tramiel 与 Kassar 在对待工程师上的差别收尾。",
+   "brief_en": "Commodore programmer Jeff Bruette hid a Boss Hogg toy that looked like his boss Jack Tramiel inside his PET and showed it to him, and Bruette says he liked Tramiel.",
+   "background_en": "The author had interviewed Jeff Bruette about Andy Warhol. Bruette joined Commodore in the 8-bit era and worked on Commodore versions of arcade games such as Gorf. The author retells his favorite Tramiel story for Tramiel's birthday, 13 December 1928.",
+   "conclusion_en": "The author draws no further conclusion. The post ends on Bruette's good opinion of Tramiel and the contrast with Kassar in how each dealt with engineers.",
+   "points_zh": [
+    "Bruette 在玩具货架上看到 Mego 出的《Dukes of Hazzard》人偶，其中反派 Boss Hogg 很像 Tramiel，他就买下带回了公司。当时 Kenner 靠 Star Wars 授权玩具大赚，其他厂商都在抢各种授权，想找下一个 Star Wars，Mego 在这方面尤其积极，《Dukes of Hazzard》是它比较成功的产品线之一。",
+    "他把人偶藏在办公桌上的 Commodore PET 里。当时 Commodore 的开发者在 PET 上写程序，再把二进制文件传到 Commodore 64 或 VIC-20 上测试。PET 背面有铰链，整机能像汽车引擎盖一样掀开，里面放得下这个 3.75 英寸高的人偶。",
+    "Tramiel 路过时，Bruette 招手叫他过来，问他知不ag道 Commodore 电脑为什么这么好，然后掀开机盖说：因为每台里面都有一个小 Jack Tramiel。Tramiel 瞪大眼睛，大声问人偶从哪来、是谁在做长得像他的玩偶。Bruette 笑说他大概没看过那部电视剧。做人偶的其实是 Mego，玩具店到处都有。",
+    "Bruette 说自己喜欢 Tramiel，觉得他做事公道。作者提到前 Commodore 员工对 Tramiel 评价不一，并说这个故事能看出 Tramiel 和 Atari 的 Ray Kassar 不同，后者不愿接近或跟工程师交谈。"
+   ],
+   "points_en": [
+    "Bruette saw a Mego Dukes of Hazzard action figure of Boss Hogg, who looked a lot like Tramiel, and bought it to take to work. Kenner had made money from Star Wars toys, so rival companies licensed many properties to find the next hit. Mego was especially active, and Dukes of Hazzard was one of its more successful lines.",
+    "He hid the figure inside the Commodore PET on his desk. Commodore developers wrote code on a PET and moved the binary to a Commodore 64 or VIC-20 for testing. The back of the PET was hinged and opened like a car hood, and the 3.75-inch figure fit inside.",
+    "When Tramiel walked by, Bruette asked him why Commodore computers were so good, then lifted the hood and said there was a miniature Jack Tramiel inside every one. Tramiel's eyes went wide and he loudly asked where it came from and who was making dolls that looked like him. Bruette laughed that Tramiel had probably never seen the show. Mego made the figure, and it was sold in toy stores.",
+    "Bruette said he liked Tramiel and found him fair to deal with. The author notes that former employees have mixed opinions of Tramiel. The author says the story shows a difference from Atari's Ray Kassar, who would not go near his engineers or talk to them."
+   ],
+   "topics": [
+    "Commodore",
+    "retro computing",
+    "Jack Tramiel"
+   ]
+  },
+  {
+   "id": "ed3a02655aca",
+   "kind": "blog",
+   "source": "it-notes.dragas.net",
+   "source_url": "https://it-notes.dragas.net",
+   "title": "I Already Had OpenSSH",
+   "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+   "published": "2026-12-14T08:30:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为 OpenSSH 自带的功能已经能解决很多日常需求，比如端口转发、跳板、传备份、限权密钥、临时授权和文件签名，不必先去找别的工具。",
+   "background_zh": "作者是长期使用 OpenSSH 的系统管理员，每天在各种机器上开 SSH 会话。他发现自己需要传数据、临时给人权限或访问不公开的服务时，常常先去找别的工具，而没先看 SSH 能不能做。文章由此列出他实际用到的做法，示例以 OpenSSH 10.6 为前提。",
+   "conclusion_zh": "作者明天仍会照常用 ssh 登录并大部分时间待在 shell 里。他想记住的是：下次打算临时开放一个端口、为传一条数据流在两端装软件，或给定时任务一把权限过大的密钥时，先读读手边已经开着的这个程序的手册。",
+   "brief_en": "The author argues that OpenSSH already covers many everyday needs, such as port forwarding, jump hosts, backup transfers, restricted keys, short-lived access and file signing, so another tool is often unnecessary.",
+   "background_en": "The author is a system administrator who spends much of the working day in SSH sessions. When they need to move data, give temporary access or reach a non-public service, they sometimes look for another tool before checking whether SSH can do it. The post lists the uses they rely on, with OpenSSH 10.6 as the assumed version.",
+   "conclusion_en": "The author will still type ssh hostname tomorrow and spend most of the time in a shell. They want to remember that before they publish a port for ten minutes, install software on both ends to move a stream or give a scheduled job an over-broad key, it may be worth reading the manual of the program they already have open.",
+   "points_zh": [
+    "作者先交代为什么信任 OpenSSH：它出自 OpenBSD 团队，对方的安全流程是即使无法证明可被利用，也会修掉他们认为有问题的代码。2024 年 7 月 Qualys 报告了 Portable OpenSSH 的 regreSSHion 漏洞，OpenSSH 9.8 的发布说明指出 OpenBSD 不受影响。Qualys 追溯到 2001 年的一项改动，让相关日志路径可以在信号处理函数里安全调用。作者也提到，ACM CCS 的一项研究在 25 个做权限分离的 OpenBSD 程序里，找到 81 个隔离边界接口上的问题，同一篇论文也指出 OpenBSD 不使用跨隔离单元的共享内存，排除了某几类问题。",
+    "端口转发可以替代把管理界面公开出去。用 ssh -N -L 把服务器上 127.0.0.1:8080 的网页后台映射到本机 127.0.0.1:18080，浏览器访问本机即可，连接断开转发就结束。服务只监听 Unix socket 时也一样能转，服务器上不用开新端口，也不用放宽 socket 权限。",
+    "连接和跳板方面有几个办法。用 ssh -J 经过 bastion 访问 jail，私钥留在工作站，不用复制私钥或转发 agent，客户端仍然自己验证 jail 的 host key。在配置里设 ControlMaster、ControlPath 和 ControlPersist，让多条命令共用一个连接，并可用 ssh -O exit 提前关掉。Matthias Schmidt 补充，ssh -O conninfo 可以查看这条连接已持续多久、流量多少以及协商了什么，他的例子里密钥交换是 mlkem768x25519-sha256，host key 是 ssh-ed25519。",
+    "可以用管道直接传 ZFS 数据，并把备份密钥限制到只做一件事。zfs send 的输出经 ssh 交给对端 zfs receive，不需要临时文件，作者建议在 Bash 或 zsh 里设 pipefail，也不加 -F 强行覆盖已有目标。接收端的 authorized_keys 里给备份密钥加上 restrict、from= 和 command=，服务器无论客户端请求什么都只运行固定的 receive-docs 脚本，客户端的原始请求放在 SSH_ORIGINAL_COMMAND 里，脚本不去解释它，这个密钥就不能当通用登录密钥用。",
+    "给别人有限的访问权限有两种做法。只要交换文件的账号，在 sshd_config 里用 ForceCommand internal-sftp、DisableForwarding yes 和 PermitTTY no；这本身不限定目录，要限定就再配 ChrootDirectory，chroot 目录归 root，里面另设可写的上传目录。临时授权则用 SSH 用户 CA 给对方公钥签一张证书，例如 -V -5m:+1h 只管一小时，不用手动加了再删。证书到期只阻止新登录，已经建立的会话不会被断开。",
+    "ssh-keygen 可以不连任何服务器就给文件签名。作者用 ssh-keygen -Y sign 给发布包的 SHA256SUMS 签名，验证方用 allowed_signers 里事先独立信任的公钥配合 -Y verify。签名只证明清单本身，核对清单里的哈希是另一步。作者说这是他最喜欢的例子，因为整个过程没有 SSH 服务器参与。",
+    "排查配置时，ssh -G 不建立连接就打印客户端的实际生效配置，sudo sshd -T -C 可以按指定的用户、客户端地址等条件显示服务端会采用的配置，包括 Match 规则。它只反映配置怎么写，不能说明某把密钥会不会被接受，也看不出 authorized_keys 里附带的限制。",
+    "ssh -w 可以在两台机器之间建 TUN 隧道，传 IP 包，适合临时点对点连接。作者给出 Linux 到 Linux 的例子：服务器端为 vpn 账号设 PermitTunnel point-to-point，同时用 MaxSessions 0 禁止开 shell，并用 ip tuntap 预先建好设备。作者不会拿它代替长期的 WireGuard，因为底层 TCP 一旦卡住，里面承载的包也跟着等，需要长期保持连接时他会改用 WireGuard。",
+    "文章里的示例用混合后量子密钥，细节要分清。ssh-mldsa44-ed25519 是 Ed25519 加 ML-DSA-44 的混合签名，OpenSSH 10.6 启用了这种格式，早期带 @openssh.com 的实验密钥要重新生成。作者提到 NSA 在 2026 年 12 月 2 日的公告要求美国国家安全系统的运营者提早迁移，但并未宣布 Ed25519 被实际攻破，他也不说有人演示过。混合登录密钥不会改变密钥交换，也不会让旧服务器的 host key 变成后量子的；若所用版本不认这种密钥，在本地策略允许时可改用 -t ed25519。"
+   ],
+   "points_en": [
+    "The author first explains why they trust OpenSSH. It comes from the OpenBSD team, whose security process fixes things they consider wrong even when no exploit has been shown. In July 2024 Qualys reported regreSSHion in Portable OpenSSH, and the OpenSSH 9.8 release notes said OpenBSD was not vulnerable. Qualys traced this to a 2001 change that made the logging path safe to call from a signal handler. The author also notes an ACM CCS study that found 81 issues at compartment interfaces in 25 OpenBSD privilege-separating programs. The same paper says OpenBSD's avoidance of shared memory between compartments removes some whole classes of issues.",
+    "Port forwarding replaces publishing a management interface. With ssh -N -L, a panel on the server's 127.0.0.1:8080 appears on the local 127.0.0.1:18080, and the forward lasts as long as the connection. The same works for a service that listens only on a Unix socket, with no new port on the server and no loosening of the socket's permissions.",
+    "Several options cover connections and jumps. ssh -J reaches a jail through a bastion while the private key stays on the workstation, and the client still checks the jail's host key. ControlMaster, ControlPath and ControlPersist let several commands share one connection, and ssh -O exit closes it early. Matthias Schmidt added that ssh -O conninfo shows how long the connection has been up, its traffic and what was negotiated. In his example the key exchange was mlkem768x25519-sha256 and the host key was ssh-ed25519.",
+    "ZFS data can go through a pipe, and a backup key can be limited to one job. zfs send writes to standard output, ssh carries it and zfs receive reads it, with no temporary file. The author sets pipefail and does not add -F to force a receive. On the receiver, the backup key in authorized_keys gets restrict, from= and command= options. The server then always runs a fixed receive-docs helper, whatever the client asks for. The request is available in SSH_ORIGINAL_COMMAND, which the helper does not interpret, so the key is not a general login key.",
+    "There are two ways to give limited access. For an account that only exchanges files, sshd_config uses ForceCommand internal-sftp, DisableForwarding yes and PermitTTY no. That does not confine the account to a directory, so the author adds a ChrootDirectory with a root-owned chroot and a separate writable upload directory. For temporary access, an administrator signs a user's public key with an SSH user CA, for example with -V -5m:+1h for one hour. Expiry stops new logins but does not end a session already in progress.",
+    "ssh-keygen can sign a file without connecting to anything. The author signs a release's SHA256SUMS with ssh-keygen -Y sign, and the verifier uses -Y verify with a public key in allowed_signers that they trust independently. The signature authenticates the manifest, and checking the hashes in it is a separate step. The author calls this their favourite example because no SSH server is involved.",
+    "Two commands show the effective configuration. ssh -G prints the client configuration without connecting, and sshd -T -C shows what the daemon would use for given user, host and address values, including Match rules. Neither tells whether a particular key will be accepted or what restrictions apply to it in authorized_keys.",
+    "ssh -w can link two machines with TUN interfaces, which suits a temporary point-to-point link. The author's Linux example uses a dedicated vpn account with PermitTunnel point-to-point and MaxSessions 0, and TUN devices created beforehand with ip tuntap. The author would not use it as a permanent VPN. If the underlying TCP connection stalls, the packets inside it wait too, and for a long-lived link they would choose WireGuard.",
+    "The examples use hybrid post-quantum keys, and the author separates the details. ssh-mldsa44-ed25519 combines Ed25519 with ML-DSA-44, and OpenSSH 10.6 enabled this form, so earlier experimental keys with @openssh.com must be regenerated. The author says the NSA advisory of 2 December 2026 asks operators of US National Security Systems to move sooner but does not announce a practical break of Ed25519. A hybrid login key does not change the key exchange or make an older server's host key post-quantum. Where a version does not recognise the key, -t ed25519 is a classical alternative if local policy permits."
+   ],
+   "topics": [
+    "OpenSSH",
+    "system administration",
+    "security"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-15T10:57:32.960462+00:00"
+}
