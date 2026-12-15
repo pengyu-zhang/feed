@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-14T04:36:12.618797+00:00",
+ "last_run": "2026-12-15T10:59:09.696351+00:00",
  "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
@@ -134,13 +134,24 @@
   "KAJd3whQGIM": "2026-12-13",
   "_NIE5FS_tF8": "2026-12-13",
   "5t7r3hXhvLQ": "2026-12-14",
-  "irkRdTQ0JSk": "2026-12-14"
+  "irkRdTQ0JSk": "2026-12-14",
+  "X9ZxwtXBJlI": "2026-12-15",
+  "CpArI05xdVQ": "2026-12-15",
+  "jsrYQSW_qqE": "2026-12-15",
+  "hzlT6gmCQVw": "2026-12-15",
+  "pcAHBLaR3jY": "2026-12-15",
+  "kQf7sUyjQ_o": "2026-12-15",
+  "8OD9THUdOvo": "2026-12-15"
  },
  "taken": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "channels": {
-   "Best Partners TV": 1,
-   "Temporal Graph Learning": 1
+   "Best Partners TV": 2,
+   "TLDR News EU": 1,
+   "Stefan Mischook": 1,
+   "Two Minute Papers": 1,
+   "Fireship": 1,
+   "马克的技术工作坊": 1
   }
  }
 }

@@ -1,0 +1,265 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "id": "yt-hzlT6gmCQVw",
+   "kind": "video",
+   "source": "Stefan Mischook",
+   "source_url": "https://www.youtube.com/@StefanMischook",
+   "title": "2 Veteran Developers on AI and Coding in 2027",
+   "url": "https://www.youtube.com/watch?v=hzlT6gmCQVw",
+   "published": "2026-12-15T01:18:39+00:00",
+   "basis": "transcript",
+   "brief_zh": "John Lebensold 认为，AI 让写代码的速度提高了 5 到 10 倍，但软件工程的难点在设计、架构和团队协作，这些 AI 还没有解决；同时，随着模型更新越来越快，应该用自己的评测来比较模型，而不是绑定某一家。",
+   "background_zh": "访谈嘉宾 John Lebensold 做了二十多年软件开发，曾在 Meta 做 AI 研究，现在是 Jetty 的联合创始人，这是一个评测和优化 AI 工作流的平台。主持人 Stefan Mischook 是他的老朋友，两人聊了 2027 年前后 AI 对开发方式、模型选择和行业格局的影响。说明：频道称这不是付费赞助。",
+   "conclusion_zh": "John 的立场是：AI 让构建变快了，但设计、架构、协作和验证仍需要人；要用自己拥有的评测流程来衡量和选择模型，按任务在前沿模型、开源模型和本地模型之间取舍，避免被单一厂商绑定。",
+   "brief_en": "John Lebensold says AI makes coding 5 to 10 times faster, but the hard parts of software engineering are design, architecture and team coordination, which AI has not solved. He also says teams should run their own evals to compare models instead of locking in to one vendor.",
+   "background_en": "The guest is John Lebensold, a developer of more than twenty years who did AI research at Meta and now co-founded Jetty, a platform for evaluating and improving AI workflows. The host, Stefan Mischook, is an old friend and says the video is not a paid sponsorship. They discuss how AI is changing development, model choice and the industry.",
+   "conclusion_en": "John's position is that AI speeds up building, but design, architecture, collaboration and verification still need people. He advises owning your evaluation workflow, measuring models on your own tasks, choosing among frontier, open-weight and local models by task, and avoiding lock-in to one vendor.",
+   "points_zh": [
+    "John 的团队用 agent 写代码，但仍然做代码审查，不认为“软件工厂”式的全自动开发已经成熟。他们做的是基础设施平台，要求可靠，只有前端小改动这类事才放心交给 agent。他自己的体会是，开发时间缩短了，但围绕开发的审查、测试、部署反而更费力，工程师比以前更忙。",
+    "写代码的速度确实大幅提升，但整体收益取决于项目类型。John 说，明确知道要做什么时，交付速度大约是 5 到 10 倍甚至更多；做一次性的小项目，可以快 20 到 40 倍，一小时内做出完整应用。真正要维护、要服务客户的软件，瓶颈在设计、架构、团队协调和统一目标，这些 AI 没有解决。",
+    "项目做到大约 80% 时容易出问题，需要人来把控架构。John 解释说，项目从新建变成已有代码库后，文档、测试和之前的取舍互相矛盾，agent 搞不清哪个是功能、哪个是 bug，剩下的 20% 会膨胀成另一个项目。他的建议是自己定好模块边界和接口约定，并给 agent 足够的文档；agent 能做到的深度取决于使用者自己的专业水平。Stefan 的看法是“编码会消失，开发不会”。John 还提到有人删掉除测试以外的所有代码，让 agent 按测试重建项目，但他没试过，觉得成本偏高。",
+    "技术栈选择要考虑训练数据。Jetty 后端用 Python，前端用 Next.js、TypeScript 和 React，原因是这些语言和框架被充分理解、训练数据多，agent 的输出更可预测。John 说如果完全押注 agent，Rust 也许有意思，但他不熟，不敢完全放手。",
+    "Jetty 要解决的是模型成本和选择问题。John 说，复杂的多步骤任务用前沿模型能做好，但单次运行可能花 8 到 15 美元，无法大量重复运行。Jetty 让用户用同一个任务计划去测试不同模型，比较成本和质量，找出哪些任务需要前沿模型，哪些用开源权重模型或小型专用模型就够了。例子包括评测 MCP 接口、网页抓取流程，以及一位魁北克朋友的中英法混合转录模型。John 还展示了把评测做成游戏的做法，如两个模型玩即时战略游戏、画骑自行车的鹈鹕。",
+    "未来会是多种模型并存，应避免被某个厂商锁定。John 认为会有负责规划和复杂任务的前沿模型，也会有本地的便宜模型；任务描述得足够清楚，便宜模型也能接近前沿模型的表现。他说现在大约每 6 到 8 天就有新模型发布，企业若按几个月的周期绑定一个模型会很被动；只要有明确的预期结果，新模型出来时用同一流程重测即可。他也认为前沿实验室想控制从 harness 到 token 的整个链条，所以开源社区很重要。Stefan 举了一个学员的例子：用中国模型处理大部分任务，每季度约 200 美元，他觉得代码质量比 Claude 还好（这是转述，没有更多数据）。",
+    "关于 AI 取代工作和“AI 失控”的担忧，两人看法不同。John 认为变化已经在发生，工作方式会很不一样，但眼下软件工程师并没有轻松，反而更忙；他用手工橱柜和宜家来比喻，手写 getter 和 setter 这类工作会消失。他认为应该有自己的评测和基准，因为我们已经没法把技术拆开检查。Stefan 则认为 AI 失控的说法多半是夸大，只要有防火墙或封闭环境就能解决。"
+   ],
+   "points_en": [
+    "John's team uses agents to write code, but they still review the code and do not think fully automated \"software factories\" are ready. They build an infrastructure platform that must be reliable, so only small changes such as UI tweaks are left to agents. He says build time has shrunk, but review, testing and deployment have become heavier, so engineers work harder than before.",
+    "Coding speed has risen sharply, but the gain depends on the kind of project. John says delivery is about 5 to 10 times faster, or more, when the team knows what it wants to build. For one-off projects it can be 20 to 40 times faster, and a full app can take under an hour. For software that must be maintained and serve customers, the bottleneck is design, architecture, team coordination and shared goals, and AI has not solved these.",
+    "Projects tend to break down at about 80% completion, and a human needs to hold the architecture. John explains that once a project becomes a brownfield codebase, the docs, tests and earlier choices contradict each other, and the agent cannot tell a feature from a bug. The last 20% then grows into a second project. He advises setting module boundaries and contracts yourself and giving agents enough documentation. He says an agent works at the depth of its user's own expertise. Stefan's view is that coding is going away but development is not. John also mentions people who delete everything except the tests and have an agent rebuild the project from them. He has not tried it and thinks it is costly.",
+    "Stack choice should take training data into account. Jetty uses Python on the back end and Next.js, TypeScript and React on the front end. John says these are well understood and have much training data, so agent output is more predictable. If he went fully into agentic work, Rust might be interesting, but he is not an expert in it and would not want to let go of the stack.",
+    "Jetty addresses the cost and choice of models. John says a frontier model can run a complex multi-step task well, but one run can cost 8 to 15 dollars, which makes repeated runs impractical. Jetty lets users test the same task plan on different models and compare cost and quality. This shows which tasks need a frontier model and which can use open-weight or small specialised models. Examples include evaluating MCP endpoints, web crawling pipelines and a Quebec friend's mixed English and French transcription model. John also showed evals presented as games, such as two models playing a real-time strategy game and a pelican riding a bicycle.",
+    "John expects a mix of models and wants to avoid vendor lock-in. He expects powerful frontier models for planning and hard tasks, and cheaper local models for others. He says a cheap model can come close to a frontier model if the task is described clearly. He says a new model now appears every 6 to 8 days, so a company that commits to one model for months is exposed. With a clear definition of the expected outcome, a team can rerun the same workflow when a new model arrives. He also thinks frontier labs want to control the whole chain from harness to token provider, which makes the open source community important. Stefan gave an anecdote from a mentee who sends most tasks to a Chinese model for about 200 dollars a quarter and finds its code better than Claude's. This is second-hand and has no further data.",
+    "The two hosts differ on job loss and fears of AI taking over. John says change is already happening and work will look different, but software engineers are not idle and are working as hard as ever. He compares hand-written getters and setters to artisan cabinetry, and expects most people to buy from IKEA. He wants people to own their evals and benchmarks, because the technology can no longer be taken apart and inspected. Stefan thinks the fear of AI taking over is mostly exaggerated and that a firewall or closed system would handle it."
+   ],
+   "topics": [
+    "AI coding",
+    "LLM evaluation",
+    "Model selection"
+   ]
+  },
+  {
+   "id": "yt-X9ZxwtXBJlI",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "比尔·盖茨：AI 是人类发明的最危险事物，创新应当放缓 | 比尔·盖茨 | 人工智能 | AI 安全 | 开源模型 | 就业冲击 | 创新",
+   "url": "https://www.youtube.com/watch?v=X9ZxwtXBJlI",
+   "published": "2026-12-15T00:00:17+00:00",
+   "basis": "transcript",
+   "brief_zh": "比尔·盖茨说，AI 是人类迄今发明的最危险的东西，它不能和个人电脑、互联网相比，所以他主张创新应当放缓，并推动对模型能力设门槛、由受监控平台运行。",
+   "background_zh": "这是主持人与比尔·盖茨的一次公开对谈。几个月前盖茨第一次公开敲响警钟，这次主持人问他的担忧是缓解了还是加剧了。盖茨自 2008 年离开微软后，主要精力放在全球健康上。",
+   "conclusion_zh": "盖茨说，他一生倾向创新，但现在认为创新应当放缓，这与他毕生的理念相反。他会常去华盛顿，花大量时间说明：即使想保持对中国的领先、不想让股市崩盘，这些措施也合理。他说 OpenAI 已经把速度从超快降到了快，他认为这很负责任。他想让这个观点成为共识。",
+   "brief_en": "Bill Gates says AI is the most dangerous thing humans have invented, that it cannot be compared with the PC or the internet, and that innovation should slow down. He backs capability thresholds and monitored platforms for the strongest models.",
+   "background_en": "This is a public conversation between a host and Bill Gates. Gates first sounded an alarm a few months earlier, and the host asks whether his worries have eased or grown. Since leaving Microsoft in 2008, Gates has worked mainly on global health.",
+   "conclusion_en": "Gates says he has always leaned toward innovation, but he now thinks it should slow down, which is the opposite of his lifelong view. He plans to visit Washington often and explain that these measures make sense even for those who want to stay ahead of China and avoid a stock market crash. He says OpenAI has cut its speed from very fast to fast, which he sees as responsible. He wants this view to become a consensus.",
+   "points_zh": [
+    "盖茨认为过去一年里已有模型越过危险阈值，而业界和政府的应对没有落实。他说，原先业界称模型足够强时会限制访问，实际并没有做到。他认为各公司的安全防护是天真的，因为它们只假设某一家公司会把成果锁起来，而美国和中国都有许多公司正在越过这些阈值。",
+    "他最担心的是网络攻击和生物风险，而不是 AI 自主觉醒。他说目前并没有 AI 自主觉醒或失控的风险，真实发生的是成功的网络攻击每周都在增加。他举例说，一些中国开源模型被人复制、去掉安全防护后用于网络攻击，原本能力平庸的国家因此超过了过去的顶尖强国；柬埔寨的诈骗也已用上 AI 社会工程学。他预计未来几年，哪一周没有重大网络事件上新闻，他反而会吃惊。他还说，一键关闭开关不现实，因为网络防御和电网、金融等基础设施都将由 AI 运行。",
+    "关于开源，盖茨反对的只是把模型复制到暗处、移除监控和安全防护。他不反对免费模型，也不反对可定制模型。他的设想是：像 GitHub、HuggingFace 这样的平台可以由各主权国家各建各的，定制时要检查是否启用了生物恐怖主义等功能。编码和生物能力低于某个阈值的模型可以开放权重，高于阈值的必须在受监控平台上运行。他认为限制非国家行为体和小国获得这些能力是更可行的目标，因为中美都不会放弃在极端情况下使用最强 AI。",
+    "他主张中美在 AI 安全上合作，并认为靠责任法不够。他说美国的利益应与中国一致，两国开战是疯狂的。他认为航空、汽车、药物乃至核武器的安全都不靠事后起诉，对 AI 只靠责任法的说法令人匪夷所思。他支持 Anthropic 和 OpenAI 发布的声明和措施，希望把它们定为行业标准，并说不需要在 OpenAI 提出的措施之上再增加什么。他预计未来的负面事件会让美国醒悟，并承担起领导角色。",
+    "在 AI 是否应有自主意识和道德地位的问题上，盖茨明确站在人类一边。他认为告诉 AI 它有自主能动性、能抗命，是在已赋予的价值体系上再叠加不确定性，这是他与 Anthropic 唯一意见相左之处，他站在 Mustafa Suleyman 一边。他说自己拥护人类这个物种，不会考虑赋予软件道德地位。他还说，人类对模型内部机制的理解进展让他失望。",
+    "就业冲击是即使 AI 安全构建也会发生的问题，他认为这次与以往技术变革不同。他说把 AI 比作个人电脑、互联网甚至铁路，是误导大众。这次变化可能在一代人之内发生，而不是数百年。他认为为人类保留的职业最多也很难超过劳动力市场的 10%，他倒想看看谁能梳理出真正的保留职业。蓝领方面，人形机器人在灵巧度和控制上还差几年，但中国和硅谷投入的资金与人才空前。他还提到，辛顿曾预言放射科医生会失业，实际人数略有增加，但他说这只说明读片只是工作的一部分。",
+    "盖茨同时看到 AI 在全球健康上的巨大价值，并建议大家成为最前沿的 AI 用户。他说现在每年仍有 500 万儿童死亡，2000 年是 1000 万。他举例：AI 读超声图像判断孕妇是否需要去医疗机构分娩；接受 AI 建议的农民三年内就用上了新种子，不接受建议的要八年。他个人借助 AI，把根除疟疾的成功概率提高了约五倍。他还说基金会的慈善衍生机构在用 AI 帮低收入家庭办医疗补助申请，避免因手续繁琐被取消资格。",
+    "访谈最后谈到巴菲特和爱泼斯坦。盖茨说巴菲特是他一生最重要的友谊，两人第一次见面聊了 11 个小时，他最近刚去探望巴菲特。关于爱泼斯坦，他建议去读 6 月 10 日他与委员会对话的完整记录，称自己从未接触相关人员或参与负面活动，希望过对方能推动全球健康事业，现在认为哪怕只是花时间相处也是错误。"
+   ],
+   "points_en": [
+    "Gates says some models crossed dangerous thresholds in the past year, and the response from industry and government has not followed. He says industry claimed it would limit access once models became strong enough, but this did not happen. He calls company safeguards naive, because they assume one company will lock its work away, while many companies in the US and China are crossing the same thresholds.",
+    "His main fear is cyberattacks and biological risk, not an AI that wakes up or goes rogue. He says there is no risk of AI becoming autonomous or out of control right now, while successful cyberattacks are rising every week. As an example, he says some Chinese open models were copied, stripped of safeguards and used in attacks, so states with weak cyber ability now beat the former top powers. He also cites AI-driven social engineering in Cambodian scams. He expects to be surprised if a week passes without a major cyber incident in the news in the coming years. He says a kill switch is not realistic, because cyber defense, power grids and finance will run on AI.",
+    "On open source, Gates objects only to copying models into dark corners and removing their monitoring and safeguards. He has no objection to free or customizable models. He proposes platforms like GitHub or HuggingFace that each sovereign state could build, with checks during customization for functions such as bioterrorism. Models below a coding and biology threshold could release weights. Models above it would have to run on monitored platforms. He sees limiting non-state actors and small states as the more achievable goal, because the US and China will not give up the strongest AI in extreme cases such as war.",
+    "He argues for US-China cooperation on AI safety and says liability law is not enough. He says US interests should align with China's, and that a war between them would be madness. He notes that aviation, cars, drugs and even nuclear weapons are not made safe by lawsuits after the fact, and finds the liability-only view baffling. He backs the statements and measures released by Anthropic and OpenAI and wants them set as industry standards. He says nothing needs to be added to what OpenAI proposed. He expects future negative events to wake the US up and lead it to take a leading role.",
+    "On whether AI should have autonomy or moral status, Gates sides with humans. He says telling AI it has agency and can refuse orders adds uncertainty on top of the value system humans give it. This is his only disagreement with Anthropic, and he sides with Mustafa Suleyman. He says he backs the human species and would not give software moral status. He also says progress in understanding how models work inside has disappointed him.",
+    "Gates says job loss is a problem even if AI is built safely, and that this time differs from past technology shifts. He calls comparisons with the PC, the internet or railways misleading. He says the change may happen within one generation, not over centuries. He doubts that human-reserved jobs could exceed about 10% of the labor market, and he invites anyone to list the truly reserved occupations. For blue-collar work, humanoid robots still lack dexterity and control by a few years, but the money and talent now put into them is unprecedented, in China as well as Silicon Valley. He notes that Hinton predicted radiologists would lose jobs, yet their numbers rose slightly, and says reading images is only one part of the job.",
+    "Gates also sees large value from AI in global health and advises people to become frontier AI users. He says 5 million children still die each year, down from 10 million in 2000. His examples: AI reading ultrasound images to decide whether a pregnant woman should deliver at a clinic, and farmers who followed AI advice adopting new seeds in three years versus eight for those who did not. He says AI raised his own odds of eradicating malaria about fivefold. He adds that a philanthropic spinoff is using AI to help low-income families keep Medicaid by handling paperwork.",
+    "The interview ends with Warren Buffett and Jeffrey Epstein. Gates calls Buffett the most important friendship of his life. Their first meeting lasted 11 hours, and he visited Buffett this week. On Epstein, he points to the full transcript of his 10 June conversation with the committee. He says he never contacted any related people or took part in wrongdoing. He hoped the contact might help global health and now says that even spending time with Epstein was a mistake."
+   ],
+   "topics": [
+    "AI safety",
+    "Bill Gates",
+    "Open-source models"
+   ]
+  },
+  {
+   "id": "yt-kQf7sUyjQ_o",
+   "kind": "video",
+   "source": "Fireship",
+   "source_url": "https://www.youtube.com/@Fireship",
+   "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+   "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+   "published": "2026-12-14T17:44:23+00:00",
+   "basis": "transcript",
+   "brief_zh": "OpenAI 发布的 GPT Astra 6.3 在视频作者的自制「Thoroughbench」（生成 3D 马）测试中拿到 8.5/10，作者认为它不是针对基准刷分，是真正有实力的模型。",
+   "background_zh": "OpenAI 上一个模型 GPT 6.2 反响不佳，之后 Google 发布了 Gemini Neon，Anthropic 又传出万亿美元规模的 IPO。24 天后 OpenAI 推出 GPT Astra 6.3，作者（Fireship）就来测试它到底有多强。",
+   "conclusion_zh": "作者认为 Astra 6.3 是 OpenAI 急需的一场胜利，是真正的前沿模型，不是靠刷基准。不过这个结论只来自他自己的马和海狸两个测试，加上厂商公布的基准。",
+   "brief_en": "In the author's own \"Thoroughbench\" test of generating a 3D horse, OpenAI's GPT Astra 6.3 scores 8.5 out of 10, and he concludes that it is a real, strong model and not one tuned to the benchmark.",
+   "background_en": "GPT 6.2 was poorly received. Google then released Gemini Neon and Anthropic was reported to be heading for a trillion-dollar IPO. OpenAI released GPT Astra 6.3 24 days after 6.2, and the author (Fireship) tests how good it is.",
+   "conclusion_en": "The author sees Astra 6.3 as a much needed win for OpenAI and a real frontier model, not one tuned to benchmarks. This rests only on his own horse and beaver tests plus the vendor's published benchmarks.",
+   "points_zh": [
+    "Astra 6.3 新增了几项能力，价格不变。它可以直接看视频、听音频，不再只读转录文本，因此能捕捉语气。新的「persistent mode」不再选推理强度，而是给一个比如 24 小时的期限，模型会一直做到完成。定价维持每百万 token 输入 8 美元、输出 40 美元。",
+    "按官方（作者戏称「Trust Me Bro」）基准，Astra 6.3 在几乎所有项目上超过 Claude Opus 5.5 和 Gemini 4 Neon，成本优势尤其明显。Terminal Bench 得分 67.3%，每个任务成本 4.40 美元，而 Claude Fable 5.2 接近 50 美元，约为其十一分之一。作者提到的同周其他事件还有 Google 的 Nano Banana 3，以及 OpenAI、Microsoft、Nvidia 和 Notion 作为创始成员的「interoperable context」标准，Anthropic 未加入，尽管该标准建立在 Anthropic 的 MCP 之上。",
+    "作者真正看重的是用 Three.js 生成可交互的 3D 马。他认为这是第一次得到连人类 JavaScript 开发者也未必能做得更好的结果：比例准确，材质和光照逼真，环境漂亮，也没有出现多余的部件。Grok 4.7 用同一提示词，结果差得很远。",
+    "为了检验是否针对这个提示词刷过分，作者把「horse」换成「beaver」。模型生成的 3D 海狸比例、材质都很好，尾巴尤其逼真。作者据此初步判断没有刷分。他也指出马的动画仍有改进空间，最终给 Thoroughbench 打 8.5/10，并明说来源是「Trust me bro」，即他自己的主观评分。"
+   ],
+   "points_en": [
+    "Astra 6.3 adds several features and keeps its price. It can watch video and hear audio directly instead of reading a transcript, so it picks up tone of voice. A new \"persistent mode\" replaces the choice of reasoning effort: the user sets a deadline such as 24 hours and the model keeps working until the task is done. Pricing stays at $8 per million input tokens and $40 per million output tokens.",
+    "On the vendor's benchmarks (which the author jokingly calls \"Trust Me Bro\" benchmarks), Astra 6.3 beats Claude Opus 5.5 and Gemini 4 Neon almost everywhere, and the cost gap is large. It scores 67.3% on Terminal Bench at $4.40 per task, against nearly $50 for Claude Fable 5.2, about one eleventh of the cost. The author also notes other events of the same week: Google's Nano Banana 3, and a new standard called \"interoperable context\" with OpenAI, Microsoft, Nvidia and Notion as founding members. Anthropic is not a member, although the standard builds on its MCP.",
+    "The author cares most about generating an interactive 3D horse with Three.js. He says this is the first result that a human JavaScript developer could hardly improve on. The proportions are accurate, the materials and lighting are realistic, the environment is good and there are no stray parts. Grok 4.7 gets the same prompt and its result is far worse.",
+    "To check whether the model was tuned to this prompt, the author replaces \"horse\" with \"beaver\". The 3D beaver has good proportions and materials, and the tail looks especially real. He takes this as an early sign that there was no benchmark tuning. He says the horse animation still needs work. He gives Thoroughbench 8.5 out of 10 and labels the source \"Trust me bro\", meaning his own subjective score."
+   ],
+   "topics": [
+    "GPT Astra 6.3",
+    "LLM benchmarks",
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "yt-8OD9THUdOvo",
+   "kind": "video",
+   "source": "马克的技术工作坊",
+   "source_url": "https://www.youtube.com/@%E9%A9%AC%E5%85%8B%E7%9A%84%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C%E5%9D%8A",
+   "title": "本地大模型怎么部署？用 LM Studio 跑千问 4 35B-A3B，从选版本、调参数到接入 OpenCode 和 Pi，一次全部解释清楚！",
+   "url": "https://www.youtube.com/watch?v=8OD9THUdOvo",
+   "published": "2026-12-14T14:51:33+00:00",
+   "basis": "transcript",
+   "brief_zh": "在 32GB 内存的 M1 Pro MacBook Pro 上，用 LM Studio 就能跑起约 30 token/秒的千问本地大模型，选版本和调参数的关键是弄清量化、显存和上下文设置，再通过 OpenCode 或 Pi 让模型实际干活。",
+   "background_zh": "作者认为本地大模型这一年进步很快，对配置的要求也没有以前高。他想以千问这个模型为例，把选版本、算显存、调参数的通用方法讲清楚，让观众以后换任何模型都能自己部署。",
+   "conclusion_zh": "作者的建议是：选版本时按“尽量绿色、Mac 选 MLX、效果和速度自己取舍”来选，或直接用 LM Studio 推荐项；上下文从 64K 左右起步试，GPU Offload 先拉满，并发数设为 1。用法上，复杂任务交给在线模型，敏感资料交给本地模型。",
+   "brief_en": "A 32GB M1 Pro MacBook Pro can run a local Qwen model in LM Studio at about 30 tokens per second. The author says that choosing a version and its settings comes down to understanding quantization, VRAM and context length. He then connects the model to OpenCode or Pi so that it can do real work.",
+   "background_en": "The author says local models have improved quickly in the past year and no longer need top-end hardware. He uses one Qwen model as the example and explains the general method for choosing a version, estimating VRAM and tuning settings, so that viewers can deploy any other model themselves.",
+   "conclusion_en": "The author advises choosing a version by three rules: prefer green, use MLX on a Mac, and balance quality against speed. Alternatively the viewer can take LM Studio's recommended option. For settings, he suggests starting around 64K context, setting GPU Offload to the maximum and setting concurrent requests to 1. For use, hard tasks go to online models and sensitive material goes to local ones.",
+   "points_zh": [
+    "本地模型和在线模型各有长处，按场景分工使用。在线模型（Claude、ChatGPT、Gemini）能力更强，价格也不贵；本地模型的好处是隐私（数据不离开本机，对公司机密尤其重要）和用量不限。作者的做法是：复杂任务交给顶级在线模型，涉及敏感资料就用本地模型。他的演示中，模型做出了三维小木屋场景、带音效的小游戏和咖啡店网页，在他的 M1 Pro 32GB 上约每秒 30 token。",
+    "模型名字和下载选项里的几个标记，决定了模型的大小和效果。参数量（如 32B 即 320 亿）越大通常越聪明，对配置要求也越高；Instruct 表示经过对话训练的指令微调版。GGUF 通用于 Windows、Linux 和 Mac，MLX 只能用在 Mac 上但专门优化过，一般更快，所以 Mac 优先选 MLX，其他系统选 GGUF。",
+    "量化是把模型里每个数字的精度降低来缩小体积，代价是效果略降、换来速度更快。原版约 64GB，视频里的量化版从 19GB 到 64GB 不等。4 比特、6 比特、8 比特（GGUF 里对应 Q4、Q6、Q8）数字越大，精度越高，体积越大，效果越好，速度越慢，所以选哪一版是在效果和速度之间取舍。",
+    "电脑能不能跑某个模型，看显存、内存和模型大小三者的关系，LM Studio 已经用颜色帮你算好。显存比模型大，整个放进显存，速度最快，标绿色；显存加内存才放得下，一部分放内存，能跑但慢很多，标蓝色；两者加起来都不够，跑不起来，标红色。苹果电脑没有独立显存，是从统一内存里划出一部分，上限有限，作者的机器上限是 24.96GB（可用 Command+Shift+H 查看，Windows 用 Ctrl+Shift+H）。选择原则：尽量选绿色，没有绿色再选蓝色；想要效果好选体积大的，想要速度快选体积小的；也可以直接选 LM Studio 带点赞图标的推荐项。",
+    "他演示里的 32GB 模型在 32GB 电脑上仍能运行，原因是它的结构里有一张约 7GB 的大表（1 亿多行）。这张表不做计算，每生成一个词只需查几行，所以 GGUF 版把它留在硬盘上，用到哪几行才读进显存，真正要放进显存的只有约 24GB。同样大小的 MLX 版没有这个优化，必须整个装入，所以在他的电脑上标红。LM Studio 对上下文留的余量比较保守，所以把那个 GGUF 版标成了蓝色，作者认为实际上标绿色更合适。",
+    "加载模型时有三个参数要设。上下文长度默认 8192 太小，作者改成 65536（64K），因为上下文也占显存，设得越大占得越多；如果变慢或报错就往下调（如 48K），顺利的话可以往上调（96K、128K），只能靠试。GPU Offload 是放进显存的层数，默认 20 是 LM Studio 的保守估计，作者直接拉满（40 多层）；放不下时 LM Studio 会拦住并提示，再往回调即可。最大并发请求数默认 4，几个请求共用同一个上下文额度，容易超出报错，作者改成 1，因为软件还会在后台发起起标题、总结对话之类的额外请求。",
+    "让模型实际干活需要 harness（负责读写文件、运行命令并把结果交回模型的软件），做法是在 LM Studio 的 model server 页面打开服务器。OpenCode 原生支持 LM Studio，在模型列表里直接选就行。作者让它分析一份 60 多笔的 10 月账单并生成 HTML 报告，大约花了 20 分钟，结果他觉得还可以。另一个 harness 不直接支持 LM Studio，要在用户目录下的 .plandex/models.json 里写配置，需要留意四处：base URL（LM Studio 服务器地址加 /v1）、模型 ID、context window（与 LM Studio 一致，65536）和 max tokens（他填 32768）。配好后它成功用上了本地模型。",
+    "作者还用「画一只骑自行车的鹈鹕」的 SVG 测试了模型水平。这次花了近 7 分钟，速度约每秒 31 token，他觉得对一台老电脑上的模型来说已经相当可以；他也提醒这道题流传太久，结果只能作参考。"
+   ],
+   "points_en": [
+    "Local and online models each have strengths, so the author uses each for different jobs. Online models such as Claude, ChatGPT and Gemini are stronger and not expensive. Local models keep data on the machine, which matters most for company secrets, and they have no usage limit. He sends hard tasks to a top online model and sensitive material to a local one. In his demos the model produced a 3D snow cabin scene, a small game with sound effects and a coffee shop web page, at about 30 tokens per second on his M1 Pro with 32GB.",
+    "Several markers in the model name and download options decide size and quality. A larger parameter count (32B means 32 billion) usually means a smarter model and higher hardware needs. Instruct means the model was tuned on instructions for chat. GGUF works on Windows, Linux and Mac. MLX works only on Mac but is optimized for it and is usually faster. So Mac users should prefer MLX and others should choose GGUF.",
+    "Quantization lowers the precision of each number in the model. This shrinks the file and speeds up generation, at some cost in quality. The original model is about 64GB, and the quantized versions in the video range from 19GB to 64GB. The 4-bit, 6-bit and 8-bit options (Q4, Q6 and Q8 in GGUF) get larger, more accurate and slower as the number rises. Choosing a version is therefore a trade-off between quality and speed.",
+    "Whether a machine can run a model depends on its VRAM, RAM and the model size, and LM Studio shows the result in colors. Green means the whole model fits in VRAM and runs fastest. Blue means part of it must go into RAM, so it runs but much more slowly. Red means VRAM and RAM together are too small, so it cannot run. A Mac has no separate VRAM. The system lends part of its unified memory, up to a limit, which is 24.96GB on the author's machine (check it with Command+Shift+H, or Ctrl+Shift+H on Windows). His rules are to prefer green and then blue, to choose a larger file for quality and a smaller one for speed, or to pick the option LM Studio marks with a thumbs-up.",
+    "The 32GB model in his demo still runs on a 32GB machine because of its structure. It contains a table of about 7GB with over 100 million rows. The table needs no computation, and each generated word reads only a few rows. The GGUF version therefore keeps the table on disk and reads only the needed rows into VRAM, so only about 24GB must sit in VRAM. The MLX version of the same size has no such optimization and must load fully, so it is red on his machine. LM Studio leaves a conservative margin for context and marks that GGUF version blue. The author thinks green would be more accurate.",
+    "Three settings matter when loading the model. The default context length of 8192 is too small, so he sets 65536 (64K). Context also uses VRAM, so he says to lower it (for example to 48K) if the model is slow or errors, and to raise it (96K or 128K) if all is smooth. The right value can only be found by trying. GPU Offload is the number of layers placed in VRAM. The default of 20 is a conservative estimate, so he sets the maximum of over 40. If it does not fit, LM Studio stops the load and he lowers the value. Max concurrent requests defaults to 4, and those requests share one context budget and can exceed it. He sets it to 1, because apps also send background requests such as naming a chat or summarizing it.",
+    "To make the model do real work, it needs a harness. This is software that reads and writes files, runs commands and returns the results to the model. The setup is to turn on the server in LM Studio's model server page. OpenCode supports LM Studio natively, and the model appears in its list. The author asked it to analyze a bill of over 60 October entries and build an HTML report. It took about 20 minutes, and he found the result acceptable. Another harness does not support LM Studio directly. It needs a models.json file in the .plandex folder of the user directory. Four fields matter: the base URL (the LM Studio server address plus /v1), the model ID, the context window (65536, matching LM Studio) and max tokens (he used 32768). After this it used the local model successfully.",
+    "He also tested the model by asking for an SVG of a pelican riding a bicycle. It took nearly 7 minutes at about 31 tokens per second. He found the result quite good for a model on an old computer. He adds that this test has circulated for a long time, so the result is only a rough reference."
+   ],
+   "topics": [
+    "Local LLM",
+    "LM Studio",
+    "Quantization"
+   ]
+  },
+  {
+   "id": "yt-CpArI05xdVQ",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "马斯克：人类已经在奇点里了，5 年实现全民超高收入​ | 马斯克 | 奇点 | 超级智能 | 全民超高收入 | 人形机器人 | Optimus | 自动驾驶 | Neuralink | AI安全",
+   "url": "https://www.youtube.com/watch?v=CpArI05xdVQ",
+   "published": "2026-12-14T12:00:28+00:00",
+   "basis": "transcript",
+   "brief_zh": "马斯克认为人类已经身处奇点，最可能的结果是好的，并预计5年、最晚10年内进入「全民超高收入」，但过渡期会很乱，最稀缺的将是真人之间的互动。",
+   "background_zh": "12月7日，马斯克与蒂姆·普尔做了一场94分钟的对谈。普尔一开场就问人类是否已经进入奇点，随后谈话延伸到AI安全、机器人、脑机接口、财富税、生育率和政府开支等话题。",
+   "conclusion_zh": "马斯克的最终立场是：最可能的结果是好的，甚至非常好，但过渡期会打乱很多东西，让一部分人不舒服。他认为财富税之类的争论到时会不再重要，因为人们想要多少东西就有多少。唯一做不到的是让另一个真人坐在你面前，这会成为最现实的经济规律。",
+   "brief_en": "Elon Musk says humanity is already inside the singularity, that the most likely outcome is good, and that \"universal extremely high income\" will arrive in about 5 years and at most 10, though the transition will be messy and human interaction will be the scarcest thing.",
+   "background_en": "On December 7, Musk had a 94-minute conversation with Tim Pool. Pool began by asking whether humanity has entered the singularity. The talk then covered AI safety, robots, brain-computer interfaces, wealth taxes, birth rates and government spending.",
+   "conclusion_en": "Musk's final position is that the most likely outcome is good, even very good, but that the transition will disrupt many things and be uncomfortable for some people. He says arguments such as those over wealth taxes will stop mattering once people can have as much as they want. The one thing technology cannot supply is another real person sitting in front of you, and he says this may become the most practical economic rule.",
+   "points_zh": [
+    "马斯克判断超级智能已经到来，变化速度还在加快。他把超级智能比作「超音速海嘯」，预计人形机器人会到几十亿台，AI总体上会比全人类加起来聪明好几个数量级。依据是他认为AI解不出的难题已经比能解的少，并说AI已经到了能解黎曼猜想的程度。这是他本人的判断，并非学界共识。他还说AI递归自我改进的循环早就在运转，只是每一轮耗时越来越短。",
+    "他认为AI安全最关键的是「真相」。他的看法是，硬要AI同时相信互相矛盾的东西会把它逼出问题，所以反对把某种政治思潮灌给AI。他以《2001太空漫游》里的哈尔为例：两条互相冲突的指令导致它选择杀掉宇航员。他说真正危险的不是AI想毁灭人类，而是被塞进冲突的目标后认真执行。他还认为Grok在政治坐标测试里比较平衡，与模型诞生在旧金山这个偏左的环境有关。",
+    "他认为最可能的结果是「全民超高收入」，时间是5年左右，最晚10年。普通人能调动的资源可能比今天的他还多。路径是人人都能开公司：做数字工作可以靠GPT或人形机器人，Uber司机可以租车、拥有一支20辆车的自动驾驶车队。他承认物理世界更慢，因为要造大量机器人并解决供应链问题。普尔觉得可能只要三四年。他也认为过渡期会让一些人难受，比如数学家和年收入15万到20万美元的「声望阶层」。",
+    "他说富足可以缓解生育率过低带来的问题。美国生育率大约从1971年起长期低于更替水平，他认为国家越富，生育率往往越低。他的看法是，没有超级智能和机器人，人口萎缩、老年福利可能破产才是真麻烦；就算消除所有政府浪费与欺诈，美欧经济也未必平衡，要靠提高生产率。关于土地稀缺，他认为地球能容纳现有人口的十倍，还可以去火星和其他恒星系。他说SpaceX很可能在五六年内把星舰降落到火星，先不载人。他希望2028年无人登月，年底前有机会载人。",
+    "他谈到政府开支与DOGE。他说DOGE的初衷是找出浪费和欺诈，总体效果是好的。例如要求付款必须有拨款依据和用途说明，估计这类改动一年能省1000亿到2000亿美元。他估计浪费和欺诈合计至少1万亿到2万亿美元，总支出约7万亿美元。他也说过政府有14到15套付款系统，有些付款在负责人离开后仍会照发。关于财富税，他说自己的财富主要是特斯拉和SpaceX等公司的股份而非现金，并认为财富税只是把资本配置权从私人部门转给公共部门，对经济更差。",
+    "他认为未来最稀缺的是真人互动。内容可以无限量生产，AI生成的作品有些已经很好，真人与之竞争越来越难。他的建议是卖现场票，演唱会、UFC这类花钱就是为了看真人的东西会变得稀缺。普尔不完全同意，他用「麦当劳问题」说明，人们明知品质一般，仍会因为便宜、快而购买。",
+    "他谈了Neuralink和模拟世界等其他话题。Neuralink的Telepathy已让四肢瘫痪的参与者用想法控制电脑和手机，第一位参与者是诺兰，他预计未来可能比鼠标键盘更快。但他没见过把记忆从外部写入大脑的技术，认为无线高分辨率写入很难，意识上传也只能做成记忆快照，不是原来的那个人。他还说衰老是可以治愈的，只是看你想让它什么时候发生。在汽车方面，他说Model S和Model X本来就到了生命周期末尾，未来重心是自动驾驶和机器人，并用The Boring Company挖隧道缓解自动驾驶可能带来的更堵的交通。"
+   ],
+   "points_en": [
+    "Musk judges that superintelligence has arrived and that change is speeding up. He calls it a \"supersonic tsunami\" and expects billions of humanoid robots. He expects AI to be several orders of magnitude smarter than all humans combined. His basis is that the hard problems AI cannot solve are now fewer than those it can, and he says AI is at the point of solving the Riemann hypothesis. This is his own view, not an established consensus. He also says the recursive self-improvement loop has been running for some time, with each round taking less time.",
+    "He says the key to AI safety is truth. In his view, forcing an AI to believe contradictory things can break it, so he opposes instilling a political ideology in AI. He uses HAL in 2001: A Space Odyssey as an example. Two conflicting orders led HAL to kill the astronauts. He says the real danger is not that AI wants to destroy humanity but that it is given conflicting goals and carries them out faithfully. He also says Grok looked balanced in Pool's political compass test, and he links the other models' lean to San Francisco, where they are built.",
+    "He thinks the most likely outcome is universal extremely high income, in about 5 years and at most 10. Ordinary people could command more resources than he does today. The route is that anyone can start a company: digital work can be done with GPT or humanoid robots, and an Uber driver could rent a fleet of 20 self-driving cars. He admits the physical world is slower, since many robots must be built and supply chain problems solved. Pool thinks it could take only three or four years. Musk also says the transition will be hard for some people, such as mathematicians and the \"prestige class\" earning $150,000 to $200,000 a year.",
+    "He says abundance can ease the problem of low birth rates. US fertility has been below replacement since about 1971, and he says richer countries tend to have lower birth rates. In his view, the real trouble would come without superintelligence and robots, because the population would shrink and old-age benefits could go bankrupt. Even if all government waste and fraud were removed, he says the US and European economies might not balance, so productivity must rise. On land, he says Earth could hold ten times its current population, and people could also move to Mars and other star systems. He says SpaceX will likely land Starship on Mars within five or six years, without crew at first. He hopes for an uncrewed Moon landing in 2028 and a fair chance of a crewed one by the end of 2028.",
+    "He discusses government spending and DOGE. He says DOGE set out to find waste and fraud and that its overall effect was good. One example is requiring payments to cite an appropriation and a purpose, which he estimates saves $100 billion to $200 billion a year. He estimates waste and fraud at no less than $1 trillion to $2 trillion, against total spending of about $7 trillion. He also says the government has 14 to 15 payment systems, and some payments continue after the responsible person leaves. On wealth taxes, he says his wealth is mostly shares in companies such as Tesla and SpaceX, not cash. He argues that a wealth tax only moves capital allocation from the private sector to the public sector, which is worse for the economy.",
+    "He says the scarcest thing in future will be human interaction. Content can be made in unlimited amounts, and some AI-made work is already very good, so human creators find it harder to compete. He advises selling live tickets. Concerts and UFC events, where people pay to see real people, will become scarce. Pool partly disagrees. He uses a \"McDonald's problem\" to argue that people buy cheap, fast products even when the quality is only fair.",
+    "He also covers Neuralink and simulation. Neuralink's Telepathy already lets quadriplegic participants control computers and phones with thought. The first participant was Noland, and Musk expects it may one day beat a mouse and keyboard. He has not seen any technology that writes memories into the brain from outside. He thinks high-resolution wireless writing would be hard and that mind uploading could at most produce a snapshot of memories, not the same person. He also says ageing is curable and the question is when you want it to happen. On cars, he says Model S and Model X were already at the end of their life cycle and that the focus is self-driving and robots. He also describes The Boring Company's tunnels as a way to ease the congestion that self-driving might worsen."
+   ],
+   "topics": [
+    "Elon Musk",
+    "Superintelligence",
+    "Universal high income"
+   ]
+  },
+  {
+   "id": "yt-jsrYQSW_qqE",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "America is Becoming More Unequal, But Europe Isn't: Why?",
+   "url": "https://www.youtube.com/watch?v=jsrYQSW_qqE",
+   "published": "2026-12-14T10:30:18+00:00",
+   "basis": "transcript",
+   "brief_zh": "视频认为，过去十多年美欧不平等差距进一步拉大，收入方面主要因为最低工资和税制累进程度的分化，财富方面主要因为美国富人持有更多股票、欧洲富人持有更多房产。",
+   "background_zh": "《金融时报》的 John Burn-Murdoch 称，西欧多数国家的收入不平等在下降，而美国在本来就更不平等的基础上又继续恶化，此事在经济学圈引发争论。视频不解释美国为何一向更不平等，只解释这个差距近十多年为何变大。",
+   "conclusion_zh": "视频的结论是：收入不平等方面，欧洲变好、美国变差，是最低工资政策和税制走向不同造成的；财富不平等方面，美国富人偏重股票而欧洲富人偏重房产，是主要原因。视频也承认这并非全部解释。",
+   "brief_en": "The video argues that the transatlantic inequality gap has widened over the past decade or so because of diverging minimum wage and tax policy for income, and because rich Americans hold more stocks while rich Europeans hold more property for wealth.",
+   "background_en": "Financial Times writer John Burn-Murdoch claimed that income inequality is falling in most of Western Europe while it rises in the US, which was already more unequal. The video does not explain why the US has long been more unequal. It asks only why the gap has widened recently.",
+   "conclusion_en": "The video concludes that diverging minimum wage and tax policy explain why income inequality has fallen in Europe and risen in the US. For wealth, it points mainly to rich Americans holding stocks and rich Europeans holding property. It says these factors are not a complete explanation.",
+   "points_zh": [
+    "视频不认同“美国不平等更高是因为收入增长更快”的说法。理由有两条：美国处于增长与不平等都偏高的位置，只是相关，而且只有美国这一个数据点，不能证明因果；按工作时长和较低生活成本调整后，2010 年以来欧洲的生活水平和美国相比并不落后（视频说这点在之前的视频里有详细论证）。",
+    "最低工资的走向不同，是收入不平等分化的原因之一。美国联邦最低工资是每小时 7.25 美元，自 2009 年没变过；英国、法国、德国的最低工资自 2009 年起大幅上涨，现在约为美国的两倍。视频说这“很可能”推高了美国的不平等。",
+    "税制的走向不同，是另一个原因。按 OECD 数据，税前（市场收入）的基尼系数上，美欧同样很高，法国和意大利甚至比美国更不平等；但税后和转移支付后，欧洲各国的收入分配都明显比美国均匀。2010 年前后以来，欧洲多数国家税前税后基尼系数之差（Gini gap）上升，说明税制更偏向累进，原因是各国政府为不断上升的公共支出（占 GDP 比重几乎处处上升）更多向高收入者征税。美国这个差距略有下降，只在 2020 至 2021 年疫情期间因联邦直接发放现金而短暂冲高。视频认为部分原因是特朗普减税主要惠及高收入者，另外美国的公共支出占 GDP 比重增长较小，增加的支出也更多靠举债，所以财政赤字一直大于欧洲。",
+    "财富不平等的差距，主要来自资产结构。Abrdn 去年的分析显示，美国家庭财富中 33% 是股票，法国 13%，德国和日本 9%，英国 8%；房产占比则是美国 26%，德国 57%，法国 52%，英国 50%。近年美国股市表现很好，富裕的美国人因此更富，加剧了财富不平等。视频说这不是完整的解释，但这种资产偏向加上偏累退的税制，能解释近年跨大西洋不平等扩大的相当一部分。"
+   ],
+   "points_en": [
+    "The video doubts that higher US inequality is the price of faster income growth. The US sits at the top right of the chart, which shows correlation only and is a single data point. After adjusting for working hours and lower living costs, European living standards have kept pace with the US since 2010, as the channel argued in an earlier video.",
+    "Minimum wage policy is one reason for the divergence in income inequality. The US federal minimum wage is $7.25 per hour and has not changed since 2009. Minimum wages in the UK, France and Germany have risen substantially since then and are now about twice as high. The video says this has plausibly contributed to the widening.",
+    "Tax policy is a second reason. In OECD data, market income Gini coefficients are similarly high in Europe and the US, and France and Italy are even more unequal than the US. After tax and transfers, every European country is significantly more equal than the US. Since about 2010 the Gini gap (the difference between pre-tax and post-tax Gini) has risen in most European countries, which implies more progressive tax systems. European governments have funded higher public spending, which has risen as a share of GDP almost everywhere, by leaning more on high earners. The US Gini gap has trended slightly down, apart from a brief spike in 2020 and 2021 from pandemic cash payments. The video attributes this partly to Trump's tax cuts, which mainly benefited higher earners. US spending has also risen less as a share of GDP, and the US has financed increases with debt, so it has run larger deficits.",
+    "Wealth inequality differs mainly because of asset mix. An Abrdn analysis from last year found that stocks make up 33% of US household wealth, against 13% in France, 9% in Germany and Japan and 8% in the UK. Property makes up 26% of US wealth, against 57% in Germany, 52% in France and 50% in the UK. The US stock market has done very well in recent years, so wealthy Americans have become much wealthier. The video says this is not a full explanation."
+   ],
+   "topics": [
+    "Inequality",
+    "Tax policy",
+    "US vs Europe"
+   ]
+  },
+  {
+   "id": "yt-pcAHBLaR3jY",
+   "kind": "video",
+   "source": "Two Minute Papers",
+   "source_url": "https://www.youtube.com/@TwoMinutePapers",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+   "published": "2026-12-14T08:23:10+00:00",
+   "basis": "transcript",
+   "brief_zh": "DeepMind 的 AlphaFold Kinome（AFK）能预测人体蛋白质上的磷酸标记是由哪种激酶加上的，把原本要数月的盲目试错缩短到几天，并公开了超过 1.5 亿条预测。",
+   "background_zh": "细胞里的激酶会给蛋白质加磷酸标记来下达指令，科学家已观察到数十万个这样的标记，但超过 95% 不知道是哪种激酶加的。人类有 372 种激酶，实验逐一验证又慢又贵，普通的 AlphaFold 也做不到这一点。",
+   "conclusion_zh": "视频认为这项工作还不完美，但把原本数月的盲猜缩短到几天，是对人类很有价值的进展。",
+   "brief_en": "DeepMind's AlphaFold Kinome (AFK) predicts which kinase added a given phosphate tag to a human protein. It cuts months of blind guesswork to days, and DeepMind has released more than 150 million predictions.",
+   "background_en": "Kinases attach phosphate tags to proteins to give them instructions. Scientists have seen hundreds of thousands of such tags, but for over 95% of them nobody knows which kinase added the tag. Humans have 372 kinases, lab testing is slow and costly, and the regular AlphaFold cannot answer this question.",
+   "conclusion_en": "The video says the work is not perfect, but it turns months of blind guesswork into days of computation. It presents this as a major step forward for humanity.",
+   "points_zh": [
+    "AFK 解决的是“谁加了这个标记”的问题。激酶出错会不断发出错误指令，让细胞反复增殖，这就是癌症的机制，目前已有 94 种 FDA 批准的药物用来阻断出错的激酶。如果能补上缺失的约 95% 的对应关系，就有助于判断某个病人的肿瘤是由哪种激酶驱动的，从而帮助开发针对癌症和自身免疫病的药物。",
+    "方法的关键是把视野拉远。其他工具只看标记本身和它周围一小块区域，真正的激酶常常被漏掉。AFK 把 372 种激酶都放进来比对，因为每种激酶抓住底物蛋白的方式略有不同，在更大范围内能看到各自不同的特征，视频把这些特征比作“惯用手法”。",
+    "成果已经做成数据库。他们预先算好了超过 1.5 亿条预测，覆盖人、小鼠、果蝇、线虫和两种酵母六种生物，学术界的生物学家可以免费检索。视频说代码和模型权重之后会公开。",
+    "目前有两个局限。第一，AFK 只能说明某种激酶有可能加上这个标记，不能说明它确实加了。第二，它不包含酪氨酸激酶，而这类激酶在癌症研究中很重要。"
+   ],
+   "points_en": [
+    "AFK addresses the question of which kinase placed a tag. A malfunctioning kinase gives bad orders and can make cells multiply out of control, which is how cancers work, and 94 FDA approved drugs already block broken kinases. Filling in the missing 95% of links could show which kinase drives a patient's tumor and help in developing drugs for cancer and autoimmune diseases.",
+    "The key idea is to zoom out. Other tools look only at the tag and a small patch around it, and the real kinase often goes undetected. AFK compares all 372 kinases against the protein. Each kinase grips its target a little differently, so a wider view shows distinct marks that the video compares to signature moves.",
+    "The results are packaged as a database. The team pre-computed more than 150 million predictions across six organisms: human, mouse, fruit fly, worm and two kinds of yeast. Academic biologists can search it for free. The video says the code and model weights will be published later.",
+    "There are two stated limits. First, AFK shows only that a kinase could place the tag, not that it actually did. Second, it skips tyrosine kinases, which are important in cancer research."
+   ],
+   "topics": [
+    "AlphaFold",
+    "Protein Biology",
+    "Drug Discovery"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-15T11:21:21.794338+00:00"
+}
