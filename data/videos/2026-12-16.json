@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "yt-XZpait8ybY8",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "The EU Moves Towards a Digital Euro: What Next?",
+   "url": "https://www.youtube.com/watch?v=XZpait8ybY8",
+   "published": "2026-12-15T10:46:42+00:00",
+   "basis": "transcript",
+   "brief_zh": "欧盟理事会和欧洲议会已就数字欧元的法律框架达成协议，欧洲央行计划在2027年下半年试点，目标是在2029年正式发行，作为Visa、Mastercard之外的欧洲公共支付方案。",
+   "background_zh": "数字欧元最早由欧洲央行在2020年10月提出。现金使用在下降，商业银行货币占比越来越大，而欧元区约三分之二的银行卡交易由美国的Visa和Mastercard处理。上周法律框架达成协议，本月初欧洲央行又发布了首份进展报告，所以视频回顾了这套方案的内容和进展。",
+   "conclusion_zh": "视频认为，在2029年正式发行之前还有很多事要定，但欧盟的推进速度出人意料地稳，数字欧元有可能成为第一个真正数字化的主要货币。",
+   "brief_en": "The EU Council and Parliament have agreed a legal framework for the digital euro. The ECB plans a pilot in the second half of 2027 and issuance in 2029, as a public European alternative to Visa and Mastercard.",
+   "background_en": "The ECB first proposed the digital euro in October 2020. Cash use is falling, commercial bank money makes up a growing share of money, and Visa and Mastercard process about two-thirds of card transactions in the euro area. The video reviews the plan after last week's legal deal and the ECB's first progress report earlier this month.",
+   "conclusion_en": "The video says much remains to be settled before the planned issuance in 2029. It adds that the EU is making surprisingly steady progress, and that the digital euro could plausibly become the first genuinely digital major currency.",
+   "points_zh": [
+    "数字欧元是由央行发行的数字现金，用来补充纸币和硬币，并降低欧洲对美国支付系统的依赖。它在商店、网上都能用，也能通过App转账给他人，使用和收款免费，具有法定货币地位，线上线下都可用。离线使用时，和现金一样，交易细节只有付款方和收款方知道。",
+    "推出它有两个理由。一是现金减少后，要保住央行货币的地位，中国、牙买加和尼日利亚也在推进自己的数字货币。二是欧盟想摆脱对Visa和Mastercard的依赖：两家合计处理欧元区约三分之二的银行卡交易，欧元区有14个国家没有本国的替代方案。单笔手续费只是零点几个百分点，但每年汇总起来达数十亿欧元，流向美国。数字欧元让资金直接在央行账户之间转移，绕开这些中介，数据也不再存放在非欧盟国家。",
+    "支付习惯的数据是背景。2025年欧元区实体店支付中，银行卡首次超过现金，占45%，现金为44%。这一年欧元区有835亿笔非现金支付，同比增长近7%，其中银行卡占57%。",
+    "法律框架的协议内容是：消费者持有、收发数字欧元等基本服务免费。商户和交换费一开始按同类数字支付的费用设上限，过渡期之后改按实际成本确定。每人最多持有3000欧元，目的是防止大家不再使用银行和商业银行货币，这个上限可每两年调整一次。",
+    "技术和试点方面，欧洲央行的进展报告称，数字欧元已从概念设计进入积极的运营、技术和立法准备阶段。2027年下半年的试点将在欧元区使用36家支付服务商，测试线下、线上和移动端的真实交易。App方面有较高的无障碍标准，样子尚未公布，视频推测会像现有银行App，更像一个数字钱包。报告还提到，共同基础设施、网络服务商的选择以及标准和欧洲支付服务商的协议也有进展。"
+   ],
+   "points_en": [
+    "The digital euro is central bank digital cash meant to complement notes and coins and reduce reliance on US payment systems. It could be used in shops and online, and sent to other people through an app. It would be free to use and to receive, and it would be legal tender. It would work online and offline, and offline, as with cash, only the payer and payee would know the transaction details.",
+    "The video gives two reasons for it. The first is to keep central bank money relevant as cash declines, and China, Jamaica and Nigeria are also building their own digital currencies. The second is to reduce dependence on Visa and Mastercard, which together process about two-thirds of euro area card transactions. 14 euro area countries have no national alternative. Each fee is a fraction of a percent, but together they reach billions of euros a year and flow to the US. The digital euro would move money directly between accounts at the central bank, bypassing these intermediaries, and data would no longer be stored outside the EU.",
+    "The payment data gives the context. In 2025 cards were used more than cash for in-person payments in the euro area for the first time, at 45% against 44%. The euro area made 83.5 billion non-cash payments that year, almost 7% more than the year before, and cards made up 57% of them.",
+    "The legal deal sets the main rules. Basic services such as holding, sending and receiving digital euros will be free for consumers. Interchange and merchant fees will first be capped at a level based on comparable digital payments, and after a transition period they will be set on actual costs. Each person can hold at most €3,000, so that people do not stop using banks and commercial money, and the ceiling may be adjusted every two years.",
+    "On technology and the pilot, the ECB's progress report says the project has moved from conceptual design to an active operational, technical and legislative phase. The pilot in the second half of 2027 will use 36 payment service providers in the euro area to test in-person, online and mobile transactions. The app will have high accessibility standards. Its design is not yet known, and the video expects it to look like current banking apps and work more like a digital wallet. The report also notes progress on common infrastructure, the choice of network service providers and agreement on standards and European payment providers."
+   ],
+   "topics": [
+    "Digital Euro",
+    "EU Policy",
+    "Payments"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-16T06:49:38.210750+00:00"
+}

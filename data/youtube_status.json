@@ -1,118 +1,141 @@
 {
  "Yannic Kilcher": {
-  "ok": "2026-12-15T10:59:09.696351+00:00",
+  "ok": "2026-12-16T06:48:05.969169+00:00",
   "last_post": "2026-03-06T22:07:33+00:00"
  },
  "Best Partners TV": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-15T00:00:17+00:00"
+  "last_post": "2026-12-15T00:00:17+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "TLDR News EU": {
-  "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-14T10:30:18+00:00"
+  "ok": "2026-12-16T06:48:05.969169+00:00",
+  "last_post": "2026-12-15T10:46:42+00:00"
  },
  "Stefan Mischook": {
-  "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-15T01:18:39+00:00"
+  "ok": "2026-12-16T06:48:05.969169+00:00",
+  "last_post": "2026-12-16T00:19:09+00:00"
  },
  "Last Week in AI": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-09T16:02:00+00:00"
+  "last_post": "2026-12-09T16:02:00+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "This Day in AI Podcast": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-04T04:21:30+00:00"
+  "last_post": "2026-12-04T04:21:30+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "Theo - t3.gg": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-11T19:21:30+00:00"
+  "last_post": "2026-12-11T19:21:30+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "氪學家": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-06T12:00:24+00:00"
+  "last_post": "2026-12-06T12:00:24+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "Lex Fridman": {
-  "ok": "2026-12-15T10:59:09.696351+00:00",
+  "ok": "2026-12-16T06:48:05.969169+00:00",
   "last_post": "2026-12-01T20:53:53+00:00"
  },
  "Two Minute Papers": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-14T08:23:10+00:00"
+  "last_post": "2026-12-14T08:23:10+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "Fireship": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-14T17:44:23+00:00"
+  "last_post": "2026-12-14T17:44:23+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "The Knowledge Graph Conference": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-02T15:14:21+00:00"
+  "last_post": "2026-12-02T15:14:21+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "Latent Space": {
-  "ok": "2026-12-15T10:59:09.696351+00:00",
+  "ok": "2026-12-16T06:48:05.969169+00:00",
   "last_post": "2026-12-12T15:00:07+00:00"
  },
  "硅谷101": {
-  "ok": "2026-12-15T10:59:09.696351+00:00",
+  "ok": "2026-12-16T06:48:05.969169+00:00",
   "last_post": "2026-12-09T00:30:00+00:00"
  },
  "AI Explained": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-07T15:40:40+00:00"
+  "last_post": "2026-12-07T15:40:40+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "Temporal Graph Learning": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-14T02:35:08+00:00"
+  "last_post": "2026-12-14T02:35:08+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "Nodus Labs": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-13T00:41:55+00:00"
+  "last_post": "2026-12-13T00:41:55+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "IT咖啡馆": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-12T08:46:02+00:00"
+  "last_post": "2026-12-12T08:46:02+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "程序员老王": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-10T09:00:17+00:00"
+  "last_post": "2026-12-10T09:00:17+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "凱文大叔AI程式設計教室": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-11T09:53:33+00:00"
+  "last_post": "2026-12-11T09:53:33+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "Machine Learning Street Talk": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-15T01:23:48+00:00"
+  "last_post": "2026-12-15T01:23:48+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "废才俱乐部Club": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-09T00:06:33+00:00"
+  "last_post": "2026-12-09T00:06:33+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "HC AI說人話": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-04-29T10:55:55+00:00"
+  "last_post": "2026-04-29T10:55:55+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "WhynotTV": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-05-01T11:35:50+00:00"
+  "last_post": "2026-05-01T11:35:50+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "马克的技术工作坊": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-14T14:51:33+00:00"
+  "last_post": "2026-12-14T14:51:33+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "Andrej Karpathy 的 RSS 订阅清单": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-10-16T07:49:17+00:00"
+  "last_post": "2026-10-16T07:49:17+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "跟李沐学AI": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-11-05T23:34:32+00:00"
+  "last_post": "2026-11-05T23:34:32+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "Data Engineering Podcast": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-11-01T23:36:38+00:00"
+  "last_post": "2026-11-01T23:36:38+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "NVIDIA AI Podcast": {
   "ok": "2026-12-15T10:59:09.696351+00:00",
-  "last_post": "2026-12-09T16:15:32+00:00"
+  "last_post": "2026-12-09T16:15:32+00:00",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  }
 }

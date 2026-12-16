@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15T10:59:09.696351+00:00",
+ "last_run": "2026-12-16T06:48:05.969169+00:00",
  "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
@@ -141,17 +141,13 @@
   "hzlT6gmCQVw": "2026-12-15",
   "pcAHBLaR3jY": "2026-12-15",
   "kQf7sUyjQ_o": "2026-12-15",
-  "8OD9THUdOvo": "2026-12-15"
+  "8OD9THUdOvo": "2026-12-15",
+  "XZpait8ybY8": "2026-12-16"
  },
  "taken": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "channels": {
-   "Best Partners TV": 2,
-   "TLDR News EU": 1,
-   "Stefan Mischook": 1,
-   "Two Minute Papers": 1,
-   "Fireship": 1,
-   "马克的技术工作坊": 1
+   "TLDR News EU": 1
   }
  }
 }
