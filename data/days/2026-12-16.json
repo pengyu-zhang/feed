@@ -1,0 +1,593 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "ab07df395bcb",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette 1.0a49",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+   "published": "2026-12-16T05:30:37+00:00",
+   "basis": "short",
+   "brief_zh": "datasette 1.0a49 的主要新功能是列提取，另外新增了 API 探索器，并改进了权限检查的记录与调试方式。",
+   "background_zh": "这是 Simon Willison 为 datasette 1.0a49 写的带注释的发布说明。他几天前已在一个 advent 视频里讲过最大的新功能。",
+   "conclusion_zh": "",
+   "brief_en": "Datasette 1.0a49 adds column extraction as its main feature, plus a new API explorer and a better way to track and debug permission checks.",
+   "background_en": "This is Simon Willison's annotated release note for datasette 1.0a49. He covered the biggest feature in an advent video a few days earlier.",
+   "conclusion_en": "",
+   "points_zh": [
+    "最大的新功能是列提取（column extraction）：可以在表里选中一列或多列，把它们提取到另一张表，并用外键关联。这个版本还新增了一个 API 探索器。",
+    "权限检查的调试界面原来很嘈杂。datasette 会记录最近 200 次权限检查，拥有 permissions-debug 权限的用户可以用它调试权限策略。但一个页面光是判断要不要显示“编辑”按钮，就可能跑几十次检查。现在 datasette 核心只在某次检查真正拦住了用户执行的操作（比如更新或删除一行）时，才把它标记为“已使用”。插件可以用新的 request_permission_checks() 钩子，对一次请求中被用到的检查列表采取自定义动作。"
+   ],
+   "points_en": [
+    "The biggest feature is column extraction. A user can select one or more columns in a table and extract them into another table, linked by a foreign key. The release also adds a new API explorer.",
+    "The permission debugging interface used to be noisy. Datasette keeps the 200 most recent permission checks, and users with the permissions-debug permission can use them to debug policies. A single page might run dozens of checks just to decide whether to show an \"edit\" button. Datasette core now marks a check as \"used\" only when it gates a real action, such as updating or deleting a row. Plugins can use the new request_permission_checks() hook to act on the list of checks used during a request."
+   ],
+   "topics": [
+    "datasette",
+    "release-notes",
+    "permissions"
+   ]
+  },
+  {
+   "id": "094f861dd94a",
+   "kind": "blog",
+   "source": "jeffgeerling.com",
+   "source_url": "https://jeffgeerling.com",
+   "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
+   "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+   "published": "2026-12-16T03:50:00+00:00",
+   "basis": "short",
+   "brief_zh": "Jeff Geerling 花了几天折腾 ProjectMalum，最终让 macOS 27.2 在树莓派 5 上原生启动，并通过 VideoCore VII 核显实现了 Metal GPU 加速，但速度很慢。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Jeff Geerling spent a couple of days with ProjectMalum and got macOS 27.2 booting natively on a Raspberry Pi 5, with Metal GPU acceleration on the VideoCore VII iGPU, though it runs very slowly.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "周末他在订阅里看到几个“在树莓派上跑 macOS”的项目，主要是 MacOS-on-Raspberry-Pi 和 ProjectMalum。前者基于 iDroid，在精简的 HLE（高层模拟）层里运行 macOS，他认为这类模拟方案虽然技术上有意思，但没有去测。他改为测试 ProjectMalum，最后得到一个能用但很卡的 macOS 27.2，原生跑在树莓派上。文本在此处截断，后面的细节原文没有给出。"
+   ],
+   "points_en": [
+    "Over the weekend he saw several \"macOS on Raspberry Pi\" projects, mainly MacOS-on-Raspberry-Pi and ProjectMalum. The first is based on iDroid and runs macOS inside a stripped-down HLE (High-Level Emulation) layer. He found it technically interesting but did not test it. He tested ProjectMalum instead and ended with a working but sluggish macOS 27.2 install running natively on the Pi. The text is cut off here, so further details are not available."
+   ],
+   "topics": [
+    "macOS",
+    "Raspberry Pi",
+    "hardware"
+   ]
+  },
+  {
+   "id": "8d286c5d2a39",
+   "kind": "blog",
+   "source": "krebsonsecurity.com",
+   "source_url": "https://krebsonsecurity.com",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "published": "2026-12-16T03:00:29+00:00",
+   "basis": "full",
+   "brief_zh": "ARTEX 这类 AI 自动化攻击工具靠快速找出企业长期积累的技术债得手，而不是靠新的零日漏洞，结果是漏洞被利用的时间窗口大幅缩短，企业应当减少对外暴露的系统。",
+   "background_zh": "最近几周，美国企业和政府出现了大量数据泄露和系统中断。Brian Krebs 采访了多位安全人士，梳理这些事件背后的 AI 攻击平台。",
+   "conclusion_zh": "Krebs 引用专家的看法：人们要习惯这类中断，组织应尽力减少需要防护的联网设备。12 月 11 日白宫发布的 AI 安全指令也是这个思路，要求各机构清点资产并“移除所有运营上不必要的互联网暴露”。他还建议个人和机构都盘点并减少单点故障，不要把所有鸡蛋放在一个篮子里。他提到，新西兰储备银行在网站因“潜在网络安全漏洞”被下线后，鼓励居民再开一家银行的账户。",
+   "brief_en": "AI attack tools such as ARTEX succeed by quickly finding the tech debt that organizations have accumulated, not by using new zero-day flaws, and the window to patch known flaws is shrinking as a result.",
+   "background_en": "In recent weeks, U.S. companies and government bodies have suffered many data breaches and outages. Brian Krebs spoke with several security experts about the AI attack platforms behind them.",
+   "conclusion_en": "Krebs reports that experts tell people to get used to these disruptions and that organizations should reduce the number of Internet-facing devices they must defend. A White House directive issued on December 11 says the same, telling agencies to inventory systems and remove any internet exposure that is not operationally necessary. He also advises individuals and organizations to find and reduce single points of failure. He notes that New Zealand's Reserve Bank, after taking its website offline over a possible exploit, encouraged residents to open an account with a second bank.",
+   "points_zh": [
+    "ARTEX 及其衍生工具让攻击门槛大幅降低。ARTEX 是一个 AI 自主渗透测试工具，2026 年 7 月首次在 GitHub 发布，作者在 10 月因媒体报道其被用于入侵而撤下代码，但此前已被复刻成几十个开源变体，如 CyberStrikeAI 和 Cairn。攻击者只需用自然语言说明目标，再接入 LLM 服务（尤其是限制较少的中国 LLM），平台就会启动多个 AI agent，去探测目标及其供应商和合作方，包括利用未打补丁的系统、密码喷洒，以及翻查员工公开提交的代码来找泄露的 API 密钥。它们的做法是把多个低级的配置错误、漏洞和暴露的凭据串起来，拿到管理员权限。",
+    "得手的原因是技术债，而不是零日漏洞。技术债指的是过时、替换起来太贵或太麻烦而一直在用的 IT 设施，以及靠隐藏它们来保安全的做法。FBI 称 ARTEX 擅长找出和攻破不受重视的外围系统，例如合作方和供应商门户、移动后端、员工应用、销售支持系统、遗留服务和第三方集成。Risky Business 播客主持人 Patrick Gray 说，很多组织一直指望地下世界没有足够的人力去攻破所有东西，而 AI 改变了这一点。",
+    "利用漏洞的速度变得极快。据 Infrawatch 12 月 11 日的报告，一名说中文的攻击者用 ARTEX 利用微软刚发布补丁 24 小时的漏洞（CVE-2026-142748），在不到 13 小时内往 81 台美国政府服务器上植入了可用的 web shell 后门。Censys 发现近 150 万台联网的微软服务器存在该漏洞，而补丁发布次日，在能识别版本号的服务器中，只有个位数百分比已更新。",
+    "攻击规模仍在扩大。Hunt Intelligence 的 Chris Ueland 说，ARTEX 的目标中有 5% 到 10% 被攻破，过去 30 天追踪到近 12,000 个与活跃 ARTEX 平台相关的 IP，最近一周明显增加。他说影响较大的入侵常发生在刚被收购或刚接手另一家公司 IT 设施的组织，原因多是技术债、权限范围设置不当的 API 密钥和供应链弱点叠加。",
+    "这些攻击平台本身防护很差，也让溯源变难。许多框架缺少基本的身份验证，任何人都能用。安全公司发现不同类型的攻击者在同一批主机上同时行动。前 CISA 局长 Chris Krebs 说，一个中国犯罪团伙的操作配置可能与国家安全部（MSS）的人完全相同，而且很多人不注意操作安全，把笔记放在无保护的服务器上。NorForge 的 Snorre Fagerland 10 月发现了几个公开可访问的 Cairn 攻击面板，能看到各个 agent 完成任务的步骤，它们会把发现写到一个类似内部黑板的地方互相同步。其中一个例子的目标是窃取新加坡一家金融服务公司的支付卡数据。",
+    "检测要看行为，而不是看已知的入侵指标。Chris Krebs 说要找的是活动突增、速度快、暴力破解登录这类噪音很大的行为。Huntress 12 月 7 日的报告称，在一起事件中，一个 agent 在不到一小时内执行了 270 多条命令，其中 82 条集中在一个 10 分钟内。该报告建议关注账号活动激增、安全工具被关闭和异常的出站流量。同时，主要的事件响应公司几乎都不再接新客户，连已付预留费的老客户也难以及时服务。"
+   ],
+   "points_en": [
+    "ARTEX and its copies have lowered the skill needed to attack. ARTEX is an AI-based autonomous penetration testing tool first released on GitHub in July 2026. Its developer removed the code in October after media reports linked it to intrusions, but it had already been forked into several dozen open-source variants such as CyberStrikeAI and Cairn. An attacker states a goal in natural language and connects the tool to an LLM provider, often a China-based one with weaker guardrails. The platform then starts multiple AI agents that probe the target and its suppliers and partners. They exploit unpatched systems, spray passwords and search employees' public code commits for leaked API keys. The tool chains small misconfigurations, vulnerabilities and exposed credentials to gain administrative control.",
+    "The attacks work because of tech debt, not zero-days. Tech debt means outdated IT infrastructure that is too costly or inconvenient to replace, often hidden instead of fixed. The FBI says ARTEX is good at finding and exploiting neglected peripheral systems, such as partner and supplier portals, mobile backends, employee apps, sales-support systems, legacy services and third-party integrations. Patrick Gray of the Risky Business podcast says many organizations have relied on there not being enough attacker hours to exploit everything, and AI changes that.",
+    "Attackers now exploit new flaws very fast. Infrawatch reported on December 11 that a Chinese-speaking actor using ARTEX planted working web shells on 81 U.S. government servers in under 13 hours. The flaw (CVE-2026-142748) had been patched by Microsoft only 24 hours earlier. Censys found nearly 1.5 million Internet-facing Microsoft servers vulnerable, and only a low single-digit percentage of those with identifiable builds were patched the next day.",
+    "The attacks are growing. Chris Ueland of Hunt Intelligence says 5 to 10 percent of ARTEX targets are breached. Hunt tracked nearly 12,000 unique IP addresses tied to active ARTEX platforms in 30 days, with a sizable rise in the past week. He says some of the more damaging breaches hit organizations that were recently acquired or that took over another company's IT. He attributes these to tech debt, improperly scoped API keys and supply chain weaknesses combined.",
+    "The attack platforms are themselves poorly secured, which complicates attribution. Many lack basic authentication, and different kinds of threat actors run campaigns from the same hosts at the same time. Chris Krebs, former CISA director, says a Chinese criminal group may use the same setup as a state actor from the MSS, and that many operators leave notes on unsecured servers. Snorre Fagerland of NorForge found several open Cairn panels in October that showed the steps the agents took. The agents post findings to a shared internal blackboard. One example task was stealing payment card data from a financial services company in Singapore.",
+    "Detection depends on behavior, not known indicators of compromise. Chris Krebs says to look for bursts of activity, speed, brute-force logins and other noisy behavior. A Huntress report from December 7 describes one incident in which an agent ran more than 270 commands in under an hour, 82 of them in a single 10-minute period. Huntress advises watching for account activity spikes, disabled security tools and unusual outbound traffic. Meanwhile, most leading incident response firms are not taking new clients and are struggling to serve clients who already pay retainers."
+   ],
+   "topics": [
+    "AI security",
+    "cyberattacks",
+    "tech debt"
+   ]
+  },
+  {
+   "id": "b2bacb76d4a4",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "New discrete logarithm algorithm for elliptic curves",
+   "url": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/",
+   "published": "2026-12-16T00:25:31+00:00",
+   "basis": "short",
+   "brief_zh": "一个新的椭圆曲线离散对数算法在约 2^384 个元素的域上才与现有算法持平，所以对目前常用的约 2^128 规模的曲线并不更快，P-384 靠近交叉点也不是避开它的理由。",
+   "background_zh": "John D. Cook 指出，这两天接连出现了针对特征为 2 的有限域和奇特征有限域的离散对数新算法，现在又有了针对椭圆曲线的新算法。",
+   "conclusion_zh": "在其他条件相同时，椭圆曲线所在的域越大越安全，所以 P-384 靠近交叉点不构成避开它的理由。如果不信任 NSA 的建议，可以改用 Ed448 曲线。",
+   "brief_en": "The new elliptic curve discrete logarithm algorithm only matches existing ones at fields of about 2^384 elements, so it is not faster for the roughly 2^128-size curves in common use today, and P-384's closeness to the crossover is no reason to avoid it.",
+   "background_en": "John D. Cook notes that two new discrete logarithm algorithms were announced on consecutive days, one for finite fields of characteristic 2 and one for odd characteristic. A third now targets elliptic curves.",
+   "conclusion_en": "All else being equal, elliptic curves over larger fields are more secure, so P-384 sitting near the crossover is not a reason to avoid it. A reader who doubts the NSA's recommendation may use the curve Ed448.",
+   "points_zh": [
+    "前两个算法和密码学关系不大，这一个则可能有关。原因有两个：它针对的是密码学里更常见的椭圆曲线问题，而不是有限域；而且它有可能比现有算法更高效。",
+    "新算法在不同规模上的表现不同。对约 2^128 个元素的域（也就是目前常用的曲线），它比以前的算法慢。交叉点在约 2^384 个元素的域，NSA 建议大家迁移到的 P-384 就属于这一档。对更大的域，新算法更高效。"
+   ],
+   "points_en": [
+    "The first two algorithms matter little for cryptography, but this one may. It applies to elliptic curves, the more common setting in cryptography, and it could be more efficient than existing algorithms.",
+    "The new algorithm's performance depends on field size. It is less efficient than earlier algorithms for fields of about 2^128 elements, which is the size of the curves commonly used today. The crossover point is at about 2^384 elements, which is where P-384 sits, the curve the NSA recommends moving to. For larger fields the new algorithm is more efficient."
+   ],
+   "topics": [
+    "cryptography",
+    "elliptic curves",
+    "discrete logarithm"
+   ]
+  },
+  {
+   "id": "003613e8777d",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "published": "2026-12-15T23:54:07+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 做了一个新插件 datasette-agent-sandbox-sprites，让 Datasette Agent 可以在 Fly.io 新发布的 Sprites 2.0 沙箱里执行代码。",
+   "background_zh": "他一直在找办法给 Datasette Agent 加上沙箱代码执行能力，用来导入任意数据、做 SQL 表达不了的数据清洗。Fly.io 今天发布了 Sprites 2.0，他一月份第一次写过这个沙箱产品。",
+   "conclusion_zh": "他表示自己对 Sprites 本身感到兴奋，并以这个插件作为沙箱执行的第一个实现。",
+   "brief_en": "Simon Willison built a new plugin, datasette-agent-sandbox-sprites, that lets Datasette Agent run code in the sandbox of Fly.io's newly released Sprites 2.0.",
+   "background_en": "He has been looking for a way to add sandboxed code execution to Datasette Agent, for tasks such as importing arbitrary data and cleaning data in ways SQL cannot express. Fly.io released Sprites 2.0 today, and he first wrote about the product in January.",
+   "conclusion_en": "He says he is independently excited about Sprites, and the plugin is his first implementation of sandboxed execution.",
+   "points_zh": [
+    "这个插件是他计划中的通用抽象 datasette-agent-sandbox 的第一个后端。今天的视频是对这个新插件的演示。",
+    "他说明 Fly.io 过去赞助过他的工作，但这个视频没有收到报酬，他也表示自己不做赞助内容。"
+   ],
+   "points_en": [
+    "The plugin is the first backend for his planned general abstraction, datasette-agent-sandbox. Today's video is a demo of the new plugin.",
+    "He states that Fly.io has sponsored his work in the past, but he was not paid for this video. He also says he does not do sponsored content."
+   ],
+   "topics": [
+    "sandboxing",
+    "datasette",
+    "agents"
+   ]
+  },
+  {
+   "id": "b69a3a9d6ad2",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-agent-sandbox-sprites 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+   "published": "2026-12-15T22:58:14+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-agent-sandbox-sprites 0.1a0 是一个新的 Datasette Agent 插件，能让 agent 会话在 Fly 新的 Sprites 2.0 沙箱中执行代码。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "datasette-agent-sandbox-sprites 0.1a0 is a new Datasette Agent plugin that lets agent sessions run code in a sandbox powered by Fly's new Sprites 2.0.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是一条发布说明，详细内容见当天的视频演示。"
+   ],
+   "points_en": [
+    "This is a release note. The post points to the video demo of the same day for details."
+   ],
+   "topics": [
+    "datasette",
+    "sandboxing"
+   ]
+  },
+  {
+   "id": "9c20c375d21d",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-agent-sandbox 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+   "published": "2026-12-15T22:50:58+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-agent-sandbox 0.1a0 是一个底层抽象，目前只供 datasette-agent-sandbox-sprites 使用。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "datasette-agent-sandbox 0.1a0 is an underlying abstraction that currently powers only datasette-agent-sandbox-sprites.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是一条发布说明，目前只有 datasette-agent-sandbox-sprites 这一个插件基于它运行。"
+   ],
+   "points_en": [
+    "This is a release note. Only the datasette-agent-sandbox-sprites plugin uses the abstraction at present."
+   ],
+   "topics": [
+    "datasette",
+    "sandboxing"
+   ]
+  },
+  {
+   "id": "439485f14ad6",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-secrets 0.3a1",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+   "published": "2026-12-15T22:27:05+00:00",
+   "basis": "short",
+   "brief_zh": "datasette-secrets 0.3a1 修复了一个小 bug，并升级了界面。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "datasette-secrets 0.3a1 fixes one minor bug and upgrades the UI.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "datasette-secrets 用来在 Datasette 实例中管理 API key 之类的密钥，并把它们加密后存放在 internal.db 数据库里，供其他 Datasette 插件使用。这个新版本修了一个小 bug，并升级了 UI。"
+   ],
+   "points_en": [
+    "The plugin manages secrets such as API keys inside a Datasette instance, for use by other Datasette plugins. It stores them as encrypted values in the internal.db database. The new release fixes one minor bug and upgrades the UI."
+   ],
+   "topics": [
+    "datasette",
+    "secrets"
+   ]
+  },
+  {
+   "id": "34603e016f41",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+   "url": "https://pluralistic.net/2026/12/15/hoa/",
+   "published": "2026-12-15T21:31:16+00:00",
+   "basis": "full",
+   "brief_zh": "Cory Doctorow 认为，抵制（boycott）是有组织运动的战术，不是个人的消费选择；想改变世界要靠工会、税收和反垄断这类政治行动，买东西则该买让自己生活变好的东西，而且不要为此指责别人。",
+   "background_zh": "Doctorow 常遇到有人把“抵制”理解成挑一家坏公司、不买它的产品，再去批评身边人的消费选择。他想说明这种理解错在哪里，以及该怎么看待消费和政治行动的关系。",
+   "conclusion_zh": "Doctorow 的立场是：去买让你开心的东西，支持对你好的商家，同时去组织工会、参加游行、加入互助小组和 DSA、为候选人敲门；消费让你的生活更好，政治行动才能制服邪恶。",
+   "brief_en": "Cory Doctorow argues that a boycott is a tactic of an organized movement and not a shopping choice. He says social change comes from political action such as unions, tax justice and antitrust work, and that people should buy what improves their own lives without scolding others.",
+   "background_en": "Doctorow often meets people who think a boycott means avoiding one bad company's products and then shaming others for their purchases. He explains why this view is wrong and how consumption and political action relate.",
+   "conclusion_en": "Doctorow's position is to buy what makes you happy and support businesses that treat you well. He also asks readers to organize or join unions, march, join mutual aid groups and the DSA, and canvass for candidates. In his words, consumption improves your life and political action defeats evil.",
+   "points_zh": [
+    "真正的抵制是有组织运动的战术，目的是让政治斗争占优势，不是改变购物习惯。他举反种族隔离抵制和 BDS 为例：组织者从没指望靠谨慎购物推翻政权，而是要削弱政权的经济支持者，让他们无力雇游说者、无力资助不得人心的威权政客，从而给真正的政治组织腾出空间。“用钱包投票”源自新自由主义传统，是以说教代替团结的个人主义做法，几乎不起作用，真正能靠钱包赢的只有全球约 3400 名亿万富翁。",
+    "想伤到 Jeff Bezos，要靠组建工会、拆分公司和让他纳税，而不是换个地方买书。Doctorow 引用 Zephyr Teachout 的话：如果你为了找独立商店买标语材料而错过了亚马逊仓库外的示威，就是亚马逊赢了这一轮。工会、税务公正和反垄断组织者号召抵制时再参加即可，精力应放在这些运动上。",
+    "消费要选让自己生活变好的东西，而不是为了拯救世界。他自称是“戒了瘾的独立书商”，建议买独立书店的书，理由是书店好，不是因为它“独立”。他列举了 Signal、Kagi、Libro.fm、Ghost、电动车和公共交通等例子，认为它们本身就更好用；生活质量提高后，人也更有余力做政治行动。但这些选择解决不了寡头统治、气候危机和法西斯主义。",
+    "指责别人的消费选择不仅惹人厌，还适得其反。他做书商多年，从没靠说“你要的这本书很烂”卖出过书。他自己 2006 年起就不用 Facebook，但从不责备在 Mastodon 或 Bluesky 上发 Facebook 链接的人，因为被训斥会让人觉得 Facebook 更好。有人的病友互助群只在 Facebook 上，或住在缺乏交通的“食物荒漠”，退出的代价比你高得多，应当和他们站在一起，而不是当“纠察”。对 Musk 的产品也一样，可以聊替代品如何更好，但如果朋友本来就讨厌 Musk，更该拉他加入当地的 DSA（美国民主社会主义者组织）。",
+    "只靠惩罚的运动没有长期前景，要让人看到生活变好。他认为 Trump 给了支持者前所未有的“惩罚敌人”的奇观，却没改善他们的生活，结果亲 Trump 的政客在选举中大败（他引用了一篇分析文章）。Mamdani 的优势八成来自为工薪阶层做的实事，如让交通更快更便宜、补路面坑洞、改善租户处境，两成来自向富人征税，而他当选靠的是大批敲门和打电话的志愿者。Disney+ 订阅取消潮让 Kimmel 复出，但随后就没了后续；而编剧和演员的有组织罢工在反对 AI 取代他们时赢得了广泛的公众支持，他称这些人是迄今唯一击败 AI 的劳动者。",
+    "以戒烟为例，让人行动的是对自己生活的好处，而不是愤怒或恐惧。医生告诉他，“40 年后不得癌症”和对烟草公司的憎恨都撑不住，要找到戒烟让自己生活更好的理由；他的答案是每年抽烟花掉两台笔记本电脑的钱。原文在这个故事中途被截断，后文未见。"
+   ],
+   "points_en": [
+    "A real boycott is a tactic of an organized movement. Its aim is to give a political struggle an advantage, not to change shopping habits. He cites the anti-apartheid boycott and BDS: organizers did not expect careful shopping to topple a regime. They wanted to weaken its economic backers so that they could not pay lobbyists or prop up unpopular authoritarian politicians, which leaves room for real political organizing. He traces \"voting with your wallet\" to the neoliberal tradition and calls it individualistic activism that replaces solidarity with scolding. He says only the roughly 3,400 billionaires can reliably win that kind of vote.",
+    "To hurt Jeff Bezos, people should unionize his workers, break up his companies and make him pay taxes. Switching where one buys books will not do it. Doctorow cites Zephyr Teachout: if someone misses a demonstration at an Amazon warehouse while searching for an independent shop to buy sign materials, Amazon wins that round. Organizers may call for a boycott at some point, and people should join it then, but their main energy should go to unions, tax justice and anti-corporate campaigns.",
+    "People should buy things that improve their lives and not buy in order to save the world. He calls himself a recovering independent bookseller and urges readers to buy from local bookstores, because such stores are good and not merely because they are independent. His examples include Signal, Kagi, Libro.fm, Ghost, electric cars and public transit, all of which he says are simply better products. A better quality of life leaves more energy for political work. He adds that these choices will not fix oligarchy, the climate emergency or fascism.",
+    "Scolding people for their consumption choices is both unpleasant and counterproductive. In his years as a bookseller he never sold a book by telling a customer the book was bad. He has avoided Facebook since 2006, yet he never tells people off for using it, because scolding makes Facebook look better than Mastodon or Bluesky. Some people pay a high price for leaving a platform, such as someone whose rare-disease support group is on Facebook or someone living in a food desert, and they should be treated as comrades and not policed. The same applies to Musk's products: one can discuss better alternatives, but a friend who already dislikes Musk is better recruited to the local DSA (Democratic Socialists of America).",
+    "A movement built only on punishment has no long-term prospects. He says Trump gave his base many spectacles of punishment without improving their lives, and Trump-affiliated politicians then lost heavily in an election, citing one analysis. He says Mamdani's strength is about 80% what he delivers to working people, such as faster and cheaper transit and fewer potholes, and 20% what he takes from the rich, and that his election relied on a large army of door-knockers and phone-bankers. Canceling Disney+ subscriptions brought Kimmel back, but the effort faded. The organized writers and actors who struck against Disney and other studios gained broad public support, and he says they are the only workers who have beaten AI so far.",
+    "Using his own experience of quitting smoking, he says that personal benefit motivates better than fear or anger. His doctor told him that avoiding cancer in 40 years and hating Big Tobacco were not enough, and that he needed a reason that made his life better. His answer was that he spent two laptops a year on cigarettes. The source text is cut off in the middle of this story."
+   ],
+   "topics": [
+    "boycotts",
+    "activism",
+    "consumer politics"
+   ]
+  },
+  {
+   "id": "d17afe9491c6",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Apple Begins Mac Mini Final Assembly in Houston",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "published": "2026-12-15T19:50:58+00:00",
+   "basis": "full",
+   "brief_zh": "Apple 宣布 Mac mini 首次从休斯顿工厂出货，下周起到达美国客户手中。",
+   "background_zh": "这是 Apple 2026 年 12 月 15 日发布的新闻稿，由 Daring Fireball 转载。内容属于 Apple 在美国扩大制造业投入的一部分。",
+   "conclusion_zh": "新闻稿的结论是，Mac mini 在休斯顿组装是 Apple 美国制造的新阶段，Apple 将继续扩大休斯顿的业务和对当地的投入。新闻稿末尾附有关于前瞻性陈述的常规风险声明。",
+   "brief_en": "Apple announced that it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+   "background_en": "This is an Apple press release dated 15 December 2026, republished on Daring Fireball. It belongs to Apple's wider expansion of manufacturing in the United States.",
+   "conclusion_en": "The release presents Mac mini assembly in Houston as a new chapter in Apple's U.S. manufacturing and says Apple will keep growing its Houston operations and local investment. It ends with the usual disclaimer about forward-looking statements.",
+   "points_zh": [
+    "Mac mini 的最终组装已在休斯顿开始，这是首次。新闻稿称，搭载 M6 和 M5 Pro 的新款 Mac mini 在 AI 性能上大幅提升，Apple 称其为“常开式智能体计算”的首选桌面电脑。零部件来自世界各地，在休斯顿完成组装。CEO John Ternus 称这是团队和当地官员支持的成果。",
+    "休斯顿园区的扩张速度很快。Apple 选定该地点不到一年，工厂就开始为全美的 Apple 数据中心出货先进 AI 服务器；2 月宣布的 Mac mini 工厂现已投产，使园区面积翻了一倍。Apple 称休斯顿的业务最终会创造数千个工作岗位。",
+    "Apple 同时推进培训项目。8 月在同一园区启用的先进制造中心（AMC）向中小企业和下一代创新者提供免费课程，由 Apple 工程师授课，内容涵盖高级自动化和机器学习驱动的质量控制。Rice University 和 University of Houston 的学生已与 Apple 工程师合作解决实际制造问题。底特律的 Apple Manufacturing Academy 已帮助近 1000 名工人、学生和创业者。",
+    "这次投产被放在 Apple 的更大承诺之下：6000 亿美元的美国投资承诺（包括 American Manufacturing Program 以及对供应商、就业和培训的投入），以及 2025 至 2028 年在德州投资超过 600 亿美元的计划。Austin 是 Apple 在加州 Cupertino 总部之外最大的美国园区，有超过 1 万名员工。Apple 还与德州多家非营利组织、学院和大学合作培养技能人才。"
+   ],
+   "points_en": [
+    "Final assembly of Mac mini has started in Houston for the first time. The release says the new Mac mini, with M6 and M5 Pro, brings a large gain in AI performance, and Apple calls it the leading desktop for always-on agentic computing. Components come from around the world and are assembled in Houston. CEO John Ternus credits the local team and local leaders.",
+    "The Houston campus has grown quickly. Less than a year after Apple chose the site, it began shipping advanced AI servers for Apple data centers across the country. The Mac mini factory, announced in February and now operational, doubles the site's footprint. Apple says its Houston operations will create thousands of jobs.",
+    "Apple is running training programs alongside production. The Advanced Manufacturing Center (AMC), opened in August at the same site, gives free sessions to small and medium-sized businesses and young innovators. Apple engineers lead them, and the topics range from advanced automation to machine-learning-driven quality control. Students from Rice University and the University of Houston have already worked with Apple engineers on real manufacturing problems. The Apple Manufacturing Academy in Detroit has helped nearly 1,000 workers, students and entrepreneurs.",
+    "Apple places the milestone within larger commitments: a $600 billion U.S. commitment that includes the American Manufacturing Program and investment in suppliers, jobs and training, and a plan to invest more than $60 billion in Texas between 2025 and 2028. Austin is Apple's largest U.S. campus outside Cupertino, with more than 10,000 employees. Apple also partners with Texas nonprofits, colleges and universities on skills training."
+   ],
+   "topics": [
+    "Apple",
+    "manufacturing",
+    "Mac mini"
+   ]
+  },
+  {
+   "id": "3e2cf083944b",
+   "kind": "blog",
+   "source": "blog.jim-nielsen.com",
+   "source_url": "https://blog.jim-nielsen.com",
+   "title": "re: Motivated Explanations",
+   "url": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
+   "published": "2026-12-15T19:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Jim Nielsen 借 Grant Sanderson 谈数学的文章指出，软件工程师的价值不只是写代码，把事情讲明白、推动人的理解同样重要，而且是 LLM 取代不了的人的工作。",
+   "background_zh": "Jim Nielsen 读到 Grant Sanderson 的文章《如果数学不止于证明，我们就该更好地肯定其余的部分》，是通过 Dan Abramov 的分享发现的。他觉得其中关于数学家工作的论点同样适用于软件行业。",
+   "conclusion_zh": "Nielsen 的立场是，解释一件事如何运作，与让它运作同样重要，因为理解是人才能做的关键工作所需要的。他感谢那些公开分享理解、水平一流的写作者。",
+   "brief_en": "Jim Nielsen, drawing on Grant Sanderson's essay about mathematics, argues that a software engineer's value goes beyond writing code. He says explaining how things work and advancing human understanding matter as much, and that this is work only humans do.",
+   "background_en": "Nielsen read Grant Sanderson's essay \"If math is more than proof, we need to better celebrate the rest of it\" after Dan Abramov shared it. He thinks its argument about mathematicians applies to software too.",
+   "conclusion_en": "Nielsen's position is that explaining how something works is as important as making it work, because understanding is needed for the critical work that only humans can do. He expresses thanks to the people who share that understanding openly.",
+   "points_zh": [
+    "Sanderson 的核心观点是，数学家的工作远不止写证明，Nielsen 认为软件也一样。如果外界以为能生成证明的机器会让数学家过时，而内行知道这误解了研究者的贡献，那内行就有责任通过自己奖励什么样的工作，更清楚地展示真正的价值。Nielsen 把这句话改写到软件上：外界以为 LLM 生成代码会让软件开发者过时，开发者就该更好地展示自己的价值。他认为这种价值与一个问题有关：我们做的东西，能否让人带着信心、信任和理解，朝自己的目标前进。",
+    "理解比答案更难衡量，但不能因此回避。Nielsen 引用 Sanderson 的话：想推进人类理解，就绕不开它比找证明更“软”这一点，回避主观的衡量标准就是回避这个领域人的一面。他据此认为，软件不只问“能不能跑”，还问“是否符合我对它应该怎样运作的理论，我是否理解这个理论”；把工程师的工作简化为代码行数、审阅的 PR、上线的功能或管理的 agent 数量，就丢掉了这一面。他引用 Bill Thurston 的话，人们接触计算机后发现自己真正想要的往往是理解，而不是一堆答案。",
+    "“有动机的解释”能让人在尚未感到痛苦时就看到解决方案。Nielsen 回忆自己和 Michael Jackson 谈 Remix 时的难题：怎么让人意识到，有一个问题的解法，而他们还没感受过那个问题的痛。他认为，我们不该非得变成对工具失望的老手，才发现工具多么不好用、自己的理解多么不完整。",
+    "写这类解释的人值得敬重，Dan Abramov 是例子。Nielsen 说这是他从外部的观察：Abramov 在 React 和 Bluesky 上的工作，重点似乎不在写代码，而在理解工具并向大家说明它如何运作、适合做什么、怎样用好。Nielsen 说自己的博客也在做同类事情，分享一个让自己觉得有力量的新理解，并希望读者也有同感。"
+   ],
+   "points_en": [
+    "Sanderson's main point is that a mathematician's work is more than writing proofs, and Nielsen says the same holds for software. If outsiders think proof-generating machines make mathematicians obsolete while insiders see that as a misreading of their contribution, insiders should show their true values through the work they reward. Nielsen restates this for software: if outsiders think LLMs that generate code make builders obsolete, builders should show what they really contribute. He links that value to one question: does what we make let people move with confidence, trust and understanding toward their goals?",
+    "Understanding is harder to measure than answers, but the author says that is no reason to avoid it. He quotes Sanderson that advancing human understanding is \"squishier\" than finding proofs, and that avoiding subjective metrics means avoiding the human side of the field. Nielsen adds that software should ask not only whether something works but also whether it works in line with one's theory of how it should work, and whether one understands that theory. He says that reducing an engineer's job to lines of code, pull requests reviewed, features shipped or agents managed loses this side. He also quotes Bill Thurston: people who start working with computers find that what they want is usually understanding and not a set of answers.",
+    "A \"motivated explanation\" can show people a solution before they feel the pain of the problem. Nielsen recalls a conversation with Michael Jackson about Remix, where the difficulty was how to make people see a solution to a problem whose pain they had not yet felt. He says people should not have to become jaded practitioners before they see how ineffective their tools are or how incomplete their understanding is.",
+    "He admires people who write such explanations and names Dan Abramov as an example. From the outside, he says, Abramov's main work on React and Bluesky seems to have been understanding the tool and explaining how it works, what it is good for and how to use it. Nielsen says his own blog tries to do the same: share something he came to understand in a new way and hope readers find it useful too."
+   ],
+   "topics": [
+    "software engineering",
+    "explanation",
+    "LLMs"
+   ]
+  },
+  {
+   "id": "af3d500cd0eb",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials",
+   "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
+   "published": "2026-12-15T18:26:01+00:00",
+   "basis": "short",
+   "brief_zh": "John Gruber 认为，Apple 开始在 NFL 比赛期间播放 iPhone Duo 的电视广告，是产能已追上需求的最可靠信号。",
+   "background_zh": "Apple 在 9 月的发布会后就为 iPhone Duo 做了大规模广告牌宣传。Gruber 之前没有见到过 Duo 的电视广告，上个周末才第一次看到。",
+   "conclusion_zh": "Gruber 的结论是，电视广告说明 iPhone Duo 的供应已不再紧张，他也很喜欢这条广告本身。",
+   "brief_en": "John Gruber says that Apple's new NFL TV commercial for the iPhone Duo is the surest sign that production has caught up with demand.",
+   "background_en": "Apple ran a large billboard campaign for the iPhone Duo after its September event. Gruber had not seen any TV commercial for the Duo until this past weekend.",
+   "conclusion_en": "Gruber concludes that the TV commercial signals that iPhone Duo supply is no longer tight. He also likes the commercial itself.",
+   "points_zh": [
+    "Gruber 的推断依据是广告时间点，这是他个人的判断。他说 Duo 上市前五周，他见到的广告数量就超过 iPhone Air 一整年的广告数，但此前三个月电视上只有 iPhone 18 Pro 的广告，没有 Duo 的。上个周末 Apple 开始在 NFL 比赛中播出 30 秒的 Duo 广告，他认为这是 Apple 已把产量提升到能满足需求的最明确迹象。他说自己通常只在看体育节目时才会看到电视广告。",
+    "他对这条广告评价很高。广告在 30 秒内展示了折叠、并排多任务与拖放、把内屏旋转成阅读模式、上方画中画的竖向多任务，以及两种配色。他觉得节奏“快但不仓促”，并说 Duo 用起来真的很有趣，这是它最吸引人的地方。配乐是 Michigander 的《Taxi》，他以前没听过，但很喜欢，觉得轻快好听，很适合这条广告。"
+   ],
+   "points_en": [
+    "Gruber bases his inference on the timing of the ad, and it is his own reading. He says that five weeks before launch he had seen more Duo ads than iPhone Air ads in a whole year. For three months, though, TV carried only commercials for the iPhone 18 Pro and none for the Duo. This past weekend Apple began airing a 30-second Duo spot during NFL games. He takes this as the clearest sign that production now meets demand. He notes that he mostly sees TV commercials during sports.",
+    "He praises the commercial. In 30 seconds it shows the fold, side-by-side multitasking with drag-and-drop, the inner screen rotated into a reader, vertical multitasking with picture-in-picture at the top, and both colorways. He says it feels fast but not hurried. He also says the Duo is truly fun to use, which he sees as its most appealing quality. The song is \"Taxi\" by Michigander, which he had not heard before and likes a lot for being catchy and fun."
+   ],
+   "topics": [
+    "Apple",
+    "iPhone",
+    "advertising"
+   ]
+  },
+  {
+   "id": "0e84f4b132a1",
+   "kind": "blog",
+   "source": "wheresyoured.at",
+   "source_url": "https://wheresyoured.at",
+   "title": "SkyVault Doesn't Want You Reading This Article",
+   "url": "https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/",
+   "published": "2026-12-15T16:29:41+00:00",
+   "basis": "full",
+   "brief_zh": "作者称，SkyVault 的美国公司和上海公司都与 Alice Huang 名下的企业有公开记录可查的联系，而 SkyVault 的律所来函要他“更正并撤回”报道，他拒绝，并会继续调查。",
+   "background_zh": "作者 Ed Zitron 此前发表过关于 SkyVault 的免费和付费文章。上周五 SkyVault AI LLC 的律所来函，要求他更正并撤回报道，包括质疑他引用 The Information 的说法，即 SkyVault 的 CTO Dustin Cho 曾在 Megaspeed 工作。作者因此承担了律师费，并借此公开梳理这些关联。",
+   "conclusion_zh": "作者认为这封律所函说明对方可能有所隐瞒，他拒绝更正或撤回，号召读者转发、讨论并自行调查，并表示查到新情况会继续报道。",
+   "brief_en": "The author says both SkyVault US and Shanghai SkyVault have documented links to companies tied to Alice Huang. He refuses to retract his reporting after a legal demand from SkyVault and says he will keep investigating.",
+   "background_en": "The author, Ed Zitron, had published free and premium pieces on SkyVault. Last Friday a law firm acting for SkyVault AI LLC demanded that he \"correct and retract\" them, including a challenge to the claim, cited from The Information, that CTO Dustin Cho worked at Megaspeed. He now pays legal fees and uses this post to lay out the connections.",
+   "conclusion_en": "The author reads the legal letter as a sign that the company may have something to hide. He will not correct or retract, asks readers to share the story and look into the companies themselves, and says he will report anything further he finds.",
+   "points_zh": [
+    "作者认为这封律所函是在施压，想让他闭嘴，他不会撤稿。他说自己的依据是政府记录和一线媒体的报道，并为此重新推出年费订阅优惠，用来补贴自掏腰包的律师费。",
+    "SkyVault 美国公司的来龙去脉：据游说文件和 The Information 报道，SoftBank 在 2026 年 9 月收购了这家做模块化数据中心的公司。公司按特拉华州记录成立于 2025 年 3 月 4 日，CEO 是 Zhou Ye（作者认为就是 Joe Ye），首席战略官是 Andrew Schwabecher。《华尔街日报》称，孙正义是听了朋友 Jensen Huang 对这家公司的夸赞才产生兴趣的。作者另提到，游说文件显示 SoftBank 在 2026 年 4 月持股 33.33%，10 月全资持有；SoftBank 称已剥离，但作者还没找到文件证实。",
+    "CTO 这条线：Dustin Cho 的 LinkedIn 显示他在 2020 年 6 月至 2025 年 5 月任职于 Shanghai Longrui。《华尔街日报》称这是 Alice Huang 和丈夫创建的数据中心运营商。企业记录显示 Alice Huang（本名 Huang Le）在 2022 年 1 月和 2025 年 2 月出现在 Longrui 的董事或监事名单中。路透社报道 Longrui 是上海“长三角 AI 超算中心”的基础设施开发商，彭博社报道该中心里有受出口管制的 GPU。《华尔街日报》还说 Jensen Huang 向 SoftBank 称赞过 Cho。",
+    "日本公司和上海公司这条线：据日本政府记录，SkyVault 美国公司全资持有的日本子公司 Tenkyu AI 成立于 2025 年 2 月，曾有一位名为 Yori Umatani 的董事，任期到 2026 年 1 月，之后由 Schwabecher 接任。据 Caixin 报道，Alice Huang 创立的 NeXPower Japan 向 Shanghai SkyVault（上海星穹合创）投资了 1000 万元，其记录中的董事同样叫 Umatani（作者原文拼写为 Yori 和 Yuri 两种）。Shanghai SkyVault 在 2025 年 12 月底接手 Beihai Ruibo，后者持有数据中心运营商 Shanghai Kezhan 83.33% 的股份，据彭博社报道，Kezhan 曾称自己拥有受限的 GB200 和 H200 GPU。",
+    "作者强调了证据的边界：他说没有证据显示 SkyVault 美国公司涉及 GPU 走私，也不是说上海 SkyVault 和美国 SkyVault 是同一家公司，两者的联系尚未证实。他认为两者都与 Alice Huang 的企业有明显的、未被解释的联系。他还指出，Diana Lu 的 LinkedIn 上原本有一条由上海方面发布、招聘俄亥俄州 Warren 岗位的 SkyVault 职位，在他的付费文章发出后被改掉，不再提 SkyVault 和 Warren。",
+    "作者列出了他想弄清的问题：Jensen Huang 为什么向孙正义推荐 SkyVault，他如何认识 Cho、又称赞了什么，SoftBank 究竟买下了什么，SkyVault 是否有上海关联公司，Umatani 与 Tenkyu AI 是什么关系，以及这家公司从 2025 年 3 月成立至今做了什么。"
+   ],
+   "points_en": [
+    "The author reads the legal letter as an attempt to silence him and will not retract. He says his work rests on government records and top-tier reporting. He has brought back a discounted annual subscription to help cover legal fees that he pays himself.",
+    "On SkyVault US: according to lobbying documents and The Information, SoftBank bought the modular data center company in September 2026. Delaware records show it was formed on March 4, 2025. Its CEO is Zhou Ye (whom the author believes is Joe Ye) and its Chief Strategy Officer is Andrew Schwabecher. The Wall Street Journal reports that Masayoshi Son became interested after Jensen Huang praised the company. The author adds that lobbying filings show SoftBank held 33.33% in April 2026 and full ownership by October. SoftBank has said it divested, but he has not found documents confirming that.",
+    "On the CTO: Dustin Cho's LinkedIn shows he worked at Shanghai Longrui from June 2020 to May 2025. The Journal describes Longrui as a data center operator created by Alice Huang and her husband. Corporate records list Alice Huang (Huang Le) as a director or supervisor in January 2022 and February 2025. Reuters reports that Longrui was the infrastructure developer of the Yangtze River Delta AI supercomputing center, and Bloomberg reports that the center held export-restricted GPUs. The Journal also says Jensen Huang spoke highly of Cho to SoftBank.",
+    "On the Japan and Shanghai links: Japanese records show that Tenkyu AI, the wholly owned Japanese subsidiary of SkyVault US, had a director named Yori Umatani until January 2026, when Schwabecher replaced that person. Caixin reports that NeXPower Japan, founded by Alice Huang, invested 10 million yuan in Shanghai SkyVault. NeXPower's listed director has the same name (the author spells it both Yori and Yuri). Shanghai SkyVault took control of Beihai Ruibo in late December 2025. Ruibo owns 83.33% of Shanghai Kezhan, which Bloomberg says described GB200 and H200 hardware at the Yangtze River Delta site.",
+    "The author states the limits of his evidence. He says there is no evidence that SkyVault US is involved in GPU smuggling. He is not claiming that Shanghai SkyVault and SkyVault US are the same company, and a link between them is unconfirmed. He sees obvious, unexplained links from both to Alice Huang's companies. He also notes that a SkyVault recruiter's LinkedIn job ad for a role in Warren, Ohio, posted from Shanghai, was edited to remove SkyVault and Warren after his premium newsletter came out.",
+    "He lists open questions. Why did Jensen Huang tell Son about SkyVault? How did he know Cho, and what did he praise? What did SoftBank buy? Does SkyVault have a Shanghai affiliate? What is Umatani's relationship to Tenkyu AI? What has SkyVault US done since March 2025?"
+   ],
+   "topics": [
+    "AI industry",
+    "NVIDIA",
+    "Investigative journalism"
+   ]
+  },
+  {
+   "id": "d2237014d21e",
+   "kind": "blog",
+   "source": "troyhunt.com",
+   "source_url": "https://troyhunt.com",
+   "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+   "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+   "published": "2026-12-15T16:05:21+00:00",
+   "basis": "full",
+   "brief_zh": "Troy Hunt 用 AI 做了 Pwned Rewind，把你在 Have I Been Pwned 里的泄露历史做成类似 Spotify Wrapped 的年度回顾，全程在浏览器里运行，不上传邮箱。",
+   "background_zh": "Troy Hunt 是 Have I Been Pwned（HIBP）的作者。他看了 Spotify 和 Duolingo 的年度回顾，觉得在数据泄露频发的当下，HIBP 也该有一个，于是借 ChatGPT Astra 6.3 发布之际，让 AI 把它做了出来。",
+   "conclusion_zh": "作者把它定位为一个好玩的小项目，希望大家喜欢；是否长期保留要看反馈。",
+   "brief_en": "Troy Hunt used AI to build Pwned Rewind, a Spotify Wrapped-style review of your Have I Been Pwned breach history. It runs entirely in the browser and does not send your email address anywhere.",
+   "background_en": "Troy Hunt runs Have I Been Pwned (HIBP). After seeing the Spotify and Duolingo year-in-review features, he wanted an HIBP version, given how many breaches are in the news. He had AI build it when ChatGPT Astra 6.3 was released.",
+   "conclusion_en": "The author treats it as a small fun project and hopes readers enjoy it. Whether it stays depends on the feedback.",
+   "points_zh": [
+    "Pwned Rewind 会根据你出现在哪些泄露事件里、各发生在什么时候，生成一条不同的时间线。在 HIBP 主站搜完邮箱后，页面上新加了一个按钮，点一下就能跑出自己的回顾。全部代码开源在 GitHub 上。",
+    "隐私上的做法是：主站把每个泄露事件表示为部分哈希，再做 base64 编码，放在 URL 的 # 片段里传给 Rewind，所以传递的只有泄露列表，没有邮箱等个人信息，而且片段不会发到服务器，只留在浏览器里。Rewind 是 Cloudflare Pages 上的静态网站，由客户端从 HIBP API 拉取全部泄露列表，再与 URL 里编码的列表匹配。",
+    "分享 Rewind 链接不会暴露邮箱，但会让对方看到你涉及哪些泄露，介意的话就别分享。标记为敏感的泄露不会出现在公开结果里，也就不会进入链接；即使有人手动拼进去，Rewind 播放前也会把它们过滤掉。",
+    "这个项目用 GitHub Copilot 和 Astra 6.3 做成，作者说它只是个有趣的小尝试。他不确定圣诞节后是否保留，要看反馈，欢迎在仓库里提 issue 或 PR。"
+   ],
+   "points_en": [
+    "Rewind builds a different timeline depending on which breaches you were in and when they happened. After you search an email address on the main HIBP site, a new button runs your own Rewind. All the code is open source on GitHub.",
+    "On privacy, the main site encodes each breach as a partial hash, then base64, and passes the list in the URL fragment after the hash sign. Only the breach list is passed, with no email address or other personal data, and the fragment is never sent to a server. Rewind is a static site on Cloudflare Pages. The client downloads the full breach list from the HIBP API and matches it against the encoded list.",
+    "A Rewind link can be shared without revealing the email address, but it does show which breaches the person was in. Breaches marked as sensitive never appear in public results, so they should not end up in a link. If someone adds them to the URL by hand, they are filtered out before Rewind plays.",
+    "The author built it with GitHub Copilot on Astra 6.3 as a fun exercise. He does not know whether it will stay after Christmas, as that depends on feedback, and he invites issues and pull requests in the repo."
+   ],
+   "topics": [
+    "Data breaches",
+    "Privacy",
+    "AI-assisted coding"
+   ]
+  },
+  {
+   "id": "36983d0754c5",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Discrete logarithm for fields with odd characteristic",
+   "url": "https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/",
+   "published": "2026-12-15T15:46:16+00:00",
+   "basis": "short",
+   "brief_zh": "一篇新论文给出了 p^n 元有限域上离散对数问题的新算法，运行时间对 p^n 是多项式的，但论文自己说这是渐近结果，不声称有实际加速。",
+   "background_zh": "前一天有一篇论文给出了 2^n 元域（特征为 2）上离散对数的新算法，这天又出现一篇针对 p^n 元域（p 为素数，即奇特征）的论文。",
+   "conclusion_zh": "文章没有另下结论，只说明这个结果对密码学常用的大 p、n=1 的情形没有意义，它的价值限于小 p、大 n 的情况。",
+   "brief_en": "A new paper gives an algorithm for the discrete logarithm problem over fields with p^n elements that runs in time polynomial in p^n. Its abstract says the result is asymptotic and claims no practical speedup.",
+   "background_en": "The day before, a paper appeared with a new algorithm for fields with 2^n elements, which have characteristic 2. A second paper now covers fields with p^n elements for prime p, which means odd characteristic.",
+   "conclusion_en": "The post draws no further conclusion. It only notes that the result does not concern the large-p, n = 1 case used in cryptography, and that its interest lies in small p and large n.",
+   "points_zh": [
+    "新算法的运行时间是 (p^n)^O(1)，即对域的大小 p^n 是多项式的。摘要说，结果是渐近的，构造里常数很大、开销很可观，不声称有实际加速。",
+    "作者指出，由于算法对 p 是多项式而不是对 log p 多项式，这个结果只在 p 小而 n 大时才有意思。密码学用的是 p 很大、n=1 的情形，那种情况下离散对数可以在 o(∛p) 时间内解决。"
+   ],
+   "points_en": [
+    "The run time is (p^n)^O(1), so it is polynomial in the field size p^n. The abstract says the construction has large constants and substantial overhead, and that no practical speedup is claimed.",
+    "The author notes that the algorithm is polynomial in p, not in log p, so the result is only interesting when p is small and n is large. Cryptography uses large p and n = 1, and in that case the discrete logarithm can be solved in o(∛p) time."
+   ],
+   "topics": [
+    "Discrete logarithm",
+    "Cryptography",
+    "Finite fields"
+   ]
+  },
+  {
+   "id": "0cddb3d09e22",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "New sphere packing result",
+   "url": "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/",
+   "published": "2026-12-15T15:03:44+00:00",
+   "basis": "short",
+   "brief_zh": "Kevin Li 的新论文声称证明了四维空间中最优的格点球堆积在所有堆积（包括非格点的不规则堆积）中也是最优的。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "A new paper by Kevin Li claims to prove that the best lattice sphere packing in 4 dimensions is optimal among all packings, including irregular, non-lattice ones.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "文章称，这篇论文证明四维最优格点堆积就是整体最优，任何不规则堆积都不会更高效。按文章的说法，目前维数 1 到 4、8 和 24 的最优格点堆积已确定是最优的，5、6、7 维还不知道。"
+   ],
+   "points_en": [
+    "The post says the paper shows that no irregular packing in 4 dimensions is more efficient than the best lattice packing. According to the post, the best lattice packings in dimensions 1 to 4, 8 and 24 are now known to be optimal, and this is still unknown for dimensions 5, 6 and 7."
+   ],
+   "topics": [
+    "Sphere packing",
+    "Geometry"
+   ]
+  },
+  {
+   "id": "b856e383d27f",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Major Generalization of Fermat’s Theorem",
+   "url": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
+   "published": "2026-12-15T14:38:31+00:00",
+   "basis": "short",
+   "brief_zh": "OpenAI 发表的一篇论文证明了此前的 Beal 猜想:若 x^i + y^j = z^k,其中 x、y、z 为正整数,指数 i、j、k 均为不小于 3 的整数,则 x、y、z 必有公共素因子。",
+   "background_zh": "John D. Cook 在博客里转述了 OpenAI 前一天发表的论文中的定理 1.1。这个结论原先是 Beal 猜想,费马大定理是它在 i = j = k 时的特例。",
+   "conclusion_zh": "作者没有另下结论,只是说明这个定理的内容、它与费马大定理的关系,以及它不排除方程有解。",
+   "brief_en": "A paper published by OpenAI proves what was formerly Beal's conjecture: if x^i + y^j = z^k with positive integers x, y, z and exponents i, j, k all at least 3, then x, y and z share a common prime factor.",
+   "background_en": "John D. Cook reports Theorem 1.1 of a paper that OpenAI published the day before. The result was formerly Beal's conjecture, and Fermat's last theorem is the special case i = j = k.",
+   "conclusion_en": "The author draws no further conclusion. He states the theorem, its relation to Fermat's last theorem and the fact that it does not rule out solutions.",
+   "points_zh": [
+    "定理本身的内容是:正整数 x、y、z 和不小于 3 的整数指数 i、j、k 满足 x^i + y^j = z^k 时,三个数一定有公共素因子。作者说这是论文的定理 1.1,论文证明了原来的 Beal 猜想。",
+    "费马大定理是这个定理在 i = j = k 时的特例,所以作者称它是费马定理的重大推广。",
+    "定理并没有说方程无解。例如 2^3 + 2^3 = 2^4 是一个解,但每一项都能被 2 整除,正好符合“有公共素因子”的结论。"
+   ],
+   "points_en": [
+    "The theorem says that if positive integers x, y and z satisfy x^i + y^j = z^k with integer exponents of at least 3, then the three numbers have a common prime factor. The author states that this is Theorem 1.1 of the paper, which proves the former Beal's conjecture.",
+    "Fermat's last theorem is the special case i = j = k, which is why the author calls the result a major generalization of it.",
+    "The theorem does not say that the equation has no solutions. For example, 2^3 + 2^3 = 2^4 is a solution, but every term is divisible by 2, which agrees with the theorem."
+   ],
+   "topics": [
+    "number theory",
+    "Beal's conjecture",
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "de4944140ae7",
+   "kind": "blog",
+   "source": "troyhunt.com",
+   "source_url": "https://troyhunt.com",
+   "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+   "url": "https://www.troyhunt.com/weekly-update-534/",
+   "published": "2026-12-15T13:15:56+00:00",
+   "basis": "short",
+   "brief_zh": "Troy Hunt 认为当前的数据泄露数量前所未有,主要原因是 AI 在攻击中的作用大增,他预计这种高发状态会持续到下个月,之后恢复平衡。",
+   "background_zh": "这是 Troy Hunt 第 534 期周更,他在维也纳现场录制,内容是当周的数据泄露事件。他谈的是近期泄露事件的数量和分布,其中澳大利亚受影响最重。",
+   "conclusion_zh": "他的预测是,这类活动会在下个月之前一直处于高位,之后恢复平衡:网站和服务要么被攻破,要么加固,然后形成新常态。他自己也说这只是最佳猜测。",
+   "brief_en": "Troy Hunt says the current rate of data breaches is unprecedented and that the main cause is a much larger role for AI in offensive security. He expects the high rate to last into next month before it settles.",
+   "background_en": "This is Weekly Update 534, recorded live in Vienna, and it covers the week's data breaches. He discusses the volume and spread of recent breaches, with Australia hit hardest.",
+   "conclusion_en": "He predicts that activity will stay elevated into next month before equilibrium returns. Sites and services will either be breached or hardened, and a new normal will follow. He calls this his best guess.",
+   "points_zh": [
+    "目前的泄露速度是他从未见过的,澳大利亚受冲击最大。他说这不是有人刻意针对澳大利亚,只是类似的集中现象时有出现:2022 年底到 2023 年初有过一批严重泄露,2026 年法国的泄露偏多,英国也有过类似时期。",
+    "他认为报道增多只能解释一部分,泄露的数量确实大幅上升。",
+    "他认为主要原因是 AI 在进攻性安全中的作用变大,并不是有人协调策划。ARTEX 及其后续变种是其中一部分,另外防守方用 AI 提高效率,攻击方也一样。他提到会在下周谈一些不同的看法,即有人认为这些事件是有计划的。"
+   ],
+   "points_en": [
+    "The breach rate is higher than anything he has seen, and Australia is hit hardest. He says this is not deliberate targeting of Australia. Such clusters appear from time to time: a bad spell from late 2022 to early 2023, many French breaches in 2026 and earlier periods in the UK.",
+    "He says greater reporting during times of heightened awareness explains only part of the rise. The volume has also increased massively.",
+    "He attributes the rise mainly to AI playing a bigger role in offensive infosec, not to any coordinated plan. ARTEX and its variants are part of this. Defenders use AI to work more efficiently and so do attackers. He says he will discuss opposing opinions that the breaches are planned next week."
+   ],
+   "topics": [
+    "data breaches",
+    "AI in security",
+    "Troy Hunt"
+   ]
+  },
+  {
+   "id": "8175aa46b9fe",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Xerox sues Apple for $150 million, December 1989",
+   "url": "https://dfarq.homeip.net/xerox-sues-apple-for-150-million-december-1989/?utm_source=rss&utm_medium=rss&utm_campaign=xerox-sues-apple-for-150-million-december-1989",
+   "published": "2026-12-15T12:00:15+00:00",
+   "basis": "full",
+   "brief_zh": "Xerox 在 1989 年 12 月 14 日起诉 Apple,索赔 1.5 亿美元,但法院在 1990 年驳回了大部分诉求,Xerox 上诉也未成功,法官认为 Apple 虽受 Xerox 启发,但改动足够多,属于合理使用。",
+   "background_zh": "传说 Steve Jobs 在 1979 年参观 Xerox PARC 后,把 Lisa 和 Macintosh 改成了图形界面加鼠标。作者要回答 Xerox 为什么拖到 1989 年才起诉,以及官司的结果。",
+   "conclusion_zh": "作者的结论是:法官实质上裁定 Xerox 的图形界面启发了 Apple,但 Apple 做了足够多的改动,其借鉴属于合理使用。",
+   "brief_en": "Xerox sued Apple for $150 million on December 14, 1989, but the court dismissed most claims in 1990 and the appeal failed. The judge found that Xerox's GUI inspired Apple but that Apple changed enough for its copying to be fair use.",
+   "background_en": "The story goes that Steve Jobs visited Xerox PARC in 1979 and then rebuilt Lisa and the Macintosh around a GUI and a mouse. The author asks why Xerox waited until 1989 to sue and how the case ended.",
+   "conclusion_en": "The author concludes that the judge essentially ruled that Xerox's GUI inspired Apple, but that Apple made enough changes for its copying to count as fair use.",
+   "points_zh": [
+    "Apple 的图形界面确实受到 Xerox PARC 的影响。1979 年 Jobs 提出,Xerox 可以用 100 万美元买 10 万股 Apple 股票,条件是让他和几位工程师无保留地参观 PARC。他们看到了联网、激光打印机和鼠标。回来后 Jobs 推翻了原来的 Lisa 方案,要求新电脑有图形界面和鼠标,Macintosh 也是如此。Lisa 失败,Mac 成功。",
+    "Xerox 并非没有把发明商品化。Xerox Star 在 1981 年发布,早于 1983 年的 Lisa 和 1984 年的 Macintosh。",
+    "作者对 Xerox 等了十年的解释是反垄断顾虑。1970 年代 Xerox 几乎占据复印机市场,1975 年与 FTC 和解,同意授权专利,之后又看到 AT&T 被拆分、IBM 达成和解。作者说到 1989 年,布什不像老罗斯福,Xerox 觉得起诉不会招来政府的不满。",
+    "诉讼结果对 Xerox 不利。1990 年 3 月 23 日,Vaughn Walker 法官驳回了除一项以外的所有侵权诉求,理由是合理使用,以及 Xerox Star 的界面与 Mac、Lisa 的界面相似度不够。Apple 还主张 Xerox 起诉太晚。Xerox 在 1990 年 5 月 12 日放弃最后一项诉求以加快上诉,上诉未成功。",
+    "作者把这个案子放在软件版权的背景下。Apple 起诉 Franklin Computer 确立了软件可享有版权,Franklin 只做了少量表面修改就复制了 Apple 的代码。Lotus 则在差不多同时胜诉 Paperback Software,后者没有复制代码,只是做出外观和用法与 Lotus 1-2-3 相似的表格软件。Apple 也没有复制 Xerox 的代码,只是做出了外观和用法接近 Xerox Star 的电脑,并无兼容的意图。"
+   ],
+   "points_en": [
+    "Apple's GUI was clearly influenced by Xerox PARC. In 1979 Jobs proposed that Xerox could buy 100,000 Apple shares for $1 million in exchange for a full tour of PARC for him and several engineers. They saw networked computers, laser printers and a mouse. Jobs then dropped his earlier Lisa plans and required a GUI and mouse, and the Macintosh received the same treatment. The Lisa flopped and the Mac caught on.",
+    "Xerox did not sit on its inventions. The Xerox Star was released in 1981, before the Lisa in 1983 and the Macintosh in 1984.",
+    "The author's explanation for the ten-year wait is antitrust concern. Xerox held nearly 100% of the photocopier market in the 1970s and settled with the FTC in 1975, agreeing to license its patents. It then watched the FTC take on AT&T and IBM. By 1989 the author says George Bush was no Teddy Roosevelt, so Xerox felt safe to sue without drawing government ire.",
+    "The outcome went against Xerox. On March 23, 1990, Judge Vaughn Walker dismissed all but one infringement claim, citing fair use and insufficient similarity between the Xerox Star GUI and the Macintosh and Lisa GUIs. Apple also argued that Xerox waited too long. Xerox gave up the last claim on May 12, 1990 to speed up the appeal, and the appeal was unsuccessful.",
+    "The author places the case in the context of software copyright. Apple established that software can be copyrighted by suing Franklin Computer, which copied Apple's code with a few superficial changes. Around the same time Lotus won against Paperback Software, which copied no code but made a spreadsheet that looked and worked like Lotus 1-2-3. Apple likewise copied no code from Xerox. It made a computer that looked and worked much like the Xerox Star, with no intention of making the machines compatible."
+   ],
+   "topics": [
+    "computing history",
+    "software copyright",
+    "Apple and Xerox"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-16T06:44:07.605475+00:00"
+}

@@ -373,7 +373,26 @@
   "https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/": "2026-12-15",
   "https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/": "2026-12-15",
   "https://dfarq.homeip.net/how-jeff-bruette-trolled-his-boss-jack-tramiel/?utm_source=rss&utm_medium=rss&utm_campaign=how-jeff-bruette-trolled-his-boss-jack-tramiel": "2026-12-15",
-  "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/": "2026-12-15"
+  "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/": "2026-12-15",
+  "https://simonwillison.net/2026/Dec/16/datasette/": "2026-12-16",
+  "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/": "2026-12-16",
+  "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": "2026-12-16",
+  "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/": "2026-12-16",
+  "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/": "2026-12-16",
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/": "2026-12-16",
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/": "2026-12-16",
+  "https://simonwillison.net/2026/Dec/15/datasette-secrets/": "2026-12-16",
+  "https://pluralistic.net/2026/12/15/hoa/": "2026-12-16",
+  "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/": "2026-12-16",
+  "https://blog.jim-nielsen.com/2026/motivated-explanations/": "2026-12-16",
+  "https://www.youtube.com/watch?v=6DPaNzHxq-w": "2026-12-16",
+  "https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/": "2026-12-16",
+  "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/": "2026-12-16",
+  "https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/": "2026-12-16",
+  "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/": "2026-12-16",
+  "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/": "2026-12-16",
+  "https://www.troyhunt.com/weekly-update-534/": "2026-12-16",
+  "https://dfarq.homeip.net/xerox-sues-apple-for-150-million-december-1989/?utm_source=rss&utm_medium=rss&utm_campaign=xerox-sues-apple-for-150-million-december-1989": "2026-12-16"
  },
  "seen_undated": [
   "http://www.paulgraham.com/13sentences.html",
@@ -731,5 +750,5 @@
   "xania.org",
   "xeiaso.net"
  ],
- "last_run": "2026-12-15T10:54:08.558166+00:00"
+ "last_run": "2026-12-16T06:40:01.756959+00:00"
 }
