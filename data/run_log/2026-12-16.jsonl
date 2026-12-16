@@ -131,3 +131,4 @@
 {"ts": "2026-12-16T06:49:38+00:00", "workflow": "youtube", "run": "49737917942", "attempt": "1", "kind": "yt_transcripts", "videos": 1, "summarised": 1, "left": 0, "models": {"gemini-3.5-flash-lite": 1}, "errors": {"gemini-4-hydrogen 503": 1}}
 {"ts": "2026-12-16T06:49:38+00:00", "workflow": "youtube", "run": "49737917942", "attempt": "1", "kind": "yt_saved", "video_id": "XZpait8ybY8", "channel": "TLDR News EU", "title": "The EU Moves Towards a Digital Euro: What Next?", "max_tries": 3, "outcome": "added"}
 {"ts": "2026-12-16T06:49:38+00:00", "workflow": "youtube", "run": "49737917942", "attempt": "1", "kind": "run_end", "trigger": "schedule", "status": "success", "started": "2026-12-16T06:47:58+00:00", "seconds": 100}
+{"ts": "2026-12-16T21:49:58+00:00", "workflow": "daily", "run": "49913499748", "attempt": "1", "kind": "run_skipped", "trigger": "schedule", "gate": "skip", "gate_reason": "already done today"}
