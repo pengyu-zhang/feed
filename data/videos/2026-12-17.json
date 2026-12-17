@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "id": "yt-YUNyUHY7TLw",
+   "kind": "video",
+   "source": "The Knowledge Graph Conference",
+   "source_url": "https://www.youtube.com/@theknowledgegraphconference",
+   "title": "How Wiz Became the Most Valuable Security Startup with Amazon Neptune",
+   "url": "https://www.youtube.com/watch?v=YUNyUHY7TLw",
+   "published": "2026-12-17T13:26:35+00:00",
+   "basis": "transcript",
+   "brief_zh": "Wiz 把云环境建模成一张统一的安全图（跑在 Amazon Neptune 上），用完整的攻击路径和上下文来排序风险，而不是看孤立的漏洞或配置项。",
+   "background_zh": "这是 Knowledge Graph Conference 上的联合演讲，讲者是 Wiz 的代码部门 CTO Isaac Koren 和 AWS 的 Amazon Neptune 负责人 Nicole Moldovan。Alphabet 刚宣布以 320 亿美元收购 Wiz，演讲讲 Wiz 如何以图优先的方式搭建产品。",
+   "conclusion_zh": "两位讲者的结论是：安全问题天然是图问题，把代码、云、身份和网络放进同一张图，才能给不同角色提供有上下文的优先级。图要与其他专用数据库配合使用。问答中，Moldovan 认为通用的安全本体可能是个陷阱，因为云安全、态势管理、勒索软件等各有很多细节；Wiz 目前没有开源本体，也不用客户数据训练模型或做攻击模拟。",
+   "brief_en": "Wiz models cloud environments as one unified security graph on Amazon Neptune. It ranks risk by full attack paths and context, not by isolated vulnerabilities or settings.",
+   "background_en": "This is a joint talk at the Knowledge Graph Conference by Isaac Koren, CTO of Code at Wiz, and Nicole Moldovan, Principal for Amazon Neptune at AWS. Alphabet had just announced a $32B acquisition of Wiz, and the talk describes how Wiz built its product with a graph-first approach.",
+   "conclusion_en": "The speakers conclude that security is naturally a graph problem. One graph that joins code, cloud, identity and network gives each role a context-based priority, and it works alongside other purpose-built databases. In Q&A, Moldovan says a general security ontology can be a trap, because cloud security, posture management and ransomware each have many details. Wiz has no open-source ontology. Koren says Wiz does not train models on its data and does not use the graph to simulate attacks.",
+   "points_zh": [
+    "攻击者按“路径”思考，所以 Wiz 用一张统一的图取代各自为政的传统工具。传统工具为开发者、云工程师、SOC 分析师等角色各有扫描器和策略，造成工具与策略重复和告警疲劳。Wiz 的做法是用图突出关键攻击路径，并为每个角色提供上下文，Koren 称“上下文为王”。",
+    "网络暴露要看完整路径，而不是单个组件。只看安全组，无法判断背后有没有机器；EC2 没有公网 IP 也可能经负载均衡器被访问。Wiz 在图上分析整条路径，得出“有效暴露”，因为有漏洞但不暴露在互联网的机器未必要先处理。",
+    "风险优先级靠叠加多层上下文，而不是单个 CVE 分数。图中叠加工作负载层（运行内容）、云上下文（如生产标签）、运行时层，再加 IAM 分析。例如暴露的虚拟机上发现云密钥，且该密钥对应管理员角色，就是“有毒组合”。再如测试环境的机器若能横向移动到生产环境存有 PII 或财务数据的 S3 bucket，就应优先处理。",
+    "图中加入“归属”层，把代码和云连起来。Wiz 把 GitHub 等代码仓库当作类似云账号的组织来建模，可看 code owners、用 git blame 找到引入漏洞的工程师，以及谁有仓库权限。通过主分支里的 Terraform 文件对应到云上资源，可以让工程师回到代码里修复并重新应用，而不是让安全团队去 AWS 控制台改，避免配置漂移。同一张图支持代码到云、云到代码两个方向，还能为工程师做按软件开发生命周期展示的视图。",
+    "Neptune 与 Wiz 的合作集中在规模、性能和合规上。Moldovan 提到查询与数据导入的优化、数据流引擎（DFE）、为长时间分析查询加入 S3 导出、AWS GovCloud 与 FedRAMP 合规，以及新的实例带来更好的性能和价格。数据方面，Wiz 称该公司每天扫描超过十亿个文件，需要快速加入新对象类型。",
+    "Wiz 并不把所有数据放进图里，也不是一张大图。Koren 说他们还用其他数据库，图只存关系，并配合基于角色的访问控制（RBAC）让工程师只看到该处理的内容。在问答中他们说，图按数据中心和可用区拆开，在 VPC 层面管理，而不是汇成一张大图。Koren 还提到，通过识别图中缺少某类边的“已发现对象”，可以看出覆盖范围的缺口。"
+   ],
+   "points_en": [
+    "Attackers think in paths, so Wiz uses one unified graph in place of separate legacy tools. Legacy tools have their own scanners and policies for developers, cloud engineers and SOC analysts. This duplicates tools and policies and causes alert fatigue. Wiz uses the graph to highlight critical attack paths and give each role context. Koren says context is the queen.",
+    "Network exposure must be judged on the full path, not on single components. A security group alone does not show whether a machine sits behind it. An EC2 instance with no public IP may still be reachable through a load balancer. Wiz analyses the whole path to compute an effective exposure, because a vulnerable machine that is not exposed to the internet may not need attention first.",
+    "Priority comes from layering context, not from a single CVE score. The graph adds a workload layer (what runs), cloud context (such as a production tag), a runtime layer and IAM analysis. For example, a cloud key found on an exposed VM is a toxic combination if the key maps to an admin role. In another example, a test-environment machine that can move laterally to a production S3 bucket holding PII or financial data should be handled first.",
+    "An ownership layer links code to cloud. Wiz models repositories such as GitHub like cloud accounts. It shows code owners, uses git blame to find who introduced a vulnerability, and shows who has access to the repository. It maps a Terraform file on the main branch to the deployed cloud resource. The engineer then fixes the code and reapplies Terraform, and the security team does not edit resources in the AWS console. This avoids drift. The same graph works from code to cloud and from cloud to code, and it can show views organised by the software development life cycle.",
+    "The Neptune partnership centres on scale, performance and compliance. Moldovan mentions optimising queries and ingestion, the data flow engine (DFE), S3 export for long-running analytic queries, AWS GovCloud and FedRAMP compliance, and a new instance type with better performance and pricing. Wiz is said to scan billions of files and needs to add new object types quickly.",
+    "Wiz does not put all data in the graph and does not use one large graph. Koren says Wiz also uses other databases. The graph holds relationships, and role-based access control (RBAC) lets engineers see only what they need to fix. In Q&A, the speakers say the graph is split across data centres and availability zones and is managed at the VPC level. Koren also says that discovered objects, which lack an expected edge, reveal gaps in coverage."
+   ],
+   "topics": [
+    "Knowledge Graph",
+    "Cloud Security",
+    "Amazon Neptune"
+   ]
+  },
+  {
+   "id": "yt-oOSVfJ3PUIs",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "My New Favorite Skill Is Effortless",
+   "url": "https://www.youtube.com/watch?v=oOSVfJ3PUIs",
+   "published": "2026-12-17T13:00:34+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 认为他写的 catch-up skill 最大的价值是：对已搁置的 agent 线程，自动判断工作是否还需要做，不需要就直接清理并让线程消失，需要就更新代码并给出一份几秒能看完的说明，从而大幅降低重新进入上下文的成本。",
+   "background_zh": "Theo 是 T3 Code 的开发者，同时开着大量 agent 线程（他说最近一天 200 多个，4 天内处理完 250 个）。线程搁置几小时到几天后，他常常忘了当初为什么开、进展到哪，PR 也可能已过期，或被同事（如 Julius）抢先修掉，重新翻上下文既费力又浪费 token。",
+   "conclusion_zh": "Theo 的结论是：线程不需要你时就该从界面消失，保护注意力比什么都重要。他不希望观众照抄 skill 的 markdown，而是让自己的 agent 读他的 GitHub 仓库，再结合自己的工作流设计类似的东西，学的是思路而不是文件。",
+   "brief_en": "Theo says his catch-up skill makes stale agent threads cheap to return to. It checks whether the work is still needed, removes the thread if not, and otherwise updates the code and gives a short summary.",
+   "background_en": "Theo builds T3 Code and runs a very large number of agent threads at once. He says he handled about 250 threads in four days and now runs over 200 a day. After a thread sits for hours or days, he forgets why he started it, and its PR may be out of date or already fixed by a teammate such as Julius. Re-reading the thread costs effort and tokens.",
+   "conclusion_en": "Theo concludes that a thread which no longer needs him should disappear from his view, and that protecting attention matters most. He does not want viewers to copy the markdown file. He suggests pointing their own agent at his GitHub repository and asking how to build something similar for their workflow.",
+   "points_zh": [
+    "catch-up 是把他反复手打的长提示词做成了 skill。他原来常发的提示是：我很久没看这个线程了，请总结现在的状态、当初为什么开、之后有没有变化让这项工作不再有意义，并告诉我该做什么。他的原则是：打字慢又常打的东西就该做成 skill。触发方式只靠 description（用户说 catch up 或 catch me up），不用斜杠手动调用，因为斜杠调用会把后面的话当作参数，导致输入翻倍，也不能叠加多个 skill。",
+    "第一步是核对工作是否仍然需要：拉取最新 origin 并对照 GitHub 实时状态，检查四件事：我们的 PR 是否已合并或关闭；问题在默认分支上是否还存在；是否有核心同事已经做得更远；这件事是否还值得他的注意力。只有证据明确时才选 drop，边界情况一律选 continue。",
+    "drop 路径让线程直接消失。它会关闭自己的 PR 和过时的 issue，并附一句理由；如果是让位给同事的 PR，会在对方 PR 下留言说明并请对方在不打算合并时直接告知，因为 Julius 的 agent 有时只是随手生成、并没打算做完。清理时只按记录下来的句柄停止本线程启动的 dev server、watcher、tunnel、临时数据库和分支，绝不按端口或进程名匹配（模型曾误关真正的 T3 Code 实例）。最后一步调用 T3 Code 的 settle 让线程消失。他估计发过 catch-up 的线程里超过一半就这样消失了。该 skill 授权关闭自己的 PR 和 issue，但永远不合并或关闭同事的 PR。",
+    "continue 路径先把 PR 更新到最新 main（rebase，必要时用 force-with-lease）；如果目标还成立但实现已不适用，就停下并给出小范围重写方案。然后线程保持未 settle，输出一份 15 秒能扫完的 ELI5 说明，包含四块：这是什么、现在进度（PR、CI、review 状态）、还剩什么、建议的下一步（一个具体动作或决定）。",
+    "他展示了几个实际例子，都只是他自己的使用经历：移动端冷启动性能的 PR 因含原生改动暂不合并，catch-up 指出 main 上已合入两项相关改进，建议把 PR 收窄到直连场景；SQLite 吞吐线程不到一分钟就报告两个修复已合并，流式写入合计降低 40.3%，另一个 PR 可再降 35% 但会增加断电丢数据风险，他已决定搁置，建议等 nightly 包含修复后再复测；还有一个 bulk apply snooze options 线程，它发现分支落后并有冲突，修复后用测试 skill 验证，并说明了该 PR 解决的两个问题。他说有个线程他连续发了四次 catch-up。",
+    "他回应了几个质疑：有人担心不提交代码的线程不适用，他说自己主要在“神线程”（衍生出 50 多个 PR 的线程）上用，仍然很有用；有人问是否该放进 AGENTS.md，他说不该，AGENTS.md/CLAUDE.md 应放通用偏好和禁忌，且近乎为空，skill 则是按需执行的工作流，好比前者是全局环境变量，后者是脚本。他也比较了 potato 的类似 skill：那个只汇总你上一条消息之后的变化，并且总是强制模型调用，他不太喜欢，认为不是这类流程的好起点。"
+   ],
+   "points_en": [
+    "The skill replaces a long prompt that he kept typing by hand. The prompt asked for the current state, the original reason for the thread, anything that had changed since and a recommended next action. His rule is that anything slow to type and often typed should become a skill. It triggers only through its description (the user says catch up or catch me up). He avoids the slash command because it treats the following text as an argument, which doubles the input, and because it stops skills from being stacked.",
+    "The first step checks whether the work is still needed. The agent fetches the latest origin and compares it with live GitHub. It asks four things: was the PR already merged or closed, does the problem still exist on the default branch, is a core teammate further along, and does the work still deserve his attention. It chooses drop only when the evidence is clear. Borderline cases go to continue.",
+    "The drop path makes the thread vanish. The agent closes its own PR and obsolete issues with a one-line reason. If it yields to a teammate's PR, it comments there and asks the teammate to say so directly if that PR will not merge, because Julius's agent sometimes builds something with no plan to finish it. Cleanup stops only the dev servers, watchers, tunnels, temporary databases and branches that the thread started, found by recorded handle and never by port or process name. He says models have sometimes killed the real T3 Code instance that way. The last call settles the thread in T3 Code. He guesses that over half of the threads he sent catch-up to disappeared like this. The skill may close his own PRs and issues but never merges or closes a teammate's PR.",
+    "The continue path first brings the PR up to date with main, using rebase and force-with-lease where needed. If the goal still holds but the implementation no longer fits, the agent stops and proposes a small rewrite. The thread stays unsettled and gets an explain-like-I'm-five note that can be read in 15 seconds. It covers what the work is, where it stands (PR, CI and review state), what is left and one recommended next step.",
+    "He showed examples from his own use. A mobile cold-start PR with native changes was held back, and catch-up found two related improvements already on main and suggested narrowing the PR to direct connections. A SQLite throughput thread finished in under a minute and reported two merged fixes that cut streaming writes by 40.3% in his benchmark. A third PR would cut another 35% but raises the risk of data loss in a power failure, so he is holding it. A bulk-apply-snooze thread was behind main with conflicts. The agent fixed them, verified the change with a test skill and explained what the PR solves. He once sent catch-up to the same thread four times.",
+    "He answered three objections. Someone said it would not suit threads that do not commit code. He replied that he mostly uses it on huge threads that spawned 50 or more PRs, and it still helps there. Another asked whether it belongs in AGENTS.md. He said no. That file should hold general preferences and prohibitions and be nearly empty, while skills are workflows that run when wanted. He compares the first to a global environment variable and the second to a script. He also compared a similar skill by potato. That one summarises changes since his last message and forces model invocation, and he does not like it as a starting point for this workflow."
+   ],
+   "topics": [
+    "Agent Skills",
+    "Developer Workflow",
+    "T3 Code"
+   ]
+  },
+  {
+   "id": "yt-KpvPox_kzTY",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "Instinct：个人Agent不该是另一个App | Instinct | AI个人助手 | Noah Shinn | David Senra | 人工智能 | 个人助理 | 信任飞轮 | 产品体验",
+   "url": "https://www.youtube.com/watch?v=KpvPox_kzTY",
+   "published": "2026-12-17T12:00:21+00:00",
+   "basis": "transcript",
+   "brief_zh": "Instinct 的创始人 Noah Shinn 认为，个人助手不该是又一个 App，而应是用户在 iMessage、WhatsApp 和邮箱里的可信联系人；做好可理解性和长期信任，比模型能力更重要，也不能靠广告赚钱。",
+   "background_zh": "Instinct 由 Noah Shinn 在 2025 年创办，成立约一年，据称在 2026 年 9 月完成 10 亿美元 C 轮融资，估值 1000 亿美元，投资方包括红杉资本、Benchmark 和 Coatue。12 月 2 日他与 David Senra 做了一场近 60 分钟的对谈，讨论当 AI 什么都能做时，用户为什么还要选它。",
+   "conclusion_zh": "Noah 的立场是：让用户用熟悉的方式沟通，让系统行为可预期，靠长期服务换取更深的授权，并让商业化不破坏信任，同时保持独立发展。视频作者提醒，这套做法能否撑起 1000 亿美元估值、能否长成他设想的平台，还需要时间验证，增长、成本和交易规模目前多是公司自述，值得持续观察的是用户是否愿意长期授权、成本是否按预期下降，以及开始赚钱后推荐标准能否不变。",
+   "brief_en": "Noah Shinn, founder of Instinct, argues that a personal agent should not be another app. It should be a trusted contact inside iMessage, WhatsApp and email. He says understandability and long-term trust matter more than model capability, and that advertising cannot fund it.",
+   "background_en": "Instinct was founded by Noah Shinn in 2025. It is about one year old and, per the video, closed a $10 billion Series C in September 2026 at a $100 billion valuation, with Sequoia, Benchmark and Coatue among the investors. On December 2 he spoke with David Senra for nearly an hour about why users should choose a product when AI can do almost anything.",
+   "conclusion_en": "Noah's position is to let users communicate in familiar ways, keep system behavior predictable, earn deeper authorization through long-term service, keep monetization from damaging trust and stay independent. The video's author adds that it will take time to see whether this supports a $100 billion valuation and the platform he describes, and that growth, cost and transaction figures are mostly the company's own. The author says to watch whether users keep granting authorization, whether costs fall as expected and whether recommendation standards hold once the company starts earning money.",
+   "points_zh": [
+    "Instinct 把产品重心放在可理解性和“手感”上，而不是模型能力。Noah 说，用户若无法预料系统接下来会做什么，就会失去掌控感，同样的模型能力也就用不起来。具体做法包括：按用户阅读习惯安排 iMessage 消息的顺序，把要复制的编号、网址或邮箱地址单独发一条；帮用户找到两年前的邮件后，给它加星标或补一条空白回复，让它回到收件箱顶部。David 还用乔纳森·艾夫在 iMac 上加提手的例子来类比。",
+    "不做独立 App，是因为用户已经厌倦了学习新界面。Noah 把 Instinct 设想成一个有电话号码、WhatsApp 账号和邮箱的联系人，用户本来就知道怎么和联系人沟通。他认为现在模型能解难题，但办一件续驾照的小事可能要配置 30 个连接器，缺的是助手一侧的社交智能和连接性。理想状态是用户说驾照要续，助手只追问缺的两项资料，办完回一句“搞定了”。他说搜索引擎给的是信息上的安全感，个人助手要给的是行动上的安全感。",
+    "他把“信任飞轮”看作核心：助手办成事，用户就愿意交出更多信息（邮件、日历、信用卡和购物记录，有的家庭甚至交出孩子的护照和航班信息），助手也就更能提前发现需求。他拿 ChatGPT 和谷歌对比：前者两年前只有聊天记录，后者接触不到用户生活的其他部分，都很难预测用户下一步要什么。订机票的例子里，助手直接发来登机牌并安排早上 7:00 的接车，责任已经转移，所以信任受损的代价也更大。",
+    "Noah 排斥广告模式。他说如果品牌付钱让助手优先推荐，又不披露，用户发现机票多花了 200 美元、座位也不合偏好，失去的是对整个代理关系的信任。David 质疑面对真金白银的激励公司能否保持中立，Noah 认为这靠自律化解不了，广告模式在个人助手上不可能持续。他设想的替代方案是供应商竞价：助手把需求发给供应商，对方回报价格、送达时间和服务条件，用户看到的是筛选后的方案而不是广告位。自动代付要经过用户事先约定，授权需要长时间逐步形成。",
+    "商业化方面，Noah 透露平台约 50% 的交易额来自旅行，也有余额产品，但他的长期设想是让 Instinct 成为数字交易的新平台。产品目前免费，用来先积累用户分发和信任。他承认自己可能判断错误，只是不想让订阅费或品牌推荐费提前锁死与用户的关系。",
+    "邀请制带来的是高意愿的自然传播。每个用户有 10 个终身邀请名额（最初是 5 个，被用户捂得太紧，一家人就分完了），超过 90% 的用户通过亲友邀请加入，多数不在科技行业。邀请人通常会顺手做新手教学。Noah 说公司当时没有在营销上花钱，部分地区和社群接近每天翻倍增长（如巴西、美国的老师和美国东北部的护士）。如果增长明显放缓、很多人要账号却拿不到邀请，或邀请用户与直接注册用户的参与度不再有差别，公司会考虑开放。",
+    "成本方面，Noah 说 Instinct 的服务成本每 3 个月降到原来的 10%，同时信任指标（绑定信用卡、完成购买、每日使用量等）没有退步，预计 12 到 18 个月后服务一个用户的成本接近可忽略。方法包括批处理和提高 GPU 利用率：很多主动任务几分钟内办完即可，可以优先吞吐量而不是延迟。他认为既然成本在快速降低，就应该趁现在积累用户和信任，同时扩充算力和虚拟机，增长越快压力越大。",
+    "多年协作积累的上下文是长期优势。David 举了 MrBeast 与运营负责人、芒格与巴菲特的例子，说明长期搭档不用多说就知道对方要什么。Noah 认为助手还能随时扫描互联网，把长期理解和即时信息结合起来。他也说关系再长，用户也要能看懂助手为什么这样做，并能改动它。他还认为未来很多查信息和办事的网络活动可能不再需要用户亲自打开网站和 App，但社交和娱乐不会交给助手。购物时用户仍可以让助手给出一批选项，也可以只要一个，下次它会按偏好调整。",
+    "对于收购邀约，Noah 没有说拒绝了多少，只说大型科技公司对个人助手和团队感兴趣。他用第一性原理判断：即使没有这些邀约，自己也会做这件事。他认为这个市场资本密集，因为默认第一天就要免费服务耗大量 token 的助手；大公司要保护已有商业模式并面对短期收益要求，而 Instinct 没有这些包袱。除非团队证明无法独立把产品做出来，否则没必要提前结束。"
+   ],
+   "points_en": [
+    "Instinct puts understandability and product feel ahead of model capability. Noah says users who cannot predict what a system will do lose their sense of control, and then the same model power is hard to use. Examples include ordering iMessage text to match how people read, and sending a number, URL or email address as its own message so it is easy to copy. When it finds an email from two years ago, Instinct can star it or add a blank reply so it returns to the top of the inbox. David compared this to Jony Ive adding a handle to the iMac.",
+    "Instinct has no standalone app because users are tired of learning new interfaces. Noah pictures it as a contact with a phone number, a WhatsApp account and an email address, since people already know how to talk to contacts. He says models can solve hard problems, yet renewing a driver's license may still need 30 connectors to be set up. In his view the missing piece is social intelligence and connectivity on the assistant side. In the ideal case the user says the license needs renewing, the assistant asks for the two missing items, and it replies \"done\". He says search gave a sense of safety about information, and a personal assistant should give a sense of safety about action.",
+    "Noah calls the core loop a trust flywheel. When the assistant gets things done, users share more data, such as email, calendar, card and shopping records, and some families share children's passports and flight details. The assistant can then spot needs earlier. He compares this with ChatGPT, which two years ago had only chat history, and with Google, which cannot see the rest of a user's life. In his flight example the assistant sends the boarding pass and arranges a 7:00 a.m. pickup. Responsibility has moved to the assistant, so a breach of trust costs more.",
+    "Noah rejects the advertising model. If a brand pays for a recommendation and the assistant does not disclose it, a user who later finds a $200 ticket with a poor seat loses trust in the whole agent relationship. David asked whether a company can stay neutral under real financial incentives. Noah said self-discipline cannot resolve this and that ads cannot last in personal assistants. He proposes vendor bidding instead. The assistant sends a need to vendors, and they reply with price, delivery time and service terms, so the user sees filtered options and not ad slots. Automatic purchases need prior agreement from the user, and that permission builds up over a long time.",
+    "On monetization, Noah said about 50% of transaction volume comes from travel, and Instinct also offers a balance product. His long-term aim is for Instinct to become a new platform for digital transactions. The product is free for now so that distribution and trust can build first. He admitted he may be wrong, but he does not want subscription or brand fees to lock in the relationship with users too early.",
+    "The invite system brings in highly motivated users by word of mouth. Each user has 10 lifetime invites. The first version had 5, but people held them so tightly that one family used them up. More than 90% of users joined through friends or family, and most are outside the tech industry. Inviters often give the new user a first lesson. Noah said the company had spent nothing on marketing and that some regions and communities, such as Brazil, US teachers and Northeast US nurses, were nearly doubling daily. The company would consider opening up if growth slows clearly, many people want accounts but cannot get invites, or invited users no longer differ in engagement from direct sign-ups.",
+    "On cost, Noah said Instinct's serving cost falls to 10% of its former level every 3 months, while trust metrics such as card linking, completed purchases and daily use have not dropped. He expects the cost of serving one assistant to become close to negligible in 12 to 18 months. He names batch processing and GPU utilization as methods, since many proactive tasks can take minutes and so favor throughput over latency. He argues the company should build users and trust now while cost is falling. Compute and virtual machine capacity are under strain as growth speeds up.",
+    "Context built over many years is a lasting advantage. David gave MrBeast and his operations lead, and Munger and Buffett, as examples of long partners who need few words. Noah adds that an assistant can also scan the internet at any time and combine long-term understanding with current information. He also says that however long the relationship runs, users must be able to see why the assistant acted and be able to change it. He thinks many future online tasks, such as checking information or flight status, may no longer need users to open websites or apps, but social and entertainment use will stay with people. In shopping the user can ask for many options or just one, and the assistant adjusts next time.",
+    "Noah gave no number for the acquisition offers he has turned down. He said large tech companies are interested in personal assistants and in the team. He reasoned from first principles that he would build this even without such offers. He called the market capital intensive because each assistant that uses many tokens is free from day one. He said large firms must protect existing business models and meet short-term return demands, while Instinct has no such burden. Unless the team shows it cannot build the product alone, he sees no need to end the independent path early."
+   ],
+   "topics": [
+    "AI agents",
+    "Personal assistant",
+    "Business model"
+   ]
+  },
+  {
+   "id": "yt-KopRwfR2RJg",
+   "kind": "video",
+   "source": "NVIDIA AI Podcast",
+   "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOZ3tS6azbUnzVcGa1uTCEKe",
+   "title": "Building More Efficient AI Factories from Design to Production",
+   "url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
+   "published": "2026-12-17T11:00:10+00:00",
+   "basis": "transcript",
+   "brief_zh": "AI 工厂是比肩核电站的复杂资产，应当像造飞机一样先在虚拟孪生中完成设计和仿真，再部署运营，这样才能更快、更可靠地让算力上线并多产出 token。",
+   "background_zh": "这是 NVIDIA 在 GTC Berlin 现场主持的一场对话，嘉宾是 Nebius 的首席营收官 Marc Boroditsky 和 Dassault Systèmes 高科技行业副总裁 Stéphane Sireau。话题是 AI 工厂规模已到吉瓦级，投资巨大，如何设计、建设和运营才能提高产出。",
+   "conclusion_zh": "双方认为 AI 工厂需要大量前期设计、部署和运营的人力投入，应借助虚拟孪生和加速工程工具来完成。Sireau 表示 Dassault Systèmes 与 NVIDIA 的合作才刚开始，具体成果要看未来几年的产品。",
+   "brief_en": "AI factories are as complex as nuclear power plants, so they should be designed and simulated in virtual twins, as aircraft are, before deployment. The guests say this brings capacity online faster and more reliably and raises token output.",
+   "background_en": "This is a conversation hosted by NVIDIA at GTC Berlin. The guests are Marc Boroditsky, Chief Revenue Officer of Nebius, and Stéphane Sireau, VP of High-Tech Industry at Dassault Systèmes. AI factories now reach gigawatt scale and cost a great deal, so the talk is about how to design, build and run them for more output.",
+   "conclusion_en": "The speakers note that AI factories need a great deal of human work in design, deployment and operation, and they say virtual twins and accelerated engineering tools support it. Sireau says the Dassault Systèmes and NVIDIA partnership is only at the beginning, and its results will show in products over the next few years.",
+   "points_zh": [
+    "AI 工厂的复杂度可以类比飞机，应借用航空业的系统工程方法。Sireau 说 AI 工厂是当今最复杂的资产之一，复杂度接近核电站；飞机在起飞前都已在虚拟孪生中造好，Dassault Systèmes 在航空领域做了几十年，现在把同样的系统工程原则用到 AI 工厂上。",
+    "设计、部署和运营都应先在虚拟孪生中做。Sireau 指出 AI 工厂已到吉瓦级，部署速度极快，而且未来几十年会有多代芯片和设备并存。虚拟孪生里可以无限仿真，设计空间没有上限，所以要在虚拟环境中把事情做对。他还说这个行业是新建的，正好可以重新设计整套虚拟工具。",
+    "上线时间和利用率决定经济性。节目中提到 Jensen 所说每吉瓦约 500 亿美元的投入，每个月没有产出 token 都是损失。Boroditsky 说需求极大，关键是把需求转化为长期稳定的客户关系，那些把 AI 做成可持续商业项目、带来真实收入的企业客户，能帮助 Nebius 把容量卖出去。Nebius 是全栈 AI 云，有数百名工程师长期从底层做起建设大规模算力。",
+    "Dassault Systèmes 与 NVIDIA 合作，用加速计算和 AI 助手改变工程工作。NVIDIA 提供开放模型、开放库和加速计算，Dassault 提供工程领域的行业世界模型，带有物理基础、可追溯性和因果性。它有三个智能体：Aura（通用业务）、Leo（工程）和 Marie（科学），能理解工程师意图并充当虚拟伙伴，用 physics Nemo 等开放库加速仿真。Sireau 称这可以让设计空间扩大两个数量级，并支持对话式的实时设计探索，让决策更早做出。",
+    "Vera Rubin 带来重新设计电源和散热的机会。Sireau 说借助虚拟孪生和虚拟宇宙优化这些模块，AI 工厂前 12 个月的累计 token 产出最多可提高约 30%，并帮助客户更快、更可靠地大规模部署。"
+   ],
+   "points_en": [
+    "AI factories can be compared to aircraft, and the aerospace systems engineering method applies to them. Sireau calls an AI factory one of the most complex assets in the world, close to a nuclear power plant. Aircraft are built as virtual twins before they fly. Dassault Systèmes has led in aeronautics for decades and now applies the same principles to AI factories.",
+    "Design, deployment and operation should first be done in a virtual twin. Sireau says AI factories are now at gigawatt scale and are deployed very fast. Several generations of chips and equipment will also run together over decades. A virtual twin allows unlimited simulation of an unlimited design space. He adds that the industry is new, so the virtual tooling can be rethought as well.",
+    "Time to bring capacity online and utilization drive the economics. The host cites Jensen's figure of about $50 billion per gigawatt, so each month without token output is costly. Boroditsky says demand is very high and the task is to turn it into durable partnerships. Enterprises that turn AI into real commercial projects with real revenue help Nebius sell its capacity. Nebius is a full-stack AI cloud with hundreds of engineers who have built large-scale compute for a long time.",
+    "Dassault Systèmes and NVIDIA combine accelerated computing with AI companions for engineers. NVIDIA supplies open models, open libraries and accelerated computing. Dassault supplies industry world models grounded in physics, with traceability and causality. Its three agents are Aura (general business), Leo (engineering) and Marie (science). They capture an engineer's intent and act as virtual companions. Sireau says this can make the design space two orders of magnitude richer and allow real-time conversational design exploration, so decisions come earlier.",
+    "Vera Rubin opens a chance to redesign power and cooling. Sireau says optimizing these modules in virtual twins can raise cumulative token output by up to about 30% over the first 12 months. It also helps customers deploy at scale quickly and reliably."
+   ],
+   "topics": [
+    "AI factory",
+    "Virtual twin",
+    "NVIDIA"
+   ]
+  },
+  {
+   "id": "yt-GDhp_75pxlg",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "Can Israel’s New Government Reset Ties with the EU?",
+   "url": "https://www.youtube.com/watch?v=GDhp_75pxlg",
+   "published": "2026-12-17T10:15:17+00:00",
+   "basis": "transcript",
+   "brief_zh": "以色列新总理加迪·艾森科特（Gadi Eisenkot）正在向欧盟示好，欧盟也表示愿意重启关系，但在两国方案分歧、国内政治动荡和欧洲民意三重阻力下，短期内只会有一些小步的缓和，难有真正的修复。",
+   "background_zh": "内塔尼亚胡执政期间，欧盟与以色列的关系急剧恶化。艾森科特是前以军参谋长，领导一个多党少数联合政府，上任后立刻向欧盟伸出橄榄枝，冯德莱恩也公开表示愿意“重置”关系。视频回顾关系如何破裂，并判断重置有多大可能。",
+   "conclusion_zh": "视频认为，欧盟与以色列关系的创伤短期内难以愈合，至少在民众层面如此，即便艾森科特比前任更善于外交和谈判。不过双方似乎都愿意重建关系，所以未来几个月大概会看到一些走向缓和的步骤。",
+   "brief_en": "Israel's new prime minister Gadi Eisenkot is reaching out to the EU, and the EU says it is ready to reset ties. The video argues that disagreement over a two-state solution, Netanyahu's opposition and European public opinion limit the reset to small steps in the near term.",
+   "background_en": "EU-Israel relations fell sharply under Netanyahu. Eisenkot is a former IDF chief who leads a multi-party minority coalition. He moved quickly to approach the EU, and Ursula von der Leyen said the EU was ready for a reset. The video reviews how ties broke down and how likely a real reset is.",
+   "conclusion_en": "The video concludes that the damage to EU-Israel relations is unlikely to heal soon, at least at the level of ordinary citizens, even if Eisenkot proves a better diplomat than his predecessor. Both sides appear willing to rebuild ties, so some steps towards a rapprochement are likely over the coming months.",
+   "points_zh": [
+    "关系恶化主要有三个根源：加沙战争、约旦河西岸定居者暴力，以及以色列拒绝与欧洲国家合作制定加沙和平计划。2025年5月以色列发动“基甸战车行动”（Operation Gideon's Chariots），内塔尼亚胡称目标是控制加沙全境，时任财长斯莫特里奇（视频中拼写为 Smotrich 的转写）称要“占领、清理并留在加沙”，并说巴勒斯坦人会大批迁往第三国。欧盟外长随即宣布审查与以色列的贸易协议；西班牙通过了禁止出口可增强以军实力物资的不具约束力动议，英国暂停贸易谈判。之后以军向欧洲代表团开火，联合国支持的报告称加沙已出现饥荒。2025年9月，法国、英国和马耳他承认巴勒斯坦国，荷兰和英国对斯莫特里奇及本-格维尔实施入境禁令，欧盟委员会提议部分中止以色列参与“地平线欧洲”研究计划（这是首次对任何国家这样做）、部分中止贸易，并制裁这两名部长和暴力定居者。",
+    "西岸定居点扩张是第二个摩擦点。内塔尼亚胡2022年底重新执政后，定居点和定居者暴力明显增多：2023年批准了创纪录数量的建房许可，2024年划为国有土地的西岸土地比以往任何一年都多。2025年8月批准的E1定居点项目会切断拉姆安拉与伯利恒之间的通道，破坏巴勒斯坦领土的连续性，斯莫特里奇明确说它会“埋葬”建立巴勒斯坦国的想法。欧盟委员会和22国领导人联署声明称其不可接受。当年9月，10个欧洲国家加上英国和加拿大宣布对定居点实施贸易制裁，以色列则表示要关闭英国驻东耶路撒冷领事馆，指责英国干预十月大选，并终止英国参与西岸和加沙的巴勒斯坦安全安排。",
+    "新政府已有一些示好动作。艾森科特周日与冯德莱恩通话，请求欧盟取消计划中的制裁；以色列将重开2024年被内塔尼亚胡政府关闭的驻都柏林大使馆，并让3月被西班牙驱逐的驻马德里大使回任；外长拉皮德（视频转写为 Ya Laid，原文未确认）承诺扭转内塔尼亚胡“灾难性”的外交路线。艾森科特4月曾警告，以色列在加沙、黎巴嫩、叙利亚和西岸的冲突已超出以军现有资源的承受力，显示他可能收缩军事行动；新联合政府也承诺“根除民族主义犯罪”，但目前以色列政策还没有正式改变。如果这些转变落实，欧洲领导人可能会取消制裁。",
+    "视频列出三个怀疑理由。其一，双方在两国方案上仍不一致：欧盟长期主张两国方案，而艾森科特8月说，十月七日之后还想两国方案的人“只是妄想”。其二，内塔尼亚胡发誓强烈反对新政府，正在组织街头抗议运动，据报道他对艾森科特说“我哪也不去”，并称要“让街头燃烧”；上周末数千名支持者在特拉维夫发生暴力抗议。欧洲领导人可能因担心加剧联合政府内部矛盾、让内塔尼亚胡回归，而不敢向新政府施压太多。其三，多数欧洲人对以色列的观感仍非常负面，加沙被毁和饥荒的画面不会被忘记，艾森科特难以扭转这种声誉损害。"
+   ],
+   "points_en": [
+    "Relations worsened over three issues: the war in Gaza, settler violence in the West Bank and Israel's refusal to work with European countries on a Gaza peace plan. In May 2025 Israel launched Operation Gideon's Chariots, which Netanyahu said aimed to take control of all of Gaza. Then finance minister Smotrich said the goal was conquering, cleansing and staying in Gaza, and that Palestinians would leave in large numbers for third countries. EU foreign ministers announced a review of the trade agreement with Israel. Spain passed a non-binding motion against arms-related exports and the UK suspended trade talks. Israeli soldiers then fired on a European delegation in the West Bank, and a UN-backed report in July 2025 said famine had begun in Gaza. In September 2025 France, the UK and Malta recognised Palestine, the Netherlands and the UK banned Smotrich and Ben-Gvir from entry, and the European Commission proposed partly suspending Israel from Horizon Europe (a first for any country) and partly suspending trade. It also proposed sanctions on the two ministers and on violent settlers.",
+    "Settlement expansion in the West Bank was the second source of friction. After Netanyahu returned to office in late 2022, settlements and settler violence grew. His government approved a record number of building permits in 2023 and declared more West Bank land as state land in 2024 than in any earlier year. The E1 project, approved in August 2025, would cut the route between Ramallah and Bethlehem and break the contiguity of Palestinian territory. Smotrich said it would bury the idea of a Palestinian state. The European Commission and the leaders of 22 countries signed a joint statement calling the decision unacceptable. In September 10 European countries plus the UK and Canada announced trade sanctions on settlements. Israel said it would close the British consulate in East Jerusalem, accused the UK of interfering in the October election and said it would end British involvement in Palestinian security arrangements.",
+    "The new government has made some gestures. Eisenkot spoke with von der Leyen on Sunday and asked the EU to drop its planned sanctions. Israel will reopen its embassy in Dublin, which Netanyahu's government closed in 2024, and return its ambassador to Madrid, whom Spain dismissed in March. The foreign minister pledged to reverse Netanyahu's \"catastrophic\" foreign policy. In April Eisenkot warned that Israel's conflicts in Gaza, Lebanon, Syria and the West Bank exceed what the IDF can sustain, which suggests he may scale back operations. The coalition has vowed to eradicate nationalist crime, but no official policy has changed yet. If these shifts happen, European leaders might drop their sanctions.",
+    "The video gives three reasons for scepticism. First, the two sides still differ on a two-state solution. The EU has long backed it, while Eisenkot said in August that anyone thinking about it after October 7 is delusional. Second, Netanyahu vows to oppose the new government and is building a protest movement. He reportedly told Eisenkot at the handover that he was not going anywhere and would set the streets on fire, and thousands of his supporters protested violently in Tel Aviv last weekend. European leaders may hold back from pressing the government for fear of straining the coalition and helping Netanyahu return. Third, most Europeans still view Israel very negatively, and the video says Eisenkot is unlikely to reverse this damage."
+   ],
+   "topics": [
+    "EU-Israel relations",
+    "Israeli politics",
+    "Middle East diplomacy"
+   ]
+  },
+  {
+   "id": "yt-TWQ6m6lnH64",
+   "kind": "video",
+   "source": "程序员老王",
+   "source_url": "https://www.youtube.com/@programmer-wang",
+   "title": "AI模型需要Harness吗？",
+   "url": "https://www.youtube.com/watch?v=TWQ6m6lnH64",
+   "published": "2026-12-17T09:00:10+00:00",
+   "basis": "transcript",
+   "brief_zh": "微软研究院的FreeHand论文发现：对强模型来说，去掉繁琐的Harness、只留一个bash工具和约200词提示词，效果反而比官方Harness更好；对弱模型则相反。",
+   "background_zh": "Codex、Claude Code、AntiGravity等厂商都给模型配了复杂的官方Harness（即包在大模型外面、负责执行命令并回传结果的程序）。2026年12月微软研究院发表FreeHand论文，想验证这些流程、工具和上下文管理在模型变强之后是否还有用。",
+   "conclusion_zh": "作者认为，模型足够强时，Harness的条条框框限制多于帮助，而模型较弱时它仍然有用。他最后说，这个时代人类的挑战或许不是教AI做事，而是在它学会之后体面地放手。",
+   "brief_en": "A Microsoft Research paper called FreeHand finds that for strong models, a minimal harness with one bash tool and about 200 words of prompt beats official harnesses. For weaker models the result is the opposite.",
+   "background_en": "Vendors such as Codex, Claude Code and AntiGravity ship complex official harnesses, which are the programs that wrap a model, run commands and return the results. In December 2026 Microsoft Research published FreeHand to test whether their workflows, tools and context management still help now that models are stronger.",
+   "conclusion_en": "The author holds that when a model is strong enough, a harness limits it more than it helps, while for weaker models it still helps. He ends by saying that the main challenge for people may no longer be teaching AI to work, but letting go gracefully once it has learned.",
+   "points_zh": [
+    "Harness原本靠三部分提高模型成功率，但现在变得很臃肿。这三部分是：写死的工作流程提示词、几十个专用工具、上下文压缩策略。以Codex为例，新会话的第一条指令就有15000多个token，包含23个工具的描述（其中还有一个用来找工具的工具），外加5000多个token的系统提示词。作者说，2026年之前这些做法被大量实践证明很有效。",
+    "FreeHand把这三部分几乎全部去掉。系统提示词只留约200个英文单词，没有流程和人设；只有一个执行bash命令的工具，超时和重试都由模型自己判断；上下文完整存成文件，只告诉模型当前长度和上限，什么时候压缩、怎么压缩由模型自己决定。",
+    "在强模型上，FreeHand对比Codex、Copilot、OpenCode等官方Harness，覆盖系统安全、科学计算、桌面操作、科研和企业流程五个领域，共11组测试，全部是FreeHand胜出。平均得分高5.1分，花费少40%多，官方Harness多花17%到62%的时间。论文认为原因是预设的工具和规矩让模型做出多余调用，或把大量无关内容塞进上下文。",
+    "论文给了三个典型案例。分析78页财报PDF：OpenCode的PDF工具把全文拉进上下文（13.8万token），跑44轮，累计输入909万token，花13.09美元；FreeHand让模型先转文本再用grep筛选，27轮、116万token、2.66美元。长时间编译优化任务：MiniSweagent把超时写死30秒，调用403次、花70.77美元；FreeHand里模型自设24分钟超时，调用42次、花2.28美元。Ubuntu桌面订票：Codex用20多个界面工具，调用430次、76分钟、57.45美元，因多次压缩上下文丢了目标而失败；FreeHand让模型写脚本截图并批量执行鼠标键盘动作，还顺手删掉旧截图，139次调用、21分钟、9.95美元，订票成功。",
+    "对较小的模型结论相反。用Sonnet 5.5、GPT6 So、Deepseak V4.1 Flash重测，FreeHand的通过率比官方Harness普遍低5到7个百分点，例如Sonnet 5.5用Claude Code通过31.6%，用FreeHand是34.9%。作者解释说，小模型在几十步的长任务里容易迷路，脚本常写错，也不知道何时清理上下文，预设步骤和专用工具能减少错误。作者据此说，同一种Harness对弱模型是拐杖，对强模型是牢笼。",
+    "作者把这件事和Sutton的《苦涩的教训》联系起来：把人类经验写进系统，短期有效，长期会在算力和模型进步后成为绊脚石，围棋、语音识别、自动驾驶都是例子。"
+   ],
+   "points_en": [
+    "Harnesses were built on three parts that raised task success, but they have become heavy. The parts are fixed workflow prompts, dozens of dedicated tools and context compression. A new Codex session sends over 15,000 tokens in its first message, including descriptions of 23 tools (one of them a tool for finding tools), plus a system prompt of over 5,000 tokens. The author says these methods were proven effective in practice before 2026.",
+    "FreeHand removes almost all of this. The system prompt is about 200 English words with no workflow or persona. There is one tool, which runs bash commands, and the model decides timeouts and retries itself. The full context is saved as a file, the model is told its current length and the maximum, and it decides when and how to compress.",
+    "With strong models, FreeHand was compared with official harnesses such as Codex, Copilot and OpenCode in five areas: system security, scientific computing, desktop operation, research and enterprise workflows. FreeHand won all 11 test groups. Its average score was 5.1 points higher, its cost was over 40% lower, and the official harnesses took 17% to 62% more time. The paper attributes this to preset tools and rules that cause redundant calls or fill the context with irrelevant content.",
+    "The paper gives three cases. For a 78-page financial report PDF, OpenCode's PDF tool pulled the whole text into context (138,000 tokens). It ran 44 rounds, sent 9.09 million input tokens in total and cost $13.09. FreeHand's model converted the PDF to text and filtered it with grep, using 27 rounds, 1.16 million tokens and $2.66. For a long compile-and-optimize task, MiniSweagent fixed a 30-second timeout and needed 403 calls at $70.77, while the FreeHand model set a 24-minute timeout itself and used 42 calls at $2.28. For booking a ticket on an Ubuntu desktop, Codex used over 20 interface tools, made 430 calls over 76 minutes at $57.45, and failed after repeated context compression made it lose the goal. FreeHand's model wrote scripts to take screenshots and batch mouse and keyboard actions, and it deleted old screenshots from context. It made 139 calls and 316 actions in 21 minutes at $9.95, and the booking succeeded.",
+    "The result reverses for smaller models. Retesting with Sonnet 5.5, GPT6 So and Deepseak V4.1 Flash, FreeHand's pass rate was generally 5 to 7 points lower than the official harnesses. For example, Sonnet 5.5 passed 31.6% with Claude Code and 34.9% with FreeHand. The author explains that small models get lost in long tasks of dozens of steps, often write faulty scripts and do not know when to clear context, so preset steps and dedicated tools reduce their errors. He concludes that the same harness is a crutch for a weak model and a cage for a strong one.",
+    "The author links this to Sutton's The Bitter Lesson: building human experience into a system works in the short term, but later becomes an obstacle as compute and models improve. He cites Go, speech recognition and autonomous driving as examples."
+   ],
+   "topics": [
+    "Agent Harness",
+    "FreeHand",
+    "Bitter Lesson"
+   ]
+  },
+  {
+   "id": "yt-ZSoyD8-M188",
+   "kind": "video",
+   "source": "The Knowledge Graph Conference",
+   "source_url": "https://www.youtube.com/@theknowledgegraphconference",
+   "title": "UK Knowledge Graphs x KGC: Encore Talks from the 2026 Symposium",
+   "url": "https://www.youtube.com/watch?v=ZSoyD8-M188",
+   "published": "2026-12-17T06:14:48+00:00",
+   "basis": "transcript",
+   "brief_zh": "英国知识图谱兴趣小组介绍了社区现状,并请三位讲者分享了知识图谱在气候、荷兰政府数据和数据保护法规上的应用。",
+   "background_zh": "2026年11月,UK Knowledge Graphs 兴趣小组在伦敦办了第五届研讨会,KGC 是赞助方之一。这场直播由 KGC 与该小组联合主办,邀请部分讲者做短版重讲,并请 KGC 2027 的讲者 Erwin Folmer 做预告。",
+   "conclusion_zh": "几位讲者都在邀请听众参与:UK Knowledge Graphs 欢迎加入社区,Peter 的团队和 Beatriz 的 DPV 工作组都在招人。Beatriz 的看法是隐私并没有死,只是被法规管起来了。KGC 2027 将于2027年5月3日至7日在纽约举办,1月还有一场线上活动,2月在纽约有线下聚会。",
+   "brief_en": "The UK Knowledge Graphs interest group described its community and three speakers showed knowledge graph uses in climate information, Dutch government data and data protection law.",
+   "background_en": "In November 2026 the UK Knowledge Graphs interest group held its fifth symposium in London, with KGC as one of the sponsors. This live event was co-hosted by KGC and the group. It featured short encore talks from the symposium and a preview from a KGC 2027 speaker, Erwin Folmer.",
+   "conclusion_en": "The speakers invited the audience to take part. The UK group welcomes new members, and both Peter's community and the DPV group are looking for contributors. Beatriz concluded that privacy is not dead and is now being regulated. KGC 2027 runs from May 3 to 7, 2027 in New York, with a virtual event in January and an in-person gathering in February.",
+   "points_zh": [
+    "UK Knowledge Graphs 是一个规模较小、仍在扩大的社区,目标是把学界、业界、政策制定者和政府放到一起。由 Ernesto Jiménez-Ruiz 和 Valentina Tamma 介绍:小组原属 Alan Turing Institute,现在也纳入 Open Data Institute(ODI),因为 ODI 关注数据标准。图灵研究所在国防与国家安全方向有10个知识图谱和本体的小型试点项目。参与方式有新网页、LinkedIn 小组、Google group 和 Slack。后续研讨会计划办到英格兰北部,也考虑按主题(如气候)办聚会,往届录像在 GitHub 上。",
+    "Peter Murray-Rust(Semantic Climate 联合创始人,剑桥大学名誉讲师)说,他们用知识图谱帮助人们读懂并正确理解气候信息。做法是找出术语(来自 IPCC 等权威来源,以及 Wikimedia 和 Wikidata),再定位这些术语在报告和论文文本中出现的位置。IPCC AR6 有约1万页、1000万词,团队给它的术语表加上了 Wikidata 图片和 Wikipedia 定义,术语表最早有700条。TIB(德国)的人把完整 AR6 做成了知识图谱。实习生 Neil 把图注与术语做成二分图,可以按术语查找相关图。Lissa 在做基于全球南方(印度与拉丁美洲)学术库、含非英语内容的知识图谱。团队还基于 Matthew Pi 讲气候哲学的书,在 Open Knowledge Foundation 资助下做了聊天机器人,用知识图谱当护栏以减少错误信息。图的构建用到 NetworkX,并以 MediaWiki 作为无损交换格式。社区约200人,每周线上聚会。",
+    "Erwin Folmer(荷兰 Kadaster 的数据资产经理,同时是 HAN 应用科学大学教授)预告了他的 KGC 2027 演讲,主题是在政府场景用神经符号 AI 做可解释的决策。Kadaster 的角色类似英国的 Ordnance Survey,持有房产和地形等国家数据。他们从2017年起以 linked data 发布数据(带 SPARQL 端点和本体),约2021至2022年起把各数据孤岛合并成一个大知识图谱,2024年起可用于生产。他们在 ChatGPT 出现前就有自然语言转 SPARQL 的聊天机器人 Loki,返回的是查询得到的真实答案,不是 LLM 编造的。他说政府无法接受哪怕一例幻觉,例如无法解释为什么邻居拿到许可而你没有,所以不能直接信任 LLM。他认为 RAG 和 GraphRAG 只是起点,他们在找把知识图谱更深地整合进深度学习的办法。他的建议是政府先投入建设知识图谱和结构化规则。明年初他们还会启动一个神经符号 AI 平台(CNL)。",
+    "Beatriz Esteves(根特大学 IDLab 博士后,在 W3C 参与数据隐私词汇表和 ODRL 工作组)介绍了 Data Privacy Vocabulary(DPV)。DPV 是表达数据保护法律要求的事实标准,核心与司法辖区无关,由法律依据、目的、数据类型等分类体系组成(主要用 SKOS),并有针对 GDPR、AI Act、Data Governance Act 和欧洲健康数据空间条例(EHDS)的扩展。她指出,现在要行使被遗忘权、访问权等权利,多数人只能给公司发邮件,缺少实用工具。DPV 可用来表示处理活动记录、数据保护影响评估等,让合规更容易自动化。EHDS 方面,她们在写第67、68、69条(二次使用健康数据的申请与许可)的使用指南。受伦敦研讨会启发,她开始做覆盖英国数据保护法的扩展,因为英国的要求分散在至少三部法规里。项目开源,每周开会,她欢迎更多人参与。"
+   ],
+   "points_en": [
+    "UK Knowledge Graphs is a small but growing community that aims to bring together academia, industry, policy makers and government. Ernesto Jiménez-Ruiz and Valentina Tamma explained that the group was part of the Alan Turing Institute and now also involves the Open Data Institute (ODI), which works on data standards. The Turing Institute has 10 small pilot projects on knowledge graphs and ontologies in its defence and national security area. People can take part through a new web page, a LinkedIn group, a Google group and Slack. The next symposium will be in the north of England, thematic meetups such as climate are being considered, and recordings of past events are on GitHub.",
+    "Peter Murray-Rust (co-founder of Semantic Climate, reader emeritus at the University of Cambridge) said his community uses knowledge graphs to help people read and understand climate information correctly. The method takes terms from authorities such as the IPCC and from Wikimedia and Wikidata, then finds where those terms appear in reports and papers. The IPCC AR6 report has about 10,000 pages and 10 million words. The team added Wikidata images and Wikipedia definitions to its glossary, which started with 700 terms. People at TIB in Germany turned the full AR6 into a knowledge graph. An intern, Neil, built a bipartite graph of glossary terms and figure captions. Lissa is building a graph from Global South scholarly repositories, including non-English material. With Open Knowledge Foundation funding, the team also built a chatbot on Matthew Pi's book about climate and philosophy, using the knowledge graph as guard rails against misinformation. Tools mentioned include NetworkX, and MediaWiki as a lossless interchange format. The community has about 200 people and meets online every week.",
+    "Erwin Folmer (data asset manager at Kadaster in the Netherlands and professor at HAN University of Applied Sciences) previewed his KGC 2027 talk on neuro-symbolic AI for explainable government decisions. Kadaster is comparable to Ordnance Survey in the UK and holds national property and topographic data. It has published linked data since 2017, with a SPARQL endpoint and an ontology. Around 2021 to 2022 it began merging the separate data silos into one large knowledge graph, which was production ready from 2024. Its natural-language-to-SPARQL chatbot Loki existed before ChatGPT and returns real query results rather than LLM output. He said a government cannot accept even one hallucination, for example when one citizen gets a permit and a neighbour does not and no one can say why. He therefore does not fully trust LLMs. He regards RAG and GraphRAG as a starting point, and his team looks for ways to integrate knowledge graphs more deeply into deep learning. His advice to governments is to invest now in knowledge graphs and structured rules. A neuro-symbolic AI platform, CNL, will launch early next year.",
+    "Beatriz Esteves (postdoctoral researcher at IDLab, Ghent University, active in W3C working groups on the Data Privacy Vocabulary and ODRL) presented the Data Privacy Vocabulary (DPV). DPV is a de facto standard for expressing data protection legal requirements. Its core is jurisdiction-agnostic and made of taxonomies for legal basis, purposes, data types and more, mostly using SKOS. It has extensions for the GDPR, the AI Act, the Data Governance Act and the European Health Data Space regulation (EHDS). She noted that people who want to use their rights, such as access or erasure, mostly have to email companies, and tooling is scarce. DPV can represent records of processing activities and data protection impact assessments, which helps automate compliance. For EHDS, her group is writing guidelines for articles 67, 68 and 69, which cover requests and permits for secondary use of health data. After the London symposium she started an extension for UK data protection law, since the UK requirements are spread across at least three regulations. The work is open source, meets weekly and welcomes new contributors."
+   ],
+   "topics": [
+    "Knowledge Graphs",
+    "Neuro-symbolic AI",
+    "Data Privacy"
+   ]
+  },
+  {
+   "id": "yt-aqDCQ8Vhn2c",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "【分享】榆树桥 | 音乐MV | GPT-6.3 Astra | 观众Alex投稿",
+   "url": "https://www.youtube.com/watch?v=aqDCQ8Vhn2c",
+   "published": "2026-12-17T05:14:27+00:00",
+   "basis": "no_transcript"
+  },
+  {
+   "id": "yt-gDui2Yjezmo",
+   "kind": "video",
+   "source": "Fireship",
+   "source_url": "https://www.youtube.com/@Fireship",
+   "title": "Jensen's worst month just got even worse...",
+   "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+   "published": "2026-12-16T21:15:00+00:00",
+   "basis": "transcript",
+   "brief_zh": "DeepSeek 悄悄发布的 V4.1 Flash 是它首次承认同时用华为 Ascend 芯片和 Nvidia GPU 训练的模型，视频认为这对 Nvidia 是比暂停对华出货更大的威胁。",
+   "background_zh": "路透社报道 Nvidia 暂停向中国合法出货芯片，距黄仁勋在国会被质询非法芯片流入中国不到两周。就在前一天，DeepSeek 更新了文档，发布了一个连版本号都没改的低价小模型。",
+   "conclusion_zh": "视频的立场是，这次不起眼的更新比 Nvidia 暂停出货更值得 Nvidia 警惕，因为它显示中国可能摆脱对美国芯片的依赖，但华为实际贡献多少还没有证据。",
+   "brief_en": "DeepSeek quietly released V4.1 Flash, the first model it admits was trained on both Huawei Ascend chips and Nvidia GPUs. The video argues this threatens Nvidia more than its pause on shipments to China.",
+   "background_en": "Reuters reported that Nvidia is pausing legal chip shipments to China, less than two weeks after Jensen Huang was questioned by Congress about illegal chips reaching China. A day earlier, DeepSeek updated its docs with a cheap model release that did not even change the version number.",
+   "conclusion_en": "The video's position is that this minor update should worry Nvidia more than its shipment pause, because it suggests China may become independent of US chips. It also says how much Huawei actually contributed is not known.",
+   "points_zh": [
+    "DeepSeek 这次更新的第一行就说明，新模型用 Nvidia GPU 和华为 Ascend 950DT 共同训练。此前据报道，北京要求 DeepSeek 改用华为芯片，华为工程师驻场也没能跑完一次训练，主要卡在软件上：Nvidia 的 CUDA 积累了十几年，华为的对应软件 CNN 缺了很多训练所需的东西，DeepSeek 后来用上了非法获得的 Nvidia GPU。视频说，三个月前 Bloomberg 还在报道 DeepSeek 完全无法用这些芯片训练。视频也提醒，DeepSeek 没说华为到底做了多少工作，这块芯片仍落后 Nvidia 约一代。视频的看法是，如果中国能不靠美国训练模型，美国等于花四年逼中国自己造出了一个 Nvidia。",
+    "Nvidia 暂停合法对华出货，按路透社的说法，意味着放弃字节跳动、阿里巴巴和腾讯数百亿美元的订单，目的是让华盛顿不再追究。2022 年美国禁止向中国出售最好的芯片，设想是中国拿不到前沿硬件就训不出前沿 AI，但 DeepSeek 的 R1 发布后这一设想就站不住了：R1 接近 OpenAI 的 o1，成本却低得多。",
+    "新模型叫 V4.1/1214，输入价格每百万 token 15 美分（中国工作时间之外），视频称比 GPT 6.3 Astra 便宜约 98%。它的编程分数在两个月内大幅上升，有人怀疑是针对基准刷分。作者用 Codex 接入 DeepSeek 4.1 Flash，让它画一匹马的网页作品，用了 14 分 44 秒。结果马的外观和日落场景都不错，但行走动画是原地踏步甚至像在倒退，页面也没有声音，因为 token 用完了。遇到打包体积过大的警告时，它直接调高了警告上限。在作者的 Thoroughbench 上得分 3.4，略低于 Kimmy。这只是作者的一次测试。"
+   ],
+   "points_en": [
+    "The first line of the DeepSeek change log says the new model was trained on both Nvidia GPUs and the Huawei Ascend 950DT. Earlier reports said Beijing told DeepSeek to switch to Huawei chips, and that Huawei engineers working on site could not finish a single training run. The video says the main problem was software. Nvidia has built CUDA since 2007, and Huawei's counterpart, CNN, lacked much of what training needed. DeepSeek then obtained illegal Nvidia GPUs. The video adds that Bloomberg reported three months ago that DeepSeek could not train on these chips at all. It also notes that DeepSeek does not say how much work Huawei did, and that the chip is still about a generation behind Nvidia. The video's view is that if China can train models without US help, the US has spent four years pushing China to build its own Nvidia.",
+    "According to Reuters, Nvidia's pause means giving up tens of billions of dollars in orders from ByteDance, Alibaba and Tencent, in order to ease pressure from Washington. The US banned sales of Nvidia's best chips to China in 2022 on the idea that China could not train frontier AI without frontier hardware. The video says that idea weakened when DeepSeek released R1, which was close to OpenAI's o1 at a fraction of the cost.",
+    "The new model is named V4.1/1214 and costs 15 cents per million input tokens outside Chinese business hours. The video says this is about 98% cheaper than GPT 6.3 Astra. Its coding scores rose sharply in two months, and some accuse it of benchmark gaming. The author pointed Codex at DeepSeek 4.1 Flash and asked it to build a horse web demo, which took 14 minutes and 44 seconds. The horse and sunset looked good, but the horse walked in place and seemed to move backwards, and the page had no sound because the model ran out of tokens. When the build warned that the bundle was too large, the model raised the warning limit. It scored 3.4 on the author's Thoroughbench, just behind Kimmy. This is a single test by the author."
+   ],
+   "topics": [
+    "DeepSeek",
+    "Huawei Ascend",
+    "AI chips"
+   ]
+  },
+  {
+   "id": "yt-q1nro25M6wI",
+   "kind": "video",
+   "source": "硅谷101",
+   "source_url": "https://www.youtube.com/@TheValley101",
+   "title": "卖芯片、开放模型、再战Office：亚马逊云科技的AI新生意｜探展re:Invent 2026",
+   "url": "https://www.youtube.com/watch?v=q1nro25M6wI",
+   "published": "2026-12-16T15:30:22+00:00",
+   "basis": "transcript",
+   "brief_zh": "亚马逊云科技在 re:Invent 2026 上的一系列 AI 布局（对外卖自研芯片、开放自研模型权重、用 Agent 重返办公软件），都指向降低成本、扩大市场、增加收入来源三个目标，同时它也要面对 AI 业务增长快但利润率低的矛盾。",
+   "background_zh": "ChatGPT 问世第四年，市场开始追问巨额 AI 投入能否换来商业回报。亚马逊云科技今年第三季度营收增速创近五年新高，但亚马逊过去 12 个月的自由现金流由正转负。硅谷101 在拉斯维加斯 re:Invent 现场采访了分析师、技术专家和参展企业，拆解它的 AI 战略。",
+   "conclusion_zh": "视频认为，亚马逊云科技的各项发布都围绕降低成本、扩大市场和增加收入来源，而企业是否信任 Agent 是前提。算力需求能否持续，取决于现在还没出现的新应用能否出现，这一点目前未知。视频最后提出，衡量 AI 时代的标准或许不该是数据中心和芯片的数量，而是让多少人拥有了过去没有的能力。",
+   "brief_en": "At re:Invent 2026, Amazon Web Services is selling its own chips, opening its model weights and re-entering office software with agents. The video says all three serve the same goals: lower costs, a larger market and more revenue sources. AI growth is also coming with lower margins.",
+   "background_en": "Four years after ChatGPT, markets are asking whether huge AI spending will pay back. AWS revenue grew at its fastest pace in nearly five years in Q3, but Amazon's trailing 12-month free cash flow turned negative. The Silicon Valley 101 team interviewed analysts, engineers and exhibitors at re:Invent in Las Vegas to explain AWS's AI strategy.",
+   "conclusion_en": "The video says AWS's announcements all serve lower costs, a larger market and more revenue sources, and that enterprise trust in agents is a prerequisite. Whether compute demand lasts depends on new applications that have not yet appeared, which is unknown. It ends by suggesting that the measure of the AI era may be how many people gain abilities they did not have before, not how many data centers or chips are built.",
+   "points_zh": [
+    "亚马逊正从出租算力转向直接卖芯片，同时让自研芯片和英伟达等第三方芯片并存。亚马逊计划从 2027 年底起把 Trainium 卖给外部客户。高盛认为直接卖芯片的好处是不必先建数据中心，回款更快，也能接触到不用亚马逊云的客户。今年发布的 Trainium3SR 把推理拆成两颗芯片分工：Trainium3 处理输入（prefill），搭载大量 SRAM 的新芯片负责生成（decode）。视频称同一个模型的输出速度提高到原来的五倍以上。这个思路与 Cerebras、Groq 类似，亚马逊今年 3 月还宣布过与 Cerebras 合作，但表示 Cerebras 仍是重要伙伴，其推理服务预计 2027 年向客户开放。亚马逊还宣布未来两年再部署 200 万颗英伟达 GPU。AI Factories 服务让企业在自己的机房运行 Claude，由亚马逊提供并管理硬件和软件。",
+    "亚马逊开放了自研大模型的权重，重点放在企业 Agent 和编程，强调速度与成本。亚马逊 2024 年底推出的 Nova 系列，据报道表现和采用率未达内部预期，今年夏天负责模型的部门还有裁员。新模型 Ergo 不走通用路线，评测除了通用 benchmark，还用零售、软件开发、芯片设计等内部真实任务衡量时间和成本。负责人 Peter DeSantis 提到，许多客户担心依赖中国公司的模型会带来供应连续性、安全和监管问题，想要来自可信伙伴的有竞争力的开放模型。视频的解释是，只要客户在亚马逊云上部署或后训练，亚马逊就有算力收入，而且它能同时优化模型、芯片和软件。采访中一位创业者认为多一个美国的开源选项是好事。",
+    "企业 Agent 难落地，主因是模型不懂企业自己的业务，亚马逊用 Context 层和成本控制工具来补这一块。Gartner 的调查显示企业尝试的 AI 场景数增加到约四倍，成功率却没有提高。Context 用知识图谱连接企业的数据、业务规则和它们之间的关系，让多个 Agent 共享，改规则时不必逐个改 Agent。现场对比演示中，两个 Agent 用同样的模型和数据，用了 Context 的更快找到答案，另一个调用 18 次后仍答错（这是亚马逊自己的演示）。成本方面，Bedrock 可以给团队设置预算，额度用完请求会在到达模型前被拦截。智能路由会按任务难度在同一模型家族里选不同的模型。",
+    "亚马逊想借 AI 重新进入办公软件市场，把用户从 IT 部门扩大到普通员工和小商家。AWS Quick 包括文档、电子表格和演示文稿三款产品，Agent 有自己的光标，可以在同一份文件里协作，例如从公司数据库取销售数据并生成汇报 PPT。Quick 还能理解员工之间谁负责什么。现场 demo 里，Amazon 卖家可以让 Agent 团队帮忙定价、补货和分析退货原因，并沿用 Seller Central 里已有的信息。亚马逊过去也做过邮箱、协作和视频会议产品，但没能撼动微软和谷歌。",
+    "安全成为今年的重要议题，亚马逊从对内约束 Agent 和对外防御攻击两个方向推出产品。Kyndryl 的高管说，展区里大约每八个展位有一个提到 AI 安全，但这些展位人不多。Greenlight 允许企业用自然语言写业务规则，例如采购 Agent 超过 1 万元的订单要人工审批，再转成独立于模型、会被严格执行的约束。亚马逊还推出了 Agent 身份管理，让每个 Agent 有独立身份和对应权限。对外方面，AWS Continuum 新增三项针对软件供应链和网络威胁的功能，并与 OpenAI 合作，把其网络安全模型 GPT-6 Cyber 引入 Bedrock，把 Daybreak 平台与 Continuum 集成。",
+    "AI 编程之外的落地场景已经出现，但能否撑起万亿美元级的基础设施投资还不确定。现场案例包括迪士尼的机器人角色，由 AWS 上的 AI 决定说什么和做什么；还有 Storyverse 把网络小说改编成影视，不同环节用不同模型，同一部片子的不同镜头也按重要程度用贵或便宜的模型。NeoCognition 的苏煜认为，基础设施投资大概率会超过 1 万亿美元，仅靠 AI 编程撑不起来，需要 Agent 在各行各业广泛落地。他说 2026 年到 2027 年初是否是峰值还没有明确答案，他个人觉得可能有些过早、过度的投入。"
+   ],
+   "points_en": [
+    "Amazon is moving from renting compute to selling chips, while keeping Nvidia and other third-party chips in the mix. It plans to sell Trainium to outside customers from the end of 2027. Goldman Sachs says direct sales avoid data center construction, bring cash back sooner and reach customers who do not use AWS. The new Trainium3SR splits inference across two chips: Trainium3 handles the input (prefill) and a new SRAM-heavy chip handles generation (decode). The video says output speed for the same model rose more than five times. Cerebras and Groq use a similar idea. Amazon announced a partnership with Cerebras in March, and Cerebras inference is expected to open to AWS customers in 2027. Amazon also plans to deploy 2 million more Nvidia GPUs over the next two years. Its AI Factories service lets enterprises run Claude in their own data centers, with AWS supplying and managing the hardware and software.",
+    "Amazon is opening the weights of its own model, aimed at enterprise agents and coding, with speed and cost as the focus. The Nova models released in late 2024 reportedly fell short of internal expectations in performance and adoption, and the model team was cut this summer. The new model, Ergo, is not a general model. Besides standard benchmarks, Amazon tests it on real tasks from retail, software development and chip design, measuring time and cost. Peter DeSantis said many customers worry about continuity of supply, security and regulation when relying on models from Chinese companies, and want a competitive open model from a trusted partner. The video explains that Amazon earns compute revenue when customers deploy or post-train the model on AWS, and it can tune the model, chips and software together. One startup founder interviewed said an American open-source option is good news.",
+    "Enterprise agents struggle because models do not know the company's business, and AWS adds a Context layer and cost controls to address this. A Gartner survey found the number of AI use cases companies tried rose to about four times, while the success rate did not improve. Context uses a knowledge graph to link a company's data, business rules and their relationships, so many agents share them and a rule change does not require editing each agent. In a demo by Amazon, two agents with the same model and data answered a billing question. The one with Context found the answer faster, while the other made 18 calls and still got it wrong. On cost, Bedrock can set budgets for teams and block requests before they reach the model once the budget is used. Smart routing picks different models within one family based on task difficulty.",
+    "Amazon wants to re-enter office software with AI, extending its users from IT departments to ordinary employees and small sellers. AWS Quick has three products for documents, spreadsheets and presentations. The agents have their own cursor and work in the same file, for example pulling sales data from a company database and building a report deck. Quick also understands who is responsible for what among staff. In a booth demo, an Amazon seller used an agent team to set prices, reorder stock and analyze returns, reusing information already in Seller Central. Amazon launched email, collaboration and video conferencing products before, but did not shake Microsoft or Google.",
+    "Security is a major theme this year, and AWS released products both to constrain internal agents and to defend against outside attacks. A Kyndryl executive said about one in eight booths mentioned AI security, but those booths were not busy. Greenlight lets a company write business rules in natural language, such as requiring human approval for purchases above 10,000 yuan, and converts them into constraints that run outside the model and are strictly enforced. AWS also added identity management for agents, giving each agent its own identity and matching permissions. For outside threats, the AWS Continuum platform gained three features for software supply chain and network threats. Under a partnership with OpenAI, the cybersecurity model GPT-6 Cyber comes to Bedrock and OpenAI's Daybreak platform is integrated with Continuum.",
+    "Uses beyond AI coding are appearing, but it is unclear whether they can support trillion-dollar infrastructure spending. Examples at the show included a Disney robot character whose decisions run on AWS, and Storyverse, which adapts web novels into films using different models at each step and even for different shots in one film. NeoCognition's Su Yu said the infrastructure build-out will probably pass 1 trillion dollars and that coding alone cannot sustain it, so agents must spread across industries. He said he has no clear answer on whether 2026 to early 2027 is a peak, but personally feels some investment may be excessive and early."
+   ],
+   "topics": [
+    "AWS",
+    "AI chips",
+    "Enterprise agents"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-17T19:12:36.788105+00:00"
+}
