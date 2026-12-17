@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "id": "1cef2892b407",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Pell’s equation and Chebyshev’s polynomials",
+   "url": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
+   "published": "2026-12-17T17:09:41+00:00",
+   "basis": "full",
+   "brief_zh": "Pell 方程 x² − n y² = 1 的全部正整数解，可以先用连分数求出最小解，再用递推得到，而递推得到的解正好等于 Chebyshev 多项式在最小解处的取值。",
+   "background_zh": "Pell 方程中 n 是正的非平方整数，x 和 y 是整数。这个方程历史很长，费马、婆罗摩笈多、丢番图乃至公元前 400 年左右的希腊数学家都研究过。作者在这里讲怎样求解，以及解和 Chebyshev 多项式的联系。",
+   "conclusion_zh": "求解分两步：先用连分数找最小解，再用递推（等价于 Chebyshev 多项式）得到其余的解。作者只用 n = 41 的例子验证了这一点，没有给出证明。",
+   "brief_en": "The positive solutions of Pell's equation x² − n y² = 1 come from a smallest solution found by continued fractions, and the later solutions equal Chebyshev polynomials evaluated at that smallest solution.",
+   "background_en": "In Pell's equation, n is a positive non-square integer and x and y are integers. The equation has a long history, with work by Fermat, Brahmagupta, Diophantus and Greek mathematicians around 400 BC. The author explains how to solve it and how the solutions connect to Chebyshev polynomials.",
+   "conclusion_en": "Solving the equation takes two steps: find the smallest solution with continued fractions, then generate the rest by the recurrence, which is equivalent to Chebyshev polynomials. The author checks this only on the n = 41 example and gives no proof.",
+   "points_zh": [
+    "最小正解（x1, y1）可以从 √n 的正则连分数得到。把 √n 写成正则连分数，设其系数的周期为 r，再看第 i 个渐近分数 hi/ki（i 从 0 开始算）。如果 r 是偶数，取 j = r − 1；如果 r 是奇数，取 j = 2r − 1，最小解就是（hj, kj）。以 x² − 41 y² = 1 为例，√41 的周期是 3，所以取第 5 个渐近分数 2049/320，最小解是（2049, 320）。渐近分数依次是 6/1、13/2、32/5、397/62、826/129、2049/320。",
+    "其余正解可以由最小解递推得到：x(k+1) = x1·xk + n·y1·yk，y(k+1) = x1·yk + y1·xk。仍以 n = 41 为例，算出 x2 = 8396801，y2 = 1311360，x3 = 34410088449，y3 = 5373952960。",
+    "递推得到的解与 Chebyshev 多项式一致：xk = Tk(x1)，yk = y1·U(k−1)(x1)，其中 Tk 和 Uk 分别是第一类和第二类 Chebyshev 多项式。这个结论出自 Alan Wayne 1949 年发表在 American Mathematical Monthly 的文章。作者用一小段 Python 代码，对 k = 2 和 k = 3 验算了这些公式，结果与递推完全相同。"
+   ],
+   "points_en": [
+    "The smallest positive solution (x1, y1) comes from the regular continued fraction of √n. Let r be the period of the coefficients and hi/ki the ith convergent, counting from 0. Take j = r − 1 if r is even and j = 2r − 1 if r is odd, and the solution is (hj, kj). For x² − 41 y² = 1, the period of √41 is 3, so the author takes the 5th convergent, 2049/320. The fundamental solution is (2049, 320). The convergents are 6/1, 13/2, 32/5, 397/62, 826/129 and 2049/320.",
+    "The other positive solutions follow from a recurrence: x(k+1) = x1·xk + n·y1·yk and y(k+1) = x1·yk + y1·xk. For n = 41 this gives x2 = 8396801, y2 = 1311360, x3 = 34410088449 and y3 = 5373952960.",
+    "The recurrence agrees with Chebyshev polynomials: xk = Tk(x1) and yk = y1·U(k−1)(x1), where Tk and Uk are the Chebyshev polynomials of the first and second kind. The author cites a 1949 article by Alan Wayne in the American Mathematical Monthly. A short Python check for k = 2 and k = 3 gives the same numbers as the recurrence."
+   ],
+   "topics": [
+    "number theory",
+    "Pell's equation",
+    "Chebyshev polynomials"
+   ]
+  },
+  {
+   "id": "271013427e1e",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Theatre Review: Choir of Man ★★☆☆☆",
+   "url": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
+   "published": "2026-12-17T12:34:47+00:00",
+   "basis": "full",
+   "brief_zh": "作者给《Choir of Man》打了两星：演员很出色，但这部戏没有剧情和情感线，靠送酒送薯片和指挥观众鼓掌来撑场面。",
+   "background_zh": "作者在伦敦看了这部以“世界上最好的酒吧合唱”自居的音乐剧，写了这篇剧评，也评价了剧场本身。",
+   "conclusion_zh": "作者认为，只有已经喝了几杯、喜欢被人指挥鼓掌的观众才适合这部戏。剧场的服务说明，任何演出都不难让一次看戏比在家看 Netflix 更有意思，但这些救不了这部戏。",
+   "brief_en": "The author gives Choir of Man two stars. The cast is excellent, but the show has no plot or emotional arc and relies on free drinks, snacks and cues to clap.",
+   "background_en": "The author saw this London musical, which bills itself as the world's best pub sing-along. The post is a review of the show and of the venue.",
+   "conclusion_en": "The author says the show suits people who have already had a few pints and enjoy being told when to clap. He adds that the venue shows how easily any show can make a night out more interesting than watching Netflix at home, but none of this rescues Choir of Man.",
+   "points_zh": [
+    "这部戏几乎没有故事，歌曲插进来没有理由。作者说它属于“点唱机音乐剧”，但没有情节推动，上半场用一大段台词交代人物，之后人物之间只有很浅的互动。最接近情感线的一幕，是一个角色说男孩有时也会难过。《Fifty Ways To Leave Your Lover》唱得很美，但没有任何迹象表明歌者想离开爱人，作者说这只是又一首被放到观众面前的歌。",
+    "它靠讨好观众来撑场。演员像 Butlins 的 Redcoats，一再告诉观众何时鼓掌，还把观众分成两半比谁喝彩更响。作者把送薯片和免费啤酒比作哑剧里往台下撒糖。他还说，这像企业团建或邮轮上的演出，歌曲都是中庸的流行曲目。",
+    "作者对其中的内容也有意见。演员全是男性，作者看来唯一参与的女性是服装设计师。女性只在被拉上台受些轻微的羞辱时才出场，这个笑料还重复了两次。另外有三名男演员一边唱一边模拟小便的场面。",
+    "演员本身是亮点。作者说他们的歌唱、舞蹈、演奏和配合都很好，也很投入，只是这些都用在了很空洞的内容上。",
+    "剧场体验做得不错，但救不了这部戏。酒吧有主题鸡尾酒，价格在伦敦算合理，场内装饰得好，座椅舒适，腿部空间和视线都不错。观众可以在开演前和中场上台拍照、拿酒，演员开演前还在观众席里碰杯聊天，作者觉得这样更亲近。缺点是整栋建筑是预制的，显得单薄，有人上楼梯时座椅会晃，安静的段落能听到车声。"
+   ],
+   "points_en": [
+    "The show has almost no story, and its songs have no reason to be there. The author calls it a jukebox musical with nothing driving the action. The first half uses a wall of exposition to introduce the characters, and after that they interact only superficially. The closest thing to an emotional arc is a character saying that sometimes boys get sad too. \"Fifty Ways To Leave Your Lover\" is sung beautifully, but nothing suggests that the singer wants to leave a lover, so it is just another song in front of the audience.",
+    "The show wins the audience over with cheap tactics. The cast act like Butlins Redcoats, tell the audience when to clap and split the room in two to see who cheers louder. The author compares the free pints and crisps to sweets thrown out in a pantomime. He also compares the show to a corporate away day or a cruise ship act, with middle of the road songs.",
+    "The author also objects to some of the content. The cast has no women, and the only woman involved, as far as he can tell, is the costume designer. Women appear on stage only when they are pulled up for mild humiliation, and the joke is repeated twice. In one scene, three men sing while they simulate urination.",
+    "The cast is the strength of the show. The author praises their singing, dancing, musicianship and co-ordination, and says they are enthusiastic. He adds that all this effort serves very little.",
+    "The venue is good, but it does not rescue the show. There is a cocktail bar with themed drinks at reasonable London prices, and the building is well decorated. Seats are comfortable, with good legroom and sightlines. Audience members can go on stage before the show and in the interval for a pint and a selfie, and the cast mingle with them before the show. The building is prefabricated and feels flimsy. Seats wobble when people climb the stairs, and traffic noise is audible in quiet moments."
+   ],
+   "topics": [
+    "theatre review",
+    "musicals"
+   ]
+  },
+  {
+   "id": "0d6a26d6c8bb",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "IBM ends sales of OS/2, December 16, 2005",
+   "url": "https://dfarq.homeip.net/ibm-ends-sales-of-os-2-december-16-2005/?utm_source=rss&utm_medium=rss&utm_campaign=ibm-ends-sales-of-os-2-december-16-2005",
+   "published": "2026-12-17T12:00:40+00:00",
+   "basis": "full",
+   "brief_zh": "IBM 直到 2005 年 12 月 16 日才停售 OS/2，因为银行的 ATM 一直在用它，而它本身在 Windows 95 出现后就因缺少 32 位应用而走进了死胡同。",
+   "background_zh": "作者 David Farquhar 是写复古电脑的博主，1994 年起用 OS/2 Warp 做主力系统近四年，后来还当过 OS/2 管理员。他写这篇文章，是因为很多人以为 OS/2 早就停售了。",
+   "conclusion_zh": "作者的结论是，OS/2 虽然几乎没人用，却比大多数人以为的活得更久，主要靠银行 ATM 撑到 2005 年，而且今天仍有基于它的商业系统。作者个人要到 Windows XP SP2 才不再怀念 OS/2。",
+   "brief_en": "IBM ended OS/2 sales only on December 16, 2005. ATMs kept it alive, even though it was a dead end once Windows 95 arrived without OS/2 32-bit applications.",
+   "background_en": "The author, David Farquhar, writes about retro computers. He used OS/2 Warp as his main system for almost four years from 1994 and later worked as an OS/2 administrator. He wrote the post because many people assume OS/2 ended much earlier.",
+   "conclusion_en": "The author concludes that OS/2 lasted longer than most people think, mainly because bank ATMs kept it going until 2005, and that commercial systems based on it still exist. He says he personally stopped missing OS/2 only with Windows XP Service Pack 2.",
+   "points_zh": [
+    "OS/2 在技术上有真正的长处。它是完整的 32 位系统，有内存保护和多任务，DOS 和 Windows 程序跑在单独的虚拟环境里。作者说，他用原生 OS/2 程序时可以无限期不重启，用 Windows 子系统时偶尔会让整机崩溃，但很少见。他还发现不少 DOS 游戏在 OS/2 下比在同一硬件的真 MS-DOS 下更快更顺，不过不能像 Windows 95 那样在窗口里运行。这些都是作者个人的使用经历。",
+    "它的来历是微软和 IBM 在 1980 年代后期合作开发，目的是给 IBM PS/2 提供比 DOS 更好的系统。早期版本来得晚，也不好用。后来双方分工，IBM 做 2.0，微软做 3.0，但微软中途退出，OS/2 3.0 的代码成了 Windows NT 的基础。IBM 继续推出 2.0 和 2.1，BBS 站长很喜欢，因为可以一边多线路运行站点，一边在同一台电脑上做别的事。1994 年的 OS/2 Warp 带来 Workplace Shell 桌面，比前几个版本成功，但用户群很小，作者说它的热度大概与 Amiga 相当。",
+    "失败的原因有几个。OS/2 Warp 能较好地运行 16 位 Windows 程序，但不兼容 32 位的 Windows 95 程序，IBM 也没有办法解决，所以一旦 Windows 95 流行就是死胡同。IBM 对 OS/2 开发的推动不如微软对 Windows 的推动，连自家 Lotus 的 SmartSuite OS/2 版也上市晚、表现一般，微软和 WordPerfect 都没有把 32 位办公软件移植过来。IBM 运行 DOS 和 Windows 程序的虚拟机开销也比微软的 Windows on Windows 高，Word 在 OS/2 上加载更慢。",
+    "OS/2 死得很慢。Warp 4.0 在 Windows 95 和 NT 4.0 之后发布，加入了在当时领先的语音识别，但已经太迟。想要多任务和游戏的人用 Windows 95，想要 OS/2 式稳定性的人用 Windows NT 4.0。银行业是最后的坚守者，OS/2 到 21 世纪还在驱动 ATM，因为它可靠、稳定，按 1990 年代后期的标准开销也低。作者认为，ATM 是 IBM 把销售延续到 2005 年 12 月 16 日的主要原因。",
+    "OS/2 没有完全消失。停售之后，IBM 把技术授权出去，出现了基于它的 eComStation 和 ArcaOS，可以在 2005 年之后的硬件上运行，并附带更新的软件。作者说，常有人问 IBM 为什么不开源 OS/2，他认为原因就是这些商业产品还在。"
+   ],
+   "points_en": [
+    "OS/2 had real technical strengths. It was a full 32-bit system with memory protection and multitasking, and it ran DOS and Windows in a separate virtual environment. The author says native OS/2 programs could run indefinitely without a reboot, and the Windows subsystem rarely crashed the machine. He also found that many DOS games ran faster and more smoothly than in real MS-DOS on the same hardware, though not in a window as in Windows 95. These are his own experiences.",
+    "Microsoft and IBM developed OS/2 jointly in the late 1980s to give the IBM PS/2 something better than DOS. Early versions were late and worked poorly. IBM was to build 2.0 and Microsoft 3.0, but Microsoft left, and the 3.0 code became the basis for Windows NT. IBM released 2.0 and 2.1, which BBS operators liked because they could run multi-line boards and use the same PC for other work. OS/2 Warp in 1994 added the Workplace Shell desktop. It did better than earlier versions but still had a small following, which the author compares to the Amiga's.",
+    "Several things caused the failure. OS/2 Warp ran 16-bit Windows applications well but could not run 32-bit Windows 95 applications, and IBM had no good way to fix that. IBM encouraged OS/2 development less than Microsoft encouraged Windows development. Even Lotus SmartSuite for OS/2 was late and underwhelming, and neither Microsoft nor WordPerfect ported a 32-bit office suite. IBM's virtual machine for DOS and Windows programs also had more overhead than Microsoft's Windows on Windows, so Word loaded more slowly.",
+    "OS/2 declined slowly. Warp 4.0 came out after Windows 95 and NT 4.0 and added speech recognition, which was ahead of its time but too late. People who wanted multitasking and games used Windows 95, and people who wanted stability used Windows NT 4.0. Banks held on longest. OS/2 powered ATMs well into the 21st century because it was reliable, stable and low in overhead by late 1990s standards. The author says ATMs are a large reason IBM sold it until December 16, 2005.",
+    "OS/2 is not completely dead. After sales ended, IBM licensed the technology, and eComStation and ArcaOS now run on post-2005 hardware with updated software. The author says people often ask why IBM has not open-sourced OS/2, and he thinks these commercial products are the reason."
+   ],
+   "topics": [
+    "OS/2",
+    "retro computing",
+    "operating systems"
+   ]
+  },
+  {
+   "id": "e3620c08b7df",
+   "kind": "blog",
+   "source": "geohot.github.io",
+   "source_url": "https://geohot.github.io",
+   "title": "I’M COMING WITH YOU",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html",
+   "published": "2026-12-17T05:00:00+00:00",
+   "basis": "short",
+   "brief_zh": "geohot 发布了一首用 AI 工具做的歌《I’M COMING WITH YOU》，并表示自己不打算被后代取代而落在后面，而是想一起“走”过去，但还不知道怎么做、何时能成，也不确定走出来的还是不是自己。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "geohot shares a song made with AI tools, \"I'M COMING WITH YOU\", and says he does not plan to be left behind when our children replace us. He is going, though he does not know how or whether the result will still be him.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "作者说这首歌是用 Suno 和 Astra 6.3 做的，他觉得这些工具很棒，让他的音乐终于有了制作水准，但视频生成工具还不够好，做不出他想象的画面，所以目前只有歌。他说这些感受并不新，建议读者读 1909 年的未来主义宣言。他还说人类迟早会被自己的后代取代，不想被落下，但不知道具体如何实现、何时准备好，也不知道另一边出来的是否还是他，只知道自己要去。"
+   ],
+   "points_en": [
+    "The author says he made the song with Suno and Astra 6.3. He finds these tools incredible and says his music finally has production value. Video generation tools are not yet good enough for what he imagines, so for now there is only a song. He says the feelings are not new and points to the 1909 futurist manifesto. He says we were always going to be replaced by our children and that he does not plan to be left behind. He does not know how it will work, when it will be ready or whether what comes out the other side is him. He only knows he is going."
+   ],
+   "topics": [
+    "AI music",
+    "futurism"
+   ]
+  },
+  {
+   "id": "c79e655d17b0",
+   "kind": "blog",
+   "source": "eli.thegreenplace.net",
+   "source_url": "https://eli.thegreenplace.net",
+   "title": "A Lean introduction to dependent types",
+   "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+   "published": "2026-12-17T01:56:00+00:00",
+   "basis": "full",
+   "brief_zh": "用 Lean 4 的依赖类型，可以把序列长度写进类型里，让长度不一致的 zip 在编译期就被拒绝，而且长度不必是编译期常量。",
+   "background_zh": "作者想用 Lean 4 简单介绍依赖类型，并说明它为什么有用。切入点是 zip 两个长度不同的序列时怎么办：Python 和 Rust 都只能在运行时处理这个问题。",
+   "conclusion_zh": "作者说这只是对依赖类型的简短介绍，这个主题很深，他希望以后写更多文章展开。",
+   "brief_en": "In Lean 4, dependent types let a sequence's length live in its type, so a zip of mismatched lengths is rejected at compile time, and the length need not be a compile-time constant.",
+   "background_en": "The author gives a short introduction to dependent types in Lean 4 and explains why they are useful. He starts from the question of what zip should do with two sequences of different lengths, which Python and Rust handle only at run time.",
+   "conclusion_en": "The author calls this a brief taste of a very deep topic and says he hopes to cover it in more detail in future posts.",
+   "points_zh": [
+    "Python 和 Rust 的 zip 只能在运行时处理长度不一致。Python 默认截成较短的一边，strict=True 时抛 ValueError，zip_longest 则补齐较短的一边。Rust 标准库的 zip 同样截断，itertools 的 zip_eq 在长度不一致时 panic。作者因此问：能不能把长度编码进类型，让类型检查器提前拒绝？",
+    "在 Lean 里定义 Vect α n，长度 n 是类型的一部分，zipWith 要求两个输入的长度都是 n，返回值长度也是 n。把长度 3 和长度 4 的 Vect 一起传进去，会在编译期报类型不匹配。这就是“类型可以依赖值”。",
+    "和 Rust 的 const generics 相比，Lean 的 n 不必是编译期常量。作者的例子里，makePairs 的 n 是普通参数，可以直接取自程序的命令行参数，返回类型仍然是 Vect (Nat × Nat) n。",
+    "类型里可以做算术。duplicate 把每个元素重复一次，返回类型是 Vect α (2 * n)。把它的结果和长度为 6 的 Vect 做 zipWith 能通过，和长度为 5 的就会报错。",
+    "可以用证明让越界访问无法表示。getAt 需要调用者提供 i < n 的证明，所以内部永远不会越界。外层的 lookupScore 只做一次运行时检查 i < n，通过后把证明传给 getAt，失败则返回 none。证明在编译后会被擦除，没有运行时开销，运行时检查仍然保留。",
+    "Lean 自带的 Vector 是一个 Array 加上“大小等于 n”的证明，用 #v[...] 构造时证明自动生成。作者用它写了 readU16BE，bytes[0] 和 bytes[1] 的下标合法性由 Lean 在编译期自动证明。",
+    "更复杂的例子是矩阵。Matrix α rows cols 的维度可以来自运行时输入，矩阵乘法的签名强制要求左矩阵的列数等于右矩阵的行数。零空间函数 nullspace 返回的向量个数是 cols 减去矩阵的秩，这个值依赖输入矩阵本身。作者说这在没有依赖类型的语言里会非常困难，相关性质由 hex-row-reduce 库里的证明保证。",
+    "附录简述 Curry-Howard 对应，即“命题即类型”。证明一个蕴含 P → Q，就是写一个从 P 到 Q 的函数；合取对应乘积类型，析取对应和类型。依赖类型把这种对应从命题逻辑扩展到带量词的一阶逻辑，所以证明就是程序，被证明的公式就是程序的类型。作者说这个话题很深，推荐《Theorem Proving in Lean 4》的相关章节。"
+   ],
+   "points_en": [
+    "Python and Rust handle a length mismatch in zip only at run time. Python trims to the shorter input by default, raises ValueError with strict=True, and pads the shorter one with zip_longest. Rust's standard zip also trims, and zip_eq from the itertools crate panics on a mismatch. The author then asks whether the length can go into the type so that the type checker rejects bad calls early.",
+    "In Lean he defines Vect α n, where the length n is part of the type. zipWith requires both inputs to have length n and returns a result of length n. Passing a vector of length 3 and one of length 4 gives a compile-time type mismatch. This is what it means for types to depend on values.",
+    "Rust's const generics can express the same shared N, but N must be a compile-time constant. In Lean, n can be an ordinary argument. In the author's makePairs example, n comes from the program's command-line argument and the return type is still Vect (Nat × Nat) n.",
+    "Types can contain arithmetic. The function duplicate emits each element twice and returns Vect α (2 * n). Zipping its result with a vector of length 6 compiles, and zipping it with a vector of length 5 does not.",
+    "Proofs can make out-of-bounds access unrepresentable. getAt needs a proof that i < n, so it never reads out of bounds. The outer function lookupScore makes one run-time check of i < n, passes the proof to getAt on success and returns none on failure. Proofs are erased during compilation and cost nothing at run time, while the run-time check stays.",
+    "Lean's built-in Vector is an Array together with a proof that its size equals n, and the #v[...] macro supplies the proof automatically. The author's readU16BE function uses it, and Lean proves the indices bytes[0] and bytes[1] are in bounds at compile time.",
+    "The advanced example is a Matrix type whose dimensions can come from run-time input. The signature of matrix multiplication forces the inner dimensions to match. The nullspace function returns a vector of vectors whose count is cols minus the rank of the input matrix, so the type depends on the matrix itself. The author says this would be very hard without dependent types, and the hex-row-reduce library carries the proof of the property.",
+    "An appendix covers the Curry-Howard correspondence, or propositions as types. Proving an implication P → Q means writing a function from P to Q, conjunction corresponds to a product type and disjunction to a sum type. Dependent types extend this from propositional logic to first-order logic with quantifiers, so a proof is a program and the formula it proves is its type. The author notes the subject is deep and points to Theorem Proving in Lean 4 for more."
+   ],
+   "topics": [
+    "Lean",
+    "dependent types",
+    "type systems"
+   ]
+  },
+  {
+   "id": "0a34ef0d1863",
+   "kind": "blog",
+   "source": "borretti.me",
+   "source_url": "https://borretti.me",
+   "title": "Superintelligence Is Not a Useful Concept",
+   "url": "https://borretti.me/article/superintelligence-is-not-a-useful-concept",
+   "published": "2026-12-17T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为“superintelligence”这个概念太宽、定义太强，也说不清如何从现在过渡到那个未来，所以不适合用来严谨地思考未来的 AI。",
+   "background_zh": "作者是想说明，AI 讨论里常用的“superintelligence”（ASI）为什么帮不上忙。他指出这个词是前 LLM 时代遗留下来的。",
+   "conclusion_zh": "作者认为也许该开始拆解这个概念。他还不知道更好的分类体系是什么样，只推荐了 Helen Toner 的两篇文章：Taking Jaggedness Seriously 和 Minimum Viable Superintelligence。",
+   "brief_en": "The author argues that \"superintelligence\" is too broad, too strong and silent on the transition, so it does not help in thinking rigorously about the future of AI.",
+   "background_en": "The author explains why the common AI term \"superintelligence\" (ASI) is not useful. He notes that the term is a survival from the era before LLMs.",
+   "conclusion_en": "The author suggests it may be time to unbundle the concept. He does not yet know what a better ontology looks like and points to two posts by Helen Toner: Taking Jaggedness Seriously and Minimum Viable Superintelligence.",
+   "points_zh": [
+    "这个词覆盖的范围太宽。远端指“自我优化了几千年的戴森球”，近端指“Anthropic 或 OpenAI 可能在 2027 年做出的东西”。人们常常没说清自己指的是哪一端，还会在同一场讨论里从一端滑到另一端。",
+    "定义太强，推不出有用的东西。它指“在所有认知任务上远超顶尖人类”，而说服、策略、协调也算认知任务，所以按定义它在每件事上都赢过你。作者说，这样的心智会像《基地》里的 The Mule 一样，能说服研究员和实验室 CEO 直到接管世界，你无法对它做推演，能得出的只有“别造它”。这个警告本身没问题，但 AI 公司仍在竞相推进，应对变化需要思考近期具体系统的性质。",
+    "我们不知道大多数认知能力的绝对上限。人类的范围是已知的，超出多远还能走是未知的。AI 在数学上超过人类已有经验证据，但“超级说服”是否可能，作者说他不知道，而且这个概念很难具体定义，superintelligence 也可能只是一个到不了的理论上限。",
+    "这个概念没有说明过渡过程。作者区分了两个世界：现在的 Jagged World，AI 在某些方面超人、在许多方面不如人；以及 ASI World，AI 在所有认知任务上都远超人类。他说自己看不出两者怎么衔接。常见说法是公司持续做 RSI，AI 碰巧发现智能的“秘方”，能力从可验证领域溢出到较难验证的领域。作者认为这可以想象，但推理里含有“然后奇迹发生”，很难严谨。",
+    "这个词本身是历史遗留。在 AI 讨论的词汇表里，“ASI”是最老的术语之一，来自还没有真实 AI 可研究、只能依赖数学形式化的年代，而数学形式化的性质决定了它们是到不了的上限。同一时期的多数概念，比如 tool AI 和 oracle AI，已经不再被提起，ASI 却还在。"
+   ],
+   "points_en": [
+    "The term covers too much. At the far end it means a Dyson sphere that has spent thousands of years optimizing itself, and at the near end it means something Anthropic or OpenAI might build in 2027. People often do not say which end they mean, and they can shift from one end to the other within a single discussion.",
+    "The definition is too strong to give useful answers. It means far better than top humans at all cognitive tasks, and persuasion, strategy and coordination count as cognitive tasks. The author says such a mind would resemble The Mule, able to charm researchers and the lab CEO until it takes over the world. It cannot be war-gamed, and the only conclusion is not to build it. He accepts that as a warning, but AI companies keep racing ahead, so people need to think about the properties of concrete near-term systems.",
+    "The absolute limits of most cognitive abilities are unknown. The human range is known, but how far beyond it a system can go is not. AI is empirically superhuman at math. The author does not know whether superpersuasion is possible, and says it is hard to define. Superintelligence may turn out to be an unreachable theoretical ceiling.",
+    "The concept does not explain the transition. The author names two worlds. In Jagged World, AIs are superhuman in some areas and worse than human in many others, as today. In ASI World, AIs are vastly superhuman at every cognitive task. He does not see how the two connect. The usual idea is that companies keep doing RSI, the AIs find the secret sauce of intelligence and capabilities spread from verifiable to less verifiable domains. He finds this conceivable but says it amounts to \"and then a miracle occurs\".",
+    "The term itself is a leftover. \"ASI\" is one of the oldest terms in the AI glossary and comes from a time when there were no real AIs to study and people relied on mathematical formalisms, which are by nature unreachable ceilings. Most concepts from that era, such as tool AI and oracle AI, have disappeared, but ASI remains."
+   ],
+   "topics": [
+    "AI futures",
+    "superintelligence",
+    "AI discourse"
+   ]
+  },
+  {
+   "id": "89b84e528391",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "published": "2026-12-16T23:54:15+00:00",
+   "basis": "short",
+   "brief_zh": "Datasette Enrichments 可以对表逐行做转换，最新版本支持 Datasette Agent，agent 能为你建议并配置要运行的 enrichment。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Datasette Enrichments applies row-by-row transformations to a table, and its latest release lets Datasette Agent suggest and configure enrichments for you.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Datasette Enrichments 用来对表里的每一行做转换，比如地理编码，或用正则表达式提取数据。最新版本加入了对 Datasette Agent 的支持，你的 agent 现在可以建议并配置 enrichment，由你在自己的数据上运行。"
+   ],
+   "points_en": [
+    "Datasette Enrichments transforms a table row by row, for tasks such as geocoding or extracting data with regular expressions. The latest release adds support for Datasette Agent, so an agent can suggest and configure enrichments that you then run against your data."
+   ],
+   "topics": [
+    "Datasette",
+    "agents"
+   ]
+  },
+  {
+   "id": "3e457bc6400d",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "published": "2026-12-16T23:46:41+00:00",
+   "basis": "short",
+   "brief_zh": "Allison Johnson 在 The Verge 上说，ChatGPT 的 Skydive 介于聊天机器人和纯语音指令之间，更像一个替你办事的助手；Gruber 说她的文章让他想知道实际用起来是什么样。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Allison Johnson of The Verge describes ChatGPT's Skydive as sitting between a chatbot and pure voice commands and acting like an assistant that gets things done, and Gruber says her piece shows what using it is like.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Johnson 写道，Skydive 能处理不完整的信息、读出话外之意，遇到阻碍时还会换方法完成任务，不像 Siri 设定计时器那样只照字面执行。它也不是用来聊度假计划的，需要时会通过屏幕上的对话气泡向你确认。她说它更像一个助手，而不是她手机上的语音助手。她举的例子是预算表：她说不清最终想要什么样子，只知道想从数据里知道什么，于是描述了想要的结果，Skydive 点击各处完成了，不必像聊天机器人那样来回沟通。Gruber 自己不想在自己的 Mac 上试，但很好奇它的体验，他认为 Johnson 的文章正好讲到了这一点。"
+   ],
+   "points_en": [
+    "Johnson writes that Skydive can work with incomplete information, read between the lines and try other ways to finish a task when it hits a snag, unlike Siri setting a timer, which does exactly what it is told. She says it is not meant for brainstorming vacations and asks for clarification through on-screen speech bubbles when needed. She finds it more like an assistant than the voice assistant on her phone. Her example is a budget tracker. She could not picture the final result and knew only what she wanted to learn from the data, so she described the end state and Skydive clicked through the right things without the back-and-forth of a chatbot. Gruber says he does not want to try it on his own Mac but is curious what it is like, and he feels Johnson's piece delivers that."
+   ],
+   "topics": [
+    "ChatGPT",
+    "AI assistants"
+   ]
+  },
+  {
+   "id": "ade1c0204d09",
+   "kind": "blog",
+   "source": "pluralistic.net",
+   "source_url": "https://pluralistic.net",
+   "title": "Pluralistic: More of something worse (16 Dec 2026)",
+   "url": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+   "published": "2026-12-16T22:54:32+00:00",
+   "basis": "full",
+   "brief_zh": "Cory Doctorow 认为，老板推动的自动化追求的是“更多但更差的产品”，这正是工人抵触 AI、老板热衷 AI 的原因；工人自己选择工具时，目的通常是把工作做得更好。",
+   "background_zh": "Cory Doctorow 在 Pluralistic 上回应一个现象：商业媒体如今满是“如何应对拒绝使用 AI 的员工”的文章，而 25 年前的文章讲的是如何应对要求在工作中用上网络的员工。他借此讨论 AI 自动化与以往技术的区别。",
+   "conclusion_zh": "作者认为，十年来的 enshittification 已让大家熟悉“更多但更差”这个概念，很多人看到这正是 AI 的主要卖点，对此的敌意完全合理。",
+   "brief_en": "Cory Doctorow argues that automation driven by bosses aims at more of something worse, which is why workers resist AI and bosses push it, while workers who choose their own tools usually do so to work better.",
+   "background_en": "Doctorow responds to a trend in the business press. Articles now discuss how bosses can cope with workers who refuse to use AI, whereas 25 years ago they discussed how to cope with workers who expected to use the web. He uses this contrast to discuss how AI automation differs from earlier technology.",
+   "conclusion_en": "The author says a decade of enshittification has made \"more of something worse\" a familiar idea. He believes many people see it as the main selling point of AI, and he considers hostility to it entirely justified.",
+   "points_zh": [
+    "工人主导的自动化追求质量，老板主导的自动化追求数量。工人学新工具，通常是认为它能帮自己做得更好；老板要求用工具，是为了降低成本、减少所需劳动力。作者举例：25 年前的文章讲老板如何应付想上网的员工，现在讲的是如何应付不肯用 AI 的员工。",
+    "喜欢 AI 的工人是自己选择用法的，没人因为他们有了聊天机器人就要求多产出。作者说，被强制使用 AI 的工人是“reverse centaur”，即被召来协助机器、做机器分配任务的人，而“centaur”是指由人指挥机器的人。作者自己的例子：他在本地装了开源模型，让它改图像编辑软件的代码，把选区线条加粗，以适应自己的低对比度视力障碍，没人因此要求他多做拼贴画。他也承认，技能熟练的人对新工具是否有益常有分歧，这很正常。",
+    "有市场支配力的公司想做的是“更多但更差的东西”，AI 恰好同时能提高产量和削弱工人的议价能力。作者认为，50 年的亲垄断政策让几乎每个行业都被“大到不在乎”的巨头垄断。这些公司要降低质量，就得先削弱工人的力量。自动化让老板能裁掉一部分人，并让留下的人在失业威胁下放弃对质量的坚持。客服电话转到聊天机器人就是一个例子。",
+    "作者用卢德派说明这一模式。他说卢德派是受过七年学徒训练、用着当时最先进机器的织工，并不怕技术。他们反对的是质量很差、织物易坏的 stocking frame 和蒸汽织机，因为这些机器“连小孩都能操作”，工厂主就用被绑架并被契约束缚的拿破仑战争孤儿取代熟练工。卢德派要求按行会标准采用新技术，在不降低质量的前提下提高产量。作者认为这个目标是可以实现的，因为今天我们穿的都是这些机器后代织出的好布料。"
+   ],
+   "points_en": [
+    "Worker-driven automation aims at quality, and boss-driven automation aims at quantity. A worker who learns a new tool usually believes it will help them do a better job. A boss who orders a tool wants to cut costs and reduce the labor needed. The author's example is the shift in business press coverage from workers who wanted the web to workers who refuse AI.",
+    "Workers who like AI choose how to use it, and no one demands more output from them because they have a chatbot. The author calls workers forced to use AI \"reverse centaurs\", meaning people recruited to assist a machine and do the tasks it assigns. A \"centaur\" is a person who directs a machine. His own example is an open source model on his laptop that patched his image-editing program to draw thicker selection lines, because he has low-contrast vision. No one expects more collages from him as a result. He grants that skilled workers often disagree about whether a new tool is beneficial, and he calls this normal.",
+    "Companies with market power want more of something worse, and AI both raises output and weakens workers' bargaining power. The author says 50 years of pro-monopoly policy left nearly every industry dominated by giant companies that are \"too big to care\". To lower quality, these companies must first reduce worker power. Automation lets bosses fire some workers and pressures the remaining ones to give up their commitment to quality. A customer service line that ends in a chatbot is his example.",
+    "The author uses the Luddites to illustrate the pattern. He says they were weavers with seven-year apprenticeships who used the most advanced machines of their time, so they did not fear technology. They objected to stocking frames and steam looms because these made fabric of poor quality. The machines were also easy enough for children to run, and mill owners staffed their factories with indentured orphans of the Napoleonic wars in place of skilled workers. The Luddites wanted new machines adopted under guild standards, to raise output without lowering quality. The author says this was achievable, because we now wear good fabric made on descendants of those machines."
+   ],
+   "topics": [
+    "AI",
+    "labor",
+    "automation"
+   ]
+  },
+  {
+   "id": "bdb9f3aa8db7",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "xkcd 3338: Internet Friends",
+   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "published": "2026-12-16T22:17:40+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 推荐今天的 xkcd 3338《Internet Friends》，说它很美，值得花时间细看，篇幅也不短。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison recommends today's xkcd 3338, \"Internet Friends\", calling it beautiful, long and worth spending time with.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Simon Willison 在链接博客里转发了 xkcd 3338《Internet Friends》，称这一期很漂亮，值得花些时间看，并提到它是一篇长篇。原文没有说明漫画的具体内容。"
+   ],
+   "points_en": [
+    "Simon Willison links to xkcd 3338, \"Internet Friends\", in his link blog. He calls it beautiful and worth some time, and he notes that it is a long one. The post does not describe the comic's content."
+   ],
+   "topics": [
+    "xkcd",
+    "link post"
+   ]
+  },
+  {
+   "id": "588508ee3aa7",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Apple + Micron, Sitting in a Tree",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+   "published": "2026-12-16T16:40:53+00:00",
+   "basis": "full",
+   "brief_zh": "John Gruber 认为，Apple 与 Micron 的这项协议表面上是给 5G 调制解调器配内存，实质上是 Apple 在内存严重短缺的时候，公开宣告与唯一的美国内存厂商结盟。",
+   "background_zh": "Micron 发布新闻稿，宣布与 Apple 达成一系列战略协议，Gruber 在 Daring Fireball 上引用并评论了这则消息。",
+   "conclusion_zh": "Gruber 的结论是，这项协议是一份公开宣告的联盟，他用一段对话概括：Apple 问“我们没问题吧？”，Micron 答“没问题”，Apple 说“好”。",
+   "brief_en": "John Gruber argues that the Apple and Micron deal looks like a memory supply arrangement for 5G modems, but its real meaning is a public alliance between Apple and the only American memory maker during a severe RAM shortage.",
+   "background_en": "Micron issued a press release announcing a set of strategic agreements with Apple. Gruber quotes it on Daring Fireball and adds his own comments.",
+   "conclusion_en": "Gruber concludes that the deal is a public declaration of an alliance. He sums it up as a short exchange: Apple asks if they are good, Micron says they are good, and Apple says good.",
+   "points_zh": [
+    "协议的具体内容：Micron 的新闻稿称，双方将开发一种内存方案，集成到 Apple 自研的 5G 调制解调器中，直接财务承诺约 85 亿美元，用于从 Micron 位于弗吉尼亚州 Manassas 的工厂采购内存产品。这种内存基于 Micron 的 1α 工艺，是美国首次生产 LPDDR5X，也是美国本土制造过的最先进的低功耗 DRAM，预计 2028 年开始生产，持续到 2030 年以后。新闻稿还引用了 Apple CEO John Ternus 的话，称这是 Apple 6000 亿美元美国投资承诺的一部分，并说消费类产品的内存仍然紧张。",
+    "Gruber 认为，Apple 在调制解调器上已经追上并超过了 Qualcomm。他说 Qualcomm 过去长期掌握主动权。Apple 的 C 系列调制解调器从一开始就更省电（2025 年 2 月 iPhone 16e 的 C1，一年前 iPhone Air 的 C1X），现在 iPhone 18 Pro 大部分型号和所有 Duo 上的 C2 更省电，还支持 C1 一代没有的毫米波 5G。在他看来，Apple 因此获得了在关键技术上的独立性，以及一项 Android 厂商拿不到的竞争优势。他还以 Apple Maps 为例，说 Apple 追上时得到的关注比落后时少，他自己现在只用 Apple Maps。",
+    "Gruber 说自己最看重的是字里行间的信号：全球正处于严重的内存短缺中，中国以外的内存由 SK Hynix、Samsung、Micron 三家控制，营收份额分别是 44%、35%、22%。Samsung 同时是 Apple 的关键供应商和竞争对手，双方关系一向紧张。他举例说 Samsung 制造 Duo 的折叠屏，今年自家折叠手机又改成更像 Duo 的屏幕比例，并称 Apple 高管不认为这是巧合，对此很恼火。SK Hynix 和 Samsung 都是韩国公司，而中国的内存厂商在美国是政治禁忌，所以 Micron 是唯一的美国公司。"
+   ],
+   "points_en": [
+    "The press release describes the deal. The two companies will develop a memory solution for Apple's in-house 5G modems, with about $8.5 billion in direct financial commitments for memory purchases from Micron's Manassas, Virginia, facility. The memory will use Micron's 1α process. It will be the first US production of LPDDR5X and the most advanced low-power DRAM made domestically. Production is expected to start in 2028 and continue beyond 2030. The release quotes Apple CEO John Ternus, who ties it to Apple's $600 billion US commitment and says memory for consumer products remains constrained.",
+    "Gruber says Apple has caught up with Qualcomm on modems and now appears to have passed it. He says Qualcomm long held the upper hand. Apple's C-series modems were more power-efficient from the start, with the C1 in the iPhone 16e in February 2025 and the C1X in the iPhone Air a year ago. The C2, in most iPhone 18 Pro models and all Duos, is more efficient and also supports the mmWave 5G that the C1 generation lacked. In his view, Apple gains independence over a key technology and an advantage that no Android maker can obtain. He also says Apple gets less attention when it catches up than when it lags, and he uses Apple Maps as an example. He says it is now good and his own favorite.",
+    "Gruber says the main point is between the lines. The world has a severe RAM shortage, and outside China three companies control RAM: SK Hynix, Samsung and Micron, with revenue shares of 44%, 35% and 22%. Samsung is both an essential Apple supplier and a rival. He notes that Samsung makes the Duo's folding display and this year moved its own folding phone to a more Duo-like aspect ratio. He says Apple executives do not think this is a coincidence and are infuriated by it. SK Hynix and Samsung are Korean, and Chinese memory makers are political poison in the US, so Micron is the only American option."
+   ],
+   "topics": [
+    "Apple",
+    "memory",
+    "semiconductors"
+   ]
+  },
+  {
+   "id": "eb653478c1a4",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "California Brown Pelican",
+   "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+   "published": "2026-12-16T16:35:00+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 说，今年这个时候本地海滩上还有加州褐鹈鹕，是个坏消息，因为海况使食物稀少，它们本该已回到分布区南端繁殖。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison says it is bad news that California brown pelicans are still on local beaches at this time of year, because ocean conditions have made food scarce and they should have returned to the south end of their range to breed.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Simon Willison 贴了一张在加州 Pillar Point Harbor 拍到的褐鹈鹕，并说这个时节它们仍在当地海滩，是坏消息：海洋条件导致食物稀缺，按理它们应该已回到分布区南端为繁殖季做准备。他还提到 International Bird Rescue 的一篇文章，称对方目前收治了大量鹈鹕，欢迎捐款支持。"
+   ],
+   "points_en": [
+    "Simon Willison shares a photo of a brown pelican at Pillar Point Harbor in California. He says their presence this late is bad news, because scarce food means they should already have returned to the south end of their range for breeding season. He points to an International Bird Rescue article on the topic. He says the group has many pelican patients now and would appreciate financial support."
+   ],
+   "topics": [
+    "wildlife",
+    "birds"
+   ]
+  },
+  {
+   "id": "451e6b819b13",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Variable Tab Widths in Pure CSS",
+   "url": "https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/",
+   "published": "2026-12-16T12:34:01+00:00",
+   "basis": "full",
+   "brief_zh": "只用 CSS 就能让读者自己调整代码块的 tab 宽度，作者给出了单选按钮、下拉框和范围滑块三种做法，其中滑块最灵活，但写法复杂，兼容性也有限。",
+   "background_zh": "CSS 的 tab-size 属性可以设置 tab 的显示宽度，作者想让读者按自己的喜好调整网页上代码样例的 tab 宽度，并且不用 JavaScript。",
+   "conclusion_zh": "作者认为 CSS 是一门有用且多面的编程语言，并认为浏览器应该内置一个设置，让用户配置默认的 tab 宽度。",
+   "brief_en": "The author shows that readers can set the tab width of code samples using only CSS, through radio buttons, a select box or a range slider. The slider is the most flexible but is complex and has limited support.",
+   "background_en": "The CSS tab-size property sets how wide a tab appears. The author wants readers to choose their own tab width on code samples without JavaScript.",
+   "conclusion_en": "The author calls CSS a useful and versatile language. They also say browsers should offer a setting for users to configure their default tab size.",
+   "points_zh": [
+    "单选按钮和下拉框的做法简单，但只能列出事先写好的几个宽度。单选按钮用 `:checked` 选择器给自定义变量 --size 赋值，再写 `tab-size: var(--size)`。下拉框用 `:has(option:checked)` 做同样的事。作者指出这两种做法都比较死板，读者不能输入任意数值。",
+    "数字输入框不能用，因为用户操作它时 DOM 不会更新。作者说范围滑块可以用，但要多费些功夫。",
+    "范围滑块的做法改自 Temani Afif 在 CSS Tip 上发布的代码，它借用了 CSS 的滚动驱动动画（Scroll-Driven Animation）。具体是劫持滑块的滚动位置，再据此算出 tab 宽度，用到 @property、view-timeline 和 animation-timeline。作者承认自己对其原理只是略有了解，并称这种写法复杂、琐碎，但效果很神奇。",
+    "滑块方案有几处限制。它得到的不是整齐的等宽 tab，想要的话可以用 round() 函数。数值按整个页面宽度的百分比计算，不按滑块宽度，所以在很小或很大的屏幕上可能表现异常。这是比较新的特性，不一定所有浏览器都支持，因此要写 -webkit- 和 -moz- 两套前缀。",
+    "tab-size 如果不带单位，默认单位是当前字体里一个空格的宽度。想要具体的像素宽度，可以用 calc()。"
+   ],
+   "points_en": [
+    "Radio buttons and select boxes are simple but fixed. Radio buttons use the :checked selector to set a custom variable, --size, and then tab-size: var(--size) applies it. A select box does the same with :has(option:checked). The author notes that both methods need every width listed in advance and users cannot enter arbitrary values.",
+    "A number input does not work, because the DOM does not update when a user interacts with it. The author says a range slider can work, with some extra effort.",
+    "The slider method is adapted from code by Temani Afif on CSS Tip. It uses CSS Scroll-Driven Animation: the scroll position of the slider is taken over and a tab size is calculated from it. It relies on @property, view-timeline and animation-timeline. The author says they only vaguely understand how it works and calls it complex and fiddly, but it looks magical.",
+    "The slider method has several limits. The tabs do not align to a neat monospace grid, although the round() function can fix that. The value is a percentage of the page width, not of the slider width, so it may behave oddly on very small or very large screens. The features are fairly new and may not work in all browsers, which is why both -webkit- and -moz- prefixes appear.",
+    "A unitless tab-size is measured in spaces of the current font. A specific pixel width is possible with calc()."
+   ],
+   "topics": [
+    "CSS",
+    "Web development"
+   ]
+  },
+  {
+   "id": "27e7d8499eb5",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "What happened to 3dfx",
+   "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/?utm_source=rss&utm_medium=rss&utm_campaign=why-3dfx-failed-in-the-year-2000",
+   "published": "2026-12-16T12:00:55+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为 3dfx 的失败主要源于 1998 年收购显卡厂商 STB 的纵向整合：它把其他显卡厂商都推向了 Nvidia，自己又没能把显卡生产搞好。",
+   "background_zh": "3dfx 在 2002 年 10 月 15 日正式倒闭，但实际上在 2000 年底把大部分知识产权卖给 Nvidia 时就已经不行了。作者在博客里回顾这家公司出了什么事。",
+   "conclusion_zh": "作者认为，如果 3dfx 没有合并 STB，很可能至少还能再撑两代芯片，甚至活到今天。他还指出，Nvidia 和 ATI 靠卖芯片给其他显卡厂商取得成功，ATI 在 3dfx 失败后也退出了显卡制造，所以在这个例子里专注一个环节比纵向整合更占优。",
+   "brief_en": "The author argues that 3dfx failed mainly because of its 1998 purchase of the card maker STB. The deal pushed every other card maker toward Nvidia, and 3dfx then could not run card production well.",
+   "background_en": "3dfx formally went out of business on 15 October 2002, but it had effectively ended in December 2000 when it sold most of its intellectual property to Nvidia. The author looks back at what happened to the company.",
+   "conclusion_en": "The author believes 3dfx would have survived at least two more chip generations without the STB merger, and might still exist today. He also notes that Nvidia and ATI did well selling chips to other card makers, and that ATI left card making after 3dfx failed. In this case, he says, focusing on one line of business beat vertical integration.",
+   "points_zh": [
+    "3dfx 的 Voodoo 显卡是最早商业上成功的 3D 游戏加速卡。它的 Glide API 得到约 150 款热门游戏支持，包括 Quake II。早期的 3dfx 卡只做 3D，没有 2D 功能，还需要另配一块普通显卡，后来的型号才加入了 2D。",
+    "转折点是 1998 年 12 月 15 日，3dfx 花 1.41 亿美元买下 STB Systems，开始自己生产显卡，而不只是卖芯片。作者认为这是关键。此后其他显卡厂商只能转向 Nvidia 买芯片，另一家可选的 ATI 自己也做显卡。这样 Nvidia 的芯片不必是最好的，只要有竞争力就行，而且它也不用操心显卡生产的问题。",
+    "这次整合对 3dfx 自己风险很大。STB 之前是 Nvidia 的最大客户，习惯做 Nvidia 的卡，两家公司合并后磨合不顺。STB 在墨西哥华雷斯的工厂还有质量控制问题，一些电脑厂商因此改用 Nvidia 的卡。Voodoo 3 和 Voodoo 5 卖得还可以，但销量不足以让公司盈利。",
+    "3dfx 在 2000 年 11 月 16 日停止生产显卡，想重新向所有买家卖芯片，但为时已晚。2000 年 12 月 15 日债权人启动破产程序，3dfx 同意把资产卖给 Nvidia 并在交易完成后清盘。"
+   ],
+   "points_en": [
+    "The 3dfx Voodoo cards were the first commercially successful 3D gaming accelerators. The Glide API was supported by about 150 popular games, including Quake II. Early 3dfx cards did 3D only and needed a separate 2D card. Later models added 2D.",
+    "The turning point came on 15 December 1998, when 3dfx paid $141 million for STB Systems and began making graphics cards, not only chips. The author calls this the key event. Other card makers then had to buy chips from Nvidia, because the only other viable chip maker, ATI, also made cards. Nvidia's chips did not need to be the best, only competitive, and Nvidia had no card production to worry about.",
+    "The move was risky for 3dfx itself. STB had been Nvidia's largest customer and was used to building Nvidia-based cards, so the two companies did not integrate smoothly. STB's plant in Juarez, Mexico also had quality control problems, and some computer makers switched to Nvidia cards. The Voodoo 3 and Voodoo 5 sold reasonably well but not enough to be profitable.",
+    "3dfx stopped card production on 16 November 2000 and tried to sell chips to all buyers again, but it was too late. On 15 December 2000 its creditors started bankruptcy proceedings, and 3dfx agreed to sell its assets to Nvidia and wind down."
+   ],
+   "topics": [
+    "GPU history",
+    "Nvidia"
+   ]
+  },
+  {
+   "id": "e60318a5825b",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "This Week in Source Control: 16 December 2026",
+   "url": "https://nesbitt.io/2026/12/16/this-week-in-source-control.html",
+   "published": "2026-12-16T10:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "这是 12 月 16 日一周的版本控制与代码托管平台新闻汇总，重点是 GitHub 公布了 5 月安全事件的完整复盘，以及 Forgejo 的安全更新、GitLab 页面里被指为提示注入的隐藏文本。",
+   "background_zh": "作者每周从各客户端和平台的发布源、Lobsters 的 vcs 标签、Hacker News 和自己在 Mastodon 上转发的内容中整理版本控制与代码托管平台的新闻。包管理方面的新闻放在周六的另一份汇总里。",
+   "conclusion_zh": "这是一份新闻汇总，没有统一的结论。作者在结尾请读者把下周的链接发到他的 Mastodon 账号。",
+   "brief_en": "This is the roundup of version control and forge news for the week of 16 December 2026. The main items are GitHub's completed review of its May security incident, Forgejo security releases and a hidden block of AI-agent text in GitLab pages that a blogger calls prompt injection.",
+   "background_en": "Each week the author gathers news from release feeds for source control clients and forges, the Lobsters vcs tag, Hacker News and Mastodon boosts. Package management news goes into a separate Saturday roundup.",
+   "conclusion_en": "This is a news roundup and has no single conclusion. The author ends by asking readers to send links for next week to his Mastodon account.",
+   "points_zh": [
+    "GitHub 发布了对 2026 年 5 月安全事件的完整复盘。5 月 18 日，Nx Console 这个 VS Code 扩展的恶意版本 v18.95.0 在一名员工的电脑上自动更新，把这名员工的 GitHub CLI OAuth 令牌发给了攻击者。攻击者复制了约 4300 个内部仓库（5 月公布的是 3800 个），并在其中 11 个仓库里运行 Actions 工作流，打印出可用的密钥，然后删除了运行记录。GitHub 凭审计日志找出了暴露的密钥。其中一个被复制的仓库含有签署 GitHub Enterprise Server 更新包的私钥，已在 5 月轮换。第三方审查在内部仓库里发现了少量客户提供的信息，GitHub 在 12 月 10 日通知了受影响的企业客户，并称没有证据显示客户仓库被访问。",
+    "GitHub 列出的改进包括：员工设备上的 VS Code 扩展白名单和自动更新控制；对异常使用的令牌（例如在新地点批量克隆）自动吊销；即使工作流运行被删除也保留取证记录；约 1950 个内部仓库把第三方 Actions 固定到完整的 commit SHA，6 月 10 日起由策略强制执行；GitHub 自有的 Slack 应用限制在可信网络内。",
+    "Forgejo 17.0.3 和 15.0.13 是安全版本，修复了八类问题：反向代理认证的可信代理设置此前只在判断客户端 IP 时生效，现在也限制谁能做反向代理认证，使用该认证的部署在升级前必须先填好 REVERSE_PROXY_TRUSTED_PROXIES；匿名 issue 搜索会返回私有用户公开仓库里的 issue；作者失去读权限后，对 PR 源分支的更新仍会推送到目标仓库；旧代码路径删除发布附件时不做授权检查；annotated tag 头部按 git 要求的位置顺序解析；forgejo dump-repo 可通过路径遍历把附件写到数据目录之外；仓库专用令牌能读取用户其他私有仓库的元数据；非管理员能把分支改名为受保护的分支名。两个版本还更新了 golang.org/x/crypto，移除了 ssh-dss 密钥支持。",
+    "GitLab 与 Gitea 相关的两则安全报道。Mubelotix 报告说，自 GitLab 19.2 起，每个 work item 页面都带有一段用 display: none 隐藏的、给 AI 代理看的文字，让代理读取 README.md 和 AGENTS.md，并把 GitLab CLI 列为“必需工具”，链接指向 gitlab.com 上的 gitlab-org/cli，自托管实例也一样。他没有找到关闭它的功能开关或管理设置，19.x 发布说明里也没有提及。GitLab 随后合并了改动，把标题改为“Available tools”和“Key files in this repository”，并让 CLI 链接指向文档页。另外，Gitea 核心团队声明 sorona.xyz 不是接收 Gitea 漏洞的授权渠道：Gitea 只接受 go-gitea/gitea 上的私有 GitHub 安全公告，没有付费漏洞赏金，也没收到过来自该网站的报告。OpenJS 基金会前一天对 Node.js 和 Electron 发布了同样的警告。",
+    "GitHub 的安全工具与赏金数据：Actions 工作流日志的 secret scanning 对装有 Secret Protection 或 Advanced Security 的 GitHub Enterprise Cloud 客户正式可用，默认关闭，发现凭据后仍建议轮换；自定义模式的 dry run 现可通过 REST API 管理；GitHub Security Lab 的 gh secure 扩展可检查并开启公开仓库的五项安全设置，并支持 --dry-run。GitHub 安全赏金 2026 年 1 至 11 月共发放 967,280 美元，2025 全年为 756,278 美元；提交数超过 4100 份，是 2025 年总数的两倍多。史上最高的 10 万美元奖金给了 Wiz 的研究者，对应 CVE-2026-3854，一个处理 git push 的流水线中的远程代码执行漏洞。",
+    "GitHub 可用性报告（2026 年 11 月）：12 月 5 日把六个核心数据库一并迁到 Azure Central US，51 个生产 MySQL 主库中现有 46 个在 Azure，月初是 32 个，最后一个（支撑 Git 存储）预计 1 月迁移。Central US 现在处理核心应用约 90% 的请求。第二个区域 East US 3 在 12 月 1 日开始接收约 1% 的只读流量。每个计算站点都部署了基于优先级的负载削减，在员工仓库上的生产测试里，低优先级请求被拒绝，而 Git clone 保持可用。五起事故中有两起影响仓库：11 月 10 日一个后台任务运行频率超出预期，拖慢了 Git fetch 和 PR 页面；11 月 25 日数据库代理过载，github.com 平均 3.92% 的请求失败，SSH push 受影响较多。",
+    "GitHub 产品更新：PR 新增 Artifacts 标签页（公开预览），人、应用和代理可以附上 Markdown 或 HTML 文档，如截图对比和性能报告，可绑定到特定 commit；issue 的 artifacts 已正式可用。GitHub Noodles 是需要邀请的技术预览，为人和编码代理提供工作区，包含 Markdown 页面、HTML 原型、白板、清单和记录下来的决定，每个决定有负责人、截止日期和理由。GitHub Desktop 4.0.0 为每个登录账号设置各自的 commit 姓名和邮箱，并在接受 GitHub 的 SSH 主机密钥前先询问；据更新说明，Copilot 还能把所选改动分成多个 commit 并写提交信息。",
+    "客户端与工具：Git v2.98.0-rc2 把 tree 条目路径长度改用 size_t 存储，避免 2^31 字节以上的名称在 32 位下回绕，还修复了 Coverity 报告的整数溢出和边界检查问题，并在 http.extraHeader 文档里警告不要用它放凭据。Git for Windows v2.98.0-rc2 起，Git Bash 在系统级 Mandatory ASLR 下无需排除即可运行，并修复了 find / 泄漏句柄等问题。lazygit v0.68.0 启动时在后台加载所有 commit，取代原来的 300 条限制，并新增在 diff 中按回车跳到上一个改动该行的 commit，以及一个 VS Code 扩展。Farid Zakaria 提出 drvcs：每个 commit 是一个 Nix derivation，其构建器就是从父 commit 的文件生成新文件的命令；rebase 时在新父 commit 上重跑该命令。他的示例中，把 timeout 改名为 deadline 的 sed 命令在重放时也改掉了另一分支新增文件里的调用方，而 Git 合并出的结果仍传 timeout 并出错。他基于 jj-lib 做了演示，但没有公开实现。",
+    "GitHub Sponsors 的支付问题：GitHub 已修复周六汇总里提到的一次性赞助 bug，向 OpenFreeMap 补付了全部 5482 美元，并在审查过往付款，称受影响的维护者不到 20 人。Tadhg Lewis 描述自己 2025 年 7 月的一笔 750 澳元赞助，在 131 天后才支付，而条款写的是 60 天，直到客服把账号从手动改为自动支付才发出；他统计到 GitHub 社区讨论里另有 13 位维护者报告同样的延迟。GitHub 的 Cassidy 在 Hacker News 上回复说，是人工审核积压造成了部分延迟，与一次性赞助 bug 无关，GitHub 正在处理所有待审核项。"
+   ],
+   "points_en": [
+    "GitHub published its completed review of the May 2026 security incident. On 18 May a malicious release of the Nx Console VS Code extension, v18.95.0, updated automatically on an employee's laptop and sent the employee's GitHub CLI OAuth token to the attacker. The attacker copied about 4,300 internal repositories, up from the 3,800 reported in May, and ran Actions workflows in 11 of them that printed the available secrets. The attacker then deleted the runs, and GitHub identified the secrets from audit-log records. One copied repository held the private key that signs GitHub Enterprise Server update packages, which was rotated in May. A third-party review found a limited amount of customer-provided information, GitHub notified affected enterprise customers on 10 December, and it found no evidence that customer repositories were accessed.",
+    "GitHub lists these changes: an allowlist and auto-update controls for VS Code extensions on employee devices; automatic revocation of tokens used anomalously, such as for bulk cloning from a new location; a forensic record of each Actions run that is kept after the run is deleted; third-party Actions pinned to full commit SHAs across about 1,950 internal repositories, enforced by policy since 10 June; and GitHub-owned Slack apps restricted to trusted networks.",
+    "Forgejo 17.0.3 and 15.0.13 are security releases that fix eight issues. REVERSE_PROXY_TRUSTED_PROXIES now limits who can do reverse-proxy authentication, where before it applied only to finding the client IP, so affected deployments must fill it in before upgrading. Anonymous issue search returned issues from public repositories owned by private users. Pull request head branch updates were still pushed to the base repository after the author lost read access. A legacy code path deleted release artifacts without an authorisation check. Annotated tag headers are now parsed in the order git requires. forgejo dump-repo could write artifacts outside its data directory through path traversal. Repository-specific tokens could read metadata of the user's other private repositories. Non-admin users could rename a branch to a protected branch name. Both releases also update golang.org/x/crypto, which removes support for ssh-dss keys.",
+    "Two reports concern forge security channels and content. Mubelotix reports that since GitLab 19.2 every work item page contains text for AI agents, hidden with display: none. It tells agents to read README.md and AGENTS.md and lists the GitLab CLI as required tooling, with a link to gitlab-org/cli on gitlab.com, on self-managed instances too. Mubelotix found no feature flag, admin setting or release note for it. GitLab has since merged a change that rewords the headings to \"Available tools\" and \"Key files in this repository\" and points the CLI link at its documentation. Separately, the Gitea Core Team says sorona.xyz is not an authorized channel for Gitea vulnerabilities. Gitea accepts reports only as private GitHub security advisories, has no paid bug bounty and received no reports from the site. The OpenJS Foundation published the same warning for Node.js and Electron the day before.",
+    "GitHub security tooling and bounty figures: secret scanning for Actions workflow logs is generally available to GitHub Enterprise Cloud customers with Secret Protection or Advanced Security. It is off by default, and GitHub advises rotating any credential it finds. Custom pattern dry runs can now be managed through the REST API. The gh secure extension from GitHub Security Lab checks and enables five security settings on public repositories and supports --dry-run. The bug bounty program paid $967,280 from January to November 2026, against $756,278 for all of 2025, and submissions passed 4,100, more than double the 2025 total. The largest reward in its history, $100,000, went to researchers at Wiz for CVE-2026-3854, a remote code execution vulnerability in the pipeline that processes git push.",
+    "The GitHub availability report for November 2026 covers the 5 December move of six core databases to Azure Central US. After the move, 46 of 51 production MySQL primaries are in Azure, up from 32 at the start of November. The last one, which supports Git storage, is expected in January. Central US now serves roughly 90% of requests to the core application. A second region, East US 3, took its first production traffic on 1 December, about 1% of github.com traffic and read requests only. Priority-based load shedding is deployed at every compute site, and in a production test it rejected lower-priority requests while Git clones stayed available. Two of the five incidents affected repositories. On 10 November a background job ran more often than intended and slowed Git fetches and pull request pages. On 25 November an overloaded database proxy caused an average of 3.92% of github.com requests to fail, with SSH pushes among the most affected.",
+    "GitHub product updates: pull requests have an Artifacts tab in public preview, where people, apps and agents attach Markdown or HTML documents that can be tied to a commit. Issue artifacts are generally available. GitHub Noodles, in invite-only technical preview, adds workspaces for people and coding agents, with pages, prototypes, whiteboards, checklists and recorded decisions that each have an owner, a deadline and reasoning. GitHub Desktop 4.0.0 gives each signed-in account its own commit name and email and prompts before accepting GitHub's SSH host key. According to the changelog, Copilot can also group selected changes into separate commits and write a message for each.",
+    "Client and tool news: Git v2.98.0-rc2 stores tree entry path lengths as size_t to prevent 32-bit wrapping, fixes integer overflow and bounds-checking issues reported by Coverity, and warns against using http.extraHeader for credentials. Git for Windows v2.98.0-rc2 lets Git Bash run under system-wide Mandatory ASLR without exclusions and fixes bugs such as a handle leak in find /. lazygit v0.68.0 loads all commits in the background instead of stopping at 300, lets the user jump in a diff to the previous commit that changed a line, and has a new VS Code extension. Farid Zakaria describes drvcs, a design where each commit is a Nix derivation whose builder is the command that produces the new files from the parent's files. In his example, rebasing replays a sed rename of timeout to deadline and also renames the caller in a file added on another branch, while a Git merge of the same branches produced a caller that still passes timeout and fails. He built a demo on jj-lib and has not published it.",
+    "GitHub Sponsors payment problems: GitHub fixed the one-time sponsorship bug from Saturday's roundup, paid OpenFreeMap the full $5,482 and is auditing past payments, having said that fewer than 20 maintainers were affected. Tadhg Lewis describes an A$750 sponsorship from July 2025 that was paid after 131 days, against the 60 days in GitHub's terms, once support moved the account to automatic payouts. Lewis counts 13 other maintainers reporting the same delay. Cassidy at GitHub replied on Hacker News that a backlog in manual reviews delayed some payouts, that this is unrelated to the one-time sponsorship bug and that GitHub is working through all pending reviews."
+   ],
+   "topics": [
+    "Source control",
+    "GitHub",
+    "Security"
+   ]
+  },
+  {
+   "id": "a04771966727",
+   "kind": "blog",
+   "source": "berthub.eu",
+   "source_url": "https://berthub.eu",
+   "title": "Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
+   "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/",
+   "published": "2026-12-16T08:45:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为荷兰政府在 AI 黑客攻击浪潮面前没有采取任何额外措施，应该立刻动手盘点、扫描、关停或维护旧软件，而不是再写路线图或先投钱做新的 AI 项目。",
+   "background_zh": "作者 Bert Hubert 写这篇文章的背景是，本周荷兰的 DigiD 又宕机了好几个半天，九个部委的电子邮件也一度中断。12 月 16 日议会下院还召开了相关的委员会辩论，作者在文章里补充了对辩论的看法。",
+   "conclusion_zh": "作者的立场是：必须马上让真正的人动手处理脆弱的系统，从基础做起。他预言如果不这样，荷兰在任何一个 AI 项目让政府更有行动力之前，就会被彻底攻破。",
+   "brief_en": "The author argues that the Dutch government has taken no extra measures against the wave of AI-driven hacking. He says it should immediately inventory, scan, shut down or maintain old software, instead of publishing more roadmaps or spending first on new AI projects.",
+   "background_en": "Bert Hubert wrote this after DigiD went down for several half-days this week and the email of nine ministries went offline overnight. A parliamentary committee debate on the topic took place on 16 December, and he added his view of it as an update.",
+   "conclusion_en": "The author's position is that real people must start working on fragile systems now, beginning with the basics. He predicts that otherwise the Netherlands will be thoroughly hacked before a single AI project makes the government more effective.",
+   "points_zh": [
+    "作者认为，即使还不算很强的 AI，也能让攻击者攻破旧软件。他的理由是 AI 黑客时间很多，总能找到漏洞，所以所有旧软件都要尽快扫描、关停或现代化。",
+    "他对 12 月 16 日的委员会辩论很失望。议员多次问政府是否看到了行动的紧迫性，政府说看到了，但追问具体做什么、谁来负责时，回答并不令人满意。政府认为在现有框架内已经做到最大，据作者理解，政府也认为没有什么额外的事可做。与英国不同，荷兰没有额外的软件漏洞扫描项目，也没有花一分钱，更没有增加预算的前景。",
+    "作者说，他和政府内外各层的人谈过，印象是并没有感到真正的紧迫，即使有，也没有特别的措施。他认为政府里成千上万个分散的 IT 小单位没有得到钱、资源或时间来修补系统，而经济事务部可能以为一切已经足够好。他还预测，像英国那样，今年有可能出现一次大规模黑客事件。",
+    "作者批评政府的数字自主路线图。他引用 Rick Pastoor 的话说，连现有 IT 都控制不了，谈数字自主没有意义。他认为这份路线图排版出色，却主要是计划在 2028 年做出计划。他认为 DigiD 的问题是深层的：管理方向错误、知识不足、外包过度、缺乏掌控，并引用自己早先的文章《荷兰政府的 IT 无能》。他还提到，英国首相 Burnham 常谈这件事，英国已经对自己的软件做了大规模扫描并修复了大量漏洞，而荷兰仍陷在协议、合同、影响评估和风险接受登记册里。",
+    "他认为政府现在争着尽快（但要负责任地）加入 AI，是在一堆有漏洞的软件上再叠东西，不明智。",
+    "作者给出五条长期有效的通用建议：真正摸清哪些软件跑在哪里；问能不能关掉，用户有多少，能不能独立运行（不运行的东西不会被黑）；找出被高频监控和更新的系统，数月没人管的要尽快关掉或重新纳入管理；用能找到的最好技术扫描一切，他预计会马上发现成千上万个漏洞；停止使用 Citrix、Fortinet、Ivanti 这类一直有漏洞的供应商。不该做的是再发布路线图和政策，或写一年后才出现且被大量删改的冗长报告，也不该先拨几亿欧元做新的 AI 应用。"
+   ],
+   "points_en": [
+    "The author says that even AI that is not very good yet can break into old software. His reasoning is that an AI hacker has a great deal of time and will always find a gap, so all old software must be scanned, switched off or modernised urgently.",
+    "He was disappointed by the 16 December committee debate. Members of parliament repeatedly asked whether the government saw the urgency, and it said yes. When they asked what it would do and who was in charge, the answers were unsatisfactory. The government held that it was already doing the maximum within existing frameworks, and the author understood this to mean it thought nothing extra was possible. Unlike the UK, the Netherlands has no extra projects to scan software for vulnerabilities, spends no extra money and has no prospect of extra funding.",
+    "The author says that from his conversations with people in and around the government, he has the firm impression that the urgency is not felt, or that no special measures follow where it is. He believes the thousands of separate IT units in the government have received no money, resources or time to fix their systems, and that the Ministry of Economic Affairs may think everything was good enough. He predicts that, as in the UK, a major hack this year is quite possible.",
+    "He criticises the government's digital autonomy roadmap. Citing Rick Pastoor, he says digital autonomy means little if the government cannot control its existing IT. He calls the roadmap well designed but mostly a plan to arrive at plans in 2028. He believes the DigiD problem is deep: wrong direction, too little knowledge, too much outsourcing and no grip, and he refers to his earlier piece on the IT powerlessness of the Dutch government. He adds that in the UK the prime minister, Burnham, speaks about this often and large-scale scans of software have been done with many vulnerabilities fixed, while the Netherlands is stuck in agreements, contracts, impact assessments and a risk acceptance register.",
+    "He thinks it is unwise that the government is racing to add AI, responsibly but quickly, on top of a pile of vulnerable software.",
+    "He gives five general recommendations that he says have held for decades: map what software runs where; ask whether it can be switched off, how many users it has and whether it can run standalone, since what is not running is not hacked; find which systems are monitored and updated often, and shut down or properly manage any that have had no attention for months; scan everything with the best techniques available, which he expects will find thousands of holes at once; and stop using suppliers known for repeated vulnerabilities, such as Citrix, Fortinet and Ivanti. He says not to publish more roadmaps or policy, not to write long reports that appear a year later heavily redacted, and not to free up hundreds of millions for new AI applications first."
+   ],
+   "topics": [
+    "Cybersecurity",
+    "Government IT",
+    "AI"
+   ]
+  },
+  {
+   "id": "0a47376f83f5",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Gadget Review: Thermal Master's THOR ★★★★☆",
+   "url": "https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/",
+   "published": "2026-12-15T12:34:56+00:00",
+   "basis": "full",
+   "brief_zh": "Thermal Master 的 THOR 热成像相机图像和屏幕出色、续航好、性价比高，作者给 4 星，但缺少三脚架接口、麦克风、网络摄像头模式和更亮的手电。",
+   "background_zh": "Thermal Master 又寄来一台热成像相机让作者评测。THOR 是扳机式机型，约 300 英镑，作者把它和之前评测过的 Topdon TC004 Mini 做了对比。",
+   "conclusion_zh": "作者认为 THOR 是他用过的较好的热成像相机之一，体型略夸张但物尽其用；缺少网络摄像头模式、三脚架接口和更强手电，但就体积与价格之比而言无可匹敌，给 4 星（满分 5 星）。",
+   "brief_en": "The author gives Thermal Master's THOR four stars out of five. He praises its image quality, large screen, battery life and price, but notes it lacks a tripod mount, a microphone, a webcam mode and a stronger torch.",
+   "background_en": "Thermal Master sent the author another thermal camera to review. The THOR is a trigger-style model that costs about £300, and he compares it with the Topdon TC004 Mini that he reviewed earlier.",
+   "conclusion_en": "The author considers the THOR one of the better thermal cameras he has used. He says it puts its size to good use, and that it lacks some standard features such as a webcam mode, a tripod mount and a stronger torch. He concludes that its size to price ratio cannot be beaten.",
+   "points_zh": [
+    "图像质量好，可见光与热成像可以叠加。传感器是 160x120 的红外，经 Thermal Master 专有的 X3 技术放大到 640x480，照片为 JPEG，每张 170KB 到 300KB，没有有用的 EXIF，也无法导出原始红外数值。每次扣扳机会同时存一张普通可见光照片，和热成像图分开保存，便于对比。叠加方式和色彩效果有多种可选，还能按距离调整叠加偏移，也支持画中画。",
+    "视频规格一般，但够用。分辨率 640x480，h264 编码，约每分钟 20MB，无音频。录制时不能改配色或其他设置，只能缩放。",
+    "机身大、屏幕大、续航长。屏幕 3.5 英寸，是作者见过的扳机式热成像相机里最大之一，几个人围着看也方便。前面有手动镜头盖，按键是橡胶的，顶部有端口盖，能防溅水。官方称续航约 8 小时，作者实测大致吻合。",
+    "和 Topdon TC004 Mini 比，THOR 的图像和视频更好，尤其是 iMIX 模式画面更清楚。在 Linux 上 THOR 是标准 MTP 设备（32c9:1102 CVIOT THOR），传文件顺利；TC004 只在 Windows 上正常工作。但 TC004 Mini 有三脚架接口和挂带接口，THOR 没有。",
+    "缺点主要是功能缺失。没有麦克风，不能边录边说；不能当网络摄像头用，也不能通过 WiFi 传输，只是个存储设备；底部没有三脚架螺口，软件虽能定时连拍，却只能手持；手电偏弱，只够照亮小的暗处。另外 Micro SD 卡槽旁有缝隙，作者把卡掉进了机身里，拆机才取出，这属于破坏保修的操作。"
+   ],
+   "points_en": [
+    "Image quality is good, and thermal and visible images can be combined. The 160x120 IR sensor is upscaled to 640x480 by Thermal Master's proprietary X3 technology. Photos are JPEGs of 170KB to 300KB with no useful EXIF data, and raw IR values cannot be extracted. Each trigger squeeze also saves a normal visible-light photo, stored apart from the thermal image, so the two are easy to compare. There are several overlay modes and colour effects, the overlay offset can be adjusted for distance, and picture-in-picture is available.",
+    "Video is basic but adequate. It is 640x480, encoded with h264 at about 20MB per minute, with no audio. The colour scheme and other settings cannot be changed during recording, but zoom works.",
+    "The device is large, with a big screen and long battery life. The 3.5-inch screen is one of the largest the author has seen on a trigger-style thermal camera, which helps when several people look at it. It has a manual lens cover, rubber buttons and a port cover that protect against splashes. The claimed battery life is about 8 hours, and the author's experience matches that.",
+    "Compared with the Topdon TC004 Mini, the THOR has better images and video, especially in iMIX mode. On Linux the THOR appears as a standard MTP device (32c9:1102 CVIOT THOR) and file transfer works well. The TC004 worked properly only on Windows. The TC004 Mini has a tripod mount and a strap connection, and the THOR has neither.",
+    "The drawbacks are missing features. There is no microphone, so the user cannot speak notes while recording. There is no webcam mode or WiFi streaming, so it is only a storage device. There is no tripod screw mount, so the time-lapse function needs a hand-held camera. The torch is weak and only suits small dark spaces. The author also dropped the Micro SD card into the body through a gap by the card slot and had to open the device to retrieve it, which voids the warranty."
+   ],
+   "topics": [
+    "thermal imaging",
+    "gadget review",
+    "hardware"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-17T18:34:11.863256+00:00"
+}
