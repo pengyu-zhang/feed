@@ -1,0 +1,528 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "3c84318eeae5",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "The iPhone Duo Is Marques Brownlee’s Phone of the Year",
+   "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
+   "published": "2026-12-18T17:34:27+00:00",
+   "basis": "short",
+   "brief_zh": "Gruber 认为 iPhone Duo 应该是 Marques Brownlee 眼中的年度手机，他自己虽然最不喜欢这款机型，但认为它改变了整个移动市场。",
+   "background_zh": "Gruber 此前写过 iPhone Duo 的评测，这篇是在 Brownlee 把 iPhone Duo 选为年度手机之后写的。他在 27.3 beta 加入前置摄像头解锁后，又用了一段时间。",
+   "conclusion_zh": "Gruber 的立场是：如果要选年度手机或年度 iPhone，那就是 Duo，因为它是一颗新星，而不是因为他喜欢它。",
+   "brief_en": "Gruber says the iPhone Duo is the right pick for Marques Brownlee's phone of the year. He likes it least of all iPhones, but he believes it has changed the whole mobile market.",
+   "background_en": "Gruber reviewed the iPhone Duo earlier. He wrote this post after Brownlee named it his phone of the year, and after he used the Duo for longer, starting with the 27.3 betas.",
+   "conclusion_en": "Gruber's position is that if a phone or iPhone of the year must be named, it is the Duo. He says it is a new star, and his own preference does not enter into it.",
+   "points_zh": [
+    "Gruber 很看重 Brownlee 的评测。他说 Brownlee 几乎试遍所有手机，是他唯一看重的跨平台视角，想知道 Android 那边有什么时就看他的视频，所以不怎么看其他评测者。",
+    "Gruber 个人不喜欢 Duo。他从 27.3 beta 开始更多地日常使用 Duo，当时 Apple 加入了前置摄像头解锁。他对 Duo 的看法没变：有意思、好玩，但不适合自己。每次换回 iPhone 18 Pro，就像从冰冷的泳池里出来泡进热水浴缸。",
+    "但他认为 Duo 配得上年度手机。理由不是他最喜欢，也不是他觉得最好，而是它是个改变游戏规则的产品。他说谁要是认为 Duo 没有永久改变整个移动市场，谁就是蠢货。"
+   ],
+   "points_en": [
+    "Gruber values Brownlee's reviews highly. He says Brownlee tries nearly all phones and is the only cross-platform voice he values. When he wants to know what he is missing on Android, he watches Brownlee's videos, so he generally skips other reviewers.",
+    "Gruber does not like the Duo personally. He used it more after his review, starting with the 27.3 betas, when Apple added unlocking with the front camera. His view has not changed: it is fascinating and fun, but not for him. Each time he switches back to his iPhone 18 Pro, it feels like leaving a freezing pool for a hot tub.",
+    "He still thinks the Duo deserves phone of the year. His reason is not that he likes it best or thinks it is the best. He calls it a game-changer and says anyone who denies that it has permanently changed the mobile landscape is a jackass."
+   ],
+   "topics": [
+    "Apple",
+    "iPhone",
+    "Phone reviews"
+   ]
+  },
+  {
+   "id": "a215c4d26077",
+   "kind": "blog",
+   "source": "filfre.net",
+   "source_url": "https://filfre.net",
+   "title": "Baldur’s Gate II",
+   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "published": "2026-12-18T17:06:53+00:00",
+   "basis": "full",
+   "brief_zh": "Baldur's Gate II 在不到一年半内做成，靠的是团队内部反抗和发行商 Interplay 的强力砍削才没因范围失控而崩掉。作者玩完后的评价比预期更克制：它野心空前，也暴露了这种野心的局限。",
+   "background_zh": "这是 Digital Antiquarian 的游戏史文章，作者 Jimmy Maher 是第一次完整玩 Baldur's Gate II，打算回顾它的开发过程和游戏本身。该作 2000 年 9 月 21 日发售，至今口碑极高。文本在讲到同伴与恋爱系统的部分被截断。",
+   "conclusion_zh": "作者的结论是，Baldur's Gate II 值得敬佩，但它因为规模和野心空前，也暴露了这类设计的限度；他自己的评价比预期更克制。文本在同伴部分之后被截断，后文没有提供。",
+   "brief_en": "Baldur's Gate II was built in under a year and a half and nearly collapsed from runaway scope. A team revolt and heavy cuts by the publisher Interplay saved it. The author finds it impressive, but his view after playing is more restrained than he expected.",
+   "background_en": "This is a game history essay by the author of The Digital Antiquarian, who played Baldur's Gate II in full for the first time. It looks at how the game was made and at the game itself. It was released on September 21, 2000. The text is cut off in the section on companions and romance.",
+   "conclusion_en": "The author concludes that Baldur's Gate II deserves awe, but its unprecedented size and ambition also expose the limits of those qualities. His own view is more tempered than he expected. The text is cut off after the companions section, so the rest is not covered.",
+   "points_zh": [
+    "开发过程是一场漫长的赶工，范围一路膨胀。Bioware 在 1998 年底发完第一作后，先做了资料片，随后用不到一年半做出续作。首席设计师 James Ohlen 想要更多的一切，所有内容都要经他审阅，他像半仁慈的独裁者。作者引用编剧 David Gaider 的话说这是他经历过最糟的赶工。Ray Muzyka 事后也写道，开发者总爱加内容，不爱限制和打磨。",
+    "项目最后是被两股力量救回来的：团队对 Ohlen 的内部反抗（Ohlen 自己用的词是 revolt），以及发行商 Interplay 的介入。Feargus Urquhart 和 Chris Parker 刚用 Bioware 的 Infinity Engine 快速做完 Icewind Dale，他们毫不留情地砍内容。Gaider 说砍到游戏发售时，团队里很多人觉得它是垃圾。",
+    "外界的看法正相反。游戏 2000 年 9 月 21 日发售，Computer Gaming World 称它是当时能买到的最好角色扮演游戏，销量也达到 Interplay 所需。作者说它让文字多、节奏慢的 CRPG 重新与第一人称射击、即时战略和 Diablo 式动作 RPG 站到差不多的商业地位。26 年后口碑仍在，Beamdog 的 Enhanced Edition 和 2020 年 Larian 的 Baldur's Gate III 又让它重新受到关注。",
+    "作者个人的体验是肯定与保留并存。导入角色时，游戏用了第二版 D&D 规则，又加入了职业 kit 和武器熟练度，作者的圣骑士 Jimdor 被要求重新选择；而且只有主角能导入，Minsc、Jaheira 和 Imoen 都以 Bioware 设定的版本出现，Dynaheir 和 Khalid 已死。作者觉得这像是违背了承诺，也让玩家投入数十小时的成果显得微不足道。",
+    "内容量既令人佩服，也有过头之处。故事上，主角要追着邪恶法师 Jon Irenicus 救回妹妹 Imoen。游戏有约 150 个支线任务，仅 Athkatla 城就能玩几十个小时。作者在这座城里不到 100 分钟就接了 10 个任务，开始想念第一作的空旷野外。他认为填满世界既要慷慨也要克制，而这款游戏缺少克制。",
+    "同伴和恋爱系统同样做得很满，也有过度的地方。同伴多达 16 个，每人有自己的故事线，但他们常在紧张的追逐或与龙谈判时倾诉内心，破坏沉浸感。恋爱系统是 CRPG 的里程碑：Gaider 说团队原以为不会受欢迎，结果大受欢迎。起因是 Interplay 的 Dermot Clarke 说角色不如 Final Fantasy VII，Ohlen 玩过后觉得自己的角色像纸板，于是给每个同伴一整条故事线并加入恋爱选项。"
+   ],
+   "points_en": [
+    "Development was one long crunch with steadily growing scope. After shipping the first game in late 1998, Bioware made an expansion and then built the sequel in under a year and a half. Lead designer James Ohlen wanted more of everything and reviewed all the content himself, as a semi-benevolent dictator. Writer David Gaider calls it the worst crunch of his life. Ray Muzyka later wrote that developers tend to keep adding content and do not naturally limit and polish it.",
+    "Two forces rescued the project: an internal revolt against Ohlen (his own word) and the intervention of the publisher Interplay. Feargus Urquhart and Chris Parker had just finished Icewind Dale quickly on Bioware's Infinity Engine, and they cut content ruthlessly. Gaider says that by release, many on the team thought the game was a piece of crap.",
+    "Outsiders disagreed. Computer Gaming World called it the best role-playing game available, and sales gave Interplay the hit it needed. The author says it put text-heavy, slow-paced CRPGs on a near-equal commercial footing with first-person shooters, real-time strategy and Diablo-like action RPGs. Its reputation has lasted 26 years, helped by the Beamdog Enhanced Editions and by Larian's Baldur's Gate III in 2020.",
+    "The author's own experience mixes praise and reservations. The game stays with second edition D&D rules but adds class kits and weapon proficiencies, so his paladin Jimdor had to be reconfigured on import. Only the main character can be imported. Minsc, Jaheira and Imoen appear as Bioware's versions, and Dynaheir and Khalid are dead. He felt a promise was broken, and the import seemed a small reward for dozens of hours of play.",
+    "The amount of content is impressive but sometimes excessive. The plot has the player chase the evil wizard Jon Irenicus to rescue Imoen, the player's sister. There are about 150 side quests, and the city of Athkatla alone can take a few dozen hours. The author had ten quests in his journal within 100 minutes there and began to miss the open wilderness of the first game. He thinks a full world needs restraint as well as generosity, and he finds restraint missing here.",
+    "The companions and romances are also packed in, with some excess. There are sixteen companions, each with a story arc. They often share deep feelings during tense chases or negotiations with a dragon, which breaks immersion. Romance became a landmark for Western CRPGs. Gaider says the team expected it to be unpopular, but it was very popular. It began when Interplay's Dermot Clarke said the characters were less developed than those in Final Fantasy VII. Ohlen played that game, found his characters like cardboard cutouts, and gave each companion a full storyline and romance options."
+   ],
+   "topics": [
+    "Baldur's Gate II",
+    "Game development",
+    "CRPG history"
+   ]
+  },
+  {
+   "id": "f138497e31a4",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "One of These News Organizations Is Not Like the Others",
+   "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "published": "2026-12-18T15:33:49+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 引用报道指出，Apple 把右翼媒体 Newsmax 列入 Siri AI 的新闻合作伙伴名单，引起新闻业高管的强烈不满，他自己也认为 Newsmax 与名单上其他媒体不同。",
+   "background_zh": "11 月 30 日，Apple 宣布与多家新闻出版商达成商业合作，让 Siri AI 的回答引用这些媒体的新闻。Oliver Darcy 在 Status 上指出名单中有 Newsmax。",
+   "conclusion_zh": "Gruber 没有给出行动建议，立场是赞同 Status 的批评，认为 Newsmax 与名单上的其他媒体不是一类。",
+   "brief_en": "Gruber quotes a report that Apple included the right-wing outlet Newsmax among the news partners for Siri AI. News executives reacted strongly, and he agrees that Newsmax does not belong with the others on the list.",
+   "background_en": "On November 30, Apple announced commercial partnerships with many news publishers so that Siri AI answers can draw on their reporting. Oliver Darcy of Status pointed out that Newsmax was on the list.",
+   "conclusion_en": "Gruber gives no advice. He agrees with the Status criticism and holds that Newsmax is a different kind of outlet from the others on the list.",
+   "points_zh": [
+    "Apple 的合作名单很长，包括 Associated Press、BBC、CNN、The Washington Post、The Guardian 等，另有 Newsmax。Apple 称这能让 Siri AI 的回答更及时、更准确。",
+    "Status 的报道批评 Newsmax。报道说它长期传播 MAGA 阵营的错误信息和阴谋论，并曾因 2020 年大选的不实说法，在 Smartmatic 和 Dominion 提起的诽谤诉讼中支付数千万美元和解。这件事在 Apple 发布会当天基本没被注意到，但在新闻业内引起了震动。",
+    "几位匿名新闻高管和一位前 Apple 高管在 Status 上措辞严厉，称此举是荒唐、令人愤怒，并说名单里一眼就能看出哪个不一样。Gruber 自己补了一句：Newsmax 不像 Fox News 那样只是共和党或保守派，而是彻底的疯狂。"
+   ],
+   "points_en": [
+    "Apple's partner list is long. It includes the Associated Press, BBC, CNN, The Washington Post and The Guardian, and also Newsmax. Apple says the partnerships help Siri AI give more timely and accurate answers.",
+    "Status criticizes the choice of Newsmax. It says the outlet has a long history of spreading MAGA misinformation and conspiracy theories, and that it paid tens of millions of dollars to settle defamation suits from Smartmatic and Dominion over false claims about the 2020 election. The choice went largely unnoticed on the day of Apple's announcement, but it caused a stir in the news business.",
+    "Several anonymous news executives and a former Apple executive spoke harshly to Status. They called the choice outrageous and bonkers, and said it was obvious which outlet on the list was not like the others. Gruber adds that Newsmax is not like Fox News, which is Republican or conservative. In his words, Newsmax is just plain nuts."
+   ],
+   "topics": [
+    "Apple",
+    "Siri AI",
+    "News media"
+   ]
+  },
+  {
+   "id": "b7d37083f44e",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Jensen Huang Admitted to Affairs With More Foreign Women",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&smid=nytcore-ios-share",
+   "published": "2026-12-18T15:19:43+00:00",
+   "basis": "short",
+   "brief_zh": "Gruber 引用 CNBC 的报道，称 Jensen Huang 在众议院情报委员会的闭门听证中承认与更多外国女性有染，他据此预测 Huang 会在 2027 年底前再次被迫离开 Nvidia。",
+   "background_zh": "CNBC 报道，Nvidia CEO Jensen Huang 在周四的闭门听证中向众议院议员披露了新的情况。Gruber 此前就认为这件事还会有更多内容。",
+   "conclusion_zh": "Gruber 的立场是押 Huang 会在 2027 年底前再次被迫离开 Nvidia。",
+   "brief_en": "Gruber quotes CNBC that Jensen Huang admitted to relationships with more foreign women in a closed-door House hearing. He predicts that Huang will be forced out of Nvidia again by the end of 2027.",
+   "background_en": "CNBC reported that Nvidia CEO Jensen Huang made new disclosures to House lawmakers in a closed-door hearing on Thursday. Gruber had said from the start that there would be more to come.",
+   "conclusion_en": "Gruber's position is a bet that Huang will be forced out of Nvidia again by the end of 2027.",
+   "points_zh": [
+    "CNBC 引述知情人士称，Huang 在听证中承认与另外的外国人发生性关系，至少包括一名台湾女性和一名斯洛文尼亚女性。斯洛文尼亚这一位此前没有被报道过，台湾那位则在当天早些时候已被 The New York Times 报道。消息来自匿名知情人，CNBC 说他们因听证闭门且内容敏感而要求匿名。",
+    "Gruber 的看法是他一开始就说过会有更多内容，所以他押这件事还会扩大。他预测 Huang 会在 2027 年底前再次被迫离开 Nvidia，并说 Nvidia 的股价已经把 Huang 回归后的涨幅几乎全部回吐。这是他个人的判断，文中没有给出其他依据。"
+   ],
+   "points_en": [
+    "CNBC, citing people familiar with the testimony, says Huang admitted to sex with additional foreign nationals, including at least one woman from Taiwan and one from Slovenia. The Slovenian relationship had not been reported before. The New York Times reported the Taiwanese woman earlier the same day. The sources asked for anonymity because the hearing was closed and the matter is sensitive.",
+    "Gruber says he predicted from the start that there would be more. He bets that Huang will be forced out of Nvidia again by the end of 2027, and notes that the stock has given up almost all the gains from the bounce on his return. This is his own judgement, and the post gives no other support for it."
+   ],
+   "topics": [
+    "Nvidia",
+    "Jensen Huang",
+    "Congressional hearing"
+   ]
+  },
+  {
+   "id": "ee2f1fe9e49a",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "FLAME — Marco Arment’s New MP3 Encoder",
+   "url": "https://mastodon.social/@marcoarment/117804529493248057",
+   "published": "2026-12-18T15:06:28+00:00",
+   "basis": "full",
+   "brief_zh": "Marco Arment 发布了新的 MP3 编码器 FLAME。按其 GitHub 页面的说法，它在 96 kbps 下的音质可与 LAME 的 128 kbps 相当，而且生成的仍是标准 MP3 文件。",
+   "background_zh": "Marco Arment 用 Fable、Neon、Astra 和一台 Mac Studio 做出了 FLAME，用来改进有 35 年历史的 MP3 格式的编码质量。Gruber 只浏览了项目的 GitHub 页面，还没有听 ATP 播客里的相关节目，下面的数据都来自该页面。",
+   "conclusion_zh": "Gruber 的看法是，FLAME 也许达不到 Opus 那样的先进水平，但对播客来说是很大的进步。改用 FLAME 编码，听众不会察觉变化，下载体积却会变小。",
+   "brief_en": "Marco Arment has released FLAME, a new MP3 encoder. According to its GitHub page, it matches the quality of LAME at 128 kbps while using 96 kbps, and it still produces standard MP3 files.",
+   "background_en": "Arment built FLAME with Fable, Neon, Astra and a Mac Studio to improve encoding quality for the 35-year-old MP3 format. Gruber has not yet listened to the ATP episode about it. He only read the project's GitHub page, and the figures below come from that page.",
+   "conclusion_en": "Gruber's view is that FLAME may not bring MP3 to the level of Opus, but it is a large practical gain for podcasts. A podcast that switches to FLAME will not be noticed by listeners, and its downloads will be smaller.",
+   "points_zh": [
+    "FLAME 能在更低码率下达到同样的听感。GitHub 页面称，它在 96k 下的质量基本等同于 LAME 的 128k，在 80k 和 64k 下也很有竞争力。它还比 LAME 更快。",
+    "FLAME 缩小了 MP3 与 Opus 之间的差距，但输出仍是标准 MP3。页面说，现在绝大多数主流播客用 128k 编码；换成 FLAME 后，96k 即可在听感上持平，多数听众在 80k 下也听不出差别，不含复杂立体声音乐的纯语音播客甚至 64k 就够用。ATP 第 722 期 2:07:31 处的内容就是用 64 kbps 的 FLAME 编码的。",
+    "Gruber 认为兼容性是 FLAME 的实际价值所在。他说 MP3 是播客发布的通用格式，大概会一直如此。Opus 是 IETF 的较新开放编码标准（与 Claude 模型无关），但如果播客改用 Opus，多数听众会因为播放器不支持而无法收听。他拿照片作类比：自己的照片库里多是 HEIC，但对外发布时导出 JPEG，因为 JPEG 通用。"
+   ],
+   "points_en": [
+    "FLAME reaches the same perceived quality at lower bitrates. The GitHub page says it effectively matches LAME's 128k quality at 96k and is very competitive at 80k and 64k. It is also faster than LAME.",
+    "FLAME narrows the gap between MP3 and Opus while still producing standard MP3 files. The page says most major podcasts are encoded at 128k today. With FLAME they can match that quality at 96k, and most listeners would not notice a difference at 80k. Speech podcasts without complex stereo music encode well even at 64k. The ATP segment at 2:07:31 in episode 722 was encoded with FLAME at 64 kbps.",
+    "Gruber says compatibility is the practical value. He notes that MP3 is the format podcasts use for distribution and probably always will be. Opus is a newer open codec standard from the IETF and has no connection to the Claude model. If a podcast switched to Opus, most listeners could not play the episodes. He compares this to photos: his library fills up with HEICs, but he exports JPEGs when he publishes because they work everywhere."
+   ],
+   "topics": [
+    "audio",
+    "MP3",
+    "podcasting"
+   ]
+  },
+  {
+   "id": "3c579de6dea9",
+   "kind": "blog",
+   "source": "matduggan.com",
+   "source_url": "https://matduggan.com",
+   "title": "Biking through your feelings in Copenhagen",
+   "url": "https://matduggan.com/biking-through-your-feelings-in-copenhagen/",
+   "published": "2026-12-18T13:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，丹麦人几乎从不在公共场合发火，唯一例外是自行车道，那里的人会毫不留情地对违规者发泄怒气，而作者自己也已经适应并参与其中。",
+   "background_zh": "作者是住在哥本哈根的美国人（曾住芝加哥），这篇随笔从丹麦人对自己的各种“迷思”写起，讲他观察到的当地人性格和骑车经历。文中多为个人观察和轶事。",
+   "conclusion_zh": "作者最后的态度是接受并加入这种自行车道文化：他起初将信将疑，现在觉得这套方式有一定道理，自己也成了其中一员。",
+   "brief_en": "The author says Danes almost never show anger in public, except in bike lanes, where people vent freely at anyone who breaks the rules. He has come to take part in it himself.",
+   "background_en": "The author is an American who now lives in Copenhagen and used to live in Chicago. The essay starts from the myths Danes hold about themselves and moves on to his observations of local behaviour and his experience of cycling. It rests on personal observation and anecdote.",
+   "conclusion_en": "The author ends by accepting the bike lane culture. He doubted it at first, but now he sees some sense in it and counts himself as part of it.",
+   "points_zh": [
+    "作者说丹麦人对自己的看法多半不准。丹麦人总说自己不友好，作者觉得其实他们很爱聊天，只是不会先开口；丹麦人也常夸自己是世界上最好看的人，作者觉得和别处并无差别。他还说丹麦人爱告发，比如住宅楼的 Facebook 群里满是闲话，他小区里有人专门去车库拍停得不正的车，哪怕车其实在线内。",
+    "丹麦人在公共场合几乎不表现愤怒或激烈情绪，作者拿芝加哥作对比。他讲了在芝加哥咖啡馆目睹一位女士被分手时当场大吼的经历，说丹麦完全没有类似场面。",
+    "自行车是丹麦人守法习惯里的例外。作者说丹麦人基本不犯法，不闯红灯，丢了钱包或钥匙也会有人送回或挂起来。但偷自行车是唯一被社会接受的罪行，人人都有“喝醉了借车回家，后来还了”的故事。作者的自行车已换到第四辆：第一辆骑到散架后捐给了难民慈善机构，后两辆被偷。有一次他亲眼看到一个十五岁左右的男孩剪锁偷车，追上后对方丢下车跑了；他报警后，来的警察反问他希望警察做什么。",
+    "自行车道是丹麦人唯一会发火的地方。骑车人速度快，遵循一套固定规则，谁违反（比如在车道上走路，或在骑车人前面突然停下），就会遭到对方发泄怒气。作者起初怀疑这套做法，但上周一名游客突然走到他车前，他对她大发了一顿火，感觉几乎有疗愈作用，也因同行骑车人的点头而觉得自己融入了社区。"
+   ],
+   "points_en": [
+    "The author says many things Danes believe about themselves are not true. They say they are unfriendly, but he finds they like to chat and simply do not start the conversation. They often call themselves the best looking people in the world, but he sees ordinary people. He also calls Denmark a country of narcs. The Facebook group for his building is full of gossip, and one neighbour photographs cars in the garage that he thinks are parked crookedly, even though they are inside the lines.",
+    "He says Danes almost never show anger or strong emotion in public. He compares this with Chicago, where he once watched a woman shout at a man who was breaking up with her in a coffee shop. He has seen nothing like that in Denmark.",
+    "Bikes are the exception to Danish law-abiding habits. He says Danes do not jaywalk, and a lost wallet or lost keys will be returned or left in a visible place. Bike theft, however, is the one socially accepted crime, and many people have a story about taking an unlocked bike home while drunk. The author is on his fourth bike. He rode the first until it fell apart and gave it to a refugee charity, and the next two were stolen. Once he saw a boy of about 15 cut the lock on his current bike. He chased the boy, who dropped the bike. When he called the police, the officer who came asked what he wanted done about it.",
+    "Bike lanes are the only place where anger is allowed. Cyclists ride fast and follow a specific set of rules. People who break them, for example by walking in the lane or stopping suddenly in front of a cyclist, get an angry reaction. The author was sceptical at first. Last week a tourist stepped out in front of his bike and he shouted at her at length. He found it almost therapeutic, and the nods from other cyclists made him feel part of the community."
+   ],
+   "topics": [
+    "Denmark",
+    "culture",
+    "cycling"
+   ]
+  },
+  {
+   "id": "4301bf644bba",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Crossing the unread book event horizon",
+   "url": "https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/",
+   "published": "2026-12-18T12:34:16+00:00",
+   "basis": "full",
+   "brief_zh": "作者按自己的阅读速度和买书速度估算，要读完已有和将买的书大约还需 24 年，也就是到七十多岁才可能清空待读书单。",
+   "background_zh": "作者小时候想读完本地图书馆的所有书，后来明白书永远读不完，于是把目标缩小为读完自己买的书。这篇文章是他对此做的一次粗略算术。",
+   "conclusion_zh": "作者的结论是，只要保持自律、按计划阅读、不过度买书，也许能在七十五岁左右读完所有的书。他也承认，总有一天阅读器里会塞满他读不到的书，但眼下还是继续读。",
+   "brief_en": "The author estimates from his reading and buying rates that it would take about 24 years to get through the books he owns and will buy. That would put him at bookshelf-zero around his mid-70s.",
+   "background_en": "As a child the author wanted to read every book in his local library. He later learned that this was impossible, so he now aims to read the books he has bought. The post is his rough arithmetic on that goal.",
+   "conclusion_en": "The author concludes that if he stays disciplined, keeps to his reading schedule and does not over-indulge in buying, he might reach bookshelf-zero by his mid-70s. He admits that a day will come when his eReader holds books he never reads, but for now he plans to keep reading.",
+   "points_zh": [
+    "作者的剩余阅读量有限。他每年大约读 60 本，估计自己已过人生一半多一点，所以余生大约还能读 2,400 本。",
+    "待读的书已经不少。他的 Calibre 书库约有 3,600 本，其中不少已读过，也有妻子的书和参考书。电子书阅读器里有约 100 本打算“很快”读的书，Kobo 心愿单上有 135 本，光这些就够读约 4 年。",
+    "买书比读书慢一点，但仍在增加。他今年买了约 30 本，从图书馆借了约 20 本，每年新增约 50 本，读 60 本，每年净减少 10 本。照此推算，读完现有待读书和今后新增的书约需 24 年。"
+   ],
+   "points_en": [
+    "His remaining reading time is limited. He reads about 60 books a year and thinks he is a little over halfway through his life, so he has roughly 2,400 books left to read.",
+    "His to-read pile is already large. His Calibre library holds about 3,600 books, but many of these he has read, some belong to his wife and some are reference books. About 100 books on his eReader are ones he intends to read soon, and his Kobo wishlist has 135 more. These alone would take about four years.",
+    "He buys slightly fewer books than he reads, but the pile still grows. This year he bought about 30 books and borrowed about 20 from the library. That is about 50 acquisitions a year against 60 books read, a deficit of 10 a year. At this rate he would finish his existing list and future purchases in about 24 years."
+   ],
+   "topics": [
+    "books",
+    "reading"
+   ]
+  },
+  {
+   "id": "bd1d1d51af79",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Stumbling into an interesting problem",
+   "url": "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
+   "published": "2026-12-18T12:09:47+00:00",
+   "basis": "full",
+   "brief_zh": "作者想用 2026 作 Pell 方程的例子，却发现 √2026 的连分数周期只有 1，这让他留意到周期函数 T(n) 本身值得研究。",
+   "background_zh": "作者前一天写了一篇讲 Pell 方程 x² − n y² = 1 的文章，想挑一个例子。数学写作里有个习惯，把参数设成当年年份，表示这个数不是特意挑的。",
+   "conclusion_zh": "作者没有给出更多结论，只是指出 T(n) 值得进一步了解，并建议读者去看 OEIS 页面和 Beceanu 的文章。",
+   "brief_en": "The author wanted to use n = 2026 as an example for Pell's equation. He found that the continued fraction of √2026 has period 1, and this led him to notice that the period function T(n) is interesting in itself.",
+   "background_en": "The day before, the author wrote a post on Pell's equation x² − n y² = 1 and wanted an example. In informal mathematical writing it is a tradition to set a parameter to the current year, to show that the choice was not special.",
+   "conclusion_en": "The author draws no further conclusion. He says that T(n) is worth learning more about and points readers to the OEIS page and Beceanu's article.",
+   "points_zh": [
+    "2026 并不是随便的数，它不适合做例子。解 Pell 方程的第一步是把 √n 展开成正则连分数，并求其项的周期 T(n)。作者算出 T(2026) = 1，周期太短，不适合做示例。原因在于 2026 是 k² + 1 的形式，而 T(n) = 1 当且仅当 n 具有这种形式。",
+    "作者最后改用 n = 41，因为 T(41) = 3，长度合适。试别的 n 时，他遇到过某个较小的整数，其平方根的周期出奇地长（他记不清是哪个数），因此怀疑 T(n) 很有意思。他查到 OEIS 里有对应条目 A003285。",
+    "T(n) 一般在 √n 左右，但波动很大。他前几次试的 n 恰好 T(n) 都偏小。文中附了取自 OEIS 的 T(n) 图，并推荐读 OEIS 页面上提到的 Marius Beceanu 的文章。"
+   ],
+   "points_en": [
+    "2026 turned out not to be an arbitrary number, and it was a poor example. The first step in solving Pell's equation is to expand √n as a regular continued fraction and find the period T(n) of its terms. He found T(2026) = 1, which is too short for a good example. The reason is that 2026 has the form k² + 1, and T(n) = 1 if and only if n has that form.",
+    "He chose n = 41 instead, because T(41) = 3. While trying other values he met a fairly small integer, which he cannot remember, whose square root had a surprisingly long period. That made him suspect T(n) was interesting, and he found that OEIS has an entry for it, A003285.",
+    "T(n) is typically around √n but varies quite a bit. His first few trials happened to give small values. The post includes a plot of T(n) borrowed from OEIS and points to the article by Marius Beceanu mentioned on the OEIS page."
+   ],
+   "topics": [
+    "number theory",
+    "continued fractions",
+    "Pell's equation"
+   ]
+  },
+  {
+   "id": "8f7a13fe4ddf",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Altair 8800 kits went on sale December 19, 1974",
+   "url": "https://dfarq.homeip.net/altair-8800-kits-went-on-sale-december-19-1974/?utm_source=rss&utm_medium=rss&utm_campaign=altair-8800-kits-went-on-sale-december-19-1974",
+   "published": "2026-12-18T12:00:15+00:00",
+   "basis": "full",
+   "brief_zh": "1974年12月19日，MITS开始出售Altair 8800套件。它是第一款商业上成功的个人电脑，部分原因是登上了1975年1月号《Popular Electronics》的封面。",
+   "background_zh": "作者David Farquhar在这个周年日回顾Altair 8800：它与现代电脑有哪些不同，装配有多难，以及它当时卖得怎么样。",
+   "conclusion_zh": "文章没有给出评论性结论，以Roberts的后半生和去世收尾。",
+   "brief_en": "MITS began selling Altair 8800 kits on December 19, 1974. It was the first commercially successful personal computer, helped in part by its appearance on the cover of the January 1975 issue of Popular Electronics.",
+   "background_en": "The author, David Farquhar, looks back on the Altair 8800 on the anniversary of its sale. He covers how it differed from a modern computer, how hard it was to build and how well it sold.",
+   "conclusion_en": "The post gives no evaluative conclusion. It ends with Roberts's later life and his death.",
+   "points_zh": [
+    "Altair 8800是现代桌面电脑的直系祖先，但配置和今天很不一样。套件售价439美元，约合2026年的2910美元。它没有内置屏幕和键盘，要外接数据终端来输入和显示，也可以用前面板的开关编程和交互。",
+    "它有扩展槽，用的是100针总线，后来被称为S100总线。围绕它很快出现了一批做扩展卡的小公司，其中一些后来自己做出了整机。最流行的软件是微软的Microsoft Basic，让用户能自己写程序。微软在1975年1月2日宣布Altair Basic，当年夏天晚些时候开始发货。",
+    "这个套件是真正的“套件”：所有元件都没有预装，要自己把电子元件焊到裸PCB上，再一块块组装成整机。过程很慢，有可能装不完；即使装完也可能超过一年，那时已有更新、更好、更便宜的产品。作者只认识一个装过1970年代电脑套件的人，二十多年后谈起来他仍然很自豪。",
+    "需求很大，还排起了等候名单。Ed Roberts需要卖出200台才能保本，1975年2月一个月就卖了1000台，但MITS员工不到20人，每月只能生产约500台，1975年招了70多名员工来跟上需求。Bill Gates和Paul Allen拿不到Altair，Paul Allen就写了一个模拟器，在DEC PDP-10小型机上开发Basic；他飞到MITS总部演示时，两人都没见过Basic在真机上运行。1975年7月前，IMS等公司也在做兼容程度不一的类似电脑。Homebrew Computer Club不是专门的Altair俱乐部，但Altair在成员中很流行。",
+    "Roberts在1977年把MITS卖给Pertec Computer并离开计算机行业，在佐治亚州开了一家软件公司以免违反竞业协议。他1982年进入附近新开的医学院，1986年获医学博士学位，之后在小城镇行医。2010年3月他因肺炎住院，Bill Gates不请自来去探望。他于2010年4月1日去世。"
+   ],
+   "points_en": [
+    "The Altair 8800 is the direct ancestor of the modern desktop computer, but it was configured very differently. The kit cost $439, about $2910 in 2026 dollars. It had no built-in screen or keyboard, so the user connected a data terminal for input and display. The user could also program it and interact with it through front-panel switches.",
+    "It had expansion slots on a 100-pin bus that later became known as the S100 bus. Small companies soon began making expansion cards for it, and some of them later made whole computers. The most popular software title was Microsoft Basic, which let owners write their own programs. Microsoft announced Altair Basic on January 2, 1975 and began shipping it later that summer.",
+    "It was a kit in the full sense. Nothing was pre-assembled. The builder soldered individual components onto bare PCBs and then built the computer up from them. The work was slow, and the builder might never finish. If the builder did finish, it might take more than a year, and something newer, better and cheaper might exist by then. The author knew only one person who built a 1970s computer kit, and that person was still proud of it more than 20 years later.",
+    "Demand was high and there was a waiting list. Ed Roberts needed to sell 200 units to break even. MITS sold 1,000 in February 1975 alone, but with fewer than 20 employees it could make only about 500 per month. It hired more than 70 people in 1975. Bill Gates and Paul Allen could not get an Altair, so Paul Allen wrote an emulator that ran on a DEC PDP-10 to develop their Basic. When he flew to MITS to demo it, neither of them had seen it run on a real Altair. By July 1975, companies such as IMS were making similar computers with varying compatibility. The Homebrew Computer Club was not exclusively an Altair club, but the Altair was popular among its members.",
+    "Roberts sold MITS to Pertec Computer in 1977 and left the computer industry. He started a software company in Georgia so as not to violate his non-compete agreement. He entered a nearby medical school in 1982, graduated as an MD in 1986 and practiced medicine in small towns. In March 2010 he was hospitalized with pneumonia, and Bill Gates visited him unannounced. Roberts died on April 1, 2010."
+   ],
+   "topics": [
+    "Retrocomputing",
+    "Altair 8800",
+    "Computer history"
+   ]
+  },
+  {
+   "id": "d9b1f9b0879d",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Hang Xu",
+   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "published": "2026-12-18T08:03:51+00:00",
+   "basis": "short",
+   "brief_zh": "Hang Xu认为，AI设计工具先生成又多又复杂的东西，设计师要做的是把它削减下来，所以设计师会从“建造者”变成“拆解者”。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Hang Xu says AI design tools generate broad and complex output first, so designers must scale it back, and they will become de-constructors instead of builders.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "以往做产品是从简单的MVP一步步做到庞大复杂的产品，而AI设计工具一上来就铺得很广、很复杂，需要设计师主动往回收。设计师的决定从“做什么”变成“把AI生成的功能里删掉哪些”，Hang Xu说这有点讽刺：设计师会成为de-constructors，而不是builders。Simon Willison评论说，这恰好说明了和coding agents一起工作的情形。"
+   ],
+   "points_en": [
+    "Earlier methods built products up from a simple MVP to a large and complex product. AI design tools go broad and complex first, so the designer must actively scale the result back down. Designers will decide which of the generated features to remove instead of deciding what to build. Hang Xu calls it ironic that designers will become de-constructors instead of builders. Simon Willison adds that this illustrates working with coding agents."
+   ],
+   "topics": [
+    "AI design tools",
+    "Design",
+    "Coding agents"
+   ]
+  },
+  {
+   "id": "f85ea63c6775",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "llm-openai-via-codex 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "published": "2026-12-18T07:10:13+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison修复了llm-openai-via-codex插件（0.1a1版），使它兼容最新的LLM版本。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison fixed the llm-openai-via-codex plugin (version 0.1a1) for compatibility with the latest LLM releases.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这个插件使用你现有的OpenAI Codex/ChatGPT会话来访问模型，费用记在你现有的订阅上。"
+   ],
+   "points_en": [
+    "The plugin uses your existing OpenAI Codex or ChatGPT session to give access to models, which are billed to your existing subscription."
+   ],
+   "topics": [
+    "LLM",
+    "OpenAI Codex",
+    "Plugins"
+   ]
+  },
+  {
+   "id": "73d138c7e0a2",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "XKCD: ‘Internet Friends’",
+   "url": "https://xkcd.com/3338/",
+   "published": "2026-12-18T00:34:21+00:00",
+   "basis": "short",
+   "brief_zh": "这是对XKCD漫画《Internet Friends》的链接，给出的文字是xkcd网站页脚的一段玩笑话，说网站最适合在模拟的老旧环境中浏览。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "This is a link to the XKCD comic 'Internet Friends'. The text given is a joke from the xkcd site footer, saying the site is best viewed in an emulated old environment.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "所给文字只有xkcd.com的页脚玩笑：说最适合用Netscape Navigator 4.0或更低版本，在用Javascript模拟的Pentium 3和Apple IIGS上，以1024x1的分辨率浏览。它还请你开启广告拦截、关闭高温烘干、把设备从飞行模式切到“船模式”，并出于安全原因保持大写锁定开启。漫画本身的内容没有包含在文字中。"
+   ],
+   "points_en": [
+    "The text contains only the xkcd.com footer joke. It says the site is best viewed with Netscape Navigator 4.0 or below on a Pentium 3 emulated in Javascript on an Apple IIGS at a resolution of 1024x1. It asks the reader to enable ad blockers, disable high-heat drying, switch the device from Airplane Mode to 'Boat Mode' and keep caps lock on for security reasons. The comic itself is not included in the text."
+   ],
+   "topics": [
+    "XKCD",
+    "Humor"
+   ]
+  },
+  {
+   "id": "5e6e4b492d3a",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Gilad Edelman",
+   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "published": "2026-12-18T00:27:27+00:00",
+   "basis": "short",
+   "brief_zh": "Gilad Edelman 认为，用 ChatGPT 作弊投稿会伤害不作弊的作者、读者和文学界自身，最终损害文学行业的公信力。",
+   "background_zh": "这段话引自 Gilad Edelman 的文章《The Literary Industry Is Destroying Its Own Credibility》，讨论的是 AI 生成的文字混入文学投稿和出版环节的问题。",
+   "conclusion_zh": "",
+   "brief_en": "Gilad Edelman argues that cheating with ChatGPT harms honest writers, readers and the literary establishment, and ends up damaging the credibility of the literary industry.",
+   "background_en": "This is a quotation from Gilad Edelman's article \"The Literary Industry Is Destroying Its Own Credibility\". It concerns AI-generated text entering literary submissions and publishing.",
+   "conclusion_en": "",
+   "points_zh": [
+    "受害者首先是不作弊的作者。他们靠自己一个字一个字地写，付出很大的情感代价，好不容易写出够好的作品投出去，却可能因为有人用 ChatGPT 生成了打磨过的空洞文字，而失去被看见、被认可的机会。",
+    "读者和文学界本身也是受害者。读者信任期刊和出版社的把关人有真正的文学品味；这种信任一旦被破坏，文学界很难轻易挽回。"
+   ],
+   "points_en": [
+    "The first victims are the writers who do not cheat. They write each word themselves at great emotional cost, and they may lose their chance at an audience and recognition to someone who prompted ChatGPT for polished but hollow text.",
+    "Readers and the literary establishment are also victims. Readers trust the gatekeepers at journals and publishers to have real literary taste, and the establishment may find that this trust, once damaged, is not easily regained."
+   ],
+   "topics": [
+    "AI ethics",
+    "writing",
+    "generative AI"
+   ]
+  },
+  {
+   "id": "1e3a18b871f9",
+   "kind": "blog",
+   "source": "seangoedecke.com",
+   "source_url": "https://seangoedecke.com",
+   "title": "The internet didn't get worse, you just got old",
+   "url": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+   "published": "2026-12-18T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Sean Goedecke 认为，人们怀念的“老互联网”其实是青少年时期第一次体验一切的感受，互联网本身并没有变差，只是你变老了。",
+   "background_zh": "Randall Munroe 的漫画 Internet Friends 引发了新一轮对 2005 年前老互联网的怀旧。作者自己也有同感，但想反驳“我们失去了什么”这种说法。",
+   "conclusion_zh": "作者不否认自己看漫画时的情绪反应，但认为不该沉溺于哀叹“失去了什么”。大家怀念的是第一次经历一切的感觉，而这只能发生一次；想找回它，要靠心里保持孩子般的好奇，而不是搭建某种有 PGP 签名、加密可信的社交平台。",
+   "brief_en": "Sean Goedecke argues that what people miss about the old internet is the experience of being a teenager and doing everything for the first time. In his view the internet did not get worse; the reader got older.",
+   "background_en": "Randall Munroe's comic Internet Friends set off a new wave of nostalgia for the internet before 2005. The author felt the same reaction but disagrees with the idea that something was lost.",
+   "conclusion_en": "The author does not dismiss the emotional reaction to the comic, but he thinks it is a mistake to dwell on what was lost. What people miss is doing things for the first time, which can happen only once. To recapture the feeling, he says, one must cultivate a childlike sense of wonder, not build a PGP-signed, cryptographically trusted social platform.",
+   "points_zh": [
+    "怀旧的真正对象是青春期，而不是老互联网。对新鲜事物的兴奋、大把时间投入小众社区、迷恋内部梗，都是青少年的特征。怀旧文章里写的“认识初恋”“交到至今仍亲近的朋友”“打开眼界”都是正常的成长经历。作者那一代通过 phpBB 论坛和 IRC（他自己是 phpBB 和 MSN Messenger）经历这些，下一代是 Reddit 和 YouTube，现在是 Discord 和 Twitch。",
+    "老互联网有很多应该被抛下的东西。作者说它极为厌女，“互联网上没有女孩”是常见说法，也是自我实现的预言；小众社区也滋生了以尽情贬损他人或群体来竞争的蔑视文化，守门文化让被排除在外的人无处可去。",
+    "想要老互联网，它现在仍然存在。作者举 4chan 为例，它自 2003 年起基本没变，有匿名、内部梗和严格的亚文化守门。但多数人不想要，因为会遇到真正倒退的文化（会被人用侮辱性词语辱骂），而且别处的讨论质量更好。人们转向管理更好的空间是有原因的。",
+    "说如今缺少小众空间、被算法信息流统治，作者难以理解。Discord、小 subreddit、Bluesky 等都是无信息流的小众空间，发现小社区从未像现在这样容易。作者自己花在上面的时间比青少年时少，原因是对追踪小众亚文化兴趣下降、生活里有别的事，而不是门槛变高。"
+   ],
+   "points_en": [
+    "The real object of nostalgia is adolescence, not the old internet. Giddy excitement about novelty, lots of free time for niche communities and a love of inside jokes are traits of teenagers. Nostalgic posts describe first girlfriends, lasting friend groups and new ideas, which are normal childhood experiences. The author's generation had them on phpBB forums and IRC (for him, phpBB and MSN Messenger), the next on Reddit and YouTube, and the current one on Discord and Twitch.",
+    "The old internet had much that was rightly left behind. The author calls it awful and misogynistic, and says \"there are no girls on the internet\" was a common refrain and a self-fulfilling prophecy. Niche communities also bred a contempt culture in which people competed to trash others, and gatekeeping left outsiders with no recourse.",
+    "Anyone who wants the old internet can still find it. The author gives 4chan as an example: it has run since 2003 without major changes and has anonymity, in-jokes and strict gatekeeping. Most people do not want it, because it comes with regressive culture (users get called slurs) and discussion is better elsewhere. People moved to better-moderated spaces for a reason.",
+    "The author does not understand the claim that niche spaces are gone or that algorithmic feeds dominate. Discord, small subreddits and Bluesky offer niche spaces without feeds, and finding small communities has never been easier. He spends less time on them than as a teenager because he is less interested in keeping up with a subculture and has other things in life, not because barriers are higher."
+   ],
+   "topics": [
+    "internet culture",
+    "nostalgia",
+    "online communities"
+   ]
+  },
+  {
+   "id": "29a6b13e2c00",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "UK mountains in the Grand Canyon",
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "published": "2026-12-17T22:32:19+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 借助 GPT-6.3 Astra 和大量提示词，得出的结论是：威尔士的 Brecon Beacons 山脉可以放进美国大峡谷里，不过得先倒过来放。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison used GPT-6.3 Astra and a lot of prompting to answer a question: the Brecon Beacons in Wales fit into the Grand Canyon, but only if they are flipped upside down first.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "几年前 Simon 参观亚利桑那州的大峡谷，看着南缘下方的深谷，他想知道自己在格洛斯特郡长大的地方附近最大的山脉 Brecon Beacons 能不能装进去。现在他借助 GPT-6.3 Astra 和很多轮提示词得到了答案：能装进去，但要先把山脉上下翻转。"
+   ],
+   "points_en": [
+    "A few years ago, while looking down into the South Rim of the Grand Canyon in Arizona, Simon wondered whether the Brecon Beacons would fit into it. The Brecon Beacons are the largest mountain range near where he grew up in Gloucestershire. With GPT-6.3 Astra and many rounds of prompting he now has an answer: they fit, if the range is flipped upside down first."
+   ],
+   "topics": [
+    "GPT-6.3 Astra",
+    "3D modeling"
+   ]
+  },
+  {
+   "id": "a7b018377618",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "published": "2026-12-17T21:14:21+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 称赞 Alex Garcia 的 Datasette Paper 插件：可以在 Datasette 里多人同时协作编辑 markdown 文档，并嵌入 Datasette 的自定义组件。",
+   "background_zh": "这是 Datasette Advent 系列的第 17 天，也是该系列第一个由客座演示者做的视频，演示者是经常合作的 Alex Garcia。",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison praises Alex Garcia's Datasette Paper plugin, which lets several authors edit markdown documents together inside Datasette and embed custom Datasette widgets.",
+   "background_en": "This is day 17 of the Datasette Advent video series and the first one by a guest presenter, the frequent collaborator Alex Garcia.",
+   "conclusion_en": "",
+   "points_zh": [
+    "Datasette Paper 支持多位作者同时编辑 markdown 文档，还能把自定义的 Datasette 组件放进文档里。贴上一个带筛选条件的表格 URL，该表格就会嵌入文档；也可以用斜杠命令添加自定义 SQL 查询。",
+    "视频最后演示了一个自定义嵌入插件，它为 earthquakes 表中的一行数据提供基于 Leaflet 的自定义视图。"
+   ],
+   "points_en": [
+    "Datasette Paper allows multiple authors to edit a markdown document at the same time and to drop custom Datasette widgets into it. Pasting the URL of a filtered table embeds that table in the document, and slash commands add custom SQL queries.",
+    "The video ends with a custom embed plugin that adds a Leaflet-powered view of a row in the earthquakes table."
+   ],
+   "topics": [
+    "Datasette",
+    "collaborative editing",
+    "markdown"
+   ]
+  },
+  {
+   "id": "ced0dac47313",
+   "kind": "blog",
+   "source": "blog.jim-nielsen.com",
+   "source_url": "https://blog.jim-nielsen.com",
+   "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+   "url": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
+   "published": "2026-12-17T19:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认同 Dave Rupert 的看法：在 AI 热潮里，如果讲自己做了什么时不坦诚交代真实情况和上下文，那些炫耀就没有实质内容。",
+   "background_zh": "Dave Rupert 在 ShopTalk Show 第 744 期说，他用 agent 一周提交了 30 个 PR，看起来很厉害，但其实压力很大、累得够呛。作者 Jim Nielsen 由此谈到网上充斥着缺少细节的说法。",
+   "conclusion_zh": "作者说他在博客上要做的就是坦诚地写自己看到、读到和经历的东西，并顺带推荐了 Chris 新开的 AI 博客，认为它提供实用而坦率的信息。",
+   "brief_en": "The author agrees with Dave Rupert that claims about working with AI mean little unless the person is honest about the real costs and context.",
+   "background_en": "On episode 744 of The ShopTalk Show, Dave Rupert said he landed 30 PRs in one week with agents. It sounded impressive, but it left him stressed and worn out. Author Jim Nielsen uses this to discuss how many claims online leave out key details.",
+   "conclusion_en": "The author says his aim on his blog is to be honest about what he sees, reads and experiences. He also points readers to Chris's new AI blog as a source of practical, honest information.",
+   "points_zh": [
+    "坦诚和上下文才是一个故事里真正有内容的部分。Dave 说一周 30 个 PR 听上去像炫耀，实际代价是压力和疲惫，不讲这些就没意义。作者认为这个道理适用于大多数事情。",
+    "只报数字而省略上下文，会让人没法判断。比如有人说合并了 1100 多个 PR 且没有人工审查，但这是面向客户的主应用，还是每天迭代的内部工具，关注点完全不同。作者觉得在 AI 时代，为了抢注意力，人们更常省掉关键细节。",
+    "作者说自己在网上常感觉信息像“加工糖”，不知道谁又在刻意略去细节。他认为 Simon Willison 受欢迎，是因为分享直接、不粉饰，让人觉得可以信任。他也喜欢 ShopTalk Show 的这种坦率。",
+    "忙碌不等于工作。Chris 在同一期里建议，有些事很有价值，并不需要让 agent 忙个不停，也不需要让其他 agent 跟着忙。作者补充说，一堆 agent 在跑是模型提供方希望看到的样子，因为 agent 在跑就意味着在花钱。"
+   ],
+   "points_en": [
+    "Honest detail and context are the substantive part of a story. Dave said 30 PRs in a week sounds like a flex, but it cost him stress and exhaustion, and leaving that out makes the claim empty. The author thinks this applies to most endeavors.",
+    "A bare number without context gives the reader nothing to judge. Someone may say they merged more than 1,100 PRs with no human review. It matters whether that was a customer-facing application or an internal tool iterated on daily, because the goals differ. The author feels that in the current AI moment, people omit such context to capture attention.",
+    "The author says most of what he sees online feels like processed sugar, and he often wonders who is leaving out details to mislead him. He thinks Simon Willison is popular because he shares things plainly and without sugar-coating, so readers trust him. He also likes the raw honesty of The ShopTalk Show.",
+    "Being busy is not the same as doing good work. In the same episode, Chris advises that some very valuable things do not require keeping an agent so busy that other agents must be kept busy too. The author adds that a fleet of running agents is what model providers would like work to look like, since running agents means money being spent."
+   ],
+   "topics": [
+    "AI agents",
+    "honesty",
+    "developer culture"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-18T18:15:38.873535+00:00"
+}
