@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T18:38:51.773438+00:00",
+ "last_run": "2026-12-18T18:23:13.560522+00:00",
  "waiting": {
   "B8VvqTBBnYE": {
    "video_id": "B8VvqTBBnYE",
@@ -22,6 +22,17 @@
    "channel_url": "https://www.youtube.com/@TwoMinutePapers",
    "short": false,
    "tries": 0
+  },
+  "xmRKlzMYS_w": {
+   "video_id": "xmRKlzMYS_w",
+   "title": "「Github一周热点142期」开源版 Skydive、让 AI 少写代码的 Skill、用 Rust 重写的《我的世界》",
+   "url": "https://www.youtube.com/watch?v=xmRKlzMYS_w",
+   "published": "2026-12-18T16:46:17+00:00",
+   "description": "1、项目名称：Freefall – OpenAI Skydive 的开源替代品\nGitHub 链接：https://github.com/walidboulanouar/freefall\n2、项目名称：Decepticon – 多 Agent 协作的红队安全评估框架\nGitHub 链接：https://github.com/BitterSecurity/Decepticon\n3、项目名称：Ponytail – 让 AI 少写代码的 Skill\nGitHub 链接：https://github.com/DietrichGebert/ponytail\n4、项目名称：Context Mode – 编程 Agent 的上下文管理插件\nGitHub 链接：https://github.com/mksglu/context-mode\n5、项目名称：Horizon – 用 Rust 重写的《我的世界》Java 版\nGitHub 链接：https://github.com/horizon-rust/horizon",
+   "channel": "IT咖啡馆",
+   "channel_url": "https://www.youtube.com/@it-coffee",
+   "short": false,
+   "tries": 1
   }
  },
  "done": {
@@ -179,20 +190,23 @@
   "ZSoyD8-M188": "2026-12-17",
   "q1nro25M6wI": "2026-12-17",
   "TWQ6m6lnH64": "2026-12-17",
-  "KopRwfR2RJg": "2026-12-17"
+  "KopRwfR2RJg": "2026-12-17",
+  "QdVqiiwzcgY": "2026-12-18",
+  "yFEyBs8Go08": "2026-12-18",
+  "gjAbZBiRIKk": "2026-12-18",
+  "I0wufgGa6VI": "2026-12-18",
+  "7GZkLqD6qJg": "2026-12-18",
+  "xlxmzmS5I-0": "2026-12-18"
  },
  "taken": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "channels": {
    "Best Partners TV": 2,
    "TLDR News EU": 1,
-   "Theo - t3.gg": 2,
-   "Two Minute Papers": 1,
    "Fireship": 1,
-   "The Knowledge Graph Conference": 2,
-   "硅谷101": 1,
-   "程序员老王": 1,
-   "NVIDIA AI Podcast": 1
+   "AI Explained": 1,
+   "IT咖啡馆": 1,
+   "凱文大叔AI程式設計教室": 1
   }
  }
 }
