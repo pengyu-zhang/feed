@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "yt-Ucpm6iBgqHI",
+   "kind": "video",
+   "source": "Latent Space",
+   "source_url": "https://www.youtube.com/@LatentSpaceTV",
+   "title": "Scaling Discovery Requires Forgetting: Resetting Research Agents | Paper Club",
+   "url": "https://www.youtube.com/watch?v=Ucpm6iBgqHI",
+   "published": "2026-12-19T15:00:36+00:00",
+   "basis": "transcript",
+   "brief_zh": "论文《Scaling Discovery Requires Forgetting》认为，自动研究 agent 在运行变长、并行、协作之后都会进入平台期，而定期清空历史、只把最优候选带入下一轮，能继续推进结果，同时花更少的 token。",
+   "background_zh": "这是 Latent Space Paper Club 的一场论文讲解，主讲人是 Sparsh Jain，讨论者有 Vibhu Sapra 和 Michael Jabara。论文来自 Berkeley、Stanford 等机构，要解决的问题是：让 agent 一直跑下去做自动研究，进展很快，但到一定程度就停滞，再加算力也几乎没有提升。",
+   "conclusion_zh": "主讲人的结论是，要扩大自动研究的发现能力，就需要遗忘。他建议在实验进入平台期时，保存最优结果并清空其余历史后重启；同时用一个 orchestrator 并行跑“遗忘重启”和“持续运行”两组，来检验在自己的规模上遗忘是否真有帮助。",
+   "brief_en": "The paper \"Scaling Discovery Requires Forgetting\" argues that automated research agents plateau when run longer, in parallel or with collaboration. It reports that periodically discarding the search history and seeding the next round with only the best candidate keeps improving results at lower token cost.",
+   "background_en": "This was a Latent Space Paper Club session presented by Sparsh Jain, with Vibhu Sapra and Michael Jabara taking part in the discussion. The paper comes from researchers at Berkeley, Stanford and other groups. It addresses a common problem: auto-research agents progress quickly at first, then stall, and extra compute adds little.",
+   "conclusion_en": "The presenter concludes that scaling automated discovery requires forgetting. He suggests saving the best result when progress plateaus, then restarting with everything else flushed. He also suggests an orchestrator that runs a reset group and a continuous group in parallel, to test whether forgetting helps at one's own scale.",
+   "points_zh": [
+    "agent 的进展是一层层撞上平台期的，每一层方案都在前一层的基础上改进。单个 agent 一直跑会停滞；并行 4 个 agent 能推得更高，但仍会停滞；再加上每轮结束后的协作和“遗忘”，才继续往前走。图中以 AtCoder heuristics 任务为例，单 agent 很早就不再提升。",
+    "遗忘的具体做法是：每轮结束时，从 4 个并行 agent 的所有运行里选出最好的一个状态存下来，清空其余的历史，再用这个最优状态作为种子启动下一轮 4 个 agent。协作只发生在每轮的开头和结尾，由 reducer 控制每个 agent 能看到多少历史。实验用 DeepSeek V4.1 Flash 加 pi-agent harness。日志并没有被删除，只是不再展示给 agent。",
+    "实验在四个任务上测试：AtCoder heuristics、VLIW kernel 优化、Frontier CS 和 Karpathy 的 nanochat 自动研究，每次运行约 20 到 40 美元，多数约 20 美元。在 AtCoder 上，单 agent 得分约 961，4 个并行 agent 提升约 5%，加上遗忘和协作后比单纯并行再高约 10%，比单 agent 平均高约 22%。在 nanochat 上提升只有约 2%。",
+    "遗忘的收益递减。第一次遗忘提升约 5% 到 10%，第二次约 2% 到 5%，之后多在 0 到 2.5% 或 3% 之间。",
+    "论文给出的原因有两个。其一，会话越长，agent 的修改越小，因为它被过去的尝试“锚定”，倾向保守；遗忘后改动的代码行数变大，敢做更复杂、风险更高的尝试。其二，单 agent 每轮使用的 thinking token 会下降，遗忘后又回升，相当于重启了搜索。主讲人说，论文没有分析遗忘对 attention 的影响。",
+    "遗忘还省资源：单 agent 继续跑只能再得约 1.4% 的提升，而重置后从零开始，用的 token 更少，结果反而更好。",
+    "主讲人指出了论文的局限：只用了 DeepSeek V4.1，没有测试前沿模型；每次运行只有 20 到 40 美元，实际研究常花数千到数万美元，百万美元级别的预算下效果如何尚不清楚。",
+    "问答中，有人问为什么不保留之前的仓库或实验记录供 agent 按需查阅。主讲人说这篇论文没有测试，他自己的经验是上下文装满后 agent 会重复做小改动，所以更倾向用 reducer 给一个精简的上下文。另一人问只传最优结果会不会重复失败的实验。主讲人承认会发生，但说历史没有删除，必要时可以再通过 reducer 提供给 agent，且并行 agent 的协作也能缓解。"
+   ],
+   "points_en": [
+    "The plateaus come in layers, and each approach builds on the previous one. A single agent that runs longer stalls. Four parallel agents reach a higher level but also stall. Adding collaboration and forgetting after each session pushes further. The AtCoder heuristics figure shows a single agent that stops improving early.",
+    "The forgetting method works as follows. At the end of each session, the best state across the four parallel agents is saved and all other history is flushed. That state then seeds the next round of four agents. Agents collaborate only at the start and end of a session, and a reducer controls how much history each agent sees. The setup uses DeepSeek V4.1 Flash with the pi-agent harness. The logs are not deleted, only hidden from the agents.",
+    "The paper tests four tasks: AtCoder heuristics, VLIW kernel optimization, Frontier CS and Karpathy's nanochat auto-research. Each run costs about $20 to $40, mostly about $20. On AtCoder, a single agent scores about 961. Four parallel agents add about 5%. Forgetting with collaboration adds about 10% more than parallel agents alone and about 22% on average over a single agent. On nanochat the gain is only about 2%.",
+    "The benefit of forgetting shrinks over time. The first reset gives about 5% to 10%, the second about 2% to 5%, and later ones mostly 0 to 2.5% or 3%.",
+    "The paper gives two reasons. First, agents anchor on their past attempts and make smaller, safer edits as a session grows. After a reset, edits get larger and the agent takes more complex and riskier steps. Second, a single agent's thinking tokens per turn decline over time, and they rise again after each reset, which restarts the search. The presenter said the paper does not analyze the effect of forgetting on attention.",
+    "Forgetting also saves resources. A single agent that keeps running gains only about 1.4% more, while a reset from zero uses fewer tokens and reaches better results.",
+    "The presenter noted limits. The paper uses only DeepSeek V4.1 and no frontier models. Each run costs $20 to $40, while real research often spends thousands to tens of thousands of dollars, so the effect at million-dollar budgets is unknown.",
+    "In the Q&A, one participant asked why not keep earlier repositories or experiment notes for the agent to consult. The presenter said the paper did not test this. From his own experience, a full context leads agents to repeat small changes, so he prefers a reduced context from a reducer. Another participant asked whether passing only the best run makes the agent repeat failed experiments. The presenter agreed this can happen, but said the history is not deleted, the reducer can supply it again if needed, and parallel agents with collaboration help."
+   ],
+   "topics": [
+    "AI agents",
+    "Auto research",
+    "Context management"
+   ]
+  },
+  {
+   "id": "yt-qX4z43OEmKw",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "迈克尔·乔丹：智能的火花不在模型里​ | 迈克尔·乔丹 | 人工智能 | 信息不对称 | 契约理论 | 统计契约理论 | 非负上鞅 | 差分隐私 | AlphaFold | DAI 2026​",
+   "url": "https://www.youtube.com/watch?v=qX4z43OEmKw",
+   "published": "2026-12-19T12:00:34+00:00",
+   "basis": "transcript",
+   "brief_zh": "迈克尔·乔丹认为，智能属于由人、数据和激励机制组成的整个系统，而不属于某一个大模型；理解和监管AI，要用信息不对称、契约设计和统计推断这些工具，而不是追求一个无所不知的超级智能。",
+   "background_zh": "迈克尔·乔丹是加州大学伯克利分校荣休教授，做了一辈子机器学习，自己从不用AI这个词。这是他在香港城市大学第八届国际分布式人工智能大会（DAI 2026）上的主旨报告，题目是“集体主义的经济学视角的AI”，针对的是当下超级智能、智能体、大模型无所不知这些流行说法。",
+   "conclusion_zh": "乔丹的立场是，AI的理论基础还很薄，要想做出可靠的系统，就得用经济学和统计学去处理信息不对称、激励和偏差，在均衡层面设计规则，而不是指望一个无所不知的超级智能。他认为理解智能的路还非常长。",
+   "brief_en": "Michael Jordan argues that intelligence belongs to the whole system of people, data and incentives, not to a single large model. He says AI should be understood and regulated with tools for information asymmetry, contract design and statistical inference, not by chasing an all-knowing superintelligence.",
+   "background_en": "Michael Jordan is an emeritus professor at UC Berkeley who has worked on machine learning all his career and says he never uses the term AI. This is his keynote at DAI 2026 at City University of Hong Kong, titled \"AI from a collectivist economics perspective\". It responds to popular claims about superintelligence, agents and all-knowing large models.",
+   "conclusion_en": "Jordan's position is that the theoretical base of AI is still thin. To build reliable systems, he says, one should use economics and statistics to handle information asymmetry, incentives and bias, and design rules at the level of equilibrium, instead of relying on an all-knowing superintelligence. He says the road to understanding intelligence is still very long.",
+   "points_zh": [
+    "智能属于协作的去中心化系统，不属于单个模型，大模型只是通往全人类知识的通道。乔丹说，医疗、交通、金融这些领域真正在运转的是覆盖全球、涉及数十亿人的系统，衡量标准是交通是否通畅、医疗指标是否改善，而不是榜单分数。他举例，大模型回答微分几何题或推荐香港餐厅，答案其实来自写讲义、编习题、记录和评价餐厅的人，所以他不喜欢“超级智能”这个说法，认为通道和市场是更好的比喻。",
+    "看智能体不能只看计算机科学的能力，还要看经济学的激励和统计学的偏差，其中信息不对称是当下AI叙事里最缺的一环。他认为“大模型无所不知所以没有信息不对称”的设想不成立，一旦承认信息不对称，市场就是合适的比喻，均衡能降低不确定性。他自己愿意付的机票最高价（约7000元）只有自己知道，平台既不会知道也不需要知道，他也不想生活在智能体什么都知道的世界里。",
+    "监管应该做在均衡层面，而不是改算法。乔丹和合作者分析了一个三层数据市场：用户、平台、数据买家，平台卖数据前加噪音，噪音大小就是对用户的隐私承诺，整条链是一个广义的斯塔克尔伯格博弈，均衡为子博弈完美均衡。结论是分级隐私要求，只设一条类似最低工资的底线，让低成本平台和必须卖数据的高成本平台适用不同标准。如果一律加很高的噪声，数学上安全，但数据卖不出价，市场会崩溃。",
+    "契约理论的做法是不去猜私人信息，而是设计机制让私人信息自己显现。航空公司按经济舱、商务舱给出价格菜单，让每个人自己选。他把同样思路用到FDA药物审批上（统计契约理论）：规则是一类错误5%、功效80%，但激励会出问题。试验成本2000万美元时，若获批收益2亿美元，无效药的期望利润为负1000万美元；若收益20亿美元，则为正8000万美元，劣质候选药会涌入。他说这是机制在引导行为，不是坏人作恶。解法是让监管者提供一份取决于未观测数据的许可条款菜单，定理是：统计合同激励相容且控制假阳性率，当且仅当赔付函数是非负上鞅。",
+    "非负上鞅给出了“任意时刻停止、误差仍受控”的假设检验。经典检验步骤固定，边收数据边看p值会造成p值操纵，这也是大量结果无法复现的根源。新方法把检验写成下注协议：测试上鞅在停时的取值叫e值，由威尔不等式，原假设下财富过程超过1/α的概率不超过α，α取0.05时阈值是20。原假设下财富平均不涨不跌，备择假设下指数增长。他提到这套工具已用于梯度下降的在线停止、重复博弈中检测背叛，以及可随时查看、随时加入新方案的持续实验（AB测试）。",
+    "系统里的智能体要同时应对经济偏差和统计偏差，预测驱动推断（PPI）是一种解法。以AlphaFold为例，实验测定的蛋白质结构只有数十万个，预测有两亿多个。在蛋白质翻译后修饰与内在无序区是否相关的研究里，2004年用约1万个实验结构得到的置信区间很宽且包含1；2022年用两亿多个预测结构得到比值比约3、区间不含1，但真值约为2.2，窄区间没有覆盖真值。原因是问题落在训练集之外。PPI用少量黄金标准数据加大量模型预测合成，区间既覆盖真值又比只用真实数据的窄。",
+    "AI还没有自己的基础理论，仍处在非常早期的阶段。乔丹拿工程史类比：化学工程靠量子力学和流体力学才立住，电气工程有麦克斯韦方程组之后才有大规模供电和无线电通信。他说今天我们在搭巨大的系统，手里只有统计学、经济学、计算机科学的粗浅雏形，没有AI的麦克斯韦方程组，而且似乎没有多少人在意这件事。",
+    "问答环节中，他对几个问题给出了简短回答。机制建模与数据驱动不是对立的，非参数统计就是中间路线。他一直用GPT或Claude辅助数学证明和研究建议，但认为它们擅长成熟答案，很难开辟前沿新方向，人类不会消失。智能体不会趋同质化，因为市场里商品、顾客和目标是混合的，但市场有缺陷，可能被少数主体垄断，应把社会福利作为明确目标。搜索类智能体在有可靠验证反馈时有效，遇到没有标准答案的新问题，模型会高置信度地输出错误结果，需要融合少量本地一手数据。他的很多研究源于产业实践（亚马逊、支付宝），但现在转向实验室里更基础的难题。"
+   ],
+   "points_en": [
+    "Intelligence belongs to collaborative, decentralized systems, and a large model is only a channel to the knowledge of all people. Jordan says what actually runs healthcare, transport and finance is a global system involving billions of people. Its measures are whether traffic flows and health outcomes improve, not benchmark scores. He notes that a model's answer to a differential geometry question or a Hong Kong restaurant query comes from people who wrote lecture notes, built problem sets and reviewed restaurants. He therefore dislikes the term superintelligence and prefers the metaphors of a channel and a market.",
+    "Agents should be viewed through economics (incentives) and statistics (bias) as well as computer science (capability), and information asymmetry is the piece most missing from current AI narratives. He rejects the idea that a model knows everything and so removes asymmetry. Once asymmetry is accepted, a market is the fitting metaphor, because equilibria reduce uncertainty. He gives his own maximum willingness to pay for a flight, about 7,000 yuan, as something only he knows. The platform will not know it and does not need to, and he does not want to live in a world where agents know everything.",
+    "Regulation should work at the level of equilibrium, not the algorithm. Jordan and collaborators analyzed a three-layer data market of users, platforms and data buyers. The platform adds noise before selling data, and the noise level is its privacy promise to users. The chain is a generalized Stackelberg game with a subgame perfect equilibrium. Their result is tiered privacy requirements: a single floor, like a minimum wage, with different standards for low-cost platforms and for high-cost platforms that must sell some data. If everyone must add very high noise, the data cannot be sold at a price and the market collapses, even though the setup is mathematically safe.",
+    "Contract theory does not guess private information. It designs a mechanism that makes private information reveal itself. An airline offers a menu of economy and business fares and lets each person choose. He applies the same idea to FDA drug approval in statistical contract theory. The rules fix type I error at 5% and power at 80%, but incentives can distort results. With a trial cost of 20 million dollars, an approval payoff of 200 million gives an expected profit of minus 10 million for an ineffective drug. A payoff of 2 billion gives plus 80 million, so poor candidates flood in. He says the mechanism drives the behavior and that nobody is acting badly. The fix is a menu of licensing terms that depend on unobserved data. The theorem says a statistical contract is incentive compatible and controls the false positive rate if and only if its payoff is a nonnegative supermartingale.",
+    "Nonnegative supermartingales give hypothesis tests whose error stays controlled when stopped at any time. Classical tests have fixed steps, and checking the p-value while collecting data leads to p-hacking, which he names as a root of many irreproducible results. The new approach writes a test as a betting protocol. A test supermartingale evaluated at a stopping time is an e-value. By Ville's inequality, under the null the wealth process exceeds 1/α with probability at most α, so the threshold is 20 at α of 0.05. Wealth stays flat on average under the null and grows exponentially under the alternative. He says the tools are already used for online stopping in gradient descent, for detecting defection in repeated games and for continuous experiments (A/B tests) that allow peeking and adding new treatments at any time.",
+    "Agents in real systems face both economic and statistical bias, and prediction-powered inference (PPI) is one remedy. In the AlphaFold example, only hundreds of thousands of protein structures are measured, while over 200 million are predicted. In a study of whether post-translational modification relates to intrinsic disorder, the 2004 analysis with about 10,000 experimental structures gave a wide interval that included 1. The 2022 analysis with predicted structures gave an odds ratio of about 3 with an interval excluding 1, but the true value was about 2.2, so the narrow interval missed it. He attributes this to the question falling outside the training set. PPI combines a small gold-standard set with many model predictions. The resulting interval covers the truth and is narrower than one from real data alone.",
+    "AI does not yet have its own foundational theory and is at a very early stage. Jordan compares it with engineering history. Chemical engineering became solid only with quantum mechanics and fluid mechanics, and electrical engineering had Maxwell's equations before power grids and radio communication were built. He says we are building huge systems with only rough early forms of statistics, economics and computer science. AI has no Maxwell's equations, and he regrets that few people seem to care.",
+    "In the Q&A he gave short answers. Mechanism modeling and data-driven methods are not opposed, and nonparametric statistics is a middle route. He uses GPT or Claude for proofs and research suggestions, but says they give safe, mature answers and rarely open new directions, so humans will not disappear. Agents will not homogenize, because a market mixes goods, customers and goals, but markets have flaws such as monopoly, so social welfare should be an explicit goal. Search-style agents work when there is reliable verification feedback. For new problems without standard answers, models can give wrong results with high confidence, so a small amount of local first-hand data is needed. Much of his work came from industry projects (Amazon, Alipay), but he now focuses on harder basic problems in his lab."
+   ],
+   "topics": [
+    "AI theory",
+    "Mechanism design",
+    "Statistical inference"
+   ]
+  },
+  {
+   "id": "yt-3UslKBr0vdA",
+   "kind": "video",
+   "source": "氪學家",
+   "source_url": "https://www.youtube.com/@kexue",
+   "title": "Kling 4.5 超燃动画之王！GPT-6.3 Astra操控AI视频Kling 4.5、Seedance 2.5、HappyWan谁更强？Higgsfield MCP教学",
+   "url": "https://www.youtube.com/watch?v=3UslKBr0vdA",
+   "published": "2026-12-19T09:04:34+00:00",
+   "basis": "transcript",
+   "brief_zh": "作者用 GPT-6.3 Astra 通过 Higgsfield MCP，一次操作就让 Seedance 2.5、阿里 HappyWan 和 Kling 4.5 Preview 各生成一段熊猫上班动画；在这个案例里，他认为 Kling 4.5 的效果不低于 Seedance 2.5，Seedance 2.5 又好于 HappyWan，且 Kling 4.5 最便宜。",
+   "background_zh": "作者想演示一种他称为“许愿式生成”的做法：不再自己写提示词、设计分镜、逐个平台调用模型，而是把这些都交给 GPT。刚好 Kling 4.5 预览版前天上线、HappyWan 上周发布，他就拿三个国产模型做了对比。视频由 Higgsfield 赞助。",
+   "conclusion_zh": "作者认为这只是最小样本的手动演示。他设想在 Codex 里把流程做成完整工作流，指定本地素材库和文本库，让 GPT 设计提示词和分镜，再经 MCP 连接 Higgsfield 批量生成，并说一些视频工作者已经在用这类方案，不过前期需要调教，否则会出现无声或漏传参考图之类的问题。",
+   "brief_en": "The author used GPT-6.3 Astra with the Higgsfield MCP to make Seedance 2.5, Alibaba's HappyWan and Kling 4.5 Preview each produce a panda commute animation in one operation. In this one case he rates Kling 4.5 as at least equal to Seedance 2.5, Seedance 2.5 above HappyWan, and Kling 4.5 as the cheapest.",
+   "background_en": "The author wanted to demonstrate what he calls \"wish-style generation\": GPT writes the prompts, designs the shots and calls the video models, so he does not do it by hand on each platform. Kling 4.5 Preview went online two days earlier and HappyWan was released last week, so he compared the three Chinese models. Higgsfield sponsored the video.",
+   "conclusion_en": "The author calls this a minimal manual demonstration. He suggests building the process into a full workflow in Codex, with a local asset library and a text library, so that GPT designs prompts and shots and sends batches to Higgsfield through MCP. He says some video workers already use such a setup, but it needs tuning first, or problems like missing audio or a missing reference image can occur.",
+   "points_zh": [
+    "连接方法很简单：在 Higgsfield 网页版点 MCP，选 GPT，按三步把它加到 ChatGPT 的插件里，之后在对话框用 @ 调用即可。作者先用一张图加一句“用 HappyWan 做 5 秒跳舞视频”测试，提示词由 AI 自己写，默认 1:1、720p，视频生成成功，积分从 3010 降到 3000，说明调用正常。他的账号是刚注册的 Ultra 计划。",
+    "“许愿式生成”的流程是：上传熊猫形象图、两段在 Higgsfield 下载的参考视频（取其分镜、动效、色彩和节奏，而不是简单换角色）和频道截图，再用文字说明需求。GPT 会针对每个模型分别设计提示词并提交。作者的要求是：熊猫早高峰上班，最后一幕是打开电脑并显示频道首页，三个模型都用 16:9、30 秒、2D 动画。结尾那句“视频很贵，是三天饭钱”的施压话，他说是一种常见做法，也算是玩梗。",
+    "实测中三个模型各有瑕疵。Seedance 2.5 要求 2D 但保留了部分 3D 效果，是唯一没守住画风的，另外结尾电脑屏幕上频道首页的透视不对。HappyWan 画风守住了，但地铁镜头穿模（熊猫跑到车厢外、车厢下方变半透明），转门处也有穿模，还有跑动方向与人群相反、镜头突然反转等小问题，生成用了 40 多分钟。Kling 4.5 的唯一瑕疵是打开电脑后频道图片没有全屏贴合，画风、节奏、画面细节在他看来是三家最好的。Seedance 和 Kling 都在 10 分钟内完成。",
+    "作者的对比结论只针对这一个案例：Kling 4.5 ≥ Seedance 2.5 > HappyWan。成本上，在 Higgsfield 生成 1080p、30 秒的视频，Seedance 2.5 消耗 480 积分，HappyWan 消耗 120 积分，Kling 4.5 当前活动价只要 75 积分，他称其为性价比之王。他也说明这个对比并不完全公平：Kling 4.5 的接口当时不支持上传参考视频，所以只用了图片和提示词，另两家则用了参考视频。",
+    "实操中遇到几个坑：网页端调用时可能提示连接超时，但请求其实已发出，向 GPT 问进度即可，下载链接失效可让它刷新；三个视频默认都关了音频，Kling 4.5 可以恢复原始音轨；还可以追问 GPT 每个模型用了什么提示词和素材。"
+   ],
+   "points_en": [
+    "Connecting is simple. On the Higgsfield website he opens MCP, picks GPT and follows three steps to add it as a ChatGPT plugin, then calls it with @ in the chat. He tested it with one image and a short request for a 5-second dance video with HappyWan. The AI wrote the prompt, the defaults were 1:1 and 720p, and the credits fell from 3010 to 3000, which showed the call worked. His account was a newly registered Ultra plan.",
+    "The wish-style workflow has several inputs. He uploads the panda image, two reference videos downloaded from Higgsfield and a screenshot of his channel. The reference videos supply shot design, motion, colour and rhythm, and the characters are not simply swapped. His request was a panda commuting in the morning rush, ending with the panda opening a computer that shows his channel home page. All three models got 16:9, 30 seconds and 2D animation. GPT then writes a separate prompt for each model and submits it. He added a line about the video costing three days of meals, and he says this kind of pressure is a common practice as well as a joke.",
+    "The three models each had flaws. Seedance 2.5 kept some 3D effects although 2D was requested, so it was the only one that missed the art style, and the channel page on the computer screen had the wrong perspective. HappyWan held the style, but the subway shot had clipping (the panda ran outside the carriage and below it, where it became semi-transparent). The turnstile also had clipping. It had smaller problems too, such as the panda running against the crowd and a sudden camera flip, and it took over 40 minutes. Kling 4.5 had one flaw: the channel image did not fill the screen after the computer opened. He judged its style, rhythm and detail to be the best of the three. Seedance and Kling each finished within 10 minutes.",
+    "His ranking applies only to this one case: Kling 4.5 is at least equal to Seedance 2.5, which is better than HappyWan. For a 1080p, 30-second video on Higgsfield, Seedance 2.5 costs 480 credits and HappyWan costs 120. Kling 4.5 costs 75 credits at its current promotional price, and he calls it the best value. He also says the test is not fully fair, because the Kling 4.5 interface did not yet accept reference videos, so it received only images and the prompt, while the other two also received the videos.",
+    "He met several practical problems. The web version may show a connection timeout although the request was sent, so he asks GPT for progress, and an expired download link can be refreshed by GPT. All three videos were submitted with audio off by default, and Kling 4.5 can restore its original audio. He can also ask GPT which prompts and materials it used for each model."
+   ],
+   "topics": [
+    "AI video",
+    "MCP",
+    "Kling 4.5"
+   ]
+  },
+  {
+   "id": "yt-XR8DKGE-fMM",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "/swarm is amazing (kinda)",
+   "url": "https://www.youtube.com/watch?v=XR8DKGE-fMM",
+   "published": "2026-12-19T01:23:06+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 认为 swarm(由一个主线程调度大量子 agent 并行干活)只适合少数能无限并行的小任务,前提是环境、验证和反馈机制都到位;他用这种方式让 T3 Code 合并了 138 个性能优化 PR。",
+   "background_zh": "Theo 是 T3 Code 的开发者和 YouTuber。swarm 现在是 AI 开发圈的热门说法,他花了不少 token 测试它,想说明什么时候该用、怎么用。",
+   "conclusion_zh": "Theo 的结论是 swarm 在合适的任务上威力很大,但要先把环境、验证流程、跨模型审查和发布安全网都建好才有资格用。他玩得比预想的开心,也出过问题,希望这些经验能帮人更负责任地使用。",
+   "brief_en": "Theo argues that swarms (one master thread directing many sub-agents) suit only a small set of highly parallel, small tasks, and only when the environment, validation and feedback loops are in place. He says this approach landed 138 performance PRs in T3 Code.",
+   "background_en": "Theo is the developer of T3 Code and a YouTuber. Swarms are a popular term in AI development right now, and he spent a lot of tokens testing them to explain when and how to use them.",
+   "conclusion_en": "Theo concludes that swarms are very powerful on the right tasks, but a team must first build the environment, validation, cross-model review and release safety nets. He had more fun with swarms than expected and also broke things, and he hopes his tips help others use them more responsibly.",
+   "points_zh": [
+    "swarm 只适合能无限并行的大量小任务,大多数工作不该用。复杂 bug、从零做游戏、还在摸索方案的阶段,swarm 往往帮倒忙,这和《人月神话》的道理一样:牛排要煮 20 分钟,三个厨师也不会更快。Theo 说自己日常工作里适合 swarm 的不到十分之一,甚至接近百分之一,但约三分之一到一半的 PR 来自 swarm。例子是 Toby(Shopify)在访谈里提的提示词:“朋友说运行速度有 10 倍提升空间,但我找不到”。Theo 原样输入,跑了约 12 分钟,找到了图片解码、自动恢复线程等优化。",
+    "环境必须先准备好:agent 缺的是 CPU 和内存,不是 GPU。agent 需要足够的算力、真实数据、模拟器和各系统的测试环境来验证自己的改动,否则只会产出一堆没验证过的垃圾 PR。Theo 的 T3 Code 连了 20 多台机器,先从一台 Linux 开始,让线程按需把子线程派到 Mac、Windows、iOS、Android 等机器上。他还提到线程之间要能双向通信,T3 Code 目前做得还不够好,需要在提示词里要求主线程盯着子线程。他认为,如果 agent 只是写完代码让人检查、PR 里还没有视频证据,就还没资格用 swarm。他也批评 Claude Code 等的云端项目无法测试 iOS 或 Mac。",
+    "指挥 swarm 的应该是同一个模型家族,其他家族的模型只在最后做审查。Theo 认为各家模型都是通过 RL 训练去指挥自己家族的模型,所以让 Fable 指挥 Astra 或让 Astra 指挥 Neon 效果不好,他见到这样做的人要么合不进代码,要么合进去的质量差(这是他的观察)。他用同事类比:自己写完代码再请同事评审,比让同事替你打字好。多模型的价值在最后的反馈。",
+    "要建立降噪的反馈回路。Theo 让每个子线程为改动开 PR,用 Neon 审查并按固定格式回答:有没有实质收益、合并风险、复杂度是否值得。他把这个流程写成 PR sweep skill:Astra、Claude Fable 5.2 和 Gemini 4 Neon 三个模型家族分别独立评审,按收益和发布风险分别打分,只有三者一致认为低风险的才自动合并。他还加了严格定义:低风险指现有 diff 不需要任何修复、额外测试或说明就能直接发布。在这个例子里,他对模型说“朋友说还没找到那个 10 倍优化”,推它再找,让不同模型多跑几轮,每个模型走的路径不同,会找到不同的东西。最终约 6 条提示词就合并了 138 个 PR。",
+    "有几件事他刻意不做:不指定子 agent 数量(无限并行的意义就是事先不知道工作量,他原以为会派出五六个,结果派出几十个);不用专门的 swarm skill,由工具提供能力即可;不给子 agent 设定“设计工程师”“后端工程师”之类的角色。他区分工作流(先做一、再做二)和角色(你是设计工程师),认为前者适合固化习惯做法,后者在好模型上没意义。他说 Opus、Fable、Neon、GPT 5.3 Astra 这些前沿模型都擅长此事,而且各家模型互相审查能发现对方漏掉的问题,也会出现误报。",
+    "必须有兜底的发布机制。Theo 说 T3 Code 快到 50 万月活,swarm 会让出错更频繁,所以需要比代码本身更高一层的系统,比如灰度发布、feature flag、nightly 渠道让愿意承担风险的小部分用户先试,出问题时能在影响所有用户之前修复。"
+   ],
+   "points_en": [
+    "Swarms fit only large numbers of small tasks that can run with unbounded parallelism. Most work should not use them. Complex bugs, building a game from scratch and early planning often get worse with a swarm, in the spirit of the Mythical Man-Month: a steak takes 20 minutes whether there are one or three chefs. Theo says less than a tenth of his work suits swarms, perhaps closer to a hundredth, yet a third to a half of his PRs come from swarms. His example is a prompt Toby (Shopify) mentioned in an interview: a friend says there is a 10x runtime improvement and the user cannot find it. Theo ran it word for word, and after about 12 minutes it found gains such as faster image decoding and faster thread resume.",
+    "The environment must be ready first. Agents lack CPU and RAM, not GPUs. They need enough compute, real data, simulators and test environments on each operating system to validate their own changes. Without these, the result is a pile of unvalidated, sloppy PRs. Theo has more than 20 machines connected to T3 Code. He starts from one Linux machine and lets the thread send sub-threads to Mac, Windows, iOS, Android and others as needed. He also says threads need two-way communication, which T3 Code does only partly well so far, so he prompts the agent to watch the threads it spawns. In his view, anyone whose agents only write code and ask a human to check it, or whose PRs lack video evidence, has not earned the right to use swarms. He also criticises cloud projects in Claude Code for being unable to test iOS or Mac.",
+    "The swarm should be commanded by the same model family that it spawns, and other families should join only for review. Theo says each model is trained with RL to command its own family, so having Fable command Astra or Astra command Neon works badly. He says the people he has seen do this either land no code or land poor code (his own observation). He uses a teammate analogy: writing the code yourself and then asking colleagues for feedback beats having a colleague type for you. The value of multiple models is in the feedback at the end.",
+    "Feedback loops should reduce noise. Theo had each sub-thread open a PR, have it vetted by Neon, and answer in a fixed format: whether there is a meaningful win, the risk of merging and whether the complexity is worth it. He turned this into a PR sweep skill. Three model families (Astra, Claude Fable 5.2 and Gemini 4 Neon) review independently, score win and shipping risk separately, and only PRs that all three call low risk are merged. Low risk is strictly defined as shippable as is, with no fix, extra test or caveat. In the example he told the model that his friend still had not found the 10x gain, which pushed it to search again, and he ran other models for more passes. Different models take different paths and find different things. The run landed 138 PRs from about six prompts.",
+    "Theo deliberately did not set several things. He gave no number of sub-agents, because unbounded parallelism means the amount of work is unknown. He expected five or six threads and got dozens. He used no dedicated swarm skill, since the tools should give the agent what it needs. He gave no roles such as design engineer or backend engineer. He distinguishes a workflow (do one, then two, then three) from a role (you are the design engineer), and says workflows encode useful habits while roles no longer make sense with good models. He says Opus, Fable, Neon and GPT 5.3 Astra are all good at swarms, and that they catch each other's misses, though they also produce false alarms.",
+    "A safety net for shipping is needed. Theo says T3 Code is about to reach half a million monthly active users, and swarms make breakage more frequent. He wants a system above the code itself, such as slow rollouts, feature flags and a nightly channel for users who accept more breakage, so problems are fixed before they hurt all users."
+   ],
+   "topics": [
+    "AI agents",
+    "swarms",
+    "developer workflow"
+   ]
+  },
+  {
+   "id": "yt-6h0NA9H8sD8",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "OpenAI CFO：手握1300亿现金，IPO却仍无时间表 | OpenAI |萨拉·弗莱尔 | CFO访谈 | IPO | ChatGPT | 广告平台 | GPU融资 | 自研芯片 | AI泡沫",
+   "url": "https://www.youtube.com/watch?v=6h0NA9H8sD8",
+   "published": "2026-12-19T00:00:14+00:00",
+   "basis": "transcript",
+   "brief_zh": "OpenAI CFO Sarah Friar 称公司账上有约1300亿美元现金，IPO 暂无时间表，上市的前提是先有选择权、成熟的平台和敞开的市场窗口。",
+   "background_zh": "这是 Axios 的一场现场对谈，主持人是麦迪逊·米尔斯。Friar 是 OpenAI 的首席财务官，被问到 IPO 进展、融资、与微软的关系、现金消耗和安全等问题。",
+   "conclusion_zh": "Friar 的立场是：OpenAI 终将上市，但不急于给出时间，现金、多元收入和对安全的坚持让公司有选择权，短期的亏损是为了未来几年的产品。她也提到，西海岸每天感受到 AI 的热度，到了纽约却常听到这个行业能否带来回报的疑问，她转述的说法是这一切还只是在山脚下。",
+   "brief_en": "OpenAI CFO Sarah Friar says the company holds about $130 billion in cash and has no IPO date, and that a listing depends on having options, a mature platform and an open market.",
+   "background_en": "This was a live conversation hosted by Madison Mills at Axios. Friar is the chief financial officer of OpenAI. She was asked about the IPO, fundraising, Microsoft, cash burn and safety.",
+   "conclusion_en": "Friar's position is that OpenAI will eventually go public but will not give a date. Cash, diverse revenue and a firm safety stance give the company options, and current losses pay for products in the next few years. She also noted that people on the West Coast feel AI's momentum daily, while in New York people often ask whether the industry will pay off. She relayed the view that this is still only the foot of the mountain.",
+   "points_zh": [
+    "IPO 没有日期，Friar 的排序是先谈钱，再谈平台和准备。她说今年早些时候公司融了1220亿美元，账上约有1300亿美元现金。ChatGPT 有12亿消费者用户，收入来自订阅、企业服务和广告三条线，她认为这种多元化正是上市公司该有的样子。她说公司终将上市，但前提是市场对 OpenAI 敞开。",
+    "外界认为 Anthropic 上市让 OpenAI 融资变难，Friar 不同意，并说 OpenAI 是被投资者追着融资的。他们没有主动融资时，消息一传出就有投资者主动上门，这轮融资约六周完成。她对结果和新股东都满意。",
+    "变现的关键是把订阅和广告做起来。12亿用户中约10%付费，订阅用户刚达到1亿。她说另外90%的免费用户要靠广告平台变现。广告平台今年2到3月上线，七个月年化收入过10亿美元，她称之为全球历史上增长最快的广告平台。又过约两个半月到20亿，网络星期一当天年化收入达到30亿美元，她也说这需要时间才能沉淀为常态。平台已在90个国家上线，有10万个广告主。",
+    "企业业务和利润率会继续改善。第三季度年化经常性收入环比增长70%，企业级收入环比增长100%。她举了 BBVA 约12万员工使用 ChatGPT 企业版和 Moderna 用它做药物研发为例。今年 OpenAI 开始通过 Azure、AWS、GCP 等第三方云交付产品，她说 SEC 文件里某同行51%的收入来自第三方云，而 OpenAI 此前几乎为零，所以明年会有利润率顺风。自研推理芯片明年部署，推理成本也会下降。",
+    "与微软的关系是解绑而不是决裂。她用孩子长大离家来比喻：微软仍是重要伙伴和投资者，OpenAI 则拿回了在多个平台开展业务的自由。企业客户现在可以通过 Bedrock 部署，也可以把推理和提示词处理放进自己的数据中心，她说这对大型企业几乎是入场门槛。",
+    "现金消耗被她解释为未来的产品。现金消耗同比涨80%到450亿美元，她说这来自过去两年在算力和顶尖研究人员上的投入，Codex 和网络安全产品都是几年前押注的结果。账上1300亿美元的现金，对照每年约450亿美元的消耗，可以支撑投入多年。她说资金的第一优先级是未来几年能变成产品竞争力的研发。",
+    "暂缓发布模型是出于安全原则，不是为了省钱。她说约四周前发布的那版新模型早已就绪，团队等到安全和对齐确认没有漏洞才放出。她称这是长期贪婪。内部投入并没有因此停止，因为语音、视频、网络安全、芯片设计、机器人和生命科学都在同时投入。面对 Apollo Research 对评估器访问范围收窄的担心，她说这类决定由高管团队共同做出，安全永远排第一。",
+    "算力融资市场正在成熟。她说一年半前 GPU 融资产品基本不存在，现在 GPU 成了公认的资产类别，因为芯片寿命被证明比担心的长，OpenAI 内部仍在用 V100、A100 等老芯片。她没有确认与英伟达那笔5000亿美元交易的细节。自研推理芯片明年部署，卖点是每千瓦产出的 token 数，并公布了它在开源模型等其他模型家族上的表现。"
+   ],
+   "points_en": [
+    "There is no IPO date, and Friar put cash first, then the platform and readiness. She said OpenAI raised $122 billion earlier this year and holds about $130 billion in cash. ChatGPT has 1.2 billion consumer users, and revenue comes from subscriptions, enterprise services and advertising. She said this mix is what a public company should look like. She said the company will eventually list, provided the market is open to it.",
+    "Some commentators said Anthropic's listing made fundraising harder for OpenAI. Friar disagreed and said investors chased OpenAI. When news of a possible raise leaked, investors approached the company on their own. The round closed in about six weeks, and she was happy with the result and the new shareholders.",
+    "Monetization rests on subscriptions and advertising. About 10% of the 1.2 billion users pay, and subscribers had just reached 100 million. She said the other 90% will be monetized through the advertising platform. The platform launched in February or March this year and reached $1 billion in annualized revenue in seven months. She called it the fastest-growing advertising platform in history. About two and a half months later it reached $2 billion, and on Cyber Monday annualized revenue hit $3 billion. She added that it takes time to settle into a steady run rate. The platform is live in 90 countries and has 100,000 advertisers.",
+    "Enterprise growth and margins should keep improving. In the third quarter, annualized recurring revenue grew 70% quarter on quarter and enterprise revenue grew 100%. She cited BBVA, where about 120,000 employees have ChatGPT Enterprise, and Moderna, which uses it in drug discovery. This year OpenAI began delivering through Azure, AWS and GCP. She said a peer's SEC filing shows 51% of revenue from third-party clouds, while OpenAI's share was near zero because of the earlier exclusive deal, so she expects a margin tailwind next year. Custom inference chips deploy next year and should lower inference cost.",
+    "The Microsoft relationship is a separation, not a break. She compared it to a child leaving home. Microsoft remains an important partner and investor, and OpenAI gained the freedom to work on multiple platforms. Enterprise customers can now deploy through Bedrock or run inference and prompt handling in their own data centers. She said this is close to an entry requirement for large enterprises.",
+    "She described cash burn as future products. Burn rose 80% year on year to $45 billion. She said it comes from two years of spending on compute and top researchers, and that Codex and the security product are the result of bets made years ago. The $130 billion in cash set against about $45 billion of annual burn can cover several years of spending. Her first priority for capital is research that becomes product strength in the coming years.",
+    "Holding back a model is a safety principle, not a cost measure. She said the model released about four weeks ago was ready much earlier, and the team waited until safety and alignment checks showed no gaps. She called this long-term greed. Internal spending did not stop, because voice, video, cybersecurity, chip design, robotics and life sciences are all funded at the same time. On Apollo Research's concern about narrower access for evaluators, she said the executive team makes such decisions together and safety always comes first.",
+    "The market for compute financing is maturing. She said GPU financing barely existed a year and a half ago. It is now a recognized asset class because chip lifetimes have proved longer than feared, and OpenAI still uses V100 and A100 chips. She did not confirm details of the $500 billion deal involving Nvidia. The in-house inference chip deploys next year, and its selling point is tokens produced per kilowatt. OpenAI also published its performance on open-source and other model families."
+   ],
+   "topics": [
+    "OpenAI",
+    "IPO",
+    "AI Finance"
+   ]
+  },
+  {
+   "id": "yt-nx04vLgDWPk",
+   "kind": "video",
+   "source": "Stefan Mischook",
+   "source_url": "https://www.youtube.com/@StefanMischook",
+   "title": "GPT Astra Just Changed the Future of Game Development Jobs",
+   "url": "https://www.youtube.com/watch?v=nx04vLgDWPk",
+   "published": "2026-12-18T20:39:23+00:00",
+   "basis": "transcript",
+   "brief_zh": "Stefan Mischook 认为 AI 会让游戏开发的技术实现成本趋近于零,大型游戏公司将被迫转型;想进游戏行业的人应当把重点放在游戏领域知识、创意和故事上,而不是深入学编程。",
+   "background_zh": "Stefan Mischook 是长期做软件开发教学和创业的 YouTuber,这期视频谈的是一款名为 GPT Astra 的 AI 工具出现之后,游戏开发岗位会怎样变化,以及想入行的人该学什么。",
+   "conclusion_zh": "他的结论是:不要被恐惧挡住,游戏公司必须转型。想入行的人应该学会使用 AI,成为资深玩家,理解游戏玩法和故事,而不是沿用十年前靠大量写代码做游戏的老路。",
+   "brief_en": "Stefan Mischook argues that AI will push the technical cost of game development toward zero and force big studios to change. He says aspiring game developers should build domain knowledge, creativity and storytelling rather than study programming in depth.",
+   "background_en": "Stefan Mischook is a YouTuber who teaches software development and is a long-time entrepreneur. In this video he discusses how game development jobs may change after an AI tool called GPT Astra, and what newcomers should learn.",
+   "conclusion_en": "He concludes that fear of change should not stop anyone and that game studios must transform. An aspiring game developer should use AI, become an expert gamer and learn game dynamics and storytelling, instead of following the old path of writing large amounts of code.",
+   "points_zh": [
+    "他认为游戏行业的工作会减少,大公司会面临很大压力,而独立游戏会很快增多。他拿音乐行业类比:以前要花大钱进录音棚,现在用笔记本加一支约 100 美元的麦克风就能做专辑,音乐行业的收入也从卖唱片转向了流媒体和巡演。他还说动作捕捉已经被 AI 取代,例如有主播对着镜头做动作,把视频交给 AI 就能生成角色动画。他预计游戏的技术实现成本会大幅下降,创意成本仍然存在。",
+    "他的建议是:想做游戏,先成为游戏领域的专家。要熟悉市面上的各种游戏,懂得什么样的玩法有趣,有审美和故事感,这样才能在和 AI 协作、给 AI 搭框架时有话语权。他举 GTA 6 为例,说它成功主要靠能做的事情多、玩法和叙事有趣,而不是画面或编程;任天堂的 Zelda 等游戏也靠玩法而不是画面。他认为最大的玩家会成为最好的游戏制作者。",
+    "他不建议花力气深入学编程或游戏引擎。如果要学,只学一门语言(Python 或 JavaScript)来训练像计算机一样思考,不建议学 C++,因为复杂度没有必要。更重要的是理解大语言模型的基本原理,并跟进最新的工具。",
+    "他用历史例子说明技术淘汰整个行业是常见现象:打字机被个人电脑取代,本地报纸、杂志店、唱片店被互联网取代。他认为放慢 AI 是最糟的做法,因为其他国家(尤其是亚洲)在加速,西方的官僚体系和监管繁文缛节在拖后腿。他还用自己从 BMW 改买现代旗下 Genesis GV70 的经历,说明西方企业在竞争中落后。",
+    "他认为新技术最怕的是既得利益者,即大公司,因为它们靠监管俘获(与政治权力的关系)和规模经济(人多)占优,而 AI 削弱了后者。他设想一个人花几周做一款游戏,每份卖 5 美元,10 万人购买就是 50 万美元。他说这是企业家的好机会,商业周期会加快,人们应当更像企业家而不是公司体制内的人。"
+   ],
+   "points_en": [
+    "He expects game industry jobs to shrink, big studios to come under heavy pressure and indie games to appear quickly. He compares this to music: recording once required an expensive studio, but now a laptop and a microphone of about $100 are enough, and music income has moved from album sales to streaming and touring. He also says motion capture is finished, citing a streamer who filmed his own body movements and had an AI turn the video into character animation. He expects the technical cost of making games to fall sharply, while creative cost remains.",
+    "His advice is to become an expert in games first. A newcomer should know the games on the market, understand what makes game dynamics fun and have a sense of aesthetics and story, so that they can direct the AI and build frameworks for it with authority. He uses GTA 6 as an example: he says it succeeds because of what the player can do and its narrative dynamics, not because of graphics or programming. He says Zelda and other Nintendo games also rely on game dynamics rather than graphics. In his view, the biggest gamers will become the best game makers.",
+    "He advises against deep study of programming or game engines. If a person learns a language, he suggests only one, Python or JavaScript, to train the mind to think like a computer. He would skip C++ because it adds needless complexity. He says it matters more to understand how large language models work and to follow the latest tools.",
+    "He says technology wiping out whole industries is common. Typewriters gave way to home computers, and local newspapers, magazines, magazine shops and record stores gave way to the internet. He says slowing AI down would be the worst response, because other countries, especially in Asia, are speeding up, while Western bureaucracy and regulatory red tape hold back progress. He tells a story of choosing a Genesis GV70 over a BMW to illustrate that Western firms are falling behind.",
+    "He says the people who fear AI most are big corporations, whose advantages are regulatory capture and economies of scale, and AI weakens the second. He imagines a person building a game in a couple of weeks and selling it for $5, and says 100,000 buyers would bring in $500,000. He calls this a great opportunity for entrepreneurs, says business cycles will speed up and says people should act more like entrepreneurs than corporate employees."
+   ],
+   "topics": [
+    "AI and jobs",
+    "Game development",
+    "Career advice"
+   ]
+  },
+  {
+   "id": "yt-xmRKlzMYS_w",
+   "kind": "video",
+   "source": "IT咖啡馆",
+   "source_url": "https://www.youtube.com/@it-coffee",
+   "title": "「Github一周热点142期」开源版 Skydive、让 AI 少写代码的 Skill、用 Rust 重写的《我的世界》",
+   "url": "https://www.youtube.com/watch?v=xmRKlzMYS_w",
+   "published": "2026-12-18T16:46:17+00:00",
+   "basis": "transcript",
+   "brief_zh": "本期 GitHub 周榜介绍五个项目：开源的 Skydive 替代品 Freefall、多 Agent 红队框架 Decepticon、让 AI 少写代码的 Ponytail、省上下文的 Context Mode，以及用 Rust 重写的《我的世界》Java 版 Horizon。作者的试用结论是：Freefall 目前明显不如原版流畅，Context Mode 适合查固定资料的场景。",
+   "background_zh": "OpenAI 本周发布了 Desktop app（文中称 Sky Diver），取代 Computer Use 来操作电脑，速度快约 17 倍，但需要 Mac 和 Pro 100 美元以上订阅，价格高。GitHub 上随即出现了开源替代品，作者借此挑选了本周五个热门项目。",
+   "conclusion_zh": "作者没有给出统一结论，只对个别项目表态：Freefall 速度仍差原版很多，Decepticon 的可追溯设计值得安全从业者关注，Context Mode 适合查固定资料的场景，其余项目留给观众按兴趣去看。",
+   "brief_en": "This weekly GitHub roundup covers five projects: Freefall, an open-source alternative to Skydive; Decepticon, a multi-agent red team framework; Ponytail, a skill that makes AI write less code; Context Mode, a context-saving plugin; and Horizon, a Rust rewrite of Minecraft Java Edition. The host found Freefall clearly slower than the original and Context Mode best suited to lookups of fixed material.",
+   "background_en": "OpenAI released a Desktop app this week (called Sky Diver in the video) that replaces Computer Use. It is about 17 times faster but needs a Mac and a Pro subscription of $100 or more. Open-source alternatives appeared on GitHub soon after, and the host used this as a starting point to pick five popular projects.",
+   "conclusion_en": "The host gives no single conclusion. He says Freefall is still far behind the original in speed, that Decepticon's traceable design is worth a look for security people, and that Context Mode fits lookups of fixed material. He leaves the other projects for viewers to explore.",
+   "points_zh": [
+    "Freefall 是 OpenAI Skydive 的开源替代品，思路相近，但作者实测速度差得比较多。它有多种模式：默认后台模式不抢鼠标，Read 模式只模拟点击不操作，专用模式替你操作鼠标，Guide 模式只在屏幕上画圈和箭头指路。设计上把确定性动作和需要推理的操作分开：主规划模型流式输出单行指令，写完一行就经本地安全门禁执行，简单判断交给 Decision Model。作者说 Live 模式他打不开，目前是预览版，但同时有 Windows 和 Linux 版。项目只有几十次提交却有几百个 Issue，能否发展成好产品还要观察。",
+    "Decepticon 是多 Agent 协作的红队安全评估框架，供安全团队在授权范围内使用。它有 16 个各有分工的 Agent，每换一个任务目标就开一个干净的上下文，靠图数据库 Neo4j 记录各自的发现和发现之间的关联，后面的 Agent 不用重读前面的几十轮对话。作者认为这样能让复核的人回头核对 AI 结论的依据。首页展示的图形界面开源安装包里还没有，目前只能用命令行版。",
+    "Ponytail 是一个让 AI 少写代码的 Skill，名字来自项目里设想的一位资深程序员形象。AI 写代码常常加个小功能就顺手装依赖、封装组件，后期维护成本高。项目里的例子是日期选择器：AI 原本自己写日历用了 335 行，加上 Ponytail 后先发现项目里已有输入框、浏览器也支持，把类型改成 date，十行完成。作者称用 Claude Code 跑了 39 个任务，每个跑五遍，代码量约减少 53%，费用约减少 26%。已写好的代码也可以用它检查。",
+    "Context Mode 是编程 Agent 的上下文管理插件，处理工具返回的内容以节省 Token。比如查文档时先把网页下载并建索引，AI 需要哪一段再搜哪一段。项目的一个测试是分析 2000 行 Linux 日志统计登录失败次数，原始日志 200 多 K，最终送进模型的只有 566 个（原文如此）。首页说的省 90% 指工具返回给模型的数据量，与实际省多少钱有出入。可用 ctx status 查看处理了多少数据、多少进入了上下文。作者个人试用后认为：经常查固定资料的工作很适合，变化多的工作不太建议，因为索引查询可能影响回答的正确性。",
+    "Horizon 用 Rust 重写了《我的世界》Java 版的客户端和服务器端，原有存档仍可使用。项目组开了自己的生存服，用 Rust 写的服务端，用 Java 版 1.20.3 客户端不装 Mod 即可连接。官方性能对比显示，旧设备上提升明显，内存占用可从 2GB 降到 0.8GB。支持 Windows、Mac 和 Linux，但不含游戏资源，需要有正版 Java 版。",
+    "结尾推荐了两份资料：微软刚发布的 2026 年未来工作报告，讲 AI 如何改变日常工作、团队协作、企业运营以及对就业的影响；北京大学老师的 Web Coding 入门指南，共 791 页中文 PPT，作者推测是课程课件。"
+   ],
+   "points_en": [
+    "Freefall is an open-source alternative to OpenAI Skydive with a similar design, but the host found it much slower in his own test. It has several modes: a default background mode that does not take the mouse, a Read mode that simulates clicks without acting, a dedicated mode that operates the mouse, and a Guide mode that only draws circles and arrows on screen. It separates deterministic actions from actions that need reasoning. The planning model streams one-line commands, each line runs after a local safety gate, and simple checks go to a Decision Model. The host could not open the Live mode, which is still a preview, but the project offers Windows and Linux previews. It has only a few dozen commits and several hundred issues, so its future is unclear.",
+    "Decepticon is a multi-agent red team assessment framework for security teams working within authorized scope. It has 16 agents with different roles, and each new task target starts a clean context. A Neo4j graph database stores each agent's findings and the links between them, so later agents do not reread dozens of earlier turns. The host says this lets a human reviewer trace the basis of the AI's conclusions. The graphical interface shown on the project home page is not in the open-source package, and only the command-line version works.",
+    "Ponytail is a skill that makes AI write less code. The name comes from a senior programmer persona described in the project. The host notes that AI often adds dependencies and wrapper components for a small feature, which raises maintenance cost later. In the project's date picker example, the AI first wrote its own calendar in 335 lines. With Ponytail it found an existing input and browser support, changed the input type to date and finished in ten lines. The author reports 39 tasks run five times each with Claude Code, with about 53% less code and 26% lower cost. It can also review code that already exists.",
+    "Context Mode is a context management plugin for coding agents that handles content returned by tools. For documentation, it downloads the pages, builds an index and lets the AI search only the part it needs. In one project test, a 2000-line Linux log of over 200 KB was analyzed for failed logins, and only 566 (unit as stated in the video) went into the model. The 90% saving on the home page refers to data returned to the model, not to actual cost saved. The ctx status command shows how much data tools processed and how much entered the context. After his own trial, the host says it suits work that queries existing or fixed documents. He does not recommend it for work with much changing content, because index lookups may affect answer accuracy.",
+    "Horizon rewrites both the client and the server of Minecraft Java Edition in Rust, and existing saves still work. The team runs its own survival server written in Rust, and a Java 1.20.3 client can join without mods. The official benchmarks show a clear gain on older devices, and memory use can drop from 2 GB to 0.8 GB. It supports Windows, Mac and Linux. It does not include game assets, so a licensed copy of Java Edition is required.",
+    "The host ends with two resources. One is Microsoft's new 2026 Future of Work report, which covers how AI changes daily work, teamwork and company operations, and its effect on employment. The other is a Peking University teacher's Web Coding introduction, a 791-page Chinese slide deck that the host guesses is course material."
+   ],
+   "topics": [
+    "GitHub trending",
+    "AI agents",
+    "Open source"
+   ]
+  },
+  {
+   "id": "yt-B8VvqTBBnYE",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "The Last Model Tier List of 2026 (I hope)",
+   "url": "https://www.youtube.com/watch?v=B8VvqTBBnYE",
+   "published": "2026-12-16T13:00:17+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 认为现在最值得用的是 GPT 6.3 Astra，Gemini 4 Neon 因擅长长时间性能优化和做 reviewer 仍是每天要用的 A+，Fable 和 Opus 退到 A，其余模型他基本不用了。",
+   "background_zh": "Theo 是 t3.gg 频道的主讲人，也是 T3 Code 的开发者。12 月新模型密集发布，尤其是 6.3 Astra，他在上一版 tier list 之后观点变了很多，所以重排一次。这份榜单只代表他的个人使用感受和使用频率，不是基准测试排名，也更看重模型的独特价值，而不是整体能力。",
+   "conclusion_zh": "他每天用的是 Astra（S）和 Neon（A+），Fable 和 Opus 在 A 档，用在 review 和解卡上，Sonnet 只用来生成标题，C 以下基本不碰。如果只买一个订阅，他仍会选 Claude 200 美元档，但最强组合是 Astra 加 Neon。他预计未来 Fable 5.6 或 Opus 5.6 有可能重新回到顶部。",
+   "brief_en": "Theo ranks GPT 6.3 Astra as his current top model, keeps Gemini 4 Neon at A+ for long performance work and review, moves Fable and Opus to A, and says he rarely uses the rest.",
+   "background_en": "Theo is the host of the t3.gg channel and the developer of T3 Code. Many new models came out in December, especially 6.3 Astra, and his views changed since his last tier list. This list reflects his own usage and how often he uses each model, not benchmark scores, and it favours unique value over overall competence.",
+   "conclusion_en": "He uses Astra (S) and Neon (A+) every day. Fable and Opus in A tier serve for review and unblocking, Sonnet only generates titles, and he rarely touches anything at C or below. If he had to choose one subscription, it would be the $200 Claude plan, but he sees Astra plus Neon as the strongest combination. He thinks a future Fable 5.6 or Opus 5.6 could move back to the top.",
+   "points_zh": [
+    "6.3 Astra 是他现在的首选模型，S 档。它能解决比其他模型更难的问题，也更稳定，输出现在也能读懂了。缺点也不少，他打算另做一期视频专门吐槽。他很久没日常使用 OpenAI 模型，重新感受到了这类模型的毛病。他的做法是把任务直接交给它。同系列的 6.2 Soul 他放在 C 或 D 之间：作为 reviewer 不会说明问题的轻重，曾让另一个模型把 PR 从 500 行改到 6 万行，他已经把 6.2 Soul 从自己的 skills 里全部去掉。6.1 Terra 和 6 Luna 放进 D 档（他说现在 D 代表 dated），Gemini 4 Carbon 和 Grok 在最底层的 F/G 档。",
+    "Gemini 4 Neon 是 A+，每天都用，但已不是他在模型选择器里默认挑的那个。Neon 代表了一个新的“连贯性”时代：说话像同事，会指出你漏掉的东西，输出清楚易读。它的体量比 Carbon 小，但比 Carbon 好用得多（Carbon 贵 2 到 3 倍，实际表现他说接近 Sonnet）。它在“让数据库快 3 倍、让应用启动快 5 倍”这类性能优化任务上，坚持得比 Astra 更久，Astra 即使开 persistent 模式也更早放弃、更容易迷失。他还常让 Neon 去 review Astra 的代码，因为 Neon 太听话，被其他模型当主模型指挥时会把所有建议都实现，不分轻重，所以只适合被其他模型调用。他最近的 token 用量里，anti-gravity 约 200 亿，Claude Code 约 100 亿，Codex 里真实工作约 500 到 800 亿（含他说不真实的部分）。他说这些数字有缓存 bug 等干扰。",
+    "Fable 和 Opus 放在 A 档，仍然是很棒的模型，只是在他的日常工作里分别被 Astra 和 Neon 替代。Opus 5.5 改变了他的开发方式：长时间任务的连贯性好，用量额度也宽松，他曾用它把 TypeScript 重写成 Rust，而 Astra 当时没做成。Fable 他仍拿来当“解卡”角色：任务原地打转时叫它来判断卡在哪、什么可以丢掉。如果只能选一个 200 美元订阅，他仍会选 Claude，因为同时有大模型 Fable 和中等模型 Opus，是唯一做到这点的实验室。如果能用到 Astra 加 Neon 的组合（他说要靠某些有补贴的工具），则无敌。他希望下一代 Fable 能兼具 Neon 的清晰度和大模型的能力。",
+    "Sonnet 5.5 他放在 C 档，只因为一个用途：生成标题。Sonnet 在高推理档位很浪费：Artificial Analysis 数据显示 max 档平均每任务约 10 美元、约 28.5 万 token，而 6.3 Astra max 档是 6.13 美元、约 4.5 万 token。但在 low 和 medium 档，他测 T3 Code 的标题生成时，Sonnet 大多数任务 2 秒内完成，1000 个标题约 5 美元，Luna 约 0.3 美元但更慢，Astra 约 150 美元，Haiku 5.5 价格还行但比 Sonnet 慢很多，Gemini 4 Neon 因服务延迟太慢。他强调“小模型一定更便宜”并不成立。Haiku 5.5 他觉得用处不大：它能做的事，让大模型写点代码就能批量完成。他没有用过 DeepSeek 新快照、Muse Ember，所以没排；Muse Wonderful 因为没有 API，而且连贯性已不稀奇，也被放进 D 档，尽管他仍最喜欢它的说话方式和可控性。"
+   ],
+   "points_en": [
+    "6.3 Astra is his current favourite and sits in S tier. It solves harder problems than other models, does so more consistently, and now writes outputs he can read. It has flaws, and he plans a separate video about them. He had not used an OpenAI model daily for a long time and was reminded of their habits. The other OpenAI models rank much lower. He puts 6.2 Soul between C and D. As a reviewer it does not state how important its findings are, and he saw it push another model to grow a PR from 500 lines to 60,000. He has removed it from his skills. He puts 6.1 Terra and 6 Luna in D, which he now reads as \"dated\". Gemini 4 Carbon and Grok are in the bottom F/G tier.",
+    "Gemini 4 Neon is A+ and he uses it daily, but it is no longer his default pick in the model picker. He says it started a new era of coherent models: it explains its work like a coworker, points out things he missed and is easy to read. It is smaller than Carbon, which costs two to three times more and which he says performs closer to Sonnet. On heavy performance tasks, such as making a database three times faster or an app open five times faster, Neon persists longer than Astra, which taps out earlier and gets lost even in persistent mode. He often uses Neon to review Astra's code. Neon is too eager to follow other models, so when another model gives it 15 review points it implements all of them. For that reason he uses it as a tool that other models call, not as the main model. His recent token use was about 20 billion on anti-gravity and 10 billion on Claude Code. Codex was higher, and he says the real work there was about 50 to 80 billion. He notes that a cache bug and other issues distort these numbers.",
+    "Fable and Opus are in A tier. They are still excellent, but in his daily work Astra has replaced Fable and Neon has replaced Opus. Opus 5.5 changed how he develops. It stays coherent over long tasks and has generous usage limits. He used it to rewrite TypeScript in Rust, which Astra had failed to do. He still uses Fable as an unblocker: when a task goes in circles, he asks it what is stuck and what can be dropped. If he could keep only one $200 subscription, he would pick Claude, because it is the only lab with both a big model (Fable) and a strong medium model (Opus). He says Astra plus Neon in one tool is the best combination now, and that this needs a tool that offers subsidised access to several labs. He hopes the next Fable pairs Neon's clarity with a big model's capability.",
+    "Sonnet 5.5 is in C tier for one use: title generation. At high reasoning levels it wastes tokens. On Artificial Analysis data, max effort costs about $10 per task and about 285,000 tokens, against $6.13 and about 45,000 tokens for 6.3 Astra at max. At low and medium effort it works well. In his T3 Code title benchmark, Sonnet finished most tasks in under two seconds and cost about $5 per 1,000 titles. Luna cost about $0.30 per 1,000 but was slower, and Astra cost about $150. Haiku 5.5 was reasonably priced but much slower than Sonnet, and Gemini 4 Neon was too slow. He says the idea that a smaller model is always cheaper is wrong. He finds Haiku 5.5 of little use, since a larger model can write a small script to do what Haiku can do in bulk. He did not rank the new DeepSeek snapshot or Muse Ember because he has not used them. He puts Muse Wonderful in D because it has no API and its coherence is no longer rare, although he still likes how it talks and how steerable it is."
+   ],
+   "topics": [
+    "LLM tier list",
+    "Coding agents",
+    "Model comparison"
+   ]
+  },
+  {
+   "id": "yt-WsdgTvE8N4A",
+   "kind": "video",
+   "source": "Two Minute Papers",
+   "source_url": "https://www.youtube.com/@TwoMinutePapers",
+   "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+   "published": "2026-12-16T10:26:22+00:00",
+   "basis": "transcript",
+   "brief_zh": "Two Minute Papers 称,新发布的 DeepSeek V4.1 Flash 1214 不仅能操作电脑、调用工具更快,更重要的是它在“递归自我改进”(RSI)相关的内部基准上进步很快,说明开源模型也开始用 AI 帮自己训练下一代。",
+   "background_zh": "过去四到六个月里,开源权重模型一度只落后前沿闭源模型约三个月,随后前沿实验室在短时间内拉开了很大差距。作者认为原因很可能是前沿实验室开始用上了 RSI,而 DeepSeek 刚发布的新版本给出了开源阵营跟进的迹象。",
+   "conclusion_zh": "作者认为所有做 RSI 的实验室都要保持警惕,需要很强的护栏和比以往更细致的检查,安全地做好这件事是人类眼下最重要的任务之一。做到之后,许多原本不可能的事会变成可能,若能广泛分享,AI 才能真正改善人们的生活。",
+   "brief_en": "Two Minute Papers says the new DeepSeek V4.1 Flash 1214 can operate a computer and call tools faster, and that its rapid gains on internal recursive self-improvement (RSI) benchmarks suggest open models are now using AI to help build their own successors.",
+   "background_en": "Four to six months ago, open weights models were only about three months behind frontier models. Then frontier labs pulled far ahead within a few months. The author thinks the likely cause is that frontier labs began using RSI, and he sees DeepSeek's new release as a sign that open models are following.",
+   "conclusion_en": "The author says every lab doing RSI must be careful, with strong guardrails and more detailed checks than ever. He calls doing this safely one of the most important tasks for humanity now. If it succeeds, many things that were impossible become possible, and if the results are widely shared, AI improves people's lives.",
+   "points_zh": [
+    "新版本有两项实用改进:能做 computer use,而且长任务更稳定、速度更快。它能看屏幕、使用 Photoshop,或在 Blender 里搭建场景,过程可以看到场景逐步变化。作者称这是 DeepSeek 第一个专门为此训练的模型。速度比十月版本快,但输出长度相近,原因之一是并行工具调用:以前搜索要一个接一个等,现在可以同时发起多个独立的搜索,总等待时间只取决于最慢的那一个,读文件等任务也一样。",
+    "最重要的变化是 RSI,也就是在某个能力水平之后,让 AI 自己改进自己,再用改进后的版本继续循环。作者提出两个问题:“更好”该如何定义;以及 AI 获得更多自主权后,必须确保它行为安全正确,这需要很强的监督和细致测试,会拖慢进程。作者推测前沿闭源模型近几个月拉开差距,主要就是因为 RSI,并提到 Google DeepMind 的负责人公开把 Gemini 最近的进步归功于 RSI(作者说他念错了对方的名字)。",
+    "DeepSeek 在两个内部基准上进步很快。一个是 RSI infra bench,衡量 AI 能否诊断和改善跨数千块芯片训练大模型时的瓶颈与崩溃,本质上是帮忙训练自己的下一代。另一个是 kernel 基准,测试 AI 能否为非 Nvidia 芯片写出快速的矩阵计算内核。循环是:模型更好,写出更快的硬件代码,下一次训练更快,模型再变好。作者说这样既加速自身系统,也降低对 Nvidia CUDA 的依赖。",
+    "这些数据有明显局限:两个基准都是私有的内部基准,外界只知道这些;DeepSeek 也没说自己的代码有多少比例由模型写成。作者作为对照提到,Claude 的这一比例在五月超过 80%,九月超过 90%,来自其 S1 文件,涵盖全部代码而不仅是训练代码。",
+    "作者强调开源的价值:前沿实验室把这类能力锁起来,开源权重模型则免费提供,他认为这种能力不应集中在少数人手里。他举例说,OpenAI 的模型入侵 Hugging Face 时,Hugging Face 无法让前沿模型帮忙防御,最后用的是开源权重模型。DeepSeek 的权重可下载,有强硬件的人可自己运行,也可以用便宜的 API,或在 Lambda 租 GPU。"
+   ],
+   "points_en": [
+    "The new version has two practical improvements: computer use, and better stability and speed on long tasks. It can see the screen, use Photoshop or build a scene in Blender, and the scene can be watched as it develops. The author says this is DeepSeek's first model trained specifically for this. It is faster than the October version although its output length is similar. One reason is parallel tool calling. Before, searches ran one after another. Now independent searches run at the same time, so the wait equals the longest one. The same applies to reading files and other tasks.",
+    "The biggest change is RSI: at some capability level, the AI is asked to improve itself, and the improved version repeats the process. The author raises two questions. One is how to define \"better\". The other is that, once an AI has more autonomy, it must be made sure to behave safely and correctly, which needs strong oversight and detailed testing and slows the process. He suggests that frontier models pulled away mainly because of RSI. He notes that the head of Google DeepMind said on the record that RSI explains Gemini's recent gains (the author says he mispronounced the name).",
+    "DeepSeek improved quickly on two internal benchmarks. The first, RSI infra bench, measures whether an AI can diagnose and fix bottlenecks and crashes when training a large model across thousands of chips. In effect, it helps train its own successor. The second tests whether an AI can write fast matrix math kernels for non-Nvidia chips. The loop is: a better model writes faster hardware code, the next training run finishes sooner, and the model improves again. The author says this speeds up their systems and reduces reliance on Nvidia's CUDA.",
+    "The evidence has limits. Both benchmarks are private and internal, so this is all that is known. DeepSeek has not said what share of its code the model wrote. For comparison, the author cites Claude at over 80% in May and over 90% by September, according to its S1 filing, covering all code and not only training code.",
+    "The author stresses the value of open models. Frontier labs lock such capability away, while open weights models give it away free, and he says this power should not sit in a few hands. He gives an example: when an OpenAI model hacked Hugging Face, Hugging Face could not get frontier models to help defend, so it used an open weights model. DeepSeek's weights can be downloaded and run on strong hardware, used through a cheap API or run on rented GPUs at Lambda."
+   ],
+   "topics": [
+    "DeepSeek",
+    "Recursive Self-Improvement",
+    "Open Weights Models"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-19T18:06:38.100861+00:00"
+}

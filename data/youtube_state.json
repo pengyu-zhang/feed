@@ -1,40 +1,6 @@
 {
- "last_run": "2026-12-18T18:23:13.560522+00:00",
- "waiting": {
-  "B8VvqTBBnYE": {
-   "video_id": "B8VvqTBBnYE",
-   "title": "The Last Model Tier List of 2026 (I hope)",
-   "url": "https://www.youtube.com/watch?v=B8VvqTBBnYE",
-   "published": "2026-12-16T13:00:17+00:00",
-   "description": "It's December so it's time for another round of \"which model should you actually be using today\" so lets get into it, cause Astra 6.3 shook things up a bunch.\n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3  for the awesome edit 🙏\n\n#ai #programming #coding #tierlist",
-   "channel": "Theo - t3.gg",
-   "channel_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
-   "short": false,
-   "tries": 0
-  },
-  "WsdgTvE8N4A": {
-   "video_id": "WsdgTvE8N4A",
-   "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
-   "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-   "published": "2026-12-16T10:26:22+00:00",
-   "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav338876/status/2132498350578581585\n https://x.com/Super_Nius/status/2132460434422960298/video/1\n https://x.com/RezAIT00/status/2132462759807795390/video/1\n https://x.com/RezAIT00/status/2132468432788468024\n https://x.com/likka_ailive/status/2132467715428254043  \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-   "channel": "Two Minute Papers",
-   "channel_url": "https://www.youtube.com/@TwoMinutePapers",
-   "short": false,
-   "tries": 0
-  },
-  "xmRKlzMYS_w": {
-   "video_id": "xmRKlzMYS_w",
-   "title": "「Github一周热点142期」开源版 Skydive、让 AI 少写代码的 Skill、用 Rust 重写的《我的世界》",
-   "url": "https://www.youtube.com/watch?v=xmRKlzMYS_w",
-   "published": "2026-12-18T16:46:17+00:00",
-   "description": "1、项目名称：Freefall – OpenAI Skydive 的开源替代品\nGitHub 链接：https://github.com/walidboulanouar/freefall\n2、项目名称：Decepticon – 多 Agent 协作的红队安全评估框架\nGitHub 链接：https://github.com/BitterSecurity/Decepticon\n3、项目名称：Ponytail – 让 AI 少写代码的 Skill\nGitHub 链接：https://github.com/DietrichGebert/ponytail\n4、项目名称：Context Mode – 编程 Agent 的上下文管理插件\nGitHub 链接：https://github.com/mksglu/context-mode\n5、项目名称：Horizon – 用 Rust 重写的《我的世界》Java 版\nGitHub 链接：https://github.com/horizon-rust/horizon",
-   "channel": "IT咖啡馆",
-   "channel_url": "https://www.youtube.com/@it-coffee",
-   "short": false,
-   "tries": 1
-  }
- },
+ "last_run": "2026-12-19T17:54:07.134972+00:00",
+ "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
   "jP9yjEDlc4k": "2026-11-24",
@@ -196,17 +162,25 @@
   "gjAbZBiRIKk": "2026-12-18",
   "I0wufgGa6VI": "2026-12-18",
   "7GZkLqD6qJg": "2026-12-18",
-  "xlxmzmS5I-0": "2026-12-18"
+  "xlxmzmS5I-0": "2026-12-18",
+  "B8VvqTBBnYE": "2026-12-19",
+  "WsdgTvE8N4A": "2026-12-19",
+  "xmRKlzMYS_w": "2026-12-19",
+  "qX4z43OEmKw": "2026-12-19",
+  "6h0NA9H8sD8": "2026-12-19",
+  "nx04vLgDWPk": "2026-12-19",
+  "XR8DKGE-fMM": "2026-12-19",
+  "3UslKBr0vdA": "2026-12-19",
+  "Ucpm6iBgqHI": "2026-12-19"
  },
  "taken": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "channels": {
    "Best Partners TV": 2,
-   "TLDR News EU": 1,
-   "Fireship": 1,
-   "AI Explained": 1,
-   "IT咖啡馆": 1,
-   "凱文大叔AI程式設計教室": 1
+   "Stefan Mischook": 1,
+   "Theo - t3.gg": 1,
+   "氪學家": 1,
+   "Latent Space": 1
   }
  }
 }
