@@ -1,0 +1,536 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "a7f8aabe3307",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Fermat’s Latest Theorem",
+   "url": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
+   "published": "2026-12-19T16:52:15+00:00",
+   "basis": "short",
+   "brief_zh": "新论文证明了费马 1641 年提出的问题：对任意正整数 k，都能找到恰好有 k 种多边形数表示方式的数，答案是 2 的 2k 次方。",
+   "background_zh": "费马最著名的是约 1637 年提出、1995 年前后由 Wiles 证明的“最后定理”，但他在 1641 年还提出过另一个问题：给定正整数 k，求一个恰好在 k 种方式下都是多边形数的数 N。作者借今天刚发布的一篇论文提起这件事。",
+   "conclusion_zh": "作者的落点是：费马的“最后定理”并不是他最后提出的问题，1641 年的这个问题如今有了答案。",
+   "brief_en": "A new paper proves the answer to Fermat's 1641 problem of finding a number that is polygonal in exactly k ways, and the answer is 2 to the power 2k.",
+   "background_en": "Fermat's Last Theorem dates from about 1637 and Andrew Wiles proved it around 1995. Fermat also posed another problem in 1641: for any positive integer k, find a number N that is polygonal in exactly k ways. The author writes after a paper on this appeared that morning.",
+   "conclusion_en": "The author's point is that Fermat's Last Theorem was not his last problem, and his 1641 question now has an answer.",
+   "points_zh": [
+    "费马 1641 年的问题要求找出恰好以 k 种方式成为多边形数的 N。多边形数指把这么多个点排成正多边形；三角形数和正方形数最常见，五边形数不太常见。第 s 阶的第 n 个多边形数是 ((s − 2)n² − (s − 4)n) / 2，s = 3 时化为 n(n + 1)/2（三角形数），s = 4 时化为 n²（平方数）。",
+    "作者说，今天早上出了一篇新论文，证明这个问题的答案是 22k。原文的上标在抓取时丢失，按文意应是 2^(2k)。文中没有给出论文的作者、方法或证明细节。"
+   ],
+   "points_en": [
+    "Fermat's 1641 problem asks for a number N that is polygonal in exactly k ways. A number is polygonal if that many dots can form a regular polygon. Triangular and square numbers are well known, and pentagonal numbers are less familiar. The n-th polygonal number of order s is ((s − 2)n² − (s − 4)n) / 2. For s = 3 it reduces to n(n + 1)/2 and for s = 4 it reduces to n².",
+    "The author says a paper posted that morning proves the answer is 22k. The superscript is lost in the source text, so this most likely means 2^(2k). The post gives no details about the paper's authors or method."
+   ],
+   "topics": [
+    "number theory",
+    "Fermat",
+    "polygonal numbers"
+   ]
+  },
+  {
+   "id": "a85008435eff",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Connecting statistics and complex analysis",
+   "url": "https://www.johndcook.com/blog/2026/12/19/r-variance/",
+   "published": "2026-12-19T15:48:25+00:00",
+   "basis": "full",
+   "brief_zh": "Teng Zhang 的新论文证明了 Borcea 的 r-方差猜想：多项式每个零点到某个临界点的距离，都不超过该多项式的 r-方差，而这个概念把均值、中位数等基础统计量和复分析联系了起来。",
+   "background_zh": "Teng Zhang 刚在 Hexagon 上发了一篇论文，把基础统计学和复分析的新结果连在一起。作者在这篇文章里介绍了其中的定义和主要结论。",
+   "conclusion_zh": "作者的落点是：Zhang 只需证明 r = 1 的情形，整个猜想就成立，因为 r-方差关于 r 单调不减。",
+   "brief_en": "Teng Zhang's new paper proves Borcea's r-variance conjecture, which says every zero of a polynomial lies within its r-variance of some critical point, and it links basic statistics to complex analysis.",
+   "background_en": "Teng Zhang has posted a paper on Hexagon that connects basic statistics with new results in complex analysis. The author describes its definitions and main result.",
+   "conclusion_en": "The author ends with the point that proving the case r = 1 is enough for the whole conjecture, since σr(p) is non-decreasing in r.",
+   "points_zh": [
+    "论文先给多项式 p（次数 n ≥ 2）定义 r-方差 σr：对 0 < r < ∞ 取一个下确界，r = ∞ 时另有定义，其中用到 p 的所有零点（计重数）。原文的公式没有显示出来。若零点是实数且在实数范围内取下确界，σr 就是零点向量 (z1, …, zn) 到常数向量 (c, …, c) 的最小 r-范数距离。",
+    "在实数情形下，r 取不同的值对应熟悉的统计量。r = 2 时，最优的 c 是均值，2-方差与标准差成正比。r = 1 时，c 是中位数（严格说中位数是 1-范数的一个最小值点，不一定唯一），1-方差是围绕中位数的平均绝对偏差。r = ∞ 时，c 是中程数（最大值与最小值的平均），∞-方差是极差的一半。",
+    "当数据是复数、在复平面上取下确界时，对应关系依然成立。r = 2 的最优 c 仍是均值，r = 1 的是几何中位数，r = ∞ 的是包含所有零点的最小圆盘的圆心。",
+    "Zhang 证明的是 Borcea 的 r-方差猜想：对次数 n ≥ 2 的复多项式 p 和 1 ≤ r ≤ ∞，p 的每个零点 a 都对应一个临界点 ζ，使 |a − ζ| ≤ σr(p)。他直接证明了 r = 1 的情形，其余情形由 σr(p) 随 r 不减这一性质推出。"
+   ],
+   "points_en": [
+    "The paper defines the r-variance σr of a polynomial p of degree n ≥ 2 as an infimum, with a separate definition for r = ∞, using the zeros of p counted with multiplicity. The formulas do not appear in the source text. If the zeros are real and the infimum is taken over the reals, σr is the minimum r-norm distance from the vector (z1, …, zn) to a constant vector (c, …, c).",
+    "For real data, different values of r give familiar statistics. At r = 2 the best c is the mean, and the 2-variance is proportional to the standard deviation. At r = 1 the best c is the median, which is a minimizer and may not be unique, and the 1-variance is the mean absolute deviation about the median. At r = ∞ the best c is the midrange, and the ∞-variance is half the range.",
+    "For complex data with the infimum taken over the complex plane, the same pattern holds. At r = 2 the best c is still the mean. At r = 1 it is the geometric median. At r = ∞ it is the center of the smallest disk containing all the zeros.",
+    "Zhang proves Borcea's r-variance conjecture. Let p be a complex polynomial of degree n ≥ 2 and let 1 ≤ r ≤ ∞. Then for every zero a of p there is a critical point ζ of p with |a − ζ| ≤ σr(p). Zhang proves the case r = 1 directly, and the other cases follow because σr(p) does not decrease as r grows."
+   ],
+   "topics": [
+    "complex analysis",
+    "statistics",
+    "polynomials"
+   ]
+  },
+  {
+   "id": "52e56d843181",
+   "kind": "blog",
+   "source": "construction-physics.com",
+   "source_url": "https://construction-physics.com",
+   "title": "Reading List 12/19/26",
+   "url": "https://www.construction-physics.com/p/reading-list-121926",
+   "published": "2026-12-19T13:02:24+00:00",
+   "basis": "full",
+   "brief_zh": "本周的阅读清单显示，美国住房市场正在衰退，汽车业库存和产能过剩，同时地热和数据中心燃气发电的投资在加码。",
+   "background_zh": "这是 Construction Physics 每周发布的链接汇总，主题是建筑、基础设施和工业技术。本周没有长文，作者说下周会发一篇关于建筑技术史的分析；清单约三分之二在付费墙后，这里只能看到公开的部分。",
+   "conclusion_zh": "清单没有总结性结论，只是列出这些消息，作者预告下周会发表一篇关于建筑技术史的分析。",
+   "brief_en": "This week's reading list reports a US housing recession, excess car inventory and capacity, and growing investment in geothermal power and gas plants for data centers.",
+   "background_en": "This is the weekly link roundup from Construction Physics on buildings, infrastructure and industrial technology. There is no essay this week, and the author says an analysis of the history of building technology will come next week. About two thirds of the list is paywalled, so only the public part is covered here.",
+   "conclusion_en": "The list has no overall conclusion. It presents the items and says an analysis of the history of building technology will follow next week.",
+   "points_zh": [
+    "美国住房市场进入衰退。30 年期抵押贷款利率持续高于 7%，卖家降价，建筑商用优惠促销；上月成屋销量跌到 2008 年金融危机后的最低水平，新建房许可也降到 2020 年 4 月以来的最低，主要建筑商本季毛利率都比去年低。另一方面，俄亥俄州 Columbus 把约 40% 的城区重新划分用途，未来 10 年的住房容量估计从 13,000 套升到 119,000 套。",
+    "汽车业出现产能和库存过剩。Stellantis 计划 1 月暂停所有北美装配厂，Jeep 的库存约够卖六个月，Ram 和 Dodge 约五个月，行业平均接近三个月。Bank of America 估计中国明年产能 6050 万辆、产量约 2930 万辆，闲置约 3100 万辆，超过欧洲 2570 万辆的全部产能，其中多数属于外资车企。Ford 在中国的销量不到 10 年下降了 95%。",
+    "制造业投资在向美国和墨西哥集中。Samsung 计划在德州再建三座晶圆厂，该州投资额从 370 亿美元升到 1330 亿美元。据 Dallas Fed，墨西哥已是仅次于台湾的美国服务器进口来源，计算机产品占墨西哥对美出口的 27.5%，2024 年为 9.6%。",
+    "能源方面，地热公司 Fervo 获得美国能源部 48 亿美元的有条件贷款承诺，用于把 Cape Station 扩建到 1 GW：400 MW 一期在建，600 MW 二期待建。已规划的数据中心自备（behind-the-meter）燃气电厂至少有 130 座，年初是 74 座。清单还提到 BP 一份报告里对未来油气需求的预测，但没有给出内容。",
+    "清单里还有两条零散内容：一张各州有效房产税率的地图，作者说没想到州与州差别这么大；以及一种用未聚焦激光切割机的热量弯折金属板的加工方法，作者说以前没见过。"
+   ],
+   "points_en": [
+    "The US housing market is entering a recession. 30-year mortgage rates stay above 7%, sellers cut prices and builders offer incentives. Existing home sales last month fell to the lowest level since the aftermath of the 2008 financial crisis, building permits fell to their lowest since April 2020, and the major homebuilders report lower gross margins than last year. In contrast, Columbus, Ohio rezoned about 40% of the city, and the estimated 10-year housing capacity rose from 13,000 to 119,000 units.",
+    "The car industry has excess inventory and capacity. Stellantis plans to pause all North American assembly plants in January. Jeep holds about six months of supply, Ram and Dodge about five, and the industry average is closer to three. Bank of America estimates that Chinese automakers can build 60.5 million vehicles next year but will build only 29.3 million. That leaves about 31 million units idle, more than Europe's whole base of 25.7 million, and most of it belongs to foreign automakers. Ford's sales in China fell 95% in under 10 years.",
+    "Manufacturing investment is concentrating in Texas and Mexico. Samsung plans three more fabs in Texas, which raises its investment there from $37 billion to $133 billion. According to the Dallas Fed, Mexico is second only to Taiwan as a source of US server imports. Computers were 27.5% of Mexico's exports to the US, up from 9.6% in 2024.",
+    "On energy, Fervo received a conditional DOE commitment of $4.8 billion to expand its Cape Station geothermal plant to 1 GW, with a 400 MW phase under construction and a 600 MW phase to follow. At least 130 behind-the-meter gas plants are planned to power data centers, up from 74 earlier this year. The list also mentions oil and gas demand predictions from a BP presentation but gives no figures.",
+    "Two other items appear. One is a map of effective property tax rates by region, which the author found surprising for how much states differ. The other is a manufacturing process that uses the heat of an unfocused laser cutter to bend metal as well as cut it, which the author had not seen before."
+   ],
+   "topics": [
+    "housing",
+    "manufacturing",
+    "energy"
+   ]
+  },
+  {
+   "id": "fabc7fd00b8d",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
+   "url": "https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/",
+   "published": "2026-12-19T12:34:11+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为 M. John Harrison 的 The End of Everything 是一本令人失望的书：套用科幻陈词滥调，文字冗长，情节和人物都很空，只给了很低的评分。",
+   "background_zh": "这是作者在博客上写的书评，评的是 M. John Harrison 的 The End of Everything。作者读过不少获奖作品，没想到这本书会入围长名单。",
+   "conclusion_zh": "作者对这本书的评价很低，并说自己惊讶它竟入围奖项长名单；他承认可能漏掉了什么，请别人来解释。",
+   "brief_en": "The author found M. John Harrison's The End of Everything a disappointing book, with clichéd science fiction, ponderous prose, and thin plot and characters, and gave it a very low rating.",
+   "background_en": "This is a blog review of The End of Everything by M. John Harrison. The author has read many award-winning books and is surprised that this one reached a long-list.",
+   "conclusion_en": "The author's verdict is strongly negative and he is astonished that the book reached a long-list. He admits he may be missing something and asks whether someone else can explain it.",
+   "points_zh": [
+    "作者认为书的文字和叙事有问题：节奏拖沓却不紧凑，气氛营造用力过猛却没有让读者在意的东西，还有与情节和世界观无关的随意暴力。故事围绕过去的一场“大事件”展开，线索像劣质电子游戏那样一点点喂给读者，最后只落到“外星人有点怪”。",
+    "作者举出书中的日期作为粗糙的证据：3 月 4 日星期三之后，接着是不可能的 7 月 26 日星期一，再是 12 月 31 日星期二，这三个日期不可能出现在同一年。作者说，写得更精确的作家这么做可以是彩蛋，但这本书的梦呓文风让他觉得是研究草率或编辑不力。",
+    "作者认为人物单薄，随意行事，连“出戏”都谈不上。他引用书中一段话来概括：主人公的记忆像老喜剧片，缺乏有意义的社会标记，让人不知道该推断什么。他把全书比作 1960 年代电影 How I Won The War 那样缺乏目的的小品拼盘，又比作 1970 年代糟糕的 Doctor Who 剧集。",
+    "作者也想过书里可能有更深的寓言，比如外星人影射导致英国脱欧的外来者，或世界终结于痴呆而非爆炸，但并不确定。他评价这本书“太无聊所以算不上矫饰，太老套所以算不上原创”，并说“第二部”出现在全书四分之三处很可笑。"
+   ],
+   "points_en": [
+    "The author finds the prose and storytelling weak. It is slow without being fast-moving, atmospheric without giving the reader anything to care about, and it includes casual violence that serves neither the story nor the world. A Great Event in the past dominates the plot, clues are fed out like exposition in a poor video game, and the story ends up with little more than the idea that aliens are a bit weird.",
+    "The author cites the dates as evidence of sloppiness. A Wednesday March 4th is followed by Monday July 26th and then Tuesday December 31st, and these cannot fall in the same year. The author says a more precise writer could make this an Easter egg, but here the dreamlike text made it look like poor research or editing.",
+    "The author finds the characters thin, so their random actions cannot even be called out of character. A passage in the book says the main character's memories lack meaningful social markers, like old comedy films, and the author says this sums up the story. He compares the book to the 1960s film How I Won The War, a loose set of sketches, and to a poor 1970s Doctor Who story.",
+    "The author considers that a deeper allegory may exist, such as aliens standing for the foreigners behind Brexit, or a world that ends in dementia instead of a bang, but he is not sure. He calls the book too dull to be pretentious and too derivative to be original, and finds a Part Two starting three-quarters of the way through laughable."
+   ],
+   "topics": [
+    "book review",
+    "science fiction"
+   ]
+  },
+  {
+   "id": "f65e45cebd34",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Actiplaque: Options for discolored Activision labels",
+   "url": "https://dfarq.homeip.net/actiplaque-options-for-discolored-activision-labels/?utm_source=rss&utm_medium=rss&utm_campaign=actiplaque-options-for-discolored-activision-labels",
+   "published": "2026-12-19T12:00:38+00:00",
+   "basis": "full",
+   "brief_zh": "Activision 卡带标签上的斑点变色（Actiplaque）有三种处理办法：重印标签、用邮票修复剂还原原标签，或者干脆不动；作者本人倾向保留原样。",
+   "background_zh": "Atari 2600 的 Activision 卡带标签会随时间不均匀地变色，现在很难找到品相干净的。作者想说明原因，并列出可行的处理方式。",
+   "conclusion_zh": "作者认为没有哪个办法完美。他自己倾向保留原标签；如果一定要换，就小心揭下原标签并妥善保存，让以后的人有机会还原它，这是他认为最好的折中。",
+   "brief_en": "Actiplaque, the spotted discoloration on Activision Atari 2600 labels, can be handled in three ways: reprint the label, restore the original with stamp-collecting products, or leave it alone. The author prefers leaving it.",
+   "background_en": "Labels on Activision cartridges for the Atari 2600 discolor unevenly with age, so clean ones are now rare. The author explains the cause and lists the options.",
+   "conclusion_en": "The author says none of the three options is perfect. He prefers to leave original labels alone. If someone does replace one, he suggests removing the original carefully and storing it, so that someone can restore it later.",
+   "points_zh": [
+    "变色的原因是贴标签用的胶水和纸张长期发生反应。胶水和纸张本来可以做到几十年稳定，但 Activision 当年用的不是这类材料。作者认为这个决定说得通：档案级材料更贵，公司当时是刚起步的初创企业，没人会想到 40 年后还有人在意。",
+    "最常见的办法是重印标签。可以用网上找到的干净标签图，也可以用设计软件重做，或者扫描原标签后用修复画笔处理。然后印在贴纸纸上，用吹风机加热揭下旧标签，再贴上新的。慢慢做效果很专业，也可以直接买 eBay 上机器裁好的复刻标签。作者认为现代字体和软件做出来与原版略有差异不一定是坏事，这样内行人不会被骗。",
+    "第二种办法是还原原标签，业余爱好者已经这样做了十五年以上。先用吹风机加热，一点点揭下标签，一有阻力就停下再加热。然后分别在两个碗里放集邮用的 Lindner Stamp-Gum Remover 和 Lindner Mildew Stain Remover（不能混合），先泡前者几分钟，再泡后者，晾干后重复。最后用无酸橡胶胶水（rubber cement）重新贴上，不要买沃尔玛的便宜货，美术用品店最稳妥。起步成本大约 120 美元，作者没有亲自试过，建议先拿没有纪念意义的卡带练手。结果不完美，但仍是原标签，而且好胶水能让它再保持 40 年。",
+    "第三种办法是不处理。作者认为一排用旧的卡带自有其美，而且每张标签老化的样子都不同。他宁可要带 Actiplaque 的原标签，也不要复刻标签，因为卡带只有一次是原装的，复刻标签可能让下一位买家觉得价值降低。卡带越稀有，他越不愿意换标签。"
+   ],
+   "points_en": [
+    "The discoloration comes from the label adhesive reacting with the paper over time. Stable papers and glues exist, but Activision did not use them. The author calls this a justifiable choice, since archival materials cost more and the company was a young startup that could not expect anyone to care 40 years later.",
+    "The most common fix is to print a new label. People use a clean image found online, redraw the label in a design tool, or scan the original and repair it with a healing brush. They print on sticker paper, remove the old label with a hair dryer and stick on the new one. Done slowly, it looks professional. Machine-cut reproduction labels are also sold on eBay. The author says small differences from the original are not necessarily bad, because an expert will not be fooled.",
+    "The second option is to restore the original label, which hobbyists have done for more than 15 years. Heat the label with a hair dryer and peel it slowly, stopping at any resistance. Soak it in Lindner Stamp-Gum Remover and then in Lindner Mildew Stain Remover, kept in separate bowls, and let it dry. Repeat, then reattach it with acid-free rubber cement from an art supply store. Starting cost is about $120. The author has not tried it and advises practising on cartridges without sentimental value. The result is not perfect, but it is still the original label and the better glue should last another 40 years.",
+    "The third option is to do nothing. The author finds beauty in well-used cartridges and notes that no two labels age the same way. He would rather own an Actiplaque label than a reproduction, because a cartridge is original only once and a repro label may lower its value for the next owner. He would be more reluctant to replace the label on rarer cartridges."
+   ],
+   "topics": [
+    "retro computing",
+    "Atari 2600",
+    "collecting"
+   ]
+  },
+  {
+   "id": "8ade0a56cc89",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "This Week in Package Management: 19 December 2026",
+   "url": "https://nesbitt.io/2026/12/19/this-week-in-package-management.html",
+   "published": "2026-12-19T10:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "这一周包管理领域的重点是安全加固：npm 将停用可绕过 2FA 的直接发布令牌，多个包管理器和工具修复了安全问题或收紧了默认行为，AI 生成的贡献也给开源项目带来了压力。",
+   "background_zh": "这是 Andrew Nesbitt 每周整理的包管理新闻汇总（2026 年 12 月 19 日），素材来自包管理器的 OPML 订阅集合、他在 Mastodon 上的帖子和转发，以及读者投稿。版本控制和代码托管方面的新闻在周三另一期汇总里。",
+   "conclusion_zh": "这是一期新闻汇总，没有统一的结论。作者在末尾说明自己本周给 6 个仓库打了标签，并请读者把下周的链接发给他。",
+   "brief_en": "This week's package management news centres on security tightening: npm will end direct publishing with bypass-2FA tokens, several tools fixed security issues or tightened defaults, and AI-generated contributions are putting pressure on open source projects.",
+   "background_en": "This is Andrew Nesbitt's weekly package management roundup for 19 December 2026. He draws on package manager OPML feeds, his Mastodon posts and boosts, and reader submissions. Version control and forge news appears in a separate Wednesday roundup.",
+   "conclusion_en": "This is a news roundup and has no single conclusion. The author ends by noting that he tagged 6 repos this week and asks readers to send links for next week.",
+   "points_zh": [
+    "npm 计划在 2027 年 2 月 28 日结束用可绕过 2FA 的细粒度访问令牌直接发布：所有具有直接发布权限的此类令牌届时都会过期。CI 流程可以改用 trusted publishing。新的绕过 2FA 令牌仍可用于分阶段发布，由维护者用 2FA 批准每个版本。GitHub 的 package firewall 现在也能按企业策略检查从 PyPI 拉取的 Python 包（npm 已支持），可以拦截有恶意软件公告、漏洞超过设定严重程度、发布时间短于最小包龄或认证降级的包，目前在 GitHub Enterprise Cloud 公开预览。GitHub Apps 现在可以用 Actions 工作流的 OIDC 令牌代替存储的私钥，换取短期安装访问令牌，同样是公开预览。",
+    "本周多个工具修复了安全问题或收紧了默认行为。OpenTofu 1.13.12 和 1.12.14 修复了 GHSA-6v8p-grxf-g7q5（Medium）：tofu init 时拉取的模块可以在子模块的源地址里调用 file 等函数，OpenTofu 会把磁盘上任意文件的内容发给地址里指定的服务器，修复后远程包中的这类表达式只能读同一个包内的文件。uv 0.14.0 按内容寻址缓存 wheel，拒绝同一输出路径有两个条目的 wheel，并把索引返回的或 uv.lock 记录的文件大小当作下载上限，以防索引无限发送数据拖住 uv。ORAS 1.5.0 只把命令行给出的凭据发给目标 registry。DNF5 5.4.10.0 要求对离线事务的暂存做授权，DNF 4.25.0 修复了不受信任密钥的 GPG 签名检查结果被覆盖的问题。Renovate 更新 Maven Wrapper 会执行仓库里的 ./mvnw，现在需要自托管管理员主动开启。rustup 1.29.4 在可能时使用后量子密钥交换。",
+    "各工具链也有功能更新。Bun 1.5 增加了 AOT 编译器、类型检查器、linter 和 formatter，并修复了 bun install、bunx、bun publish 和 bun pm pack 的安全问题，同时会拒绝一些此前能装上的畸形 tarball。pnpm 12.30 可以把 devDependencies 中的包作为工具安装，只链接命令，项目代码不能导入；pnpm 13.0.0-alpha.0 默认使用全局虚拟存储，lockfile 采用新的 v13 格式，并缓存不改变包内文件的构建。mise 新增 mise sbom（输出 CycloneDX 1.6 SBOM）和实验性的 mise deps upgrade。Conda 26.11.0 增加插件的 install、remove、update 子命令，并不再把渠道凭据写进 repodata_record.json。Renovate 在设置 minimumReleaseAgeExcludeSecurityUpdates 时让安全更新不受 npm 最小发布时间限制。Dependabot 版本更新现在可以通过 REST API 触发。另有 pipx、sbt、Nix、NuGet Client、Go 1.28rc1、Alpine 3.25.1 等版本发布，作者还提到自己为 Homebrew 的 brew bundle 写了改动。",
+    "AI 生成的贡献给维护者带来压力。Go 团队报告，过去三个月提交给 Go 项目的变更列表比去年同期翻了一倍多，零星贡献增至三倍，被合入的比例减半到 30%；新政策要求贡献者自己审阅过并能解释每一行改动，不得把 AI 工具列为共同作者，并且 bug 报告和修复必须说明影响，不符合的维护者可以不经审阅直接关闭。Ned Batchelder 从 10 月下旬到 11 月处理了 AI 生成的 issue 和 PR，发布 7 个版本、40 项改动、关闭 32 个 issue；Anthropic 的一个安全分析服务向 coverage.py 报了 30 个“安全”bug 和 49 个“普通”bug，他认为其中一两个可能是真正的安全问题，他的一项月度资助来源也即将结束。Thomas Depierre 把开源维护者比作照看花坛的本地志愿者，认为付钱对维护者人数影响不大，资助应该投向共享工具。PHP Foundation 的安全团队现在用自动化工具 Tamis 对 php-src 的安全报告做初筛。",
+    "本周还有几项实证研究和运维数据。Rust crate 独立重建研究用 OSS-Rebuild 重建 20,000 个 crates.io 版本，按字节完全一致的占 10.3%，68.6% 的运行在比较之前就中止，多数卡在定位源码、确定工具链或准备依赖索引；字节不同的 4,229 个版本里有 1,717 个只在时间戳等归档属性或记录的 commit 标识上不同，其余最常见的原因是 Cargo 版本。另一项研究比较 437 个 GitHub 仓库在生成式 AI 工具出现前后的情况：每个仓库每月新标记的 good first issue 减少 37.0%，新人参与反而增加，新人在这些 issue 上的首个 PR 从比其他 PR 高 4.35 个百分点的接受率变为低 1.24 个百分点。Debian 研究发现代码规模和复杂度与严重漏洞相关，活跃度和开发者指标则不相关。Private Packagist 测试显示，三个仓库副本时关掉一个节点，479 次 composer install 全部成功；单副本时 363 次中失败 25 次，仓库有六分钟不可用。",
+    "还有几项时间表上的变化。PostgreSQL 从 2027 年 2 月起每两个月（偶数月的第二个星期四）发布一次小版本，原因是过去六个月修复的安全漏洞比之前十年还多。crates.io 从 2027 年 2 月 1 日起，API 只在请求时才返回 crate 的 versions、keywords 和 categories，versions 接口每次响应都分页，默认每页十条；该接口每周约 6200 万次请求，部分响应有数 MB，团队建议其他客户端使用 sparse index。FOSDEM 2027 将在 1 月 31 日（周日）上午设 PHP devroom，这是 2019 年以来第一次，主题是开源安全。"
+   ],
+   "points_en": [
+    "npm plans to end direct publishing with bypass-2FA granular access tokens on 28 February 2027, when every such token with direct-publishing access will expire. CI workflows can move to trusted publishing, and new bypass-2FA tokens still work for staged publishing, where a maintainer approves each release with 2FA. GitHub's package firewall now checks PyPI packages against enterprise policy, as it already did for npm. It can block packages with malware advisories, vulnerabilities above a set severity, a publish date inside a minimum age, or an attestation downgrade. It is in public preview on GitHub Enterprise Cloud. GitHub Apps can now accept an Actions workflow's OIDC token in place of a stored private key, also in public preview.",
+    "Several tools fixed security problems or tightened defaults. OpenTofu 1.13.12 and 1.12.14 fix GHSA-6v8p-grxf-g7q5 (Medium). A module fetched during tofu init could use file or a related function in a child module's source address, and OpenTofu would send the file's contents from anywhere on disk to the named server. Now such expressions in a remote package can read only files from the same package. uv 0.14.0 uses a content-addressed wheel cache, rejects wheels with two entries for one output path, and treats the file size from the index or uv.lock as an upper limit on a download. ORAS 1.5.0 sends command-line credentials only to the target registry. DNF5 5.4.10.0 requires authorisation to stage offline transactions, and DNF 4.25.0 fixes an overwritten GPG check result for untrusted keys. Renovate's Maven Wrapper update runs ./mvnw from the checkout, so self-hosted administrators must now opt in. rustup 1.29.4 uses post-quantum key exchange whenever possible.",
+    "Tools also gained features. Bun 1.5 adds an ahead-of-time compiler, a type checker, a linter and a formatter. It includes security fixes for bun install, bunx, bun publish and bun pm pack, and it rejects some malformed tarballs it used to install. pnpm 12.30 can install a devDependencies package as a tool whose commands are linked but whose code the project cannot import. pnpm 13.0.0-alpha.0 uses the global virtual store by default, writes a new v13 lockfile format and caches builds that change no files. mise adds mise sbom, which prints a CycloneDX 1.6 SBOM, and an experimental mise deps upgrade. Conda 26.11.0 adds plugin install, remove and update subcommands and no longer writes channel credentials to repodata_record.json. Renovate can exempt security updates from npm's minimum release age. Dependabot version updates can be triggered through the REST API. Other releases include pipx, sbt, Nix, NuGet Client, Go 1.28rc1 and Alpine 3.25.1. The author also notes his own changes to Homebrew's brew bundle.",
+    "AI-generated contributions are putting pressure on maintainers. The Go team reports that change lists over the past three months are more than double the number from a year earlier. Casual contributions have tripled and the share that lands has halved to 30%. The new policy requires contributors to review their own work and explain every changed line, bars listing AI tools as co-authors, and requires bug reports and fixes to state their impact. Maintainers may close non-compliant contributions before review. Ned Batchelder worked through AI-generated issues and pull requests from late October through November, making seven releases with 40 changes that closed 32 issues. An Anthropic security analysis service reported 30 \"security\" bugs and 49 \"ordinary\" ones in coverage.py, and he counts one or two as possibly viable security issues. One of his monthly funding sources is ending. Thomas Depierre models maintainers as local volunteers, concludes that paying them will change their numbers little and argues that funders should pay for shared tooling. The PHP Foundation's security team now uses an automated harness called Tamis to triage php-src reports.",
+    "The week also had several empirical studies and operations data. A study rebuilt 20,000 crates.io releases with OSS-Rebuild and reproduced 10.3% byte for byte. 68.6% of runs stopped before comparison, mostly while locating the source, determining the toolchain or preparing the dependency index. Of 4,229 releases with differing bytes, 1,717 differed only in archive properties or the recorded commit identifier, and the most common cause among the rest was the Cargo version. Another study of 437 GitHub repositories found that monthly newly labelled good first issues fell 37.0% after generative AI tools arrived while newcomer participation rose. Newcomers' first pull requests on those issues went from a 4.35 point acceptance advantage to a 1.24 point deficit. A Debian study found that code size and complexity are associated with severe vulnerabilities, while activity and developer metrics are not. In a Private Packagist test with three repository replicas, all 479 composer install runs succeeded after a node was powered off. With a single replica, 25 of 363 runs failed and the repository was unreachable for six minutes.",
+    "Several schedule changes were announced. From February 2027 PostgreSQL will ship minor releases every two months, on the second Thursday of even-numbered months. The project has fixed more security vulnerabilities in the past six months than in the ten years before. From 1 February 2027 the crates.io API will return a crate's versions, keywords and categories only on request, and the versions endpoint will paginate every response, ten per page by default. The crate endpoint gets roughly 62 million requests a week and some responses are several megabytes. The crates.io team recommends the sparse index to other clients. FOSDEM 2027 has a PHP devroom on the morning of Sunday 31 January, the first since 2019, with talks on open source security."
+   ],
+   "topics": [
+    "package management",
+    "software supply chain",
+    "open source"
+   ]
+  },
+  {
+   "id": "6cbbab7df2c9",
+   "kind": "blog",
+   "source": "lcamtuf.substack.com",
+   "source_url": "https://blog.coredump.cx",
+   "title": "Basic beep theory",
+   "url": "https://blog.coredump.cx/p/basic-beep-theory",
+   "published": "2026-12-19T07:08:13+00:00",
+   "basis": "full",
+   "brief_zh": "只用正弦、三角、锯齿、方波这几种基本波形，再加上低通滤波、包络、低频调制和谐振反馈，就能把单调的电脑嘟嘟声变成有趣的合成器音色。",
+   "background_zh": "作者 lcamtuf 在博客里写过不少音频相关的内容，这次简要讲讲声音合成的基本原理。早期电子合成器只用几个压控振荡器就做出了前所未有的音色，如今用软件也能做到。",
+   "conclusion_zh": "作者的目标只是让电脑嘟嘟声不那么单调，所以到此为止，没有继续展开更多合成器理论。",
+   "brief_en": "Basic waveforms (sine, triangle, sawtooth and square), combined with low-pass filtering, envelopes, low-frequency modulation and resonant feedback, are enough to turn a plain computer beep into an interesting synthesizer tone.",
+   "background_en": "The author, lcamtuf, has written about audio topics on the blog before and now takes a brief look at sound synthesis. Early electronic synthesizers made new tones with a few voltage-controlled oscillators, and the same principles can now be used in software.",
+   "conclusion_en": "The author's aim is only to make computer beeps less bleak. He stops at this point and does not go further into synthesizer theory.",
+   "points_zh": [
+    "四种基本波形听起来差别很大。作者给出了各自的 C 代码：把时间变量 t 归一化，使一个周期对应增量 1，再按波形计算数值。在振幅数值相同时，正弦波最安静、最闷，在 100 和 200 Hz 几乎听不见；三角波稍响、更通透；锯齿波因为不对称的尖锐边缘，有一种有颗粒感的有趣音色；方波则是经典干净的电脑嘟嘟声。作者认为电子学里把正弦波当作唯一“真实”波形的看法过于简化，也不符合人对声音的感知。模拟电路里方波最容易产生，积分方波可得到三角波，调整充放电电流可得到锯齿波，而可调频率的正弦波反而更难做；作者说如今用不到 1 美元的微控制器自带的 DAC 或 PWM 就可以生成任意波形。",
+    "锯齿波是合成的主力，因为它有自然的嗡嗡声，但单独听不太悦耳，可以先用低通滤波器磨掉锋利的边缘。低通滤波本质是限制输出的变化速率，模拟电路里用一个电阻加一个电容，软件里是 out[i] = out[i-1] + 0.2 * (in[i] - out[i-1])：系数为 0 时信号完全不变，为 1 时原样通过，中间值则有中间程度的限速效果。",
+    "合成器最重要的技巧是用较慢的信号去调制波形。包络让音量在音符开头升起、结尾逐渐衰减，软件里就是两个时间序列相乘，模拟电路里是控制可变增益放大器的电压。频率调制则由低频振荡器（LFO）调整主振荡器的速度，软件里是改变时间变量 t 每个采样的步进。作者演示了以锯齿波为基础音，用正弦波调制得到颤音（warble），用方波调制得到颤动的交替音（trill）。",
+    "带正反馈的有源滤波器可以得到更陡的截止过渡，反馈量大时会自激共振，即使外部输入停止，输出的回声仍会反馈回输入，可以给音符加上空灵的回声。作者认为这种共振在模拟电路里更有趣，因为反馈回路会放大电路的非线性和噪声，让共振更难预测、更有“有机感”；数字版本则比较“无菌”，除非人为注入伪随机噪声或破坏数学上的精确性。滤波器的中心频率和 Q 值同样可以被调制。作者还提到可以叠加多个波形做和弦，或把调制后的信号与自身的相移副本混合，但他选择在此收尾，不想堆太多合成器理论。"
+   ],
+   "points_en": [
+    "The four basic waveforms sound very different. The author gives C code for each, using a time variable t normalized so that one cycle is an increment of 1. At equal numerical amplitude, the sine wave is the quietest and most muffled, and it is barely audible at 100 and 200 Hz. The triangle wave is a bit louder and more airy. The sawtooth wave has a gritty, interesting sound because of its asymmetric sharp edge. The square wave is the classic clean computer beep. The author calls the view that only sine waves are \"real\" too reductionist and not how people perceive sound. In analog circuits the square wave is the easiest to make. A triangle wave comes from integrating a square wave, a sawtooth from unequal charge and discharge currents, and an adjustable-frequency sine wave is trickier. The author says many microcontrollers under $1 have a DAC or PWM that can produce arbitrary waveforms.",
+    "The sawtooth is the workhorse of synthesis because of its organic buzz, but it is not pleasing alone. A low-pass filter takes the edge off by limiting the rate of change of the output. In analog form it is one resistor and one capacitor. In software it is out[i] = out[i-1] + 0.2 * (in[i] - out[i-1]). A coefficient of 0 blocks any change, 1 passes the signal unchanged, and values in between limit the rate partially.",
+    "The most important synthesizer trick is modulating the waveform with a slower signal. An envelope raises the amplitude at the start of a note and lets it taper off. In software it is a multiplication of two time sequences, and in analog circuits it is a control voltage on a variable-gain amplifier. Frequency modulation uses a low-frequency oscillator (LFO) to vary the speed of the main oscillator, which in software means changing the per-sample step of t. With a sawtooth base tone, a sine modulator gives a warble and a square modulator gives a trill.",
+    "An active filter with positive feedback gives a sharper transition between pass and stop frequencies. With strong feedback it self-resonates, so the output keeps feeding the input after the external signal stops, which adds an ethereal echo to a note. The author says this is more interesting in analog circuits, because the loop amplifies nonlinearities and noise and makes the resonance less predictable. A digital version sounds sterile unless PRNG noise is injected. The filter's center frequency and Q factor can also be modulated. The author mentions polyphonic chords and mixing a modulated signal with a phase-shifted copy of itself, but chooses to stop there."
+   ],
+   "topics": [
+    "sound synthesis",
+    "electronics",
+    "audio"
+   ]
+  },
+  {
+   "id": "66a249a7cd9d",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "The Talk Show: ‘Scheme Theorists’",
+   "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
+   "published": "2026-12-19T03:58:20+00:00",
+   "basis": "short",
+   "brief_zh": "Gruber 在这期播客里和 Nilay Patel 回顾 2026 年，称这一年科技界“什么都没发生”。",
+   "background_zh": "这是 John Gruber 主持的播客 The Talk Show 的一期，标题为“Scheme Theorists”。嘉宾 Nilay Patel 再次来到节目，一起回顾 2026 年。",
+   "conclusion_zh": "",
+   "brief_en": "In this Talk Show episode, John Gruber and Nilay Patel look back at 2026, which the show description calls the year when absolutely nothing happened in tech.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "页面只给出了一句简介：两人回顾 2026 年，并说这是科技界什么都没发生的一年（原文应是带讽刺意味的说法）。页面没有提供节目正文内容，只列出了相关链接，包括 Gruber 对 OpenAI 的 Skydive 的看法 “Skydemo”、The Verge 上 Allison Johnson 关于 ChatGPT Skydive 的文章、Gruber 今年 3 月与 Nilay 和 David Pierce 在 The Verge 的 Version History 播客谈初代 Macintosh 的一期、Kai’s Power Tools、Apple Watch Series 12 和 Ultra 4 的 Siri Recap 与 Live Rewind 被推迟的消息，以及 Bill Gates 在 Nilay 的 Decoder 节目中的访谈。"
+   ],
+   "points_en": [
+    "The page gives only a one-line description: Gruber and Nilay Patel look back at 2026, and the description calls it a year when absolutely nothing happened in tech. The page does not include the content of the episode, only a list of links. These include Gruber's thoughts on OpenAI's Skydive (\"Skydemo\"), Allison Johnson's article at The Verge on ChatGPT's Skydive, Gruber's March appearance on The Verge's Version History podcast about the original Macintosh, Kai's Power Tools, the postponement of Siri Recap and Live Rewind for Apple Watch Series 12 and Ultra 4, and Bill Gates's interview with Nilay on Decoder."
+   ],
+   "topics": [
+    "Apple",
+    "tech podcast",
+    "2026 review"
+   ]
+  },
+  {
+   "id": "3bbf04f033ec",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "The Age of Bulverism is Here",
+   "url": "https://www.joanwestenberg.com/p/the-age-of-bulverism-is-here",
+   "published": "2026-12-19T00:03:58+00:00",
+   "basis": "full",
+   "brief_zh": "Bulverism(先断定对方错了,再用其身份或动机解释他为什么会错)是一种不用核实事实就能“赢”的论辩手法,它自相矛盾,还会毁掉理性对话,作者认为应当先证明对方错,再谈动机。",
+   "background_zh": "1941年 C.S. Lewis 看到这种论辩捷径在英国知识界蔓延,给它起名 Bulverism,主要针对当时牛津自称马克思和弗洛伊德信徒的人。作者认为如今它在社交媒体、短视频和 YouTube 上无处不在。",
+   "conclusion_zh": "作者的立场是:先证明一个主张错了,再去解释它为什么错;动机只能是更严格审查的理由,不能代替审查。他建议用空白页测试等办法抑制自己的这种冲动。",
+   "brief_en": "Bulverism, which assumes an opponent is wrong and then explains the error by who he is, lets people win arguments without checking facts. The author says it defeats itself and destroys reasoned conversation, and that a claim must be shown false before its motives are discussed.",
+   "background_en": "In 1941 C.S. Lewis saw this shortcut spreading in British intellectual life and named it Bulverism. His main targets were self-professed followers of Marx and Freud in Oxford. The author says it is now found in social media, short videos and YouTube.",
+   "conclusion_en": "The author holds that a claim must be shown wrong before anyone explains why it was made. Motive is a reason to look harder, not a substitute for looking. He recommends the Blank-Page Test and the other checks to restrain the habit.",
+   "points_zh": [
+    "Bulverism 分两步:先假定对方的主张因为是他说的所以是错的,再用心理、社会或族群的套路和刻板印象解释他为什么会错。这样就跳过了“他说的到底对不对”,转去回答“他的话值不值得听”。作者举的例子是:顾客说刹车没问题,技师说刹车坏了,顾客反驳“你只是想赚我修车的钱”。技师确有利益,但这不能说明刹车没坏。",
+    "它在网上泛滥,是因为成本低、回报高。反驳要查资料、核对统计、还会被人反驳;Bulverism 不用研究,一句话就能做成引用转发的嘲讽。它把对手当成玻璃下的标本而不是讲理的人,诉诸部落本能,还让人显得看透了一切。作者举了远程办公、算法、分区法规、保健潮流等例子,都是有人发出明确主张,马上有人回一句“你不过是替某方说话”。",
+    "作者归纳了三个后果。一是人人都能玩,AI 乐观派和怀疑派互相猜对方的心理,最后没人再讨论 AI 或税收本身。二是它自我瓦解:Lewis 问,是所有观点都被利益扭曲,还是只有一部分?若只有一部分,它就只是人身攻击;若全部,Bulverist 自己的观点也被扭曲,等于锯断自己坐的树枝。即使全部被扭曲,也不等于观点是假的。三是双方互相怀疑对方恶意,真正的对话无从谈起,理性本身也被两边当武器而失信。",
+    "作者按 Lewis 的思路给出四个自我约束的办法。空白页测试:把话从作者、职业、性别、党派等信息中剥离,反驳还成立吗?动机排在主张之后:先问对方主张什么、什么证据能推翻它,证明有误之后才可以猜动机。把可能的利益动机当作更仔细审查的理由,而不是不理它的借口。留意 Bulverism 带来的优越感,它让人觉得看透了一切,却没学到任何东西。"
+   ],
+   "points_en": [
+    "Bulverism has two moves. The speaker first assumes the opponent's claim is false because the opponent made it. He then explains the error with psychological, social or ethnic clichés and stereotypes. This skips the question of whether the claim is true and answers whether the person is worth hearing. The author's example is a customer who says his brakes are fine, a mechanic who says they are shot, and a customer who replies that the mechanic only says so to earn money. The mechanic does profit from repairs, but that does not show the brakes are fine.",
+    "It spreads online because it is cheap and rewarding. Refuting a claim takes research, fact-checking and exposure to rebuttal, while Bulverism needs no research and fits in a quote post. It treats opponents as specimens rather than rational agents, appeals to tribal instincts and makes the speaker look sophisticated. The author gives examples on remote work, algorithms, zoning and health trends, where a clear claim is answered at once with an accusation of hidden interest.",
+    "The author lists three consequences. First, anyone can play, so AI optimists and skeptics speculate about each other's psychology until nobody discusses AI or tax policy. Second, it defeats itself. Lewis asks whether all opinions are warped by interest or only some. If only some, Bulverism is an ad hominem argument. If all, the Bulverist's own opinions are warped too, and he cuts off the branch he sits on. Even warped opinions are not thereby false. Third, mutual suspicion of bad faith makes real dialogue impossible, and both sides use reason as a weapon until it is discredited.",
+    "The author gives four checks drawn from Lewis. The Blank-Page Test asks whether a rejoinder still works when the words are stripped of author, occupation, gender, party and similar details. Motives come after claims: ask what is claimed and what evidence could disprove it, and speculate on motives only after the claim is shown to be wanting. A possible ulterior motive is a reason to scrutinize a claim more closely, not to ignore it. The reader should also watch for the smugness Bulverism gives, since it feels like insight without any learning."
+   ],
+   "topics": [
+    "Rhetoric",
+    "Critical Thinking",
+    "C.S. Lewis"
+   ]
+  },
+  {
+   "id": "5b45a8646c0c",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
+   "url": "https://www.lux.camera/iphone-18-pro-review/",
+   "published": "2026-12-18T22:02:06+00:00",
+   "basis": "short",
+   "brief_zh": "Ben Sandofsky 发布了 Halide 对 iPhone 18 Pro 相机的年度评测,认为 18 Pro 是第一款努力成为“相机”的 iPhone,John Gruber 称这篇评测扎实、照片很棒。",
+   "background_zh": "Ben Sandofsky 是 Halide 的开发者,每年都会写 iPhone 相机更新的深度评测。今年因为他 7 月添了第二个儿子、9 月父亲去世,文章比往年晚。这篇是他此前 iPhone Duo 相机评测的后续,这次把 iPhone 和独立相机一起带到南极拍摄。",
+   "conclusion_zh": "摘录中没有 Sandofsky 的最终结论。Gruber 的态度是推荐这篇评测。",
+   "brief_en": "Ben Sandofsky of Halide has published his annual iPhone 18 Pro camera review. He says the 18 Pro is the first iPhone that strives to be a camera, and John Gruber calls the review solid with great photos.",
+   "background_en": "Ben Sandofsky develops Halide and writes a yearly deep dive into iPhone camera updates. This year's post is late because his second son was born in July and his father died in September. It follows his review of the iPhone Duo camera, and this time he took the iPhone and standalone cameras to Antarctica.",
+   "conclusion_en": "The excerpt does not include Sandofsky's final verdict. Gruber recommends the review.",
+   "points_zh": [
+    "Sandofsky 认为 18 Pro 是第一款努力成为“相机”的 iPhone。以前的 iPhone 更看重结果:按一下快门,留下一段记忆。18 Pro 的两个主打相机功能是可变光圈,以及内置在 Apple 相机 app 里的 Pro Controls,他提出的问题是它现在算不算“真正的”相机。",
+    "评测的做法是带着 iPhone 和独立相机去南极拍摄。摘录里没有给出他对这个问题的具体结论和测试细节。Gruber 的评价是评测扎实、照片很棒,尤其是企鹅的照片。"
+   ],
+   "points_en": [
+    "Sandofsky says the 18 Pro is the first iPhone that strives to be a camera. Earlier iPhones focused on results: press a button and a memory is captured. The 18 Pro's two main camera features are a variable aperture and Pro Controls built into Apple's camera app, and he asks whether it is now a real camera.",
+    "He tested the iPhone alongside standalone cameras in Antarctica. The excerpt does not give his answer or any test details. Gruber calls the review solid with great photos, especially of penguins."
+   ],
+   "topics": [
+    "iPhone",
+    "Photography",
+    "Halide"
+   ]
+  },
+  {
+   "id": "5ed14987e24a",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+   "published": "2026-12-18T21:31:00+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 为 Datasette Advent 第 18 天发布了两个新插件,可以从 URL 导入数据,并搜索政府开放数据门户。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison released two new Datasette plugins for day 18 of Datasette Advent, one for importing data from a URL and one for searching government open data portals.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "datasette-import-from-url 提供一个界面,粘贴 CSV、TSV 或 JSON 数据的 URL,就能导入成表。datasette-open-data-search 会在 Socrata 政府开放数据门户中搜索数据 URL,并预先填好 import-from-url 表单来开始导入。两个插件都可以在浏览器里的 Datasette Lite 中直接试用。"
+   ],
+   "points_en": [
+    "datasette-import-from-url gives a UI for pasting a URL to CSV, TSV or JSON data and importing it into a table. datasette-open-data-search searches Socrata government open data portals for data URLs and pre-fills the import-from-url form to start the import. Both can be tried in Datasette Lite in the browser."
+   ],
+   "topics": [
+    "Datasette",
+    "Open Data",
+    "Plugins"
+   ]
+  },
+  {
+   "id": "1f4ddadab4ca",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Ben Sandofsky’s iPhone Duo Camera Review",
+   "url": "https://www.lux.camera/iphone-duo-camera-review/",
+   "published": "2026-12-18T20:22:53+00:00",
+   "basis": "short",
+   "brief_zh": "Ben Sandofsky 认为 iPhone Duo 的相机虽然不如 18 Pro,仍能拍出很棒的照片,值不值得选取决于取舍是否划算。",
+   "background_zh": "iPhone Duo 刚发布时,评论者批评它的相机系统比 iPhone Pro 差,似乎不适合在一生一次的旅行中使用。Sandofsky 是 Halide 的开发者,他写这篇评测来检验这个说法。",
+   "conclusion_zh": "摘录中 Sandofsky 的立场是:Duo 能拍出好照片,是否选它要看那些小取舍值不值。",
+   "brief_en": "Ben Sandofsky says the iPhone Duo's camera is a step down from the 18 Pro but still captures great photos. Whether to choose it depends on whether the small tradeoffs are worth what the Duo offers in return.",
+   "background_en": "When the iPhone Duo debuted, critics said its camera system was a step down from the iPhone Pro and not suited to once-in-a-lifetime trips. Sandofsky develops Halide and wrote this review to test that view.",
+   "conclusion_en": "In the excerpt, Sandofsky's position is that the Duo takes great photos and the choice depends on whether the small tradeoffs are worth it.",
+   "points_zh": [
+    "Sandofsky 说,Duo 虽然没有 18 Pro 的相机,但仍能拍出很棒的照片,而且 Halide 的用户并没有因为批评就不用它。他认为认真对待 iPhone 摄影、又在考虑 Duo 的人,关键是这些小的取舍是否值得 Duo 在别处的回报。",
+    "这篇评测没有远途旅行,而是去了纽约植物园看年度的 Holiday Train Show;跨越半个地球的那趟旅行留给了 18 Pro 的评测。Gruber 建议读全文,想看 Duo 能拍好照片的证据可以直接看示例图。"
+   ],
+   "points_en": [
+    "Sandofsky says the Duo lacks the 18 Pro's camera but still captures amazing photos, and that Halide users did not follow the critics' advice. For someone who takes iPhone photography seriously and is considering the Duo, he says the question is whether the small tradeoffs are worth what the Duo gives in return.",
+    "The review is not a trip across the globe. It covers the Holiday Train Show at the New York Botanical Gardens, and the long trip is saved for the 18 Pro review. Gruber advises reading the whole piece and says the example photos alone show the Duo can take great pictures."
+   ],
+   "topics": [
+    "iPhone",
+    "Photography",
+    "Halide"
+   ]
+  },
+  {
+   "id": "6cbd78405f28",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Tyler Stalman’s Photographer’s Review of the iPhone Duo",
+   "url": "https://www.youtube.com/watch?v=dxF1r2BMqjU",
+   "published": "2026-12-18T20:15:18+00:00",
+   "basis": "full",
+   "brief_zh": "Daring Fireball 认为，担心 iPhone Duo 的相机不如 Pro 的读者大可不必：除了没有长焦，主摄对大多数人来说已经足够好。",
+   "background_zh": "不少 DF 读者来信说，因为相机而犹豫要不要买 Duo，想继续用 18 Pro 或旧款 Pro。作者为此推荐了 Tyler Stalman 对 Duo 的视频评测，重点是其中的摄影部分。",
+   "conclusion_zh": "作者的结论是：如果你只是担心 1×/2× 主摄，不必担心，Duo 的主摄很出色；只有明确需要长焦或 Apple 相机里的 ProRAW 的人，才需要选 Pro。",
+   "brief_en": "Daring Fireball says readers who worry that the iPhone Duo camera is worse than the Pro should not worry. Apart from the missing telephoto, the main camera is good enough for most people.",
+   "background_en": "Many DF readers wrote that they hesitate to buy the Duo because of its camera and think about staying with the 18 Pro or an older Pro. The author links Tyler Stalman's video review of the Duo, mainly for its photography section.",
+   "conclusion_en": "The author's position is that readers who only worry about the 1×/2× main camera should not worry, because it is excellent. Only people who need the telephoto or ProRAW in Apple Camera should choose the Pro.",
+   "points_zh": [
+    "Pro 的传感器更大更好，但多数人看不出差别。Stalman 说，Pro 确实略好，两者并排看在大多数光线下很接近；低光下 Pro 更强，但他认为也不会让多数人觉得突出。",
+    "Duo 缺少 ProRAW、ProRes 和 Apple Log 2，也没有 4× 长焦。Stalman 自己专业使用这些功能，但并不常用，大部分时候拍的是普通照片。作者说，如果长焦对你是必需的，你自己早就知道；不了解 ProRAW 和 Apple Log 2 的人不用在意它们的缺失。",
+    "Duo 仍然可以拍 RAW。用 Halide 或 Not Boring Camera 这类第三方相机应用，可以拍开放标准 DNG 格式的 Bayer RAW，只是不能拍 Apple 专有的 ProRAW。Stalman 说他在 Duo 上就这么拍，即使用 18 Pro 他也是用这些应用拍 RAW，而不是用 Apple 相机。",
+    "Duo 的相机系统比 iPhone Air 略好。两者的 1×/2× 主摄镜头和传感器非常相似，但 Duo 的影像处理流程新一年（A20 Pro 对 A19 Pro），并多了一颗 0.5× 超广角，可用于广角和微距。作者自己曾说 Air 的相机很好，没有太多影响他的购买决定，他最后买 17 Pro 是因为尺寸。"
+   ],
+   "points_en": [
+    "The Pro has a bigger and better sensor, but most people will not see the difference. Stalman says the Pro is a bit nicer. Side by side, the two look very similar in most lighting. In low light the Pro is better, but he thinks it will not stand out to most people.",
+    "The Duo lacks ProRAW, ProRes, Apple Log 2 and the 4× telephoto. Stalman uses these features professionally but not often, and most of the time he takes regular photos. The author says anyone who needs a telephoto already knows it, and anyone who does not know what ProRAW or Apple Log 2 are can ignore their absence.",
+    "The Duo can still shoot RAW. Third-party apps such as Halide or Not Boring Camera capture Bayer RAW in the open DNG format, but not Apple's ProRAW. Stalman says he shoots this way on the Duo. He also uses these apps rather than Apple Camera on his 18 Pro.",
+    "The Duo camera system is slightly better than the iPhone Air's. They share a very similar 1×/2× main lens and sensor, but the Duo has an imaging pipeline one year newer (A20 Pro against A19 Pro) and adds a 0.5× ultrawide for wide-angle and macro shots. The author notes he liked the Air camera, and that he bought an iPhone 17 Pro for size reasons."
+   ],
+   "topics": [
+    "iPhone",
+    "Photography",
+    "Camera review"
+   ]
+  },
+  {
+   "id": "befd94779910",
+   "kind": "blog",
+   "source": "wheresyoured.at",
+   "source_url": "https://wheresyoured.at",
+   "title": "Premium: The Hater's Guide to Supermicro",
+   "url": "https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/",
+   "published": "2026-12-18T20:11:33+00:00",
+   "basis": "full",
+   "brief_zh": "Ed Zitron 认为，Supermicro 是 AI 泡沫中举足轻重的公司，却有会计丑闻、监管违规和 GPU 走私案缠身，他的直觉是它会是这个时代收场的重要一环。",
+   "background_zh": "这是 Where's Your Ed At 的付费文章，作者写了一份对 Supermicro 的「Hater's Guide」。起因是联合创始人 Wally Liaw 等人今年三月被美国司法部起诉，涉嫌向中国转运约 25 亿美元的搭载 Nvidia GPU 的服务器。",
+   "conclusion_zh": "作者认为 Supermicro 是一家会计可疑、监管处罚不断、关联交易令人担忧、收入日益依赖 AI 服务器的「极其奇怪」的公司，并凭直觉判断它会是这个时代结束方式的重要部分。",
+   "brief_en": "Ed Zitron argues that Supermicro is highly consequential to the AI bubble, yet it carries accounting scandals, filing delinquencies and a GPU smuggling case. His gut feeling is that it will be a big part of how this era ends.",
+   "background_en": "This is a paid post on Where's Your Ed At, written as a Hater's Guide to Supermicro. It follows the indictment in March of co-founder Wally Liaw and others for allegedly diverting about $2.5 billion of servers with Nvidia GPUs to China.",
+   "conclusion_en": "The author describes Supermicro as a very strange company with questionable accounting, long regulatory penalties, worrying related party transactions and rising dependence on AI server sales. His gut feeling is that it will be a big part of how this era ends.",
+   "points_zh": [
+    "司法部指控的走私案细节：Willy Sun、Sam Shao、Steven Chang 和 Wally Liaw 被控共谋把约 25 亿美元服务器转运到中国，收货方与 Megaspeed 有关。Chang 和 Liaw 都在 Supermicro 做国际销售，Shao 是中国公司 Jiangsu Lettall 的 CEO，本周以「个人原因」辞职。他们对外称货物发往东南亚的正规公司，并摆放数千台不能工作的假服务器糊弄海关，Sun 用吹风机把序列号从真机上揭下来贴到假机上，因为没关监控摄像头被发现。起诉书还引用了 Liaw 与 Shao 的短信，其中 Liaw 要求看「Megaspeed 老板」的照片。",
+    "Liaw 是 Supermicro 的联合创始人和董事，2018 年 1 月曾因会计丑闻被迫辞职。Supermicro 在 2017 年 8 月无法提交年报，2018 年没有提交前三个季度的 10-Q，同年 8 月 NASDAQ 宣布将其退市，股票只能在场外交易。作者称 Supermicro 过去七年半里共有十三次 SEC 文件逾期，2019 年被退市，2024 年险些再次退市。他还说，多数报道几乎不提最近的会计丑闻，包括会计操纵的指控、更多漏报的监管文件和 Ernst and Young 辞任审计师。",
+    "Supermicro 与 Nvidia 的关系也在被调查。按 Bloomberg 的供应链数据估计，Supermicro 约占 Nvidia 2026 年第四季度收入的 9.5%（259 亿美元）。前首席增长官 Cenly Chen 现为 neocloud Chronoscale 的 CEO，被列入一起集体诉讼，诉状称她「不可能不知道」非法销售。她的丈夫 Ajay Puri 是 Nvidia 前全球销售负责人（第三号人物），两人的关系正被 Nvidia 董事会调查，涉及可能（尚未证实）违反出口管制的问题。作者引用 Semafor 记者 Rohan Goswami 的话：Supermicro 周边的人对公司很反感，一位顾问称其「近乎叛国」，他也不明白为何它能优先拿到 Nvidia 的芯片，以及美国政府为何没有动用全部监管和执法权力。",
+    "Supermicro 的业务已几乎完全依赖 AI 服务器，财务压力在上升。Bloomberg 数据和分析师估计显示，AI 服务器占最近一季收入的 71% 到 74%（约 142 亿美元），客户包括 SpaceX、Lambda 和 Applied Digital；最近一季有单一客户占净销售额的 44%。FY2024 到 FY2027 第一季收入共 959 亿美元，多于 2007 年上市以来所有年份的 328 亿美元。增长越来越靠债务推动，含租赁约 90 亿美元，现金流在下滑；Bloomberg Intelligence 的 Won Jin Ho 预计利润率会降到历史低点 6.5% 至 6.8%。公司还有一笔 18 亿美元、目前未动用的应收账款融资额度，而最新季度应收账款为 96.9 亿美元。",
+    "公司方面的说法与作者的意见需要分开。Supermicro 称已在 2025 年 2 月停止向 Megaspeed 销售，起诉书中没有点名公司，CEO Charles Liang 称除被起诉者外「没有人」参与。作者明确说这是他自己的意见：他认为 Liang 不可能不知道联合创始人兼董事 Liaw 参与了价值 25 亿美元的销售。他引用做空机构 Morpheus Research 的消息，一名前员工称 Liang 是「极端的事必躬亲者」。"
+   ],
+   "points_en": [
+    "The Department of Justice alleges a smuggling scheme. Willy Sun, Sam Shao, Steven Chang and Wally Liaw are accused of conspiring to divert about $2.5 billion of servers to China, to a company tied to Megaspeed. Chang and Liaw worked in international sales at Supermicro. Shao was CEO of the Chinese company Jiangsu Lettall and stepped down this week for \"personal reasons\". They allegedly said the servers were going to a legitimate company in Southeast Asia and staged thousands of non-working replicas to fool customs. Sun allegedly used a hair dryer to move serial numbers onto the fakes. They were caught partly because the security cameras were left on. A superseding indictment quotes texts in which Liaw asks to see a picture of the Megaspeed boss.",
+    "Liaw is a Supermicro co-founder and board member who was forced to resign in January 2018 during an accounting scandal. Supermicro could not file its annual report in August 2017 and filed none of its 10-Qs for the first three quarters of fiscal 2018. In August 2018 NASDAQ said it would delist the stock, which then traded over the counter. The author counts thirteen delinquent SEC filings in seven and a half years, a delisting in 2019 and a near delisting in 2024. He says most coverage ignores the recent scandals, including accusations of accounting manipulation, more missed filings and the resignation of the auditor Ernst and Young.",
+    "The relationship with Nvidia is also under scrutiny. Bloomberg supply chain data estimates that Supermicro makes up about 9.5% ($25.9 billion) of Nvidia's revenue as of Q4 2026. Former Chief Growth Officer Cenly Chen, now CEO of the neocloud Chronoscale, is named in a class action that says she could not have lacked knowledge of illicit sales. Her husband Ajay Puri, formerly Nvidia's number three executive for worldwide sales, and she are being investigated by Nvidia's board over possible, unconfirmed export control violations. The author quotes Semafor reporter Rohan Goswami, who says people around the company are disgusted by it and one advisor called it \"borderline treasonous\". Goswami also asks why Supermicro gets privileged access to Nvidia chips and why the US government has not used its full powers.",
+    "Supermicro now depends almost entirely on AI servers, and its finances are under pressure. Based on Bloomberg data and analyst estimates, AI servers are 71% to 74% of the latest quarterly revenue (about $14.2 billion). Customers include SpaceX, Lambda and Applied Digital, and one customer made up 44% of net sales in the latest quarter. Revenue from FY2024 to Q1 FY2027 was $95.9 billion, against $32.8 billion for all years since the 2007 listing. Growth is increasingly funded by debt of about $9 billion including leases, and cash flows are falling. Bloomberg Intelligence's Won Jin Ho expects margins to fall to a record low of 6.5% to 6.8%. Supermicro also has an undrawn $1.8 billion receivables facility, and it had $9.69 billion of receivables in the latest quarter.",
+    "The company's account and the author's opinion differ. Supermicro says it blocked sales to Megaspeed in February 2025 and is not named in the indictment. CEO Charles Liang says no one else at the company was involved. The author says, as his own opinion, that it is laughable to think Liang did not know about a $2.5 billion scheme involving his co-founder and fellow board member. He cites the short seller Morpheus Research, in which a former employee calls Liang an insane micromanager."
+   ],
+   "topics": [
+    "Supermicro",
+    "AI industry",
+    "Nvidia"
+   ]
+  },
+  {
+   "id": "7331f45a06e5",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-import-from-url 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "published": "2026-12-18T19:58:31+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 发布了 datasette-import-from-url 0.1a1，这是今天 advent 视频中演示的两个新插件之一。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison released datasette-import-from-url 0.1a1, one of the two new plugins shown in today's advent video.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "datasette-import-from-url 0.1a1 是 Simon Willison 在 2026 年 12 月 18 日发布的 Datasette 插件，与 datasette-open-data-search 一起在当天的 advent 视频中演示。原文没有说明它的具体功能。"
+   ],
+   "points_en": [
+    "datasette-import-from-url 0.1a1 is a Datasette plugin released on 18 December 2026. It was demonstrated in that day's advent video together with datasette-open-data-search. The post does not describe what it does."
+   ],
+   "topics": [
+    "Datasette",
+    "Plugins"
+   ]
+  },
+  {
+   "id": "24330fc6bbb8",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "datasette-open-data-search 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "published": "2026-12-18T19:54:46+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 发布了 datasette-open-data-search 0.1a0，可以搜索 Socrata 开放数据门户并把数据集导入 Datasette。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison released datasette-open-data-search 0.1a0, which searches Socrata open data portals and imports datasets into Datasette.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "datasette-open-data-search 0.1a0 是 2026 年 12 月 18 日发布的 Datasette 插件，是当天 advent 视频中演示的两个新插件之一。它用于搜索 Socrata 开放数据门户，并把找到的数据集导入 Datasette。"
+   ],
+   "points_en": [
+    "datasette-open-data-search 0.1a0 is a Datasette plugin released on 18 December 2026. It is one of the two new plugins shown in that day's advent video. It searches Socrata open data portals and imports datasets into Datasette."
+   ],
+   "topics": [
+    "Datasette",
+    "Open data"
+   ]
+  },
+  {
+   "id": "7654c1a5d078",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "ijson-pyodide 3.6.0.post1",
+   "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+   "published": "2026-12-18T17:30:39+00:00",
+   "basis": "short",
+   "brief_zh": "作者发布了 ijson-pyodide 3.6.0.post1，把带 YAJL C 后端的 ijson 编译成 WebAssembly，作为 PyPI 上还没有官方 Pyodide wheel 期间的临时替代。",
+   "background_zh": "ijson 是 Python 的流式 JSON 解析库，PyPI 上目前没有适用于 WebAssembly/Pyodide 的 wheel。作者说，自从 Datasette 插件可以在 Datasette Lite 中运行后，他不断遇到需要 Pyodide wheel 的依赖，前几天刚发布过 re2-pyodide。",
+   "conclusion_zh": "作者先发布这个临时 wheel 来解决 Datasette Lite 中的依赖问题，并说类似需要 Pyodide wheel 的依赖他还会不断遇到。",
+   "brief_en": "The author released ijson-pyodide 3.6.0.post1, which compiles ijson with the YAJL C backend to WebAssembly, as a stop-gap until ijson has an official Pyodide wheel on PyPI.",
+   "background_en": "ijson is a Python streaming JSON parser, and PyPI has no WebAssembly/Pyodide wheel for it yet. The author says that since Datasette plugins started working in Datasette Lite, he keeps finding dependencies that need a Pyodide wheel. He published re2-pyodide a few days earlier.",
+   "conclusion_en": "The author published this stop-gap wheel to solve a dependency problem in Datasette Lite. He notes that he keeps finding other dependencies that need Pyodide wheels.",
+   "points_zh": [
+    "这个包是 ijson 的 Pyodide 版本，使用 YAJL C 后端并编译为 WebAssembly。作者把它定位为临时方案，等 ijson 官方提供自己的 Pyodide wheel 后就不再需要。",
+    "在 pyproject.toml 中可以按平台区分依赖：当 sys_platform 不是 emscripten 时依赖 ijson，是 emscripten 时依赖 ijson-pyodide。这样同一个项目在普通环境和 Pyodide 环境里都能装上对应的包。"
+   ],
+   "points_en": [
+    "The package is a Pyodide build of ijson that uses the YAJL C backend compiled to WebAssembly. The author presents it as a temporary measure until ijson publishes its own Pyodide wheel.",
+    "In pyproject.toml, dependencies can be split by platform: ijson when sys_platform is not emscripten, and ijson-pyodide when it is emscripten. This lets one project install the right package in both ordinary and Pyodide environments."
+   ],
+   "topics": [
+    "Pyodide",
+    "WebAssembly",
+    "Datasette"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-19T17:45:25.214886+00:00"
+}
