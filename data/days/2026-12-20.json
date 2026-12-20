@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "bfa435b74b01",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "WorkOS: Give AI Agents Their Own Identity",
+   "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+   "published": "2026-12-20T16:30:06+00:00",
+   "basis": "full",
+   "brief_zh": "WorkOS 主张，要让应用能被 AI agent 访问，就要给每个 agent 独立身份、短期令牌、注册审核、管理员管控和可撤销的授权，并尽量避免长期共享密钥。",
+   "background_zh": "网络上出现了一类新用户，即 AI agent。相关协议和标准还在变化，应用开发者不清楚认证需要支持哪些部分。这是 WorkOS 推广其 Agent Auth 产品的页面。",
+   "conclusion_zh": "WorkOS 的立场是，agent 认证应覆盖从发现到撤销的整个流程，并建议使用其 Agent Auth 来处理 agent 接入。页面还列出了多篇延伸阅读，涉及 OAuth、MCP 授权、CIMD、SPIFFE 和 WAG 等主题。",
+   "brief_en": "WorkOS argues that an app must give each AI agent its own identity, short-lived tokens, vetted registration, admin controls and revocable grants, and should avoid long-lived shared secrets.",
+   "background_en": "A new kind of user, the AI agent, now reaches web apps. Protocols and standards are still changing, so developers are unsure what their auth must support. This is a WorkOS page that promotes its Agent Auth product.",
+   "conclusion_en": "WorkOS holds that agent auth should cover the whole path from discovery to revocation, and it recommends its Agent Auth product for agent access. The page also lists further reading on OAuth, MCP authorization, CIMD, SPIFFE and WAG.",
+   "points_zh": [
+    "应用需要具备六项能力来支持 agent。第一，给每个 agent 稳定的独立身份，并标明它代表哪位用户。第二，签发短期令牌，把 agent 令牌与用户令牌区分开，并按任务限制资源、权限和有效期。第三，控制哪些 agent 可以注册，在用户看到授权页面之前就评估并拦截不可信的 agent。第四，让企业管理员能像管理用户访问那样监控和控制 agent。第五，记录每次请求、权限和授权决定，并支持按需撤销。第六，不让长期凭证进入 agent 的运行环境，在可行时用联邦认证这类无共享密钥的方式。",
+    "agent 认证可以分五个环节来理解。发现：agent 如何找到应用的认证端点，涉及 RFC 8414、RFC 9728、OIDC discovery，以及 auth.md、poppy.json 等发现文档。注册：优先用预注册或 Client ID Metadata Documents（CIMD），Dynamic Client Registration（DCR）只作最后手段，并在用户授权前评估是否信任该客户端。认证：优先选不依赖长期共享密钥的方式，如签名 JWT 客户端断言（private_key_jwt）、workload authorization grant、workload identity federation 和 mTLS。请求验证：验证访问令牌，在支持时验证发送方证明，以阻止无效令牌和被盗令牌。生命周期：设定授权和令牌的有效期与续期规则，记录活动，允许用户和管理员撤销。",
+    "WorkOS 推出了 Agent Auth，称它统一处理 agent 连接应用的各种方式，由开发者决定哪些 agent 可以进入、能做什么。WorkOS 也接受 agent 提交验证，以建立可信 agent 的声誉。提交前需要把 CIMD 托管在与 agent 相关的域名上；如果 agent 能保护私钥，就向支持的服务器发送 private_key_jwt 断言，并在 CIMD 中公布公钥以建立信任。"
+   ],
+   "points_en": [
+    "An app needs six capabilities to support agents. First, give each agent a stable identity of its own and record whom it acts for. Second, issue short-lived tokens that are distinct from user tokens and limited in resources, permissions and lifetime to what the task needs. Third, control which agents can register, and evaluate and block untrusted agents before users see a consent screen. Fourth, let enterprise admins monitor and control agent access as they do for users. Fifth, log each request, authority and authorization decision, and allow revocation on demand. Sixth, keep long-lived credentials out of the agent's runtime and, where supported, use authentication without shared secrets, such as federation.",
+    "The page splits agent auth into five stages. Discovery: how an agent finds the app's auth endpoints, using RFC 8414, RFC 9728, OIDC discovery and documents such as auth.md and poppy.json. Registration: prefer pre-registration or Client ID Metadata Documents (CIMD), use Dynamic Client Registration (DCR) only as a last resort, and judge whether to trust a client before users authorize it. Authentication: prefer methods without a long-lived shared secret, such as signed JWT client assertions (private_key_jwt), workload authorization grants, workload identity federation and mTLS. Request verification: validate access tokens and, where supported, sender proofs, to block invalid and stolen tokens. Lifecycle: set grant and token lifetimes and renewal rules, log activity and let users and admins revoke access.",
+    "WorkOS presents Agent Auth as one front door that handles every way agents connect, so the developer decides which agents get in and what they can do. WorkOS also accepts agents for verification, to build a trusted agent reputation. Before submitting, the owner hosts a CIMD on a domain tied to the agent. If the agent can protect a private key, it sends private_key_jwt assertions to supporting servers and publishes the public key in its CIMD to establish trust."
+   ],
+   "topics": [
+    "AI agents",
+    "authentication",
+    "OAuth"
+   ]
+  },
+  {
+   "id": "57b3b8fb33a0",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Winter solstice",
+   "url": "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
+   "published": "2026-12-20T13:32:44+00:00",
+   "basis": "short",
+   "brief_zh": "冬至是一个具体的时刻而不是固定的某一天，而且地球在冬至前后最接近太阳，所以季节不是由日地距离决定的。",
+   "background_zh": "2026 年的冬至将至，作者借此澄清几个关于冬至和季节成因的常见误解。",
+   "conclusion_zh": "作者没有给出单独的结论，文章以近日点随时间移动的事实收尾。",
+   "brief_en": "The winter solstice is a moment in time, not a fixed day, and the Earth is nearest the sun around that moment, so distance from the sun does not cause the seasons.",
+   "background_en": "The 2026 winter solstice is near, and the author uses it to clear up some common misunderstandings about the solstice and the cause of the seasons.",
+   "conclusion_en": "The author gives no separate conclusion. The post ends with the fact that perihelion moves through the year over time.",
+   "points_zh": [
+    "冬至是一个事件，有具体的时刻，不一定落在 12 月 21 日。2026 年的冬至在 12 月 21 日 20:50 UTC，有些年份会在 12 月 22 日。这是北半球的说法，南半球同一时刻是夏至。冬至发生在北极偏离太阳的倾斜角度最大时，也就是太阳直射南回归线的时候。",
+    "季节不是由日地距离造成的。如果夏天离太阳最近、冬天最远，南北半球的季节就应该相同，因为两个半球与太阳的距离一样。实际上近日点就出现在冬至前后，2026 年的近日点是 2027 年 1 月 3 日 02:33 UTC。",
+    "近日点的位置会随年份移动，周期约 22,000 年。1246 年的近日点出现在冬至；上一次冰期结束时，近日点在夏至前后。"
+   ],
+   "points_en": [
+    "The winter solstice is an event with a specific time, and it does not always fall on December 21. In 2026 it occurs on December 21 at 20:50 UTC, and in some years it occurs on December 22. This is the northern view, and the same moment is the summer solstice in the southern hemisphere. It occurs when the north pole is tilted furthest from the sun, which is when the sun is directly overhead on the Tropic of Capricorn.",
+    "Distance from the sun does not cause the seasons. If it did, with the Earth closest in summer and farthest in winter, both hemispheres would have the same season, since both are the same distance from the sun. In fact perihelion falls around the winter solstice, and in 2026 it is on January 3, 2027, at 02:33 UTC.",
+    "The timing of perihelion moves through the year over a period of about 22,000 years. Perihelion occurred at the winter solstice in 1246 AD. When the last Ice Age ended, it occurred around the summer solstice."
+   ],
+   "topics": [
+    "astronomy",
+    "seasons"
+   ]
+  },
+  {
+   "id": "af414deb2ee2",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Tensor rank",
+   "url": "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
+   "published": "2026-12-20T13:25:55+00:00",
+   "basis": "full",
+   "brief_zh": "张量的秩很难计算，只能用自由度估计得到典型秩，而且这个估计在复数域上成立，在实数域上不成立，个别情形（n=3）也有例外。",
+   "background_zh": "矩阵的秩可以用高斯消元简单求出，但张量没有类似的方法。作者以 n × n × n 张量为例，说明如何估计典型的秩，并提到一篇新发表的相关论文。",
+   "conclusion_zh": "作者没有给出行动建议，结论是张量的秩没有类似高斯消元的算法，进展缓慢，连 4 × 4 × 4 的最大秩直到这篇新论文才被声称解决。",
+   "brief_en": "Tensor rank is hard to compute. The degrees-of-freedom estimate gives the typical rank over the complex numbers but not over the reals, and n = 3 is an exception.",
+   "background_en": "The rank of a matrix is easy to find by Gaussian elimination, but tensors have no such method. The author uses n × n × n tensors to show how to estimate the typical rank, and mentions a newly posted paper.",
+   "conclusion_en": "The author gives no advice. His position is that tensor rank has no analog of Gaussian elimination and that progress is slow, since even the maximum rank for 4 × 4 × 4 tensors is only now claimed to be settled.",
+   "points_zh": [
+    "张量的秩是把它分解成秩 1 张量之和所需的最少项数。给出一个分解可以证明秩的上界，但很难证明这个分解已经最少。秩 1 张量是三个非零向量的张量积 a ⊗ b ⊗ c，其 ijk 项为 aᵢbⱼcₖ。",
+    "可以用自由度来估计典型的秩。n × n × n 张量有 n³ 个数，秩 1 张量由 3n 个数确定，但因为其中两个向量只确定到常数倍，实际自由度是 3n − 2。由此得到估计 ⌈n³ / (3n − 2)⌉，它是张量最大秩的下界，因为用少于这么多个对象无法确定 n³ 个自由度。作者说这个论证对无限域成立，对有限域是否成立他不确定。",
+    "在代数闭域（如复数）上，Lickteig 公式表明这个值不只是下界，也是典型秩，即随机张量以概率 1 具有该秩。但在实数域上不成立。n = 3 是例外，典型秩是 5，而公式给出 ⌈27/7⌉ = 4。即使几乎所有复张量都有这个秩，要证明某个具体张量有该秩也很困难或做不到，作者称之为“在干草堆里找干草”的问题。",
+    "作者提到，昨天在 Hexagon 上发布了一篇论文，声称证明了特征为 0 的代数闭域上 4 × 4 × 4 张量的最大秩是 8，比典型秩 ⌈64/10⌉ = 7 大 1。作者认为这是新结果，说明在一般张量秩问题上取得渐进进展有多难。该论文的结论只是论文自己的声称，作者没有核实。"
+   ],
+   "points_en": [
+    "The rank of a tensor is the fewest rank-1 tensors that sum to it. A decomposition proves an upper bound on the rank, but it is hard to prove the decomposition is minimal. A rank-1 tensor is the tensor product a ⊗ b ⊗ c of three non-zero vectors, with ijk entry aᵢbⱼcₖ.",
+    "The typical rank can be estimated by counting degrees of freedom. An n × n × n tensor has n³ numbers. A rank-1 tensor has 3n numbers but only 3n − 2 degrees of freedom, because two of the vectors are fixed only up to a constant multiple. This gives the estimate ⌈n³ / (3n − 2)⌉, which is a lower bound on the maximum rank, since fewer objects cannot determine n³ degrees of freedom. The author says the argument holds for an infinite field and that he is unsure about finite fields.",
+    "Over an algebraically closed field such as the complex numbers, Lickteig's formula says this value is also the typical rank, so a random tensor has this rank with probability 1. This does not hold over the real numbers. The case n = 3 is an exception, with typical rank 5 instead of ⌈27/7⌉ = 4. Even when almost all complex tensors have this rank, showing that a particular tensor has it can be difficult or impossible. The author calls this a \"finding hay in a haystack\" problem.",
+    "The author notes that a paper posted yesterday on Hexagon claims that a 4 × 4 × 4 tensor over an algebraically closed field of characteristic 0 has maximum rank 8, one more than the typical rank ⌈64/10⌉ = 7. He says that this being a new result shows how hard incremental progress has been. The result is the paper's own claim, and the author does not check it."
+   ],
+   "topics": [
+    "tensors",
+    "linear algebra",
+    "mathematics"
+   ]
+  },
+  {
+   "id": "41f521bf2866",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Two Years of FIRE - what's worked, what hasn't",
+   "url": "https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/",
+   "published": "2026-12-20T12:34:32+00:00",
+   "basis": "full",
+   "brief_zh": "作者夫妻在 40 多岁时靠 FIRE 提前退休，两年后觉得整体过得不错，主要的难处是心理和社交上的，而不是财务上的。",
+   "background_zh": "作者是英国人，两年前（2024 年 12 月）和妻子一起离开工作，按 FIRE（财务独立、提前退休）的思路生活。他回顾这两年哪些顺利、哪些不顺，并给打算这样做的人一些建议。",
+   "conclusion_zh": "作者认为自己可以继续走这条路，但是否应该继续，要到 2027 年再决定。",
+   "brief_en": "The author and his wife retired early through FIRE in their mid-40s. After two years he finds life good overall, and the main difficulties are psychological and social, not financial.",
+   "background_en": "The author is British. He and his wife left their jobs in December 2024 and now live by the FIRE idea (financial independence, retire early). He looks back on what has gone well and badly, and gives advice to people planning the same.",
+   "conclusion_en": "The author thinks he could probably stay on this path forever. Whether he should is a question for 2027.",
+   "points_zh": [
+    "最不舒服的部分是心理和社交上的。社交场合被问“做什么工作”时，他会说自己是自由职业或在休职业空档，不敢说“退休”或“失业”；有些表格也不知道怎么填一个年轻的退休者。没有了被迫外出的理由，他有时一整天不出门。他在朋友谈工作时觉得自己没有可回应的内容，不过他也说这可能只是自己的想法。",
+    "没有固定收入带来金钱上的心理压力。以前买贵东西会按几周工资来衡量，现在要想它占一年储蓄的几分之几。看了多年储蓄曲线上升，要适应“数字只会下降”。他信奉 Die With Zero，但因为不知道自己能活多久，反而变得比想要的更节俭。股市大幅波动时，他也会觉得红色图表有些吓人，只能提醒自己投资是长跑。",
+    "他并没有完全停止工作。他的一个项目拿到了 NLnet 资助，也有一些付费文章、会议演讲邀请和少量联盟或赞助收入。这些收入不足以取代薪水，但他可以自己挑选做什么。",
+    "实际生活比他预想的灾难情景平淡得多。日常家务仍要做，他多运动了一些。好处是没有 KPI，不再有通勤、冗长会议和被邮件淹没的压力，也不再受公务员时期对公开言论的限制。他想念办公室的同事情谊，用社交媒体和参加会议、聚会来弥补，并且因为不再有社交压力而更放松。",
+    "他给出几条经验。第一，退休对健康不利，所以他保留了一些义务工作、爱好、活动和与妻子的旅行，不过不必一直忙，也有整天看电视吃零食的日子。第二，财务规划必不可少，很多人有“再干一年”综合症，他们夫妻则是“再做一份电子表格”综合症。第三，伴侣要一起支持这件事，他们互相鼓励，也互相检查电子表格。"
+   ],
+   "points_en": [
+    "The most uncomfortable parts are psychological and social. When asked what he does, he says he is freelance or on a career break, and he has not dared to say \"retired\" or \"unemployed\". Some forms do not suit a young retired person. With no reason to go out, he sometimes stays in all day. When friends talk about work he feels he has nothing to offer in return, though he says this may be only in his head.",
+    "Having no regular income brings pressure around money. He used to judge a purchase in weeks of pay and now judges it as a fraction of a year of savings. After years of watching savings rise, he has to adjust to a number that only goes down. He follows Die With Zero, but because he does not know how long he will live, he is more frugal than he would like. Large swings in the stock market can look frightening, and he reminds himself that investing is a marathon.",
+    "He has not stopped work entirely. One of his projects received an NLnet grant, and he has had some paid articles, paid conference talks and a little affiliate and sponsorship income. This does not replace a salary, but he can choose what to do.",
+    "Daily life has been much plainer than his worst-case brainstorm. Chores still need doing, and he exercises a little more. He has no KPIs, no commute, no long meetings and no overloaded inbox, and he is free of the limits on public statements that applied in the Civil Service. He misses the camaraderie of the office. Social media, conferences and meet-ups fill the gap, and he feels less pressure to network.",
+    "He offers a few lessons. First, retirement is bad for health, so he kept some voluntary work, hobbies, events and holidays with his wife. He says one need not stay busy, and some days are spent on TV and crisps. Second, financial planning is essential. Many people near FIRE suffer from \"One More Year syndrome\", and the couple have \"One More Spreadsheet syndrome\". Third, a partner who is on board matters. They support each other and check each other's spreadsheets."
+   ],
+   "topics": [
+    "FIRE",
+    "early retirement",
+    "personal finance"
+   ]
+  },
+  {
+   "id": "11010b9c5511",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "How to use heat sinks",
+   "url": "https://dfarq.homeip.net/how-to-use-heat-sinks/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-heat-sinks",
+   "published": "2026-12-20T12:00:34+00:00",
+   "basis": "full",
+   "brief_zh": "老电脑芯片即使原本没有散热片，也值得加装；作者用M2 SSD散热片或拆机散热片，配上导热胶带，就能把烫手的芯片降到可以触摸的温度。",
+   "background_zh": "散热片到486时代才在CPU上普遍使用，早期机器的芯片大多没有。作者想延长老机器的寿命，所以讲自己给老芯片加散热片的做法。",
+   "conclusion_zh": "作者的做法是：对容易发热或难以替换的老芯片，用便宜的散热片加导热胶带降温，不发热的芯片则不必装。",
+   "brief_en": "Heat sinks are worth adding to old chips even if they never had one. The author uses M2 SSD or salvaged heat sinks with thermal tape to bring hot chips down to a touchable temperature.",
+   "background_en": "Heat sinks became common on CPUs only in the 486 era, and most earlier chips had none. The author wants to extend the life of older machines, so he describes how he adds heat sinks to them.",
+   "conclusion_en": "The author's practice is to cool hot or hard-to-replace old chips with cheap heat sinks and thermal tape. He does not fit them on chips that stay cool.",
+   "points_zh": [
+    "散热片最好用一整块金属盖住整个芯片表面。YouTuber常把GPU或树莓派的小散热片并排贴在老芯片上，作者认为这比不装好，但效果不如一整块。",
+    "合适的散热片可以买，也可以拆。40针DIP封装专用的散热片现在不好找，价格也不便宜。作者说，现在常见的便宜货里，M2 SSD散热片最适合多数老芯片，稍大一点但表面积更多，只要不碰到别的元件就没问题，每个约2美元。他也会从坏掉的CPU风扇、旧路由器和其他网络设备上拆散热片，这些往往对DIP 40偏大，空间够就能用。",
+    "作者用导热胶带，不用导热膏。他的目标只是让烫手的芯片降到摸着舒服，他认为导热膏比胶带多出来的那点散热，通常不会再多降10度。胶带一大卷约10美元，能用很多年，要放在可重复封口的袋子里防干。",
+    "安装步骤很简单。先用异丙醇清洁芯片和散热片表面，顽固的残胶可以用打火机油或矿物油精。等表面干了，把胶带裁一段贴在芯片上，撕掉另一面的保护膜，再把散热片按上去。胶带导热比导热膏略差，但属于半永久，想拆时在边缘滴一点打火机油，油渗进去会溶解胶，可能要滴几次。",
+    "芯片不热就没必要装。作者在Commodore机器上用得多，因为那些定制芯片1993年左右就停产了，而且确实容易发热。他修一块IBM板子时发现很多芯片也烫得不舒服，这些芯片虽不贵也不缺货，但它们自1985年左右就在同一块板上，所以他想让它们继续待在一起。"
+   ],
+   "points_en": [
+    "One piece of metal that covers the whole chip surface works best. YouTubers often stick several small GPU or Raspberry Pi heat sinks on a vintage chip. The author says this is better than nothing but works less well than a single piece.",
+    "Suitable heat sinks can be bought or salvaged. Heat sinks sized for 40-pin DIP chips are hard to find and not cheap. The author says the best fit among cheap, common parts is the M2 SSD heat sink. It is a little large, but the extra surface area helps, and it causes no problem if it does not touch other parts. It costs about $2 each. He also removes heat sinks from dead CPU fans, old routers and other network gear. These are often too big for a DIP 40 package, but he uses them when there is enough clearance.",
+    "The author uses thermal tape instead of thermal paste. His aim is only to make chips that are too hot to touch comfortable to touch. He says paste would not usually give an extra 10° drop over tape. A roll costs about $10 and lasts years if kept in a resealable bag so it does not dry out.",
+    "Installation is simple. Clean the chip and heat sink with isopropyl alcohol, or with lighter fluid or mineral spirits for stubborn residue. After the surfaces dry, apply tape to the chip, peel the backing and press the heat sink on. The tape conducts slightly less heat than paste, but it is semi-permanent. To remove a heat sink, the author applies lighter fluid to an exposed edge. It wicks under and dissolves the adhesive, and it may take a few applications.",
+    "Heat sinks are unnecessary on chips that do not run hot. The author uses them mostly on Commodore machines, whose custom chips have not been made since about 1993 and tend to run hot. On an IBM board he repaired, many chips ran uncomfortably hot. They are cheap and available, but they have been together on that board since about 1985, so he wants to keep them together."
+   ],
+   "topics": [
+    "retrocomputing",
+    "hardware",
+    "cooling"
+   ]
+  },
+  {
+   "id": "9cd9f5edad64",
+   "kind": "blog",
+   "source": "geohot.github.io",
+   "source_url": "https://geohot.github.io",
+   "title": "It’s already too late",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "published": "2026-12-20T05:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "George Hotz（geohot）认为，AI会让一切数字产品的成本趋近于零，知识产权将失去价值，这已无法阻止，而Anthropic限制模型的做法既无效，也是为了制造舆论。",
+   "background_zh": "作者在看到Anthropic新一轮渲染AI风险的言论后写下此文。据他所说，Anthropic一边称公开传播知识很危险，一边说自家内部模型不受这种限制。",
+   "conclusion_zh": "作者的立场是反对知识产权，并以较激烈的措辞批评推动知识产权的人和Anthropic。他说我们都将进入“永久底层”，并留下一句希望：也许我们能在这个过程中让一切变得不那么糟。",
+   "brief_en": "George Hotz (geohot) argues that AI will push the cost of everything digital toward zero and end intellectual property. He says this cannot be stopped, and that Anthropic's restrictions will not work and are meant to create outrage.",
+   "background_en": "The author wrote this after seeing a new round of Anthropic statements about AI risk. In his account, Anthropic says public spread of knowledge is dangerous while its own internal models face no such limit.",
+   "conclusion_en": "The author opposes intellectual property and criticizes its supporters and Anthropic in strong terms. He says everyone will end up in a perpetual underclass, and he hopes people can make things less bad along the way.",
+   "points_zh": [
+    "作者认为Anthropic的做法是为了制造愤怒，而不是真要限制模型。他的理由是：如果只想限制，大可悄悄做，有人抱怨就道歉说分类器出错，实际什么也不改。他把这和之前的Mythos不对外发布一事归为同一套策略，说这对拉升股价很有效，而当年引起轩然大波的Mythos，现在已被开源模型超过。",
+    "作者说AI让数字劳动的价格大幅下降，并列了几个例子。软件工程师：他认为AI比他更聪明，这意味着人人都能以低100倍的成本、不费招聘精力地雇到和他水平相当的工程师，AI绘画、音乐和视频制作也在快速进步。会计：他往年对会计准备的报税表都是不看就批准，今年交给ChatGPT检查，发现了5处严重错误，所以他在问明年还要不要请会计。这只是他个人的一次经历。",
+    "作者判断，数字产品的成本会降到零，知识产权时代结束。他说“资产轻、知识产权重”的企业将被淘汰，这类企业正是美国经济过去40年所奖励的，而Anthropic恰好符合这一描述，是自己造出了会毁掉自己业务的东西。他还说，让模型读他的博客就能复制他的东西，他的tinygrad软件部分需要认真重新考虑，价值会降到0；而comma靠制造AI无法凭空变出的实体产品，前景还不错。",
+    "作者认为这一趋势已经来不及阻止，并为此感到矛盾。他说这在某种程度上正是他一直想要的，唯独通缩会让所有人难受，包括他自己。他还在犹豫，是继续留在中国（他说中国更重视实体经济，受冲击较小，但在那里个人不拥有任何东西），还是回美国去抗争。"
+   ],
+   "points_en": [
+    "The author says Anthropic's aim is outrage, not restriction. If restriction were the goal, he argues, the company would act quietly and apologize for a bad classifier if anyone complained, while changing nothing. He groups this with the earlier decision not to release Mythos and calls it a strategy that helps the stock price. He says the Mythos that caused alarm has since been surpassed by open source models.",
+    "The author says AI is sharply lowering the price of digital work and gives examples. On software, he says AI is smarter than he is, so anyone can hire engineers as good as him for 100 times less cost and with no recruiting effort. He adds that AI art, music and video are also improving fast. On accounting, he used to approve his accountant's tax return without reading it. This year he gave it to ChatGPT, which found 5 serious mistakes, so he asks whether he will still hire accountants next year. This is one personal experience.",
+    "The author predicts that the cost of digital goods will go to zero and that intellectual property is over. He says businesses that hold little physical assets and much IP, which the US economy has rewarded for 40 years, are finished. He says Anthropic fits that description and built the thing that destroys its own business. He also says a model can work from his blog, so the software side of tinygrad must be rethought and will fall to 0. He says comma looks better because it makes physical things.",
+    "The author says this trend is too late to stop and that he feels mixed about it. In some ways it is what he always wanted, except for the deflation, which he expects to hurt everyone including him. He is unsure whether to stay in China, which he says focused on a real economy and is more immune but where one owns nothing, or to return to the US and fight."
+   ],
+   "topics": [
+    "AI",
+    "intellectual property",
+    "economics"
+   ]
+  },
+  {
+   "id": "edf5628b9a12",
+   "kind": "blog",
+   "source": "oldvcr.blogspot.com",
+   "source_url": "https://oldvcr.blogspot.com",
+   "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
+   "url": "https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+   "published": "2026-12-20T03:36:54+00:00",
+   "basis": "full",
+   "brief_zh": "作者把Tomy Tutor的磁带接口改成了软件模拟的串口，用TMS9995汇编实现全双工异步通信，并借用BIOS里的定时器中断做时钟，证明这台1983年的电脑可以通过串口联网。",
+   "background_zh": "Tomy Tutor是1983年的家用电脑，Tomy曾承诺过打印机、调制解调器、语音合成器等外设，最后只出了摇杆、控制器和磁带录音机，1984年初整个计划被取消。作者仍保留着一台，想利用磁带接口做出当年承诺的串口。文章在中途被截断，下面只涵盖已有部分。",
+   "conclusion_zh": "文章被截断，没有看到作者的最终结论。已有部分的方向是：用BIOS递减器中断作时钟，在软件里实现全双工串口，目标是证明这种简单连接能配合合适的软件做出有用的事。",
+   "brief_en": "The author turns the Tomy Tutor's cassette interface into a bitbanged serial port, written in TMS9995 assembly. He uses the BIOS timer interrupt as a clock and shows that this 1983 computer can connect over serial.",
+   "background_en": "The Tomy Tutor was a 1983 home computer. Tomy promised a printer, a modem and a voice synthesizer, but only joysticks, controllers and a tape recorder shipped, and the project was cancelled in early 1984. The author still owns one and wants to build the serial link that was promised. The text is cut off, so this covers only the part that is present.",
+   "conclusion_en": "The text is cut off, so the author's final conclusion is not available. In the part present, he builds a software full-duplex serial port that uses the BIOS decrementer interrupt as a clock. His stated aim is to show that this simple connection can do something useful with the right software.",
+   "points_zh": [
+    "作者的思路是，磁带接口本质上就是按固定速率收发比特的串口，所以只需少量额外硬件，加上软件“bitbang”（用程序直接控制引脚电平）就能做成串口。他选了难度最高的全双工异步终端来做，理由是它能做到，那只收或只发的文件接收器就更没问题。文中展示了用这个串口通过Telnet连接的真实视频截图，证明它可以工作，但剩下的硬件细节在被截断的部分里。",
+    "这件事在Tutor上有四个难点。一是TMS9995的指令周期很难数，取决于指令、寻址方式、操作数在内部还是外部RAM、等待状态和预取。二是CPU可直接寻址的RAM只有内部的256字节，所谓16K内存实际是由TMS9918A显示芯片控制的显存，只能通过两个端口串行访问，刷屏很慢，连清屏都超过一个比特时间。三是Tomy BIOS文档很少，没有定期扫描键盘，自带的读键程序去抖差，也不支持多键同时按。四是主晶振10.7386363MHz无法用整数分频得到标准波特率，所以比特时间永远不会精确，必须不断采样来重新同步。",
+    "常规的定时办法在Tutor上都行不通。像C64那样用NMI定时不行，因为Tutor的CPU的NMI引脚直接接了+5V；用INT1中断加扩展板也不行，因为其服务程序默认会让电脑复位，要用的话得替换整个BIOS ROM；机器上也没有独立的时钟或I/O芯片。",
+    "作者找到的办法是借用9995内部的递减器（decrementer）当时钟。BIOS的递减器中断程序（向量在$0008，PC为$1814，WP为$f0c0）每次触发都会给R12加一。作者在$f0f3写入$ffff，并把$f0d8清零，让这段程序不会跳到别处，每次只把R12加一就退出。自己的代码则忙等R12的内存位置变化，变化后清零，就知道进入了下一个时间片。",
+    "设置递减器要通过CRU空间里的标志寄存器（地址$1ee0）。作者在反汇编中搜索“LI R12, >1EE0”，选了$15B8处的子程序：它关中断、把递减器设为定时模式、从R3写入新的计数值、重新启用，并清零R12的映像。这个子程序在BIOS跳转表的$026C有入口，有多处调用。文章在这里被截断。"
+   ],
+   "points_en": [
+    "The author's idea is that a cassette interface already sends and receives bits at a fixed rate, so it can serve as a serial port with little extra hardware and bitbanging in software. He chose full-duplex asynchronous terminal operation, the hardest case. His reasoning is that if it works, a simpler half-duplex file receiver will work too. The article shows a real video capture of a Telnet session over the link, but the remaining hardware details fall in the cut-off part.",
+    "The Tutor makes this hard in four ways. First, the TMS9995 is hard to cycle-count, because timing depends on the instruction, addressing mode, whether operands are in internal or external memory, wait states and prefetch. Second, the CPU can address only 256 bytes of internal RAM, and the advertised 16K is video memory behind the TMS9918A, reached serially through two ports. Screen updates are slow, and even clearing the screen takes more than one bit time. Third, the Tomy BIOS is poorly documented, has no periodic keyscan, and its key reading routines debounce badly and lack n-key rollover. Fourth, the 10.7386363MHz master crystal cannot give a standard baud rate by integer division, so bit times are never exact and the line must be sampled regularly.",
+    "The usual timing sources do not work on the Tutor. An NMI timer as on the C64 is impossible because the CPU's NMI pin is wired to +5V. An expansion board on INT1 would hit a service routine that resets the computer, so it would need the BIOS ROM replaced. The machine has no separate clock or I/O chip.",
+    "The author instead uses the 9995's internal decrementer as a clock. The BIOS service routine for it (vector at $0008, PC $1814, WP $f0c0) increments R12 on every tick. The author stores $ffff at $f0f3 and zero at $f0d8, so the routine never branches away and only adds one to R12 before exiting. His own code busy-waits on R12's memory location, resets it to zero when it changes, and knows it is at the start of the next time slice.",
+    "The decrementer is configured through a flag register at CRU address $1ee0. The author searched the disassembly for \"LI R12, >1EE0\" and chose the subroutine at $15B8. It turns off interrupts, sets timer mode, writes a new count from R3, re-enables the decrementer and clears the R12 image. It has an entry in the BIOS jump table at $026C and several call sites. The text is cut off here."
+   ],
+   "topics": [
+    "retrocomputing",
+    "assembly",
+    "serial communication"
+   ]
+  },
+  {
+   "id": "60e701401363",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Finding hay in a haystack",
+   "url": "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/",
+   "published": "2026-12-20T02:09:08+00:00",
+   "basis": "short",
+   "brief_zh": "“大海捞草”指的是这样一类问题：最常见的情形反而很难构造出具体例子。作者用正规数（normal number）说明这一点。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "\"Finding hay in a haystack\" describes problems where it is hard to construct examples of the most common case. The author illustrates it with normal numbers.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "作者举的例子是正规数：数字在所有进制下都均匀分布的数。可以证明几乎所有实数都是正规数，非正规数的集合勒贝格测度为零，所以非正规数是针，正规数是草。但要证明某个具体的数是正规数却非常难，大家都相信π是正规数，却至今没有证明。作者是在论文《Towards Finding Hay in a Haystack: Explicit Tensors of Border Rank Greater Than 2.02m in ℂm ⊗ ℂm ⊗ ℂm》（Michałek和Landsberg，Theory of Computing，2025）的标题中看到这个说法的，论文称这个说法来自Howard Karloff。"
+   ],
+   "points_en": [
+    "The author's example is normal numbers, whose digits are equally distributed in all bases. It can be proved that almost all real numbers are normal, and the non-normal numbers have Lebesgue measure zero. Non-normal numbers are the needles and normal numbers are the hay. Yet it is very hard to prove that any particular number is normal. Everyone believes π is normal, but this has not been proved. He found the phrase in the title of the paper \"Towards Finding Hay in a Haystack: Explicit Tensors of Border Rank Greater Than 2.02m in ℂm ⊗ ℂm ⊗ ℂm\" by Michałek and Landsberg (Theory of Computing, 2025). The paper attributes the wording to Howard Karloff."
+   ],
+   "topics": [
+    "mathematics",
+    "number theory"
+   ]
+  },
+  {
+   "id": "0aef20c228a3",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "published": "2026-12-19T23:56:01+00:00",
+   "basis": "short",
+   "brief_zh": "datasette.io 网站和 Datasette 降临节日历都是用 Datasette 本身搭建的，视频文字稿页面则借助 MacWhisper 和 Claude Code 生成。",
+   "background_zh": "这是 Simon Willison 的链接博客，指向降临节日历第 19 天的文章，内容是 datasette.io 的幕后搭建方式。",
+   "conclusion_zh": "",
+   "brief_en": "datasette.io and the Datasette advent calendar are both built on Datasette itself, and the video transcript pages are made with MacWhisper and Claude Code.",
+   "background_en": "This is a short link post by Simon Willison. It points to the Day 19 advent article, a behind-the-scenes look at how datasette.io is built.",
+   "conclusion_en": "",
+   "points_zh": [
+    "文章讲了 datasette.io 如何运行在 Datasette 之上，也讲了新的降临节日历如何工作。",
+    "视频文字稿页面的制作用到了 MacWhisper 和 Claude Code。",
+    "Simon 还推荐了相关内容：Baked Data 架构模式，以及 GitHub 上的 simonw/datasette.io 仓库。"
+   ],
+   "points_en": [
+    "The linked article explains how datasette.io runs on top of Datasette and how the new advent calendar works.",
+    "The video transcript pages are constructed with MacWhisper and Claude Code.",
+    "Simon also points to related material: the Baked Data architectural pattern and the simonw/datasette.io repository on GitHub."
+   ],
+   "topics": [
+    "Datasette",
+    "Claude Code",
+    "Transcription"
+   ]
+  },
+  {
+   "id": "bbc5bb7a87e2",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Maciej Cegłowski",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "published": "2026-12-19T21:53:24+00:00",
+   "basis": "short",
+   "brief_zh": "Maciej Cegłowski 观察到，在一次 AI 峰会上，用 AI 写代码的人和只用 AI 写文字的人之间有一道明显的分歧，双方很难互相说服。",
+   "background_zh": "这是 Simon Willison 引用 Maciej Cegłowski 的文章《Notes From Atop the AI Summit》中的一段话，描述他在峰会上看到的现象。",
+   "conclusion_zh": "",
+   "brief_en": "Maciej Cegłowski observed a sharp divide at an AI summit between people who use AI for coding and people who have only used it for text, and the two sides found it hard to persuade each other.",
+   "background_en": "This is a short quote by Simon Willison from Maciej Cegłowski's piece \"Notes From Atop the AI Summit\". It describes what he saw among the summit participants.",
+   "conclusion_en": "",
+   "points_zh": [
+    "用 AI 写代码或处理数据的参与者，完全相信 AI 是变革性技术；而人文和社会科学领域的参与者更倾向于认为 AI 被过度炒作，只是把大规模侵犯版权变成了糟糕的学生作文。",
+    "跨越这道代码与文字的分歧很难辩论，一不小心就会显得居高临下，或者像邪教成员。"
+   ],
+   "points_en": [
+    "Participants who wrote code or worked on data with AI help were fully convinced that AI is transformative. Participants in the humanities and social sciences were more inclined to see it as overhyped, a tool that turns mass copyright violation into bad student writing.",
+    "It was hard to argue across this code and text divide without sounding condescending or like a cult member."
+   ],
+   "topics": [
+    "Coding agents",
+    "Generative AI",
+    "AI adoption"
+   ]
+  },
+  {
+   "id": "2c39a11c4d8d",
+   "kind": "blog",
+   "source": "righto.com",
+   "source_url": "https://righto.com",
+   "title": "Brilliant Computer Chip Diné Weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "published": "2026-12-19T17:56:10+00:00",
+   "basis": "full",
+   "brief_zh": "织工 Marilou Schultz 把 1967 年的 LM100 稳压芯片放大 1000 倍织成纳瓦霍地毯，作者 Ken Shirriff 借此讲清了这颗芯片的结构、原理和它背后的历史。",
+   "background_zh": "Marilou Schultz 是第四代纳瓦霍（Diné）织工，1994 年受 Intel 委托织过 Pentium 芯片，这次是她的最新作品。作者与她交谈，并打开了一颗同款的 LM300 芯片，对照地毯来解释芯片。",
+   "conclusion_zh": "作者认为这幅织物把传统与技术结合在了一起。Schultz 的 Pentium 作品正在圣何塞艺术博物馆的 Motherboards 展览展出，展期到 2027 年 1 月 10 日；她明年还会在纽约和印第安纳开两个织布班。",
+   "brief_en": "Weaver Marilou Schultz wove the 1967 LM100 voltage regulator chip at 1000 times its size, and author Ken Shirriff uses the rug to explain how the chip works and its history.",
+   "background_en": "Marilou Schultz is a fourth-generation Navajo (Diné) weaver. Intel commissioned her to weave the Pentium in 1994, and this is her latest chip piece. The author talked with her and opened a matching LM300 chip to compare it with the rug.",
+   "conclusion_en": "The author says the weaving combines tradition and technology. Schultz's Pentium weaving is on show at the San Jose Museum of Art in the Motherboards exhibition until 10 January 2027. She also teaches two weaving classes next year, in New York and Indiana.",
+   "points_zh": [
+    "这幅作品织的是 LM100，它是第一颗单片集成的稳压器。此前稳压需要由许多元件组成的复杂电路，LM100 用一颗小芯片取代了大部分元件，让电路更简单、更便宜。作者特别指出，有些资料说第一颗是 µA723，其实 µA723 晚一年发布（1968 年），设计者也不是 Widlar，而是 Darryl Lieux。",
+    "织造过程很费功夫。她用细的单股羊毛和苯胺染料来获得鲜艳颜色，背景现场看是亮粉色，照片里偏红；织机上一次只能看到一部分，成品颜色事先不知道；因为线很细，加上染色等准备，大约花了几个月。黑线和白线交叉处是浅灰，是她特意换成灰线织出来的。",
+    "地毯对应真实的硅片。作者打开了一颗 LM300（与 LM100 是同一颗芯片，只是认证的温度范围不同），硅片上的图案与地毯上下颠倒后吻合：白色线条是金属布线，对应地毯的黑色区域；周边八个黑方块是连接八根金线的焊点。显微镜下的鲜艳颜色来自表面氧化层的薄膜干涉，因为氧化层厚度与光的波长相当；作者补充说，颜色对氧化层厚度很敏感，他自己看到的同一区域是钢灰色和矢车菊蓝。",
+    "芯片原理可以用天平称一磅面粉来类比。芯片先有一个参考电压，用 Zener 二极管来减小温度影响；再用两个晶体管（差分对）比较输出电压和参考电压，哪边电压高哪边导通更强；最后由一个较大的晶体管调整输出，把多余电压变成热量。整颗芯片共 12 个晶体管，大多是 NPN 型。",
+    "这颗芯片和 Robert Widlar 有关。Widlar 是模拟集成电路的奠基人之一，发明了 bandgap reference 和 Widlar current source 等电路，也以恶作剧出名：用樱桃炸弹炸掉对讲机，把坏元件砸成粉，1970 年还把一只羊开着敞篷车带到 National Semiconductor 的草坪上放牧，以讽刺公司削减割草开支。",
+    "这件作品也呼应了纳瓦霍女工的历史。Fairchild 在新墨西哥州 Shiprock 的工厂雇用了 1200 名纳瓦霍员工，其中有女工在显微镜下用焊线机给芯片接线。作者对比说，LM100 只有 12 个晶体管，所以织出来能看到单个元件，而 1994 年的 Pentium 有 330 万个晶体管，只能看到功能块的纹理。"
+   ],
+   "points_en": [
+    "The rug shows the LM100, the first voltage regulator on a single chip. Before it, regulation needed a complicated circuit with many components, and the LM100 replaced most of them. The author notes that some sources name the µA723 as the first. He says it came a year later, in 1968, and was designed by Darryl Lieux, not Widlar.",
+    "The weaving took much effort. Schultz used fine single-ply wool and aniline dyes for bright colors. The background looks red in photos but is hot pink in person. She could see only a section of the rug on the loom, so she did not know the final colors. The work took a couple of months with dyeing and preparation. She switched to gray thread where black and white lines cross to get light gray.",
+    "The rug matches a real silicon die. The author opened an LM300, which is the same chip certified for a different temperature range. The die pattern matches the rug upside down. White lines on the die are metal wiring and correspond to the black areas of the rug. The eight black squares at the edge are where the eight gold bond wires attach. The bright colors under a microscope come from thin-film interference in the oxide layer. The author adds that the colors depend on oxide thickness, and the same regions looked steel gray and cornflower blue on his own LM100.",
+    "The chip works like a balance scale weighing a pound of flour. It starts with a reference voltage, made stable against temperature by a Zener diode. Two transistors, a differential pair, compare the output voltage with the reference, and the one with more voltage takes more current. A larger transistor then raises or lowers the output and turns the excess voltage into heat. The chip has 12 transistors in total, and most are NPN.",
+    "Robert Widlar is tied to this chip. He is considered one of the founders of the analog industry and invented circuits such as the bandgap reference and the Widlar current source. He was also known for pranks. He blew up an intercom with a cherry bomb and pounded faulty components to dust. In 1970 he brought a sheep to the National Semiconductor lawn in his convertible, to mock a cut in mowing costs.",
+    "The work also recalls Navajo women in the chip industry. Fairchild's Shiprock, NM plant employed 1200 Navajo workers and supervisors, and women there used wire bonding machines under microscopes. The author compares the two weavings. The LM100 has 12 transistors, so single components show in the rug. The 1994 Pentium has 3.3 million transistors, so only major functional blocks show as textures."
+   ],
+   "topics": [
+    "Chip history",
+    "Analog IC",
+    "Art and technology"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-20T17:53:15.265203+00:00"
+}
