@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "yt-wsy72IxzaZE",
+   "kind": "video",
+   "source": "Stefan Mischook",
+   "source_url": "https://www.youtube.com/@StefanMischook",
+   "title": "Why Every Company Will Have Its Own AI",
+   "url": "https://www.youtube.com/watch?v=wsy72IxzaZE",
+   "published": "2026-12-20T17:39:31+00:00",
+   "basis": "transcript",
+   "brief_zh": "Stefan Mischook 认为，未来几年会出现数百万个小型专用 AI 模型，各家公司在内部本地运行，成本低、数据不外流，开发者的工作重心也会从写代码转向创建、部署和编排这些模型。",
+   "background_zh": "Stefan Mischook 是开发者培训者和创业者，做了三十多年生意。他在这段独白里谈的是：当前大语言模型被少数巨型模型垄断，而小型模型正在兴起，这对公司、监管和软件开发者意味着什么。",
+   "conclusion_zh": "他的结论是小型专用模型是未来，开发者应该转向创建、部署和编排模型。他说很多人没经历过技术更替，所以看到裁员和招聘减少就恐慌，但他以前见过，工作机会很多，关键是去做新东西，不要盯着旧东西。",
+   "brief_en": "Stefan Mischook argues that millions of small, specialized AI models will appear within about five years. Companies will run them locally at low cost without sharing data, and developers will shift from writing code to building, deploying and orchestrating models.",
+   "background_en": "Stefan Mischook is a developer trainer and entrepreneur with more than 30 years in business. In this monologue he discusses what the rise of small models means for companies, regulation and software developers, at a time when a few very large language models dominate.",
+   "conclusion_en": "He concludes that small specialized models are the future and that developers should move toward building, deploying and orchestrating models. He says many viewers have never seen a technology shift, so they panic at layoffs and weak hiring. He has seen it before, says plenty of jobs exist, and advises doing the new work instead of looking at the old.",
+   "points_zh": [
+    "小型专用模型会大量出现，因为它们只做一两件事，所以不需要很大。他说现在主流是万亿级参数的大模型，但有人在做五亿或十亿参数的小模型。它们能力不广，但很专注，不需要大量算力，可以在本地或公司内网运行，不依赖大模型厂商，专有数据也不必交给别人。他预计五年内会有数百万个这样的模型，小公司甚至个人用 Mac mini 或 Mac Studio 就能做。",
+    "成本是核心优势。他举了一个月前聊过的公司为例：对方自己做的小模型在特定任务上至少和最好的前沿模型一样好，成本只有千分之一。他认为现在的竞争是单位智能的成本，也就是得到结果要烧多少 token。这是他转述的一个例子，不是系统数据。",
+    "对算力和硬件的判断：他说如果自己做超大规模算力（hyperscaler）生意会担心，因为模型越来越高效，人们用小模型并更好地编排，对巨大算力的需求会逐渐下降。对电力消耗的担忧，他说自己不太在意，而且很多模型本身就很省电。",
+    "监管很难奏效。他说监管模型像监管下雨，一国或几国立规矩，朝鲜、俄罗斯、中国等不会停。强大的模型用两台 Mac Studio 就能跑，不像核武器需要大型基础设施。他认为政府若担心安全，应该出钱资助专做安全防御的小型专用模型。他还以加拿大的碳税作类比，说减排努力会被别国的排放抵消。他认为放慢或忽视 AI 是不明智的，并认为 AI 失控的担心不会成真。",
+    "公司内部可以用一个“指挥”模型来编排很多小模型。他说有个在他辅导小组里的人，用 Claude 之类的前沿模型管理其他模型。他设想一个公司按规模养十个、二十五个或五十个小模型，由一个编排模型分派任务，全部在内部完成，不向云端共享信息，也不按 token 付费。",
+    "对软件开发者的建议：要了解前沿模型并会使用它们，懂设计模式和系统层面的思考，学一两门编程语言，目的不是写代码，而是像程序员一样思考，这样用 AI 会更有效。他说复杂度正从代码转向创建和部署模型，写代码好比打兔子再剥皮，而现在是去 Costco 买处理好的兔肉。",
+    "他还花了较长篇幅讲和不同国家的人做生意的经历，这部分是个人观察，与主题关系不大：他觉得美国人最好打交道，欧洲人透明但慢，加拿大人守信但跟随美国，中国人效率极高但合同里常有苛刻条款，需要盯紧。"
+   ],
+   "points_en": [
+    "Small specialized models will multiply because each one does only one or two things, so it can stay small. He says the main models today have a trillion or more parameters, but some people now build models of 0.5 to 1 billion parameters. These are narrow but focused. They need little compute, run locally or on an internal network, and keep proprietary data away from big providers. He expects millions of such models within five years, built even by small companies or individuals on a Mac mini or Mac Studio.",
+    "Cost is the main advantage. He cites a company he spoke with about a month ago. Its own small model, he says, did a specific task at least as well as the best frontier models at one thousandth of the cost. He says the race is now about the cost of intelligence, meaning the tokens burned to get a result. This is one anecdote he relays, not measured data.",
+    "He doubts that huge compute will stay in demand. He says he would not want to be in the hyperscaler business, because models are becoming more efficient and people use small models and orchestrate them better, so the need for massive compute will shrink. He says he is not worried about electricity use, and that many models are efficient anyway.",
+    "He thinks regulation will not work. He compares regulating models to regulating rain: North Korea, Russia and China will not stop, and strong models can run on two Mac Studios, unlike nuclear weapons, which need large infrastructure. If governments worry about security, he says they should fund small specialized models that defend against threats. He compares this to Canadian carbon policy, where he says other countries' emissions cancel out Canada's cuts. He calls slowing or ignoring AI foolish and says he does not believe AI will go rogue.",
+    "Companies can use an orchestration model to manage many small ones. He says someone in his mentoring group already uses a frontier model such as Claude to manage other models. He pictures an organization running 10, 25 or 50 small models, with one conductor model assigning tasks. All of it runs internally, with no data sent to a cloud and no token fees.",
+    "His advice to developers is to know the frontier models and how to work with them, and to understand design patterns and system-level thinking. He also says to learn one or two programming languages, not to write code but to think like a developer, which makes a person a more effective AI user. He says complexity is moving from code to creating and deploying models. He compares writing code to hunting and skinning rabbits, and AI to buying prepared rabbit meat at Costco.",
+    "He spends a long stretch on his experience doing business in different countries, which is personal observation and off the main topic. He finds Americans the easiest to deal with, Europeans transparent but slow, Canadians good-faith but followers of the US, and Chinese partners very efficient but prone to harsh contract terms that need close watching."
+   ],
+   "topics": [
+    "Small Models",
+    "AI Orchestration",
+    "Developer Careers"
+   ]
+  },
+  {
+   "id": "yt-bcgjq-Yjb0M",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "AI的发展在加速么？20261220",
+   "url": "https://www.youtube.com/watch?v=bcgjq-Yjb0M",
+   "published": "2026-12-20T16:03:50+00:00",
+   "basis": "transcript",
+   "brief_zh": "大飞认为AI能力和业务AI化的速度在2026年下半年明显加快，失业潮会在未来一两年变大，但现实中大多数人和传统企业对AI的使用仍然很浅，普通人最实际的办法是多用AI赚钱和改善生活。",
+   "background_zh": "这是频道主大飞（前程序员、CTO，现在做跨境电商和YouTube，也做自己的token平台）在周日做的一场直播，没有固定主题，按观众留言边聊边答。开头的话题是“AI的发展是不是在加速”，之后扩展到失业、教育、算力和创业等。",
+   "conclusion_zh": "他的结论是AI浪潮不可阻挡，失业不可避免，但普通人不必焦虑：应当多用AI，用它改善工作、赚点钱、过好生活，同时照顾好身体，培养兴趣爱好。宏观大事听听即可。",
+   "brief_en": "The host, Dafei, says AI progress and the AI-ization of his own business sped up in the second half of 2026 and that larger job losses will come within a year or two. He also says most people and traditional firms still use AI very little, so the practical course for ordinary people is to use AI daily to earn money and live better.",
+   "background_en": "This is a Sunday livestream by Dafei, a former programmer and CTO who now runs a cross-border e-commerce business, a YouTube channel and a token platform. It has no fixed agenda. He answers viewer comments, starting with whether AI is accelerating and moving on to jobs, education, compute and entrepreneurship.",
+   "conclusion_en": "He concludes that the AI wave cannot be stopped and job losses are unavoidable, but ordinary people need not be anxious. They should use AI to improve their work, earn money and live better, look after their health and build interests. Large macro events can simply be noted.",
+   "points_zh": [
+    "他感到AI的迭代在2026年下半年提速，依据主要是自己公司的经历。他说模型能力变强之后，公司业务的AI化进度很快：两个月前约30%，再过一个月约60%，之后90%，现在接近99%。他还说去年模型算统计数据常出错，今年这类问题已经解决。他明确说这是个人体感，也承认可能是自己对AI更熟悉了。他正在写一期关于“2027年AI十倍加速”的节目。",
+    "他预计失业会增加，对此偏悲观。他的公司已经不招人，还在劝员工转行或多学AI，他认为明后年会出现更大规模的失业。他说具身智能的目的之一是取代蓝领：京东、美团和广州的一些服装厂在付钱让工人戴摄像设备记录工作过程，用来训练模型。白领被取代后还能去开网约车、送外卖，蓝领被取代后就无处可去。他同时认为组织规模会收缩，一个人加一堆AI就能负责一大块业务。",
+    "他认为现实中AI的采用率仍然很低。他讲了朋友在东莞一家老牌传统服装企业的见闻：公司不允许内部用AI，连用豆包写周报都被劝阻。他估计普通人只用了豆包不到1%的功能，不少人没用过实时语音、skill、自动化或定时任务。他说多数公司只在局部用AI，比如图片流程或投放流程，很少有公司像他的公司那样让业务整体建在AI上。他提到的AI原生人才也很少，一百个员工里能真正改变工作方式的大概不到十个。",
+    "他认为视频生成和编程的质量已经很高。他说GPT 3.6 Astro（按字幕拼写）写代码已不是问题，Skydrive（按字幕拼写）类的语音和电脑操作会成为趋势。他认为用可灵4.6 preview加GPT做动画，质量在动作、透视和风格上已经相当专业，只是成本还偏高：他听一位观众说做1080P约45秒要八美元左右，降到每分钟两美元左右就能规模化。他认为动画制作行业已经没有什么出路，电影里AI人物的面部细节几乎分不出来。这些都是他个人的试用和观察。",
+    "算力是他眼下最现实的限制，普通使用者能同时开的agent一般不超过十个。他说在海外找B300和AMD MI355这类算力时，对方数据中心因为不清楚KYC要做到什么程度而犹豫，原先谈好的也变得不确定。他提到美国智库的分析认为美国算力是中国的几十倍，但模型能力的差距没那么大，这一期节目他之后会播出。他还说华为芯片主要做推理，训练需要多几倍的算力才能达到同样效果。",
+    "他对做YouTube和内容的看法是：做内容的稀缺性正在下降，真人出镜反而有价值。他说很多频道已经全面AI化，不少人被YouTube取消了变现，所以建议真人出镜、不要发片太密。他的频道现在主要由他选题写稿，助理剪辑，他每天花三四个小时。他认为YouTube还没到尽头，以后稀缺的是品味和风格。",
+    "他对普通人、创业和教育给了一些看法。他建议每天实际使用AI，把天马行空甚至觉得AI做不到的事都丢给它，借此摸清能力边界，不必报课程或班，直接问AI怎么学。对创业，他说自己现在不会再扩大规模，团队控制在小范围，主要为了给核心员工提供保障。对教育，他说孩子仍要走应试路线，教育与社会发展脱节，他认为身体、心理健康和兴趣爱好是以后能和AI相比的部分。"
+   ],
+   "points_en": [
+    "He feels AI iteration sped up in the second half of 2026, and his evidence is his own company. He says the AI-ization of his business went from about 30% two months ago to about 60%, then 90%, and now nearly 99%. He says last year models often miscalculated statistics, and this year that problem is solved. He calls this a personal impression and allows that he may simply know AI better now. He is writing an episode on the idea of a tenfold AI speed-up in 2027.",
+    "He expects more unemployment and is pessimistic about it. His company no longer hires, and he is urging staff to change fields or learn more AI. He expects larger job losses in the next one or two years. He says embodied AI aims partly to replace blue-collar work: JD, Meituan and some Guangzhou garment factories pay workers to wear cameras that record their work for model training. He says laid-off white-collar workers can still drive ride-hailing cars or deliver food, but displaced blue-collar workers have nowhere to go. He also expects organizations to shrink, with one person and many AI agents running a large business line.",
+    "He says real-world AI adoption is still low. He describes a friend's visit to an old garment company in Dongguan that bans AI internally and discouraged even using Doubao for weekly reports. He estimates ordinary users use under 1% of Doubao's features, and many have not tried voice chat, skills, automation or scheduled tasks. He says most companies use AI in small parts, such as image or ad workflows, and few build the whole business on AI as his does. He adds that AI-native staff are rare: in a company of 100, probably fewer than 10 change how they work.",
+    "He says video generation and coding quality are already high. He says code is no longer a problem with GPT 3.6 Astro (spelling as in the subtitles) and that voice control of computers (the subtitles say Skydrive) will become a trend. He says animation made with Kling 4.6 preview and GPT is professional in action, perspective and style, but cost is still high. A viewer told him 45 seconds at 1080p costs about 8 dollars, and he thinks about 2 dollars per minute would allow scale. He thinks the animation industry has little future and that AI faces in films are nearly indistinguishable. These are his own trials and observations.",
+    "He says compute is the main practical limit, and ordinary users can run about ten agents at once. He says that when he looks for B300 and AMD MI355 capacity overseas, data centers hesitate because they do not know how far KYC must go, and deals that were nearly agreed became uncertain. He cites a US think tank analysis that US compute is tens of times China's while the gap in model quality is smaller, and he plans an episode on it. He also says Huawei chips are mainly for inference and need several times more compute for training.",
+    "He says content has become less scarce and that a real person on camera now has value. He says many channels are fully AI-made and some lost YouTube monetization, so he advises showing your face and not posting too often. He picks topics and writes scripts himself while an assistant edits, and he spends three to four hours a day. He thinks YouTube is not finished and that taste and style will be what is scarce.",
+    "He gives advice on personal use, entrepreneurship and education. He tells people to use AI every day and to hand it ambitious or seemingly impossible tasks to learn its limits, and he says courses and classes are unnecessary because one can ask AI how to learn. On entrepreneurship, he says he will not scale up again and will keep the team small, mainly to support his core staff. On education, he says children still follow the exam track, which is out of step with society, and that health and personal interests are what people can still offer against AI."
+   ],
+   "topics": [
+    "AI acceleration",
+    "Jobs and automation",
+    "Livestream Q&A"
+   ]
+  },
+  {
+   "id": "yt-8m89zd891xo",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "Everything I Hate About T3 Code",
+   "url": "https://www.youtube.com/watch?v=8m89zd891xo",
+   "published": "2026-12-20T13:00:27+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 认为 T3 Code 目前还有很多缺陷：语音输入、线程分组、多机设置同步、computer use、云沙箱和团队协作都做得不够好，其中不少是受限于订阅条款、Apple 审核和 GitHub 限流，而不只是工程问题；他仍然认为它是现有最好的方案。",
+   "background_zh": "Theo 是 YouTuber，也是开源项目 T3 Code（AI 编程 agent 界面）的主导者。项目刚超过 10 万 GitHub star、有 1500 多名贡献者，他想把自己脑子里对这个产品的各种不满一次说清楚。",
+   "conclusion_zh": "Theo 说这些问题他都清楚，会一个个解决：先做多机设置同步和 leader 机器，再做好线程编排、computer use 和云沙箱，同时坚持遵守各家服务条款，不会为了功能去冒用户被封号的风险。在云沙箱完成之前，他推荐用自己的常开机器加 SSH 到 Boat 之类的沙箱。他最后仍然认为 T3 Code 是他试过的所有工具里最好的。",
+   "brief_en": "Theo says T3 Code still has many flaws, including voice input, thread groups, multi-machine settings, computer use, cloud sandboxes and team features. He says many of them come from subscription terms, Apple review and GitHub rate limits, not only engineering. He still thinks it is the best tool available.",
+   "background_en": "Theo is a YouTuber and the lead of T3 Code, an open source interface for AI coding agents. The project has just passed 100,000 GitHub stars and has over 1,500 contributors. He wanted to say everything he dislikes about it in one video.",
+   "conclusion_en": "Theo says he knows these problems and will work on them. The order is multi-machine sync and a leader machine, then thread orchestration, computer use and cloud sandboxes. He will keep following each provider's terms, even if that delays features. Until cloud sandboxes exist, he recommends an always-on machine that uses SSH to reach sandboxes such as Boat. He ends by saying T3 Code is still the best tool he has tried.",
+   "points_zh": [
+    "语音输入、团队协作和云端功能做不好，根本原因是 T3 Code 没有自己的云，所有东西都跑在用户机器上，用的是用户自己登录的订阅。Claude Code 和 Codex 的语音走它们自己的云端模型，T3 Code 只能在本地转写，效果差，也没有实时转写和语音对话。Theo 说可以拿 Codex 的 token 去调隐藏接口，但会导致封号，而项目已经大到不能违反服务条款。他说目前没有人因为在 T3 Code 里正常登录官方支持的 harness 而被封。做语音对话需要付费订阅档和一个真正关心语音的人，团队里没人是重度语音用户。",
+    "订阅的使用条款也限制了多人协作。一个订阅只能服务一个人，所以分享线程功能里，访客只能“提议”消息，要订阅所有者手动点发送，Theo 称这是他为遵守条款特意设计的。他想要像 Slack 里 @人 那样的共享线程，但这需要按 API 价格收费或让用户自带 API key。他说自己过去 30 天的用量按 API 价格折算超过 20 万美元，而订阅只花每月两三千美元，所以团队功能做不起；他寄希望于 API 价格下降。",
+    "线程分组（Labs 里的测试功能）目前体验不好。多个子线程由一个主线程调度，但它们权重相同，主线程会优先处理子线程的更新，打断对用户的回答，线程记录也会被插入内容搞乱。Theo 自己不得不另开一个 dashboard 线程来看进度。他认为传统线程模型不适合这种场景，想做一个让 agent 单独“通知用户”的工具，并在技能里先摸索可行流程。他还说团队和社区提交的分组相关 PR 他几乎都回退了，原因是他自己还没想清楚要什么，并请大家提供使用中的问题和三句话的方案描述，而不是大型 PR。",
+    "T3 Code 没有中心化服务器，多机设置不同步。他有约 20 台机器接入，新机器不会继承自定义的 snooze 选项、默认模型，甚至没开分组功能导致子线程没有归入分组。手机在 4G 下要同时连 20 台服务器也很慢。他想做一个“leader 机器”：保存设置和线程元数据、管理对其他机器的连接，掉线时能把角色交给别的机器，客户端只连这一台。他说这也是做云功能的前提，Julius 在去中心化方面贡献最大。",
+    "Computer use 还没有内置，Theo 对此感到惭愧。目前依赖 Codex 的 computer use，也可以把它的 MCP 给 Claude，最近还默认支持了 Claude Code 的 Chrome 扩展。团队与 Cua 合作做开源跨平台 driver，Julius 和 Cua 倾向直接内嵌，Wout 在推进。Theo 自己因为改用带 CLI 的浏览器 Artia（基于 Helium）而降低了动力，他认为这类浏览器 CLI 比 Chrome 扩展和通用 computer use 都好用，只有 OpenAI 的 Skydive 更好。",
+    "手机端和 GitHub 都是被外部平台拖累。Theo 称 T3 Code 的 iOS 和 Android 应用是最好的移动编码体验，Mac Stories 的文章也把它排在首位。但 Apple 审核要两天到三周，一旦合并原生代码就不能再用 OTA 更新 JS，所以一个 17 行加 7 行的原生修复，他只能先用 JS 临时方案绕开；Android 更慢。App 还可能因被归为编码应用而受更严审核。GitHub 方面，API 每小时给 5000 点（REST 和 GraphQL 各一份，用 GitHub App 可到 15000），而项目有约 3300 个未关闭 PR，每合并一个会关闭四个以上，用 agent 分诊会耗尽额度，团队比被模型额度卡住更常被 GitHub 限流卡住。他们已经用 GitCafe 镜像、与 Tanner Linsley 的 TanStack 方案分担读取，release 页面分页还曾导致远程更新检测失败。他说开源让项目更慢，但因为贡献者都在 GitHub，无法迁走。",
+    "云沙箱还没有，原因是不能违反订阅条款。T3 Code 不能把用户的 Claude Code 或 Codex 登录搬到云端，要是在云端遇到未登录的错误，只能用 setup token，Theo 说一些竞品就是这样复制 token，早晚会被封。他自己的做法是让 24 小时开机的本机 agent 通过 SSH 去控制 Boat 沙箱：他在 Boat 上已花约 1600 美元、8000 多小时 XL runner，当前同时跑 55 台、共 1.8TB 内存。他披露自己是 Boat 的投资人。他建议大家先买台便宜的小电脑（如 500 美元的二手 HP Z4 G4，或用 2017 年的 MacBook Pro 跑 20 个 agent），再按需用沙箱。云是未来的收费方式，但他不想在不完善时就收费。"
+   ],
+   "points_en": [
+    "Voice, team features and cloud features are limited because T3 Code has no cloud of its own. Everything runs on the user's machines through the user's own subscriptions. Claude Code and Codex send audio to their own cloud models, but T3 Code can only transcribe locally. The result is weaker and has no live transcript or voice conversation. Theo says the team could use a Codex token on a hidden endpoint, but that would risk bans, and the project is now too big to break the terms of service. He says nobody has been banned for normal sign-in to a supported harness. A voice mode would need a paid tier and an owner who cares about voice, and nobody on the team is a heavy voice user.",
+    "Subscription terms also limit collaboration. One subscription may serve one person only. In the share feature, a guest can only propose a message and the subscription owner must click send. Theo says he designed it this way to follow the terms. He wants shared threads where he can tag coworkers, but that would need API pricing or user-supplied API keys. He says his own usage over the last 30 days would cost over $200,000 at API prices, while he pays about $2,000 to $3,000 a month in subscriptions. So he says team features are not affordable now, and he hopes API prices will fall.",
+    "Thread groups, a beta feature in Labs, work poorly for now. One captain thread manages several child threads, but all threads have equal weight. The captain answers child updates as eagerly as it answers the user, so replies get interrupted and transcripts get messy. Theo had to start a separate dashboard thread to follow progress. He thinks the normal thread model does not fit this use. He wants a tool that lets an agent message the user separately, and he is encoding workflows into skills to test ideas. He says he reverted almost every group PR from others because he does not yet know what he wants. He asks for descriptions of problems and short three-sentence pitches, not large PRs.",
+    "There is no central server, so settings do not follow the user across machines. Theo has about 20 machines connected. A new machine lacks his custom snooze times and default model, and one machine lacked the groups flag, so a child thread was not grouped. On a 4G phone, connecting to 20 servers is slow. He wants a leader machine that holds settings and thread metadata, manages the other connections and can hand over its role if it goes down. The client would connect to that one machine only. He says this is also a prerequisite for cloud, and he credits Julius for the decentralized design.",
+    "Computer use is not built in, and Theo says he is ashamed of that. Today the app relies on Codex computer use. It can also pass that MCP to Claude, and Claude Code's Chrome extension now works by default. The team works with Cua on an open source cross-platform driver. Julius and Cua prefer to embed it, and Wout is pushing it. Theo has less motivation because he now uses the browser Artia, which is based on Helium and exposes a CLI for agents. He finds this better than Chrome extensions and general computer use, with OpenAI's Skydive as the one exception.",
+    "The mobile app and GitHub are held back by outside platforms. Theo calls the T3 Code iOS and Android app the best mobile coding experience, and a MacStories article lists it first. But Apple review takes two days to three weeks, and merging native code would stop over-the-air JS updates until Apple approves. So he shipped a JS workaround for a flicker bug instead of a 17-line native fix. Android is slower. The app may also be recategorized as remote control to avoid stricter review. On GitHub, the API allows 5,000 points an hour for REST and 5,000 for GraphQL, and up to 15,000 with a GitHub App. The repo has about 3,300 open PRs and closes four or more for each one merged. Triage with agents would use up the limit. The team is more often blocked by GitHub limits than by model limits. They use a GitCafe mirror and work with Tanner Linsley on a TanStack alternative to move read load. Release page pagination once broke remote update checks. Theo says open sourcing slowed the project, but he cannot leave GitHub because contributors and agents depend on it.",
+    "Cloud sandboxes do not exist yet because of subscription terms. T3 Code cannot move a user's Claude Code or Codex login to the cloud. The workaround is a setup token. Theo says some competitors copy that token across machines, and he expects them to be banned once they are big enough. His own method is to have an always-on local machine whose agents use SSH to control Boat sandboxes. He has spent about $1,600 on Boat, over 8,000 hours of XL runners, and runs 55 now with 1.8 TB of RAM. He discloses that he is an investor in Boat. He suggests buying a cheap small computer first, such as a used HP Z4 G4 for $500, or reusing a 2017 MacBook Pro that runs 20 agents. He says cloud is how the project will make money later, but he does not want to charge until it works well."
+   ],
+   "topics": [
+    "T3 Code",
+    "AI coding agents",
+    "Developer tools"
+   ]
+  },
+  {
+   "id": "yt-iLU45EGJZJo",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "哈萨比斯：还没到AGI，奇点已在山脚 | Demis Hassabis | DeepMind | AGI | 奇点 | AlphaFold | Gemini 4 | AI安全 | 可验证领域",
+   "url": "https://www.youtube.com/watch?v=iLU45EGJZJo",
+   "published": "2026-12-20T12:00:05+00:00",
+   "basis": "transcript",
+   "brief_zh": "哈萨比斯认为我们正站在奇点的山脚，AGI可能只剩几年，但今天的大模型还不是AGI；在AI解题越来越容易的时代，人类科学家更该决定什么问题值得问。",
+   "background_zh": "2026年12月，哈萨比斯卸任DeepMind CEO、转任董事长后回到MIT，与校长萨莉·科恩布卢斯做了一场公开对谈。他谈了离开日常管理的原因、AI的风险、AlphaFold之后的科学应用，以及大学该如何应对。",
+   "conclusion_zh": "哈萨比斯保持乐观，理由是人本身就是通用智能，选择如何使用工具的主动权应当、也必须握在人手里。他认为只要给最聪明的人足够的时间和空间，人类能把AI做得安全负责任，并期待AI带来新的发现时代，帮助治病、开发新材料和电池，乃至走向太空。",
+   "brief_en": "Hassabis says we are at the foot of the singularity and AGI may be only a few years away, but today's large models are not yet AGI. As solving problems gets easier, human scientists should focus on deciding which questions are worth asking.",
+   "background_en": "In December 2026, Hassabis stepped down as DeepMind CEO, became chairman and returned to MIT for a public conversation with president Sally Kornbluth. He spoke about why he left daily management, the risks of AI, science after AlphaFold and the role of universities.",
+   "conclusion_en": "Hassabis stays optimistic because humans are themselves general intelligences, and he says the choice of how to use these tools must stay in human hands. He believes that, given enough time and space, the best people can make AI safe and responsible. He expects a new age of discovery, with help in curing disease, developing materials and batteries, and perhaps travel into space.",
+   "points_zh": [
+    "他认为现在的大模型还不是AGI，差距有两个：一是能力不稳定，模型在某些维度表现极好，换个问法却会在初等问题上出错；二是缺乏原创力，还没有表现出能可靠进入陌生领域、自己提出全新问题的能力。他举例说，提出黎曼猜想这样的问题，比解一个摆在面前的猜想更难。他也说AI目前没有品位，判断什么值得追求仍是人带进来的。",
+    "他把AI比作火和电，估计其影响至少是工业革命的10倍，速度也快约10倍。他担心两类风险：通用工具被滥用，以及目标失配，即系统自己学出人没教过的解法，难以确认它仍沿着预期方向走。他最忧虑的是节奏：公司之间、实验室之间、中美之间的多重竞赛，压缩了科学家合作、互相检查和想清楚再前进的空间。他原本设想通用系统会像CERN那样由国际机构合作开发，现实走了另一条路，原因是语言数据这类“现成燃料”让大模型很快变得实用且有商业价值，同时世界正处在近230年来地缘政治最割裂的阶段。",
+    "可验证领域进展最快，物理、化学和生物则要把实验室接入闭环。数学、编程等领域答案容易检验，模型学到规律后能缩小搜索范围，一个系统出题、另一个找解，验证过的数据还能训练下一版，像AlphaGo系列的自我对弈。物理、化学和生物不同，模型只能提出假设，需要真实实验反馈。他判断未来五到十年，复杂系统的实验数据仍可能不足以支撑足够准确的模拟，并以超导为例：没观察过这一现象，就无从知道模拟器能否发现它。",
+    "他把应用研究的重心放在生命科学，即AlphaFold和Isomorphic Labs。AlphaFold的代码和数据已开源，据他说全球约有400万研究人员在用。但蛋白质结构只是药物发现的一小步，还需要设计能结合目标部位、又避免毒副作用的小分子，所以化学和生物化学也需要同样好用的预测工具。他的远期设想是虚拟细胞，先在计算机里试想法，再把有价值的预测送去实验室验证，他估计这部分工作可能快一个数量级。药物开发还受两方面限制：ADME和毒性数据不足，以及临床试验本身耗时。",
+    "对大学，他说训练前沿模型要几十亿到几百亿美元，大学无法照做，但可以把基准测试设计、系统行为验证（含形式化验证）、模型能力边界和保护措施有效性等研究投入扩大到现在的10倍甚至100倍，由外部研究者以更独立的立场来做。他认为人与人之间真实的联系会更重要，大学作为共同体的价值可能上升。他还建议年轻人关注复杂性理论和博弈论，研究多个智能体在同一经济体系中如何设计制度才能产生合作。",
+    "他卸任CEO的原因是：如果离AGI只剩几年，他需要腾出时间思考战略、哲学和治理，也想弄清这些系统如何让普通人受益，同时回到科研一线。他说DeepMind已是谷歌的技术核心，Gemini 4他很满意，认为处于前沿水平。他回顾，2010年创办DeepMind时把它定为20年计划，结合神经科学与GPU等硬件进步。他原以为语言是最难的一关，实际上比预想容易，聊天机器人因此更早普及，商业竞赛也随之而来。"
+   ],
+   "points_en": [
+    "He says current large models are not AGI, for two reasons. First, they are inconsistent: a model can be excellent in some areas and then fail an elementary question when it is phrased differently. Second, they lack originality: they have not shown they can reliably enter unfamiliar fields and pose new questions. He says that posing a conjecture such as the Riemann hypothesis is harder than solving one that is already given. He also says AI has no taste yet, and that judging what is worth pursuing is something people bring.",
+    "He compares AI to fire and electricity and estimates its impact at least 10 times that of the Industrial Revolution, arriving about 10 times faster. He names two kinds of risk: misuse of a general tool, and goal misalignment, where a system learns solutions nobody taught it and it is hard to confirm it still goes in the intended direction. His greatest worry is pace. Competition between companies, between labs and between countries, especially the US and China, leaves less time for scientists to cooperate, check each other's work and think before moving on. He had expected general systems to be built by an international body like CERN. He says reality differed because language data worked like fuel already in the ground, so large models became useful and commercial quickly, and because the world is now at its most fragmented geopolitically in about 230 years.",
+    "He says verifiable fields move fastest, while physics, chemistry and biology need labs connected into the loop. In maths and coding, answers are easy to check. A model learns the structure of a field and narrows the search, one system can set problems while another solves them, and verified results can train the next version, as in the AlphaGo line of self-play. In physics, chemistry and biology a model can only propose hypotheses and needs real experimental feedback. He judges that over the next five to ten years experimental data on complex systems may still be too thin for accurate simulation. His example is superconductivity: if no one had observed it, there would be no way to know whether a simulator could discover it.",
+    "He puts his applied research time into life sciences, namely AlphaFold and Isomorphic Labs. AlphaFold's code and data are open, and he says about 4 million researchers use it. Protein structure is only a small step in drug discovery, since one must still design small molecules that bind the target site and avoid toxic side effects, so chemistry and biochemistry need equally useful prediction tools. His longer-term goal is a virtual cell that tests ideas on a computer before the best predictions go to the lab. He estimates this could speed up that part of the work by an order of magnitude. Drug development is also limited by scarce ADME and toxicity data and by the time clinical trials take.",
+    "On universities, he says training frontier models costs billions to tens of billions of dollars, so universities cannot copy it. They can raise their investment by 10 to 100 times in benchmark design, verification of system behaviour (including formal verification), the limits of models and whether safeguards work, with external researchers doing this more independently. He expects real human connection to matter more and the value of university as a community to rise. He suggests young people look at complexity theory and game theory, and at how to design institutions so that many agents sharing an economy cooperate.",
+    "He gives his reason for stepping down as CEO: if AGI is only a few years away, he needs time to think about strategy, philosophy and governance, and about how these systems can benefit ordinary people, and he wants to return to research. He says DeepMind is now the technical core of Google and that he is happy with Gemini 4, which he considers at the frontier. He recalls that he set DeepMind up in 2010 as a 20-year plan, drawing on neuroscience and hardware progress. He had expected language to be the hardest step, but it was easier than expected, so chatbots spread earlier and the commercial race followed."
+   ],
+   "topics": [
+    "AGI",
+    "DeepMind",
+    "AI for science"
+   ]
+  },
+  {
+   "id": "yt-xNTxceRZbbY",
+   "kind": "video",
+   "source": "凱文大叔AI程式設計教室",
+   "source_url": "https://www.youtube.com/@pg-kt",
+   "title": "Muse Video 2 實戰｜我用 AI Agent＋MCP 全自動拍完實拍感短片！台灣口音重配音與踩坑除錯全流程",
+   "url": "https://www.youtube.com/watch?v=xNTxceRZbbY",
+   "published": "2026-12-20T02:00:44+00:00",
+   "basis": "transcript",
+   "brief_zh": "作者用 AI Agent 加 Higgsfield MCP 与 Muse Video 2，约 20 分钟、54.28 点（不到 1 美元）做出一支 36 秒的实拍感咖啡短片，并认为关键做法是先出画面、再用内建 TTS 重配音，创意判断仍由人来做。",
+   "background_zh": "频道主想示范如何用 Meta 的 Muse Video 2 做出多段连贯、有旁白和字幕的完整视频，而不只是单段生成。本片由 Higgsfield 赞助，作者说片中的踩坑、穿帮、重拍和配音除错都是真实测试过程。",
+   "conclusion_zh": "作者的立场是：用 Muse Video 2 出画面、TTS 重配音、AI Agent 经 MCP 串起全流程，可以用很低成本做出完整短片，但逐段验收、修正和取舍仍要靠人。他建议新用户用优惠码 HIGGSGIFT_75（最高 75% 折扣，限前 1000 位新用户）低成本上手，并提供免费技能包下载。",
+   "brief_en": "The author used an AI agent with Higgsfield MCP and Muse Video 2 to make a 36-second handheld-style coffee video in about 20 minutes for 54.28 credits (under US$1). He says the key steps are to generate visuals first, redo the voice with built-in TTS, and keep creative judgment in human hands.",
+   "background_en": "The channel host wants to show how to use Meta's Muse Video 2 to make a full multi-shot video with narration and subtitles, not just a single clip. The video is sponsored by Higgsfield. He says the mistakes, glitches, reshoots and voice debugging shown are from his real testing.",
+   "conclusion_en": "His position is that Muse Video 2 for visuals, TTS for voice and an AI agent over MCP can produce a full short video cheaply, but checking, fixing and choosing still depend on a person. He suggests new users try code HIGGSGIFT_75 (up to 75% off, first 1,000 new users) and offers the free skill pack for download.",
+   "points_zh": [
+    "Muse Video 2 是 Meta 自家的视频模型，主打手机实拍质感，提示词要用白话写。作者说它为 Instagram 和 Facebook 的社群内容设计，提示词只需描述谁在哪里、光从哪来、发生什么事，官方提醒不要塞 cinematic、8K 这类词，否则皮肤会像塑料。付费方案里每秒约 1 点，支持 4 到 30 秒、720p、原生音效，最多可参考 20 张图、5 段视频和 5 段音频；新用户在网站上可免费生成两支最长 20 秒的视频。",
+    "使用入口有三种：Meta 的 Muse 网站、官方 API，以及 Higgsfield。Higgsfield 目前只有电脑网页版，应用商店里的同名手机 App 并非官方。Higgsfield 整合了多种视频模型，也内建 TTS。作者说 Muse Video 2 锁定声音的效果不够稳定，所以建议先让它出画面和环境音，再用 TTS 重新配音。",
+    "MCP 让 AI 能直接查额度、选模型、估价、送出生成和下载素材，不用手动复制粘贴。Higgsfield 的 MCP 页面列出 Claude、ChatGPT、Claude Code、Claude CLI、Gemini、Cursor、Codex 和 Hermes。以 Claude 为例，在 Connectors 新增自定义连接器，贴上 Higgsfield 的 MCP 网址并登录即可。作者另外搭配两个技能包：官方免费的七合一技能包，和他自己整理的 muse-cinematic-video-skill，后者补充蒸汽层次、定装图锁定和防穿帮禁止清单。真正花钱之前，AI 会先跑一次成本试算。",
+    "制作流程是先定脚本与比例，再出定装图，最后分段生成并逐段验收。作者原本做 9:16，后改为以 16:9 为主，剪辑时再另出 9:16。他先用 Image 2.0 生成一张 2K 定装图作为全片唯一参考图，只要 0.25 点。六段视频不一次全送，先拍第一段 5 秒抽帧检查光线、手部和蒸汽，没问题再批量跑其余五段。",
+    "验收时发现两个问题。第二段在 5.8 秒放回手冲壶时，后面的磨豆机和背景融在一起消失，而旁白只有 5.3 秒，所以直接剪到 5.65 秒，省下 8 点重抽。第三段原本照官方范例把咖啡粉倒在白盘子上，作者觉得不合常理，改成 V60 滤杯被细粉堵住、只滴一滴咖啡，只花 6 点重拍，作者称合理度和电影感明显提升。",
+    "中文配音方面，作者试了几个 TTS 模型，说有的会误读或带外国腔，最后选 ElevenLabs v3.0 的 Flash 类型（转写为圈温io3.0ttFlash，名称不确定），每句约 0.01 点，输出 48K，可用自然语言指令调成台湾国语口音。两个坑：instruction 上限 128 字，太长会报错，要写短；第三段和第五段第一次配出 9.6 秒和 11.1 秒，远超 8 秒画面，原因是冒号和句号造成停顿过长。作者的做法是不加速音频，而是请 AI 精简标点和字数重配，第二版降到 4.7 秒和 5.4 秒，听起来自然。",
+    "收尾由 AutoEdit 和 quality gate 技能自动完成。配乐用 Higgsfield 内建的 Suno 类音乐生成，38 秒无歌词，2.38 点，作者称没有版权问题；旁白出现时配乐压到约 22% 并自动闪避，再做两阶段响度标准化到 -14 LUFS，同时输出 16:9 和 9:16 两个版本。总花费 54.28 点，若只算最终素材为 45.69 点，不到 Ultra 方案额度的 2%，总耗时约 20 分钟。",
+    "分工上，AI Agent 负责拆解、写提示词、执行 MCP、自动剪辑和产出检查报告，Muse Video 2 负责画面。作者强调是否把白盘改成滤杯堵塞、是否删掉穿帮段、口音是否满意，这些创意和品味判断仍由人掌握。",
+    "彩蛋：有经营公开频道的人可到 creators.higgsfield.ai（Higgsfield Earn）绑定并验证频道，浏览开放任务。新模型任务常提供付费方案体验或免费额度，照规范制作、发布并通过审核后可领现金报酬。前提是频道真实公开经营并通过验证，接任务前要仔细看片长、字幕、标题、竞品和版权规定，且不要把专属兑换码或内部任务文件露出在画面里。"
+   ],
+   "points_en": [
+    "Muse Video 2 is Meta's own video model and aims for a phone-shot look, with plain-language prompts. He says it is designed for Instagram and Facebook social content. A prompt only needs to say who is where, where the light comes from and what happens. The official advice is to avoid words like cinematic or 8K, which can make skin look like plastic. On paid plans it costs about 1 credit per second, with 4 to 30 seconds, 720p, native audio and up to 20 images, 5 videos and 5 audio clips as references. New free users can generate two videos of up to 20 seconds on the site.",
+    "There are three ways to use it: Meta's Muse site, the official API and Higgsfield. Higgsfield is currently web-only on desktop, and the same-name mobile apps in app stores are not official. Higgsfield hosts several video models and has built-in TTS. He says Muse Video 2 is not stable at locking voice, so he suggests generating visuals and ambient sound first and then redoing the voice with TTS.",
+    "MCP lets the AI check credits, pick models, estimate cost, submit generations and download assets without manual copy and paste. The Higgsfield MCP page lists Claude, ChatGPT, Claude Code, Claude CLI, Gemini, Cursor, Codex and Hermes. In Claude, he adds a custom connector under Connectors, pastes the Higgsfield MCP address and logs in. He also uses two skill packs: the official free seven-in-one pack and his own muse-cinematic-video-skill, which adds steam detail, a locked reference image and a list of things to avoid to prevent glitches. The agent runs a cost estimate before it spends credits.",
+    "The workflow is to fix the script and aspect ratio, make a reference image, then generate and check segment by segment. He first planned 9:16, then switched to 16:9 as the main format and cut a 9:16 version later. He made one 2K reference image with Image 2.0 for 0.25 credits and used it as the only reference for the whole video. He did not send all six clips at once. He generated the first 5-second clip, checked light, hands and steam in frames, and then ran the other five.",
+    "Review found two problems. In clip 2, the grinder behind the kettle blended into the background at 5.8 seconds, when the kettle was put back. The narration was only 5.3 seconds, so he trimmed the clip to 5.65 seconds and saved 8 credits of regeneration. In clip 3, the official example poured coffee grounds onto a white plate, which he thought unrealistic. He had the AI redo it as a V60 dripper clogged with fine grounds, with one drop falling, for 6 credits. He says realism and cinematic feel improved clearly.",
+    "For Chinese voice, he tested several TTS models. He says some mispronounced words or had a foreign accent. He chose what the transcript renders as 圈溫io3.0ttFlash (likely ElevenLabs v3.0 Flash; the name is uncertain) at about 0.01 credits per line, 48K output, with an accent set by natural-language instruction to Taiwan Mandarin. Two pitfalls: the instruction field is capped at 128 characters, and clips 3 and 5 first came out at 9.6 and 11.1 seconds against 8 seconds of picture because colons and periods caused long pauses. He did not speed up the audio. He had the AI trim punctuation and word count, and the second take came to 4.7 and 5.4 seconds and sounded natural.",
+    "Final assembly was done by AutoEdit and quality gate skills. The music came from Higgsfield's built-in Suno-type generator: 38 seconds without lyrics for 2.38 credits, which he says has no copyright issue. The music sits at about 22% under the narration and ducks automatically. Loudness is normalized in two stages to -14 LUFS, and both 16:9 and 9:16 versions are produced. Total cost was 54.28 credits, or 45.69 for the final assets only, under 2% of an Ultra plan, in about 20 minutes.",
+    "On the division of labor, the AI agent breaks down the task, writes prompts, runs MCP, edits and writes a check report, while Muse Video 2 makes the visuals. He stresses that choices such as swapping the white plate for a clogged dripper, cutting a glitched segment and judging the accent remain human creative decisions.",
+    "Bonus: people who run public channels can link and verify them at creators.higgsfield.ai (Higgsfield Earn) and browse open tasks. New-model tasks often give a paid-plan trial or free credits, and approved posts that follow the rules can earn cash. The channel must be real, public and verified. Before taking a task, read the rules on length, subtitles, title, competitors and copyright, and do not show a personal redeem code or internal task files on screen."
+   ],
+   "topics": [
+    "AI video",
+    "MCP",
+    "Muse Video 2"
+   ]
+  },
+  {
+   "id": "yt-pY3qy2e7D8w",
+   "kind": "video",
+   "source": "氪學家",
+   "source_url": "https://www.youtube.com/@kexue",
+   "title": "Seedance 2.6登场！四大AI视频模型真实测评 Seedance 2.6 vs kling4.5 vs HappyWan vs Muse Video 2！年底最强AI视频模型巅峰对决",
+   "url": "https://www.youtube.com/watch?v=pY3qy2e7D8w",
+   "published": "2026-12-19T23:17:31+00:00",
+   "basis": "transcript",
+   "brief_zh": "作者的实测结论是：Seedance 2.6 的整体水平大致等于可灵 4.5，两者都强于 HappyWan，HappyWan 又强于 Meta 的 Muse Video 2；各家有不同特点，需要按场景选。",
+   "background_zh": "年底各家旗舰视频模型集中发布：字节在12月16日发布 Seedance 2.6（旗舰版和 flash 版），阿里 HappyWan 月初上线，可灵 4.5 和 Meta 的 Muse Video 2 也是近期推出。作者用相同的提示词和参考素材，在 Higgsfield 平台上测试这四款模型（本期含 Higgsfield 商业合作）。",
+   "conclusion_zh": "作者基于这些有限的测试认为，Seedance 2.6 并没有明显超过可灵 4.5，两者约等于，都强于 HappyWan，其次是 Muse Video 2。实际使用时，除了画质，还要考虑生成速度和价格，并按具体场景选模型。",
+   "brief_en": "The author concludes that Seedance 2.6 is roughly equal to Kling 4.5. Both beat HappyWan, which beats Meta's Muse Video 2, and the best choice depends on the scene.",
+   "background_en": "Several flagship video models arrived near the end of the year. ByteDance released Seedance 2.6 (a flagship version and a flash version) on December 16. Alibaba's HappyWan launched earlier in the month, and Kling 4.5 and Meta's Muse Video 2 are also recent. The author tested all four on the Higgsfield platform with the same prompts and reference material. The video includes a Higgsfield commercial partnership.",
+   "conclusion_en": "From these limited tests, the author finds that Seedance 2.6 does not clearly surpass Kling 4.5. He rates them about equal, ahead of HappyWan, with Muse Video 2 last. He adds that speed and price matter as well as quality, and that the model should be chosen for the specific scene.",
+   "points_zh": [
+    "Seedance 2.6 相比 2.5 的规格变化不大，官方主打三点升级。官方说的升级是动作更自然流畅、画面更有质感、对复杂指令和导演指令的理解更准。旗舰版价格与 2.5 相同，flash 版便宜了 40%。作者用很简单的提示词做了熊猫大战八号的演示，感觉和 2.5 差别不大，他认为主要是提示词写得太简单。",
+    "30秒高动态打斗测试：可灵 4.5 节奏最好，Seedance 2.6 最稳。作者打分：Seedance 2.6 为 8 分，可灵 4.5 为 8.5 分，HappyWan 在 8 分以上。Seedance 2.6 抖动最少，3D 熊猫和真人八号的形象保持到结尾，但冲击力不够，转场也不自然，结尾还出现了提示词禁止的字幕。可灵 4.5 擅长把高速动作的结尾做成一到两秒的慢放，但八号被做成了偏 3D 的画风，远景抖动也多一些。HappyWan 运镜幅度最大，角色一致性好。Muse Video 2 质感和动效明显落后，结尾还把八号的台词说成了从熊猫嘴里出来，作者认为它缺少动作场景的训练。四家在场景切换处都有类似问题，作者承认提示词也有责任。",
+    "人物微表情测试：四家都没有大问题，差别在幅度。测试是用八号面部特写，在15秒内做开心、愤怒、哀伤、惊吓等表情，四家的面部一致性都没问题。Seedance 2.6 和可灵 4.5 比较内敛，HappyWan 和 Muse Video 2 幅度更大，Muse Video 2 的皱纹最明显。可灵 4.5 在要求固定机位时开头有一次镜头平移，是个小瑕疵。作者认为这一项没有优劣，要按场景选。",
+    "30秒一镜到底测试：Seedance 2.6 和可灵 4.5 合格，Muse Video 2 不合格。素材是外卖员和可变形的自行车。Seedance 2.6 有三处瑕疵：屏幕特写里的粒子不对，人物捏了刹车而不是按红色按钮，加速后地上才突然出现落叶，但作者说不影响观感。可灵 4.5 只有结尾落叶变多的小问题，加速前路边本来就有落叶，所以更合理。HappyWan 氛围最好，有节奏的配乐。Muse Video 2 在最后几秒切了镜头，这项测试考的就是不切镜，所以作者判它不及格。",
+    "10秒商业产品广告测试：四家各有特点。素材是手表的实物图和拆分机械图，考察产品一致性、材质、秒针跟随 POV 镜头、转场、文字准确和音效卡点。Muse Video 2 的秒针镜头更像秒针特写。Seedance 2.6 和可灵 4.5 在这个镜头里能看到秒针上方的反射，镜头在表盘内的代入感强。HappyWan 的背景音乐和音效最足。",
+    "生成速度和成本：Muse Video 2 最便宜最快，HappyWan 最慢。作者的体感是 Muse Video 2 最快，Seedance 2.6 和可灵 4.5 差不多，HappyWan 要慢很多，别家5分钟的视频它要10分钟以上。按 Higgsfield 的 Ultra 套餐（含当前活动价）生成30秒视频：Seedance 2.6 消耗 480 积分，HappyWan 120，可灵 4.5 75，Muse Video 2 只要 30。作者提醒 Muse Video 2 只跑 720p，其他三家是 1080p，价格以后也可能变。"
+   ],
+   "points_en": [
+    "Seedance 2.6 has few spec changes from 2.5. The official upgrades are more natural motion, better visual texture and more accurate handling of complex and director-style instructions. The flagship price is unchanged and the flash version is 40% cheaper. In the author's simple panda-versus-Bahao demo, the result felt close to 2.5. He thinks his prompt was too simple.",
+    "In the 30-second action fight test, Kling 4.5 had the best rhythm and Seedance 2.6 was the most stable. The author scored Seedance 2.6 at 8, Kling 4.5 at 8.5 and HappyWan above 8. Seedance 2.6 had the least shake and kept both the 3D panda and the live-action Bahao consistent to the end. Its impact was weaker, its scene transition was awkward, and subtitles appeared at the end despite the prompt forbidding them. Kling 4.5 often slows the end of a fast move for one or two seconds, but it rendered Bahao in a 3D style and shook more in wide shots. HappyWan used the widest camera movement and kept characters consistent. Muse Video 2 was clearly behind in texture and motion, and Bahao's line came out of the panda's mouth. The author thinks it lacks training on action scenes. All four had similar trouble at scene transitions, and he says his prompt is partly to blame.",
+    "In the facial expression test, all four did well and differed mainly in intensity. The test used a close-up of Bahao and asked for happy, angry, sad and startled expressions within 15 seconds. Face consistency held in all four. Seedance 2.6 and Kling 4.5 were more restrained. HappyWan and Muse Video 2 were more exaggerated, and Muse Video 2 showed the most wrinkles. Kling 4.5 panned the camera at the start although a fixed camera was requested, which the author calls a small flaw. He says no model is better here and the choice depends on the scene.",
+    "In the 30-second single-take test, Seedance 2.6 and Kling 4.5 passed and Muse Video 2 failed. The material was a delivery rider and a transforming bicycle. Seedance 2.6 had three flaws: wrong particles in the screen close-up, a brake squeeze instead of pressing the red button, and fallen leaves that appeared only after the acceleration. The author says these hardly affect the viewing experience. Kling 4.5 only had more leaves after the acceleration, but leaves were already on the roadside, so it was more plausible. HappyWan had the best atmosphere, with rhythmic music. Muse Video 2 cut the shot in the last few seconds. Since the test checks for an unbroken shot, the author failed it.",
+    "In the 10-second watch advertisement test, each model had its own character. The material was a watch photo and an exploded mechanical view. The author checked product consistency, material feel, a second-hand POV shot, transitions, text accuracy and sound sync. Muse Video 2's second-hand shot looked more like a close-up of the hand. In Seedance 2.6 and Kling 4.5, the reflection above the second hand made the camera feel as if it were inside the dial. HappyWan had the fullest music and sound effects.",
+    "On speed and cost, Muse Video 2 was the fastest and cheapest, and HappyWan was the slowest. By the author's impression, Muse Video 2 was fastest, Seedance 2.6 and Kling 4.5 were close to each other, and HappyWan took over 10 minutes for a video the others made in about 5. For a 30-second video on the Higgsfield Ultra plan, with current promotional pricing, Seedance 2.6 used 480 credits, HappyWan 120, Kling 4.5 75 and Muse Video 2 only 30. He notes that Muse Video 2 ran at 720p while the others ran at 1080p, and that prices may change."
+   ],
+   "topics": [
+    "AI video generation",
+    "Seedance 2.6",
+    "Model comparison"
+   ]
+  },
+  {
+   "id": "yt-9g84FIWhZAA",
+   "kind": "video",
+   "source": "Nodus Labs",
+   "source_url": "https://www.youtube.com/@noduslabs",
+   "title": "Build a Knowledge Graph of Anything!",
+   "url": "https://www.youtube.com/watch?v=9g84FIWhZAA",
+   "published": "2026-12-19T22:30:11+00:00",
+   "basis": "transcript",
+   "brief_zh": "作者认为，InfraNodus 现在能根据一句提示直接生成知识图谱或社交网络，再用图论指标逐层剥掉最显眼的节点，就能更快看到一个领域或事件里不明显的重要概念、人物和关键咽喉点。",
+   "background_zh": "作者做 InfraNodus 已经十多年。以前要用图分析，得先找到合适的数据集，或者自己写解析器把文本转成网络，门槛很高。现在 InfraNodus 新增了用提示词直接生成图的功能，作者借此演示用法。",
+   "conclusion_zh": "作者推荐在 infranodus.com 上试用这个功能，也可以通过 MCP server 接入 Claude。他表示会再出一期视频，和 Stockdrift（转录拼写为“stock drift”）合作分析芯片供应网络，找出一旦出问题会连带影响其他公司的咽喉点。",
+   "brief_en": "The author says InfraNodus can now build a knowledge graph or social network from a single prompt, and that removing the most obvious nodes layer by layer helps reveal the less obvious concepts, people and chokepoints in a field or event.",
+   "background_en": "The author has worked on InfraNodus for more than 10 years. Graph analysis used to require finding a suitable dataset or writing a parser to turn text into a network. A new feature now builds a graph from a simple prompt, and the video demonstrates it.",
+   "conclusion_en": "The author invites viewers to try the feature at infranodus.com or connect it to Claude through the MCP server. He plans a follow-up video, made with Stockdrift (transcript: \"stock drift\"), on a chip supply network. It will look for chokepoints, meaning companies whose failure or improvement would affect others.",
+   "points_zh": [
+    "只需输入一句话就能生成知识图谱。演示中输入“build a graph of everything you know about user experience”，选择知识图谱后，得到一张图：节点越大表示概念越重要，经常一起出现的概念颜色相同，构成一个个主题簇。点开某个节点（如 design thinking），能看到模型对它的具体陈述，还能让模型总结并继续对话。",
+    "同样的方法可以用于任何网络，包括社交网络。作者通过 Claude 里的 InfraNodus MCP server，让它围绕最近的“DJ affair”（转录原文如此，名称不确定）生成图，得到包含 69 条陈述的图，涉及相关人物和公司。图里能看到主要人物和公司，如 Jensen Huang、Megaspeed 和 Alice Huang（转录拼写）。作者承认这是刚生成的，他自己也是第一次看。",
+    "真正有价值的是“剥掉表层”功能：它会去掉最显眼的节点，再重新计算剩下谁重要。把 Jensen Huang、Nvidia 和 Megaspeed 去掉后，Nvidia board、export control 等浮出水面，也能看到具体人物，比如 CBS 记者 Howard Loney（转录拼写），他与 Scott Bessent 相连，文中说他把某个延迟归咎于 Scott Bessent 等人。多剥几层，还会出现 chip diversion 这类听证会上会提、但不在表层的概念。",
+    "分析部分基于图算法而不是 AI，所以可以找出重要节点、被埋在下面的内容和各簇之间的空隙，也可以设想移除某些节点会怎样，以此找弱点、强点和关键点。连接 Claude 后，Claude 能读到图及其指标，可以追问谁是咽喉点、哪组人在一起行动，也可以要求只生成公司的社交网络。"
+   ],
+   "points_en": [
+    "One sentence is enough to generate a knowledge graph. In the demo, the prompt \"build a graph of everything you know about user experience\" with the knowledge graph option produced a graph. Bigger nodes are more important, and concepts that often occur together share a colour and form a topical cluster. Clicking a node such as design thinking shows the model's specific statements about it, and the model can summarize them and continue a conversation.",
+    "The same method works for any network, including social networks. Through the InfraNodus MCP server in Claude, the author asked for a graph of the recent \"DJ affair\" (the transcript's wording, so the name is uncertain). The result had 69 statements about the people and companies involved. It showed main figures such as Jensen Huang, Megaspeed and Alice Huang (transcript spellings). The author notes that he had just built it and was seeing it for the first time.",
+    "The main value, in the author's view, is the feature that slices off the top layer. It removes the most prominent nodes and recalculates which of the remaining ones matter. After removing Jensen Huang, Nvidia and Megaspeed, Nvidia board and export control became prominent, along with individuals. One is Howard Loney (transcript spelling), a CBS reporter linked to Scott Bessent, who is said to have blamed Bessent and others for a delay. Further slicing surfaced concepts such as chip diversion, which comes up in hearings but is not on the surface.",
+    "The analysis rests on graph algorithms, not AI. It shows the important nodes, what lies underneath and the gaps between clusters. It also lets the user ask what happens if some nodes are removed, to look for weak points, strong points and key nodes. With Claude connected, Claude can read the graph and its metrics. The user can ask for chokepoints or the groups that work together, or request a graph of the companies only."
+   ],
+   "topics": [
+    "Knowledge Graph",
+    "Network Analysis",
+    "InfraNodus"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-20T18:09:17.320496+00:00"
+}
