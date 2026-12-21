@@ -454,7 +454,25 @@
   "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/": "2026-12-20",
   "https://simonwillison.net/2026/Dec/19/datasette-io/": "2026-12-20",
   "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": "2026-12-20",
-  "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html": "2026-12-20"
+  "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html": "2026-12-20",
+  "https://chadnauseam.com/coding/pltd/lean-vs-cubical-type-theory": "2026-12-21",
+  "https://simonwillison.net/2026/Dec/21/datasette-files/": "2026-12-21",
+  "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c": "2026-12-21",
+  "https://blog.jim-nielsen.com/2026/links-links-links/": "2026-12-21",
+  "https://www.troyhunt.com/weekly-update-535/": "2026-12-21",
+  "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets": "2026-12-21",
+  "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/": "2026-12-21",
+  "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/": "2026-12-21",
+  "https://dfarq.homeip.net/the-biggest-crt-ever-made-sonys-pvm-4300/?utm_source=rss&utm_medium=rss&utm_campaign=the-biggest-crt-ever-made-sonys-pvm-4300": "2026-12-21",
+  "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/": "2026-12-21",
+  "https://xeiaso.net/blog/2026/anubis-v2-hcl/": "2026-12-21",
+  "https://borretti.me/article/human-knowledge-and-misuse-risk": "2026-12-21",
+  "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a": "2026-12-21",
+  "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/": "2026-12-21",
+  "https://minimaxir.com/2026/12/nano-banana-3/": "2026-12-21",
+  "https://www.joanwestenberg.com/p/cynicism-is-out-of-vogue": "2026-12-21",
+  "https://www.joanwestenberg.com/p/2027-is-the-most-important-year-of": "2026-12-21",
+  "https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste": "2026-12-21"
  },
  "seen_undated": [
   "http://www.paulgraham.com/13sentences.html",
@@ -688,6 +706,7 @@
   "https://chadnauseam.com/coding/pltd/four-issues-facing-fp",
   "https://chadnauseam.com/coding/pltd/how-i-think-of-the-expression-problem",
   "https://chadnauseam.com/coding/pltd/keep-rust-simple",
+  "https://chadnauseam.com/coding/pltd/lean-vs-cubical-type-theory",
   "https://chadnauseam.com/coding/pltd/notes-on-cpp-undefined-behavior",
   "https://chadnauseam.com/coding/pltd/react-is-good-javascript-is-the-problem",
   "https://chadnauseam.com/coding/pltd/the-good-and-bad-of-cpp-as-a-rust-dev",
@@ -812,5 +831,5 @@
   "xania.org",
   "xeiaso.net"
  ],
- "last_run": "2026-12-20T17:50:58.849133+00:00"
+ "last_run": "2026-12-21T21:43:56.844768+00:00"
 }

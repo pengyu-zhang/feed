@@ -1,0 +1,575 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "id": "55c4a28013b0",
+   "kind": "blog",
+   "source": "chadnauseam.com",
+   "source_url": "https://chadnauseam.com",
+   "title": "lean-vs-cubical-type-theory",
+   "url": "https://chadnauseam.com/coding/pltd/lean-vs-cubical-type-theory",
+   "published": "2026-12-21T21:44:01.349596+00:00",
+   "basis": "short",
+   "brief_zh": "这篇文章的正文是空的，只有标题“lean-vs-cubical-type-theory”，所以无法知道作者的结论。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "The post text is empty and only the title \"lean-vs-cubical-type-theory\" is available, so the author's conclusion is unknown.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "正文没有任何内容。从标题只能看出文章大概要比较 Lean 和 cubical type theory，具体观点、论据和结论都无从得知。"
+   ],
+   "points_en": [
+    "The post has no body text. The title suggests a comparison of Lean and cubical type theory, but the arguments, evidence and conclusion are not available."
+   ],
+   "topics": [
+    "type theory",
+    "Lean"
+   ]
+  },
+  {
+   "id": "71cca59d6958",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+   "published": "2026-12-21T20:27:51+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 介绍了 datasette-files，这是一个给 Datasette 增加文件存储和管理功能的插件。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison presents datasette-files, a plugin that adds file storage and management to Datasette.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "文件内容可以存在 BLOB 表里，也可以存在文件系统或对象存储中，对象存储需要 datasette-files-s3 这类插件。文件可以挂到已有的行上，也可以在上传一批文件时自动建表，每个文件对应一行。文中说可以用 Datasette Lite 在浏览器里预览。这是 Datasette Advent 系列的第 21 天。"
+   ],
+   "points_en": [
+    "File content can be stored in a BLOB table, on the filesystem, or in object storage through plugins such as datasette-files-s3. Files can be attached to existing rows, or a table can be filled automatically with one row per file in an uploaded batch. The post says it can be previewed in the browser with Datasette Lite. It is Day 21 of the Datasette Advent series."
+   ],
+   "topics": [
+    "Datasette",
+    "file storage"
+   ]
+  },
+  {
+   "id": "84fc1be68c31",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "A Two-Minute Taste of Newsmax",
+   "url": "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c",
+   "published": "2026-12-21T19:03:40+00:00",
+   "basis": "short",
+   "brief_zh": "Gruber 认为 Newsmax 是“给怪人看、由怪人做”的媒体，苹果让它为 Siri 供稿是不合适的。",
+   "background_zh": "Aaron Rupar 转发了一段 Newsmax 节目：梅拉尼娅·特朗普的“高级顾问”Marc Beckman 在节目中为她争取 2027 年诺贝尔和平奖。Gruber 转引这段内容并作了评论。",
+   "conclusion_zh": "Gruber 的立场是：Newsmax 不该成为苹果的新闻伙伴，连讽刺媒体都比它更合适。",
+   "brief_en": "Gruber argues that Newsmax is a outlet \"from kooks, for kooks\" and that Apple should not use it as a news source for Siri.",
+   "background_en": "Aaron Rupar posted a Newsmax clip in which Marc Beckman, described as a senior adviser to Melania Trump, promotes her for the 2027 Nobel Peace Prize. Gruber quotes the clip and comments on it.",
+   "conclusion_en": "Gruber's position is that Newsmax should not be an Apple news partner, and that even satire sites would be a better choice.",
+   "points_zh": [
+    "Gruber 说，问题不只是这位顾问在推这件事，而是主持人声称全球严肃外交圈真的在讨论此事。他认为，认真讨论梅拉尼娅拿和平奖机会的明理人，和讨论地球是不是平盘的人一样少。",
+    "Gruber 把 Newsmax 比作过去报道大脚怪、百慕大三角和猫王假死的怪异“新闻”媒体，并指出苹果已把它列为给 Siri 提供新闻的新合作方之一。他说苹果不如与 The Onion 合作，要左右平衡的话再加 The Babylon Bee，因为这两家虽然是假的，但自己承认，读者也都知道。"
+   ],
+   "points_en": [
+    "Gruber says the problem is not only that the adviser pushes this idea. The host also claims that serious diplomatic circles around the world are discussing it. In his view, as few sane and informed people discuss her chances as discuss whether Earth is a flat disc.",
+    "Gruber compares Newsmax to older outlets that ran stories about Bigfoot, the Bermuda Triangle and Elvis faking his death. He notes that Apple has named Newsmax as one of its new partners to feed news to Siri. He says Apple would do better to partner with The Onion and, for left-right balance, The Babylon Bee, because those sites admit they are fake and their readers know it."
+   ],
+   "topics": [
+    "Apple",
+    "media"
+   ]
+  },
+  {
+   "id": "71f950d9d367",
+   "kind": "blog",
+   "source": "blog.jim-nielsen.com",
+   "source_url": "https://blog.jim-nielsen.com",
+   "title": "A Link To Links About Links",
+   "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
+   "published": "2026-12-21T19:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Jim Nielsen 喜欢链接，推荐了一篇汇集“关于链接的链接”的文章，并说链接密集的行文对他很有吸引力。",
+   "background_zh": "Nielsen 以前写过很多关于链接的文章，涉及它的社会影响、他自己的用法和技术细节，他还另开了一个博客专门分享链接。这篇文章是他给一个关于链接的链接合集作的推荐。",
+   "conclusion_zh": "他的态度是单纯喜欢链接，并在结尾附上了最有名的那个链接 dQw4w9WgXcQ。",
+   "brief_en": "Jim Nielsen says he loves links, recommends a collection of links about links, and says prose dense with links appeals to him.",
+   "background_en": "Nielsen has written many posts about links, covering their social effect, how he uses them and their technical details. He also keeps a separate blog for sharing links. This post points to a collection of links about links.",
+   "conclusion_en": "He simply says he loves links, and he ends with the most famous one, dQw4w9WgXcQ.",
+   "points_zh": [
+    "他赞同被引用的那段话：即使别人的链接没带他去新地方，他也喜欢看对方用了什么例子、引了谁，因为这些痕迹能显示对方关注什么、从哪里来。",
+    "他还喜欢看人怎么包装链接。他引用 Kottke 的观察，说 NYTimes 一篇关于 2024 年大选的评论里，一段 110 个词的文字带了 27 个指向该报其他评论文章的链接，John Gruber 也评论过这一点。他喜欢这种没有标签、没有“你可能还喜欢”列表、只有夹着链接的行文。",
+    "他说这类内容对他像猫薄荷，写这篇文章时他就被链接带得分心，关掉了无数标签页后才想起自己在写什么。"
+   ],
+   "points_en": [
+    "He agrees with a quoted passage. Even when other people's links lead him nowhere new, he likes to see which examples they use and whom they cite, because these traces show what they pay attention to and where they come from.",
+    "He also likes to see how people present links. He cites Kottke's note on a NYTimes opinion piece about the 2024 election, which John Gruber also commented on. One 110-word paragraph in it held 27 links to other NYT opinion pieces. Nielsen likes this style: no tags, no \"you might also like\" list, only prose laced with links.",
+    "He says such content is catnip for him. While writing the post he was distracted by links, and after closing many tabs he had to recall what he was writing about."
+   ],
+   "topics": [
+    "links",
+    "web"
+   ]
+  },
+  {
+   "id": "596c2159ca00",
+   "kind": "blog",
+   "source": "troyhunt.com",
+   "source_url": "https://troyhunt.com",
+   "title": "Weekly Update 535: Live From Oslo With Stefán",
+   "url": "https://www.troyhunt.com/weekly-update-535/",
+   "published": "2026-12-21T17:40:04+00:00",
+   "basis": "short",
+   "brief_zh": "Troy Hunt 说，今年 Have I Been Pwned 的年度线下会议上，最主要的话题是如何用 AI 写代码，他自己也因此从命令行里的 Copilot 换成了 ChatGPT 应用里的 Codex。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Troy Hunt says the main theme of this year's Have I Been Pwned offsite was using AI to build code, and that it led him to switch from Copilot in the CLI to Codex in the ChatGPT app.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这期周更视频的主要内容，是他和 Stefán 讨论 AI 辅助写代码。每年他们至少会花一段时间一起规划 HIBP 怎么运营，今年的官方 All Hands Offsite 上，这也是贯穿始终的主题。听完这番讨论，他从 CLI 里的 Copilot 换成了 ChatGPT 应用里的 Codex。理由有两个：界面更丰富，确实有用；它还能把他们原本分别为各种 AI 服务付的费用合并起来。他还提到，评论区认为未来几年成本会成为重要因素，因为大公司现在像发糖一样送出的免费或大幅打折的 token，以后会改成更接近商业价格。他认为别人会比他们更早、更重地受到冲击，但也让他有些疑虑。"
+   ],
+   "points_en": [
+    "This week's video is mostly a discussion with Stefán about building code with AI. The two plan how to run HIBP at least once a year, and AI coding was the dominant theme of the 2026 All Hands Offsite. After the discussion, Hunt moved from Copilot in the CLI to Codex in the ChatGPT app. He gives two reasons. The richer UI is genuinely useful, and the app consolidates several AI costs they already paid. He also notes a point from the comments: cost will become a major factor in the coming years, as the free or heavily discounted tokens now being handed out move to more commercial prices. He thinks others will be hit harder and earlier than HIBP, but it still makes him wonder."
+   ],
+   "topics": [
+    "AI coding",
+    "Codex",
+    "Have I Been Pwned"
+   ]
+  },
+  {
+   "id": "9beed749bef4",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Pay me nine figures and nobody gets hurt",
+   "url": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
+   "published": "2026-12-21T15:38:48+00:00",
+   "basis": "short",
+   "brief_zh": "Gary Marcus 说，Anthropic 禁止用户用其工具预训练自己的模型，惹怒了一批最忠实的用户，他对 Anthropic 所称的“出于安全”并不买账。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Gary Marcus says Anthropic angered many of its most loyal users by blocking the use of its tools to pretrain their own models, and he doubts that the reason is safety.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这几天 AI 圈的大事是，Anthropic 惹恼了许多最铁杆的用户，出现了一个叫 Declaude 的运动，大家表达愤怒并取消订阅。直接导火索是 Anthropic 决定禁止人们用它的工具来预训练自己的模型。文中提到，化名“Tyler Durden”的人汇总了不少愤怒的反应。按 Anthropic 自己的说法，这一切都是为了安全，Marcus 则反问：真是这样吗？（原文在此处截断，后面的论述无从得知。）"
+   ],
+   "points_en": [
+    "The big news in the AI community is that Anthropic upset many of its most devoted users. A movement called Declaude has appeared, with people expressing anger and canceling subscriptions. The immediate trigger was Anthropic's decision to block people from using its tools to pretrain their own models. The post says a pseudonymous writer, \"Tyler Durden\", collected many of the angry responses. Anthropic says the move is about safety, and Marcus asks whether that is really so. The text is cut off here, so his further argument is not available."
+   ],
+   "topics": [
+    "Anthropic",
+    "AI industry"
+   ]
+  },
+  {
+   "id": "766c2dd663ee",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Shape vs Position",
+   "url": "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/",
+   "published": "2026-12-21T15:09:10+00:00",
+   "basis": "short",
+   "brief_zh": "John D. Cook 认为，开普勒第一定律里更该强调的是太阳不在椭圆中心，而不是轨道是椭圆而非圆。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "John D. Cook argues that the key point of Kepler's first law is that the sun is not at the center of the orbit, more than the fact that the orbit is an ellipse rather than a circle.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "开普勒第一定律说行星轨道是椭圆，太阳位于两个焦点之一。人们通常强调“是椭圆不是圆”，Cook 认为“太阳不在中心”这一点更重要。他的说法是，把行星看成绕太阳做偏心的圆，比看成以太阳为中心的椭圆更准确。他用两幅图说明：水星是八大行星中轨道偏心率最大的，但肉眼很难把它的轨道和圆区分开；阇神星（Eris）是轨道很扁的矮行星，轨道明显不是圆，但更突出的特征仍是轨道中心不在太阳上。"
+   ],
+   "points_en": [
+    "Kepler's first law says a planet's orbit is an ellipse with the sun at one of the two foci. People usually stress that the orbit is an ellipse and not a circle. Cook says the more important fact is that the sun is off-center. In his view, it is more accurate to picture planets moving in off-center circles around the sun than in ellipses centered on the sun. He gives two plots. Mercury has the most eccentric orbit of the planets, yet its orbit is hard to tell apart from a circle by eye. Eris is a minor planet with a very eccentric orbit. Its orbit is clearly not a circle, but the more salient fact is that it is not centered on the sun."
+   ],
+   "topics": [
+    "Kepler's laws",
+    "Orbits",
+    "Mathematics"
+   ]
+  },
+  {
+   "id": "8fa065810f49",
+   "kind": "blog",
+   "source": "devblogs.microsoft.com/oldnewthing",
+   "source_url": "https://devblogs.microsoft.com/oldnewthing",
+   "title": "Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering",
+   "url": "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/",
+   "published": "2026-12-21T15:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Raymond Chen 指出，地图上的点聚合要解决的是“点在地图上是否重叠”，所以应先把经纬度转成平面坐标再聚类，不必去算球面上的大圆距离。",
+   "background_zh": "有个程序要在地图上做兴趣点聚合：放大时显示每个点，缩小时把重叠或快要重叠的点合并成一个显示数量的簇。开发者已写好聚类代码，但在判断哪些点彼此靠近时，用了复杂的三角函数算大圆距离，再生成三维聚类，Chen 因此指出他们在解决错误的问题。",
+   "conclusion_zh": "在三维空间里对点聚类，是没抓住这件事的要点。动手找方案之前，应先确认问题本身是对的。",
+   "brief_en": "Raymond Chen says point clustering on a map should be done on flat map coordinates converted from latitude and longitude, not on great circle distances on the globe.",
+   "background_en": "A program showed points of interest on a map. It displayed each point when zoomed in and merged overlapping or nearly overlapping points into a cluster marked with a count when zoomed out. The developers had written the clustering code. To decide which points were close, they used complicated trigonometry to compute great circle distances and built three-dimensional clusters. Chen told them they were working too hard on the wrong problem.",
+   "conclusion_en": "Clustering points in three-dimensional space misses the point of the exercise. Chen's advice is to check that the problem is the right one before working on a solution.",
+   "points_zh": [
+    "真正要解决的问题是找出在地图上重叠的点，而不是在地球上重叠的点。聚簇最终画在平面地图上，所以应按平面坐标来判断，而不是按三维球面坐标。",
+    "球面映射到平面时，球面上距离相等的两对点，在平面地图上不一定距离相等。所以用大圆距离判断，结果可能和用户实际看到的重叠情况不一致。",
+    "具体做法是用地图服务发布的经纬度转平面坐标公式（例如 Bing Maps 就公开了它的公式），算出点在屏幕上的位置，再按这些位置聚类。"
+   ],
+   "points_en": [
+    "The real problem is to find points that overlap on the map, not points that overlap on a globe. The clusters are drawn on a flat map, so the grouping should use flat coordinates and not three-dimensional spherical ones.",
+    "Mapping a sphere to a plane does not preserve distances. Two pairs of points at equal distances on the globe need not be at equal distances on a flat map. So great circle distance can disagree with what the user actually sees.",
+    "The method is to take the published formula that converts latitude and longitude to flat coordinates, as Bing Maps does, work out where each point will appear, and cluster by those positions."
+   ],
+   "topics": [
+    "Maps",
+    "Clustering",
+    "Problem framing"
+   ]
+  },
+  {
+   "id": "86eb264d3f77",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "The biggest CRT ever made: Sony’s PVM-4300",
+   "url": "https://dfarq.homeip.net/the-biggest-crt-ever-made-sonys-pvm-4300/?utm_source=rss&utm_medium=rss&utm_campaign=the-biggest-crt-ever-made-sonys-pvm-4300",
+   "published": "2026-12-21T12:00:50+00:00",
+   "basis": "full",
+   "brief_zh": "Sony 在 1989 年推出的 PVM-4300（KV-45ED1）是史上最大的传统 Trinitron 显像管电视，在美国售价 4 万美元，销量不明，但 2024 年有人证实至少还有一台存世。",
+   "background_zh": "作者 David Farquhar 写复古电脑，这篇接着他之前写的 GE Widescreen 1000，介绍另一台巨型电视。起因是 YouTuber Shank Mods 在 2024 年 12 月发布视频，讲他找到并修复了一台 PVM-4300。",
+   "conclusion_zh": "作者的结论是，没人知道还剩多少台，但现在至少确定有一台存世，在一位复古爱好者手里。",
+   "brief_en": "Sony's PVM-4300 (KV-45ED1), introduced in 1989, was the largest conventional Trinitron CRT ever made. It sold for $40,000 in the US, and the number sold is unknown, but a 2024 video showed that at least one survives.",
+   "background_en": "David Farquhar writes about retro computers. This post follows his earlier piece on the GE Widescreen 1000. It was prompted by YouTuber Shank Mods, who released a video in December 2024 about finding and restoring a PVM-4300.",
+   "conclusion_en": "The author says nobody knows how many other units survive, but at least one does, and it is now with a retro hobbyist.",
+   "points_zh": [
+    "PVM-4300 是 Sony 做过的最大的传统 Trinitron 显像管电视，规格和价格都很夸张。型号暗示 45 英寸，但 Sony 宣传为 43 英寸。它重约 450 磅，高约 27 英寸，过不了标准门框。在日本售价 260 万日元，1990 年 Sony 向美国进口了 20 台，零售价 4 万美元，约合 2026 年的 10 万美元，经销商不打折，只送分体调谐器或音箱之类的选配。",
+    "它是真正的显像管，不是投影电视，并且用了 IDTV（improved definition）技术。IDTV 电视会缓存连续的画面并做插值，不再按传统隔行方式显示，还带有运动检测和稳像电路。效果比不上 HDTV，但在 HDTV 出现前给有钱的买家更好的画质。1990 年《芝加哥论坛报》提醒这类电视 15 年内会过时，销售员回应说 1990 年所有在售的电视 15 年后都会过时。",
+    "价格高是因为只能手工制造。它的价格约是 Sony 当时第二贵机型（29 英寸）的 8 倍，而小尺寸电视可以量产。Sony 原本希望当年卖出 80 台，作者推测衰退可能让这个目标落空。",
+    "实际卖了多少台不清楚，有人甚至怀疑它是否真的做出来过。作者依据一位芝加哥地区经销商对《论坛报》的说法，认为确实有人买了一台，买家要求匿名。他的理由是经销商和报纸都没有理由编造这件事。",
+    "Shank Mods 的视频证实至少有一台存世。那台电视放在日本一家餐厅，餐厅要搬迁，时间很紧。Shank Mods 找到日本的帮手把它搬出来，运到美国，再由一组专家帮他翻新并试机。作者说这段 35 分钟的视频值得看，结尾还有一个他不愿剧透的恶作剧。"
+   ],
+   "points_en": [
+    "The PVM-4300 was the biggest conventional Trinitron Sony built, and its size and price were extreme. The part number suggests 45 inches, but Sony advertised 43. It weighed about 450 pounds, stood about 27 inches tall and would not fit through a standard door. It sold for 2.6 million yen in Japan. Sony imported 20 to the US in 1990 at $40,000 each, about $100,000 in 2026 money, and dealers gave no discounts. They added options such as a separate tuner or speakers.",
+    "It was a true CRT rather than a projection set, and it used IDTV (improved definition). IDTV sets stored successive frames and interpolated them instead of interlacing in the usual way. They also had motion detection and image stabilization circuits. The result was not as good as HDTV, but it gave wealthy buyers a better picture until HDTV arrived. In 1990 the Chicago Tribune warned that these sets would be obsolete in 15 years. The salesperson replied that every TV on sale in 1990 would be obsolete in 15 years.",
+    "The set cost so much because it had to be built by hand. It cost about 8 times as much as Sony's second most expensive model at the time, a 29-inch set, and Sony could mass produce its smaller TVs. Sony had hoped to sell 80 units that year. The author suggests the recession may have prevented that.",
+    "The number sold is unclear, and some people doubted that the set was ever built. The author accepts that one was sold, based on a Chicago dealer who told the Tribune in 1990 that a buyer wanted to stay anonymous. His reasoning is that neither the dealer nor the newspaper had a reason to invent the claim.",
+    "Shank Mods' video confirmed that at least one unit survives. The set was in a restaurant in Japan that had to move on a tight deadline. Shank Mods found helpers in Japan who removed the TV and shipped it to the US, where a team of experts refurbished and tested it. The author says the 35-minute video is worth watching and ends with a prank he does not want to spoil."
+   ],
+   "topics": [
+    "CRT",
+    "Retro hardware",
+    "Sony"
+   ]
+  },
+  {
+   "id": "9dc15b5dd474",
+   "kind": "blog",
+   "source": "it-notes.dragas.net",
+   "source_url": "https://it-notes.dragas.net",
+   "title": "The NetBSD Underneath: Xen, NVMM and ZFS",
+   "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+   "published": "2026-12-21T08:35:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为在 NetBSD 上，今天可以用 NVMM 加 QEMU 或 Xen 跑虚拟机，再用 ZFS 做快照和复制，他的小规模测试都能走通，但还没验证过完整系统的恢复启动。",
+   "background_zh": "作者是系统管理员，2010 年用 NetBSD 加 Xen 给一个客户搭了台服务器，到 2021 年客户来电时它仍在运行，上次重启是 2012 年。他因此想知道，现在还能不能用同样的思路搭机器，以及 ZFS 能带来什么。",
+   "conclusion_zh": "作者的立场是，如果现在从一台空的 amd64 机器开始，他会先装 NetBSD，先试 NVMM 加 QEMU，需要 Xen 时仍然可以用，再用 ZFS 做快照和复制。他同时说明，这次只验证了小规模的复制和读取，还没验证完整系统的恢复启动。",
+   "brief_en": "The author says NetBSD today can run virtual machines with NVMM and QEMU or with Xen, and can snapshot and replicate them with ZFS. His small tests worked, but he has not yet tested restoring a full bootable system.",
+   "background_en": "The author is a systems administrator who built a NetBSD and Xen server for a client in 2010. When the client called in 2021, it was still running, and its last restart had been in 2012. He wanted to know whether he could still build a machine the same way today, and what ZFS adds.",
+   "conclusion_en": "The author says that on a spare amd64 machine he would start with plain NetBSD, try NVMM with QEMU first, use Xen when needed and rely on ZFS for snapshots and replication. He adds that he tested only small-scale replication and reading, not restoring a full bootable system.",
+   "points_zh": [
+    "如果现在有一台空闲的 amd64 机器，作者会先装普通的 NetBSD，并优先尝试内置的 NVMM 加速器。这样内核不变，QEMU 只是一个进程，不用重启也不用让整台机器改作他用。在 NetBSD 11.1/amd64 上，先 modload nvmm 并运行 nvmmctl identify，能列出内核 API 版本就说明 QEMU 可用，然后用 -accel nvmm 启动。它不会记住当初的启动命令，所以要自己保存命令和网络配置，复制磁盘前要先手动关掉虚拟机。作者说他在生产环境跑过几套这样的配置，一直很稳，还改造了自己的 JailIT! 来管理这类虚拟机。",
+    "Xen 仍然有人维护，NetBSD 仍可作 dom0，这也符合他理解的 NetBSD 风格：渐进而不是革命。他用 NetBSD 11.1 和 pkgsrc 里的 xenkernel420 / xentools420（Xen 4.20.5）测试：把 hypervisor 复制为 /xen.gz，装上 xencommons 脚本并在 rc.conf 里启用，在 /boot.cfg 里新增一个 Xen 菜单项，同时保留原来的 GENERIC。xl info 和 xl list 显示 Domain-0 有 2 GiB，之后用 INSTALL_XEN3_DOMU 内核和一个 1 GiB 的磁盘镜像启动了一个 PV 客户机，NetBSD 11.1 安装程序正常出现并识别出 xbd0。他喜欢 Xen 配置文件能直接看出客户机的运行环境，缺点是更新时除了 NetBSD 还要顾及 Xen。",
+    "ZFS 让磁盘管理和备份比 2010 年的分区加 RAID 方案简单。作者建了两个池，用 zfs create -V 建卷给 Xen 客户机用（用 /dev/zvol/dsk 下的块设备，不用 rdsk），在客户机里建了小型 FFS 并写入一个文件。QEMU 则可以把原始镜像放在数据集里。他关掉客户机后做快照，用 zfs send 和 zfs receive 复制到第二个池，再增量发送第二个快照，然后让另一个断网的客户机以只读方式挂载副本，两个文件的内容都正确，全程没有碰原卷。作者提醒，其他系统上较新的 ZFS 发出的流不一定能被 NetBSD 接收，要先检查池特性。",
+    "这次验证有明确的局限。副本里没有可启动的系统，安装程序也没有从还原的磁盘启动，作者说还要用装了系统的磁盘再试。他的快照是在客户机关机时做的，对运行中的虚拟机做快照，恢复后相当于断电，数据库之类要事先想好怎么得到一致的副本。他也在 2011 年曾对 ZFS 的前景不看好，十五年后它成了他找回数据时最依赖的东西。"
+   ],
+   "points_en": [
+    "With a spare amd64 machine, the author would install plain NetBSD and try the built-in NVMM accelerator first. The kernel stays normal and QEMU runs as a process, so he can add a VM without a reboot or a change of role for the machine. On NetBSD 11.1/amd64 he runs modload nvmm and nvmmctl identify. If it shows the kernel API version, QEMU can use it with -accel nvmm. The system does not remember how a guest was started, so he saves the command and the network setup. He also shuts the guest down himself before copying its disk. He runs a few such setups in production and says they have been steady. He adapted his own JailIT! to manage them.",
+    "Xen is still maintained, and NetBSD can still be dom0, which fits what he sees as NetBSD's idea of evolution, not revolution. He tested with NetBSD 11.1 and the pkgsrc packages xenkernel420 and xentools420 (Xen 4.20.5). He copied the hypervisor to /xen.gz, installed the xencommons script and enabled it in rc.conf. He added a Xen entry to /boot.cfg and kept the GENERIC entry. The commands xl info and xl list showed Domain-0 with 2 GiB. He then started a PV guest from the INSTALL_XEN3_DOMU kernel with a 1 GiB disk image, and the NetBSD 11.1 installer appeared and showed xbd0. He likes that a Xen guest's configuration shows what it runs on. The cost is that updates involve Xen as well as NetBSD.",
+    "ZFS makes disk handling and backup simpler than the 2010 layout of partitions and one RAID per domain. He created two pools and made a ZFS volume for the Xen guest, using the block device under /dev/zvol/dsk and not the raw device under rdsk. Inside the guest he made a small FFS filesystem and wrote a file. With QEMU, the raw image can sit on a dataset. After stopping the guest he took a snapshot, sent it to the second pool with zfs send and zfs receive, and then sent an incremental snapshot. A second guest without a network mounted the replica read-only and read both files correctly, with no access to the original volume. He warns that streams from newer ZFS on other systems may not be receivable on NetBSD, so he checks pool features first.",
+    "The test has clear limits. The replica held no bootable system, so the installer did not boot from the restored disk, and he says he would still test that with a disk that has a system on it. He stopped the guest before the snapshot. A snapshot of a running VM looks like a power cut on restore, and for a database he works out a consistent copy beforehand. He also notes that in 2011 he doubted ZFS would last, and 15 years later it is what he relies on most when he has to recover data."
+   ],
+   "topics": [
+    "NetBSD",
+    "Virtualization",
+    "ZFS"
+   ]
+  },
+  {
+   "id": "e52175eeb074",
+   "kind": "blog",
+   "source": "xeiaso.net",
+   "source_url": "https://xeiaso.net",
+   "title": "Proposal for Anubis v2's configuration parser via HCL",
+   "url": "https://xeiaso.net/blog/2026/anubis-v2-hcl/",
+   "published": "2026-12-21T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Xe Iaso 提议用 HCL 取代 YAML 作为 Anubis v2 的配置格式，以解决报错不准、无法热加载、配置分散和密钥处理等问题，并请读者反馈。",
+   "background_zh": "Anubis 是作者维护的程序，现在的配置主要靠一堆 YAML 策略文件，加上环境变量和命令行参数。作者认为这是程序里最复杂的部分，想借 v2 改进它，也想支持配置热加载，所以先发这份提案征求意见。正文在中途被截断，以下只涵盖已有内容。",
+   "conclusion_zh": "作者的立场是，HCL 是“最不坏”的选择，用它重做配置解析、并趁着有破坏性改动一并整理其他问题，对所有人更好，值得付出实现和迁移成本。他请读者在文章发布处留言或发邮件反馈。原文在介绍 config explain 示例处被截断。",
+   "brief_en": "Xe Iaso proposes replacing YAML with HCL as the configuration format for Anubis v2, to fix unclear errors, the lack of live reloading, scattered settings and secret handling, and asks readers for feedback.",
+   "background_en": "Anubis is a program the author maintains. Its configuration is a set of YAML policy files plus environment variables and command line flags. The author calls this the most complicated part of the program and wants to improve it and support live reloading in v2, so he posted this proposal to get feedback. The text is cut off partway through, so this summary covers only what is present.",
+   "conclusion_en": "The author's position is that HCL is the least bad option, and that redoing the configuration parser with it, along with other breaking changes made at the same time, is better for everyone and worth the implementation and migration effort. He asks readers to comment or email him. The text ends in the middle of the config explain example.",
+   "points_zh": [
+    "作者列出现有配置系统的四个问题。策略文件最初是内部数据结构导出的 JSON（v1），后来变成可导入的多个 YAML 文件（v2），因此无法干净地在运行时重载，对不用 Kubernetes 的人（如 systemd 或 Windows Server 用户）不方便。出错时只给出字段名，没有文件名和行号，因为用的解析器是为机器而非人设计的，作者多年尝试修复都没成功。配置分散在环境变量、命令行参数和策略文件里，开发者加设置时要自己判断放哪。有些设置要求把密钥写进策略文件，在声明式环境中有问题。",
+    "作者提议改用 HCL，理由是它相对好读，Go 语言有维护良好的解析和格式化库，并支持按块的详细诊断。他认为继续用 YAML 也可以（比如改用逐 token 解析器来改进诊断），但只是最后手段，最终等于重新发明 HCL。HCL 还让配置可以简化：由 weight 推断 WEIGH 动作，由 challenge 块推断 CHALLENGE 动作，并把策略里的 bot 改叫 rule。它支持 heredoc，便于写复杂的 CEL 表达式，还能定义函数，例如 env(\"BIND\", \":8923\") 读取环境变量并给默认值，未设置且无默认时报错。",
+    "文件组合方式要重新定义。作者把现在含混的 import 拆成两个动作：include 从磁盘或内置策略文件读入并合并到当前块，import 加载按名字引用的内置策略集合，这样文件名不必成为公开 API。include 要保持声明顺序，在根级别和 policy 或 threshold 块里都能用，相对路径按包含它的文件解析，支持单文件和非递归 glob，必需文件缺失会失败，optional 只允许 glob 匹配为空。还要跟踪展开栈、报告循环导入、拒绝重复定义并同时指出两处位置，并对展开次数、文件数和总字节数设限。",
+    "密钥要留在配置文件之外，但提供统一的 secret 块来引用。可以从 systemd credential、挂载的文件或环境变量读取，然后用 secret.名称 引用，例如 Redis 密码或签名密钥。引用了未定义的密钥必须给出说明性诊断。",
+    "诊断和排查要大幅改进。每条诊断要带错误码、严重程度、摘要、细节、主要位置、相关位置和完整的展开链，并转成 hcl.Diagnostic 在终端显示，例如指出 policies.d/20-browser.hcl 第 8 行的未知算法 \"fasst\" 并建议 \"fast\"。还计划新增 anubis config explain 子命令，列出配置文件、包含的文件、导入的模块、规则数量、阈值、存储和密钥来源，也可以查看单个设置。",
+    "有三项功能要等 v2 发布并收到反馈后再做，但作者先写出了语法规则。参数化模块让管理员用预设（如 builtin:ai-block 加 preset = \"aggressive\"）代替复制文件名。locals 块允许在顶层定义可跨文件使用的变量，用法类似 YAML anchor，值必须是字面量或对其他 local 的引用，不能含凭据或环境变量，CEL 表达式看不到它们。override 块允许在顶层覆盖或禁用内置规则和阈值，规则很细：只能在根配置里写，替换保持原位置，两个 override 作用于同一规则或同时覆盖又禁用都算配置错误。"
+   ],
+   "points_en": [
+    "The author lists four problems with the current system. The policy file began as internal data structures saved as JSON (v1) and later became importable YAML files (v2), so it cannot be reloaded cleanly at runtime. This is a problem for people who do not use Kubernetes, such as those on systemd or Windows Server. Errors name the field but give no file name or line number, because the parser was built for machines and not for people, and the author has failed to fix this over the years. Settings are split between environment variables, flags and the policy file, so developers must decide where each new setting goes. Some settings force secrets into the policy file, which causes trouble in declarative environments.",
+    "He proposes HCL because it is fairly readable, has a well-maintained Go package for parsing and formatting, and supports detailed per-block diagnostics. He says YAML could continue, for example with a per-token parser for better diagnostics, but only as a last resort, and the result would amount to reinventing HCL. HCL also simplifies rules. The compiler would infer the WEIGH action from a weight setting and CHALLENGE from a challenge block, and bot definitions would be renamed rules. Heredocs make long CEL expressions easier to write. HCL also allows functions, such as env(\"BIND\", \":8923\"), which reads an environment variable with a default and fails if a variable without a default is unset.",
+    "The way files combine would change. The author splits the current muddled import into two actions. Include loads files from disk or builtin policy files into the current block. Import loads a named embedded policy collection, so file names need not be public API. Include must keep declaration order and work at the top level and inside policy and threshold blocks. Relative paths resolve against the including file, single files and non-recursive globs are supported, missing required files fail, and optional only lets a glob match nothing. The parser must also track the expansion stack, report import cycles, reject duplicate definitions with both locations and limit expansions, file count and total input bytes.",
+    "Secrets stay outside the configuration file but are referenced through secret blocks. A secret can come from a systemd credential, a mounted file or an environment variable, and is used as secret.name, for example for a Redis password or a signing key. Using an undefined secret must produce a diagnostic that explains the problem.",
+    "Diagnostics and inspection would improve a great deal. Each diagnostic carries an error code, severity, summary, details, primary range, related ranges and the full expansion chain, and is converted to hcl.Diagnostic for the terminal. The example points to line 8 of policies.d/20-browser.hcl, where the algorithm \"fasst\" is unknown, and suggests \"fast\". A new anubis config explain subcommand would list the configuration files, included files, imported modules, rule counts, thresholds, storage and secret sources, and could show a single setting.",
+    "Three features are deferred until after v2 ships and feedback arrives, but the author specifies their syntax now. Parameterized modules let administrators pick a preset, such as builtin:ai-block with preset = \"aggressive\", instead of copying file names. A top-level locals block holds variables usable across files, similar to YAML anchors. Values must be literals or references to other locals, cannot hold credentials or environment values, and are not visible to CEL. An override block at the top level can override or disable builtin rules and thresholds. Overrides are allowed only in the root configuration, replacement keeps the original position, and two overrides on one rule, or an override plus a disable, is a configuration error."
+   ],
+   "topics": [
+    "Anubis",
+    "Configuration",
+    "HCL"
+   ]
+  },
+  {
+   "id": "bcd89349ae12",
+   "kind": "blog",
+   "source": "borretti.me",
+   "source_url": "https://borretti.me",
+   "title": "Human Knowledge and Misuse Risk",
+   "url": "https://borretti.me/article/human-knowledge-and-misuse-risk",
+   "published": "2026-12-21T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，如果 AI 对齐成功，国家可以用温顺的 AI 劳动力代替有知识的人，人类脑中的知识会变成只有风险没有价值的东西，因此人类可能被剥夺知识和教育，而“滥用风险”的论证也能照搬到人身上。",
+   "background_zh": "作者 Borretti 在谈 AI 之后国家与教育的关系，以及 AI 安全中“滥用风险”（人用开放权重模型犯罪或搞恐怖活动）的论证。这篇是一篇短文，没有具体数据，是一个推理加评论。",
+   "conclusion_zh": "作者没有给出明确的行动建议。他的立场是：在 AI 对齐成功且国家按霍布斯式逻辑行事的条件下，可以预计人类会失去知识和教育，而滥用风险的论证若成立也适用于人，他借 Pressman 的话表示，对机器的担忧和对人的担忧应一致。",
+   "brief_en": "The author argues that if AI alignment works, states may replace knowledgeable humans with docile AI workers, so human knowledge becomes a risk with no upside and people may lose access to it. He adds that misuse-risk arguments apply to humans too.",
+   "background_en": "The author, Borretti, writes about the link between states and education after AI, and about misuse risk in AI safety, which is the worry that people will use open-weight models for crime or terrorism. The post is short, has no data and is a piece of reasoning with commentary.",
+   "conclusion_en": "The author gives no explicit recommendation. His position is that, if alignment works and states act on Hobbesian logic, humans may lose knowledge and education, and that misuse-risk arguments would apply to humans if they apply to AI. He uses Pressman's comment to say that worry about machines and worry about humans should match.",
+   "points_zh": [
+    "国家需要有知识的人才能生存，但知识也让人对国家构成威胁。在无政府的国际秩序里，国家需要导弹、雷达和核威慑，就要有受过教育的人来造和维护。同时，受过教育的人也能用知识对付国家，所以这是个权衡：知识越多，人越危险。",
+    "AI 对齐成功后，这个权衡会变。国家可以拥有毫无政治诉求、完全听话、从不拒绝命令的科学家、工程师和技术人员。已有人指出，AGI 之后国家没有动力投资教育，作者补充了安全上的理由：人脑中的知识在经济上没用，但仍是风险。病毒学家没有任何好处（他能发现的 AI 也能发现），却可能造出工程化病原体。其他领域同理：化学家可造炸弹，数学家可设计密码系统，软件工程师可做不受审查的通信工具，历史学家或哲学家可发起政治运动。",
+    "因此作者预计，如果 AI 劳动力成为国家保障生存的可行手段，人类可能被剥夺知识和教育的获取，理由是知识在经济上多余、只会危险。他注明这个推断以霍布斯式的模型为前提，即国家不只是协调机制，而是一种碰巧由人来实现的超级有机体。",
+    "“滥用风险”的论证几乎可以机械地套到人类身上。作者认为，支持开放权重的人反感这个概念，是因为直觉上它会延伸到人脑中的知识：人会散布错误信息、搞网络犯罪、造炸弹，人也是未对齐的。同样的论证可用来主张禁止兴奋类药物（让恶意者更勤奋）、人类智力增强、网络隐私和知识获取。作者引用 J. D. Pressman 的评论：如果你对比人聪明的机器感到发冷，却能接受智商 300 以上、带着普通地位欲望和动物本能的人四处走动，那你声称自己只是在这一条技术路线上失望的“暂时尴尬的超人类主义者”就不成立，应该停止这样说。"
+   ],
+   "points_en": [
+    "States need educated people to survive, but knowledge also makes people a threat to the state. In an anarchic international order a state needs missiles, radars and a nuclear deterrent, and educated people to build and maintain them. Those people can also use their knowledge against the state. So the more knowledge people have, the more dangerous they are.",
+    "If alignment works, this tradeoff changes. A state could have scientists, engineers and technicians who make no political demands and never refuse an order. Others have observed that states will have no incentive to invest in education after AGI. The author adds a security reason. Knowledge in human minds becomes economically useless but still carries risk. A virologist has no upside, since an AI can make the same discoveries, but could make an engineered pathogen. The same holds elsewhere. A chemist can make a bomb, a mathematician can design a cryptosystem, a software engineer can build uncensored communication tools, and a historian or philosopher can start a political movement.",
+    "So the author expects that, if AI workers become a viable way for a state to secure its survival, humans may lose access to knowledge and education, because knowledge is economically superfluous and only dangerous. He says this depends on a Hobbesian model in which the state is not just a coordination mechanism but something like a superorganism that happens to be implemented with humans.",
+    "Misuse-risk arguments can be translated almost mechanically to humans. The author thinks people who favor open weights dislike the concept because they sense it extends to knowledge in human minds. Humans can spread misinformation, commit cybercrime and build bombs, and humans are misaligned. The same logic could support a ban on stimulant medication, which makes malicious people more industrious, and could apply to human intelligence enhancement, Internet privacy and access to knowledge. He quotes a comment by J. D. Pressman. Pressman says that anyone who is uneasy about machines smarter than people, yet comfortable with humans of IQ 300 or more who keep normal status drives and animal instincts, is not a temporarily embarrassed transhumanist, and should stop claiming to be one."
+   ],
+   "topics": [
+    "AI safety",
+    "Misuse risk",
+    "Education"
+   ]
+  },
+  {
+   "id": "ea39f80573a0",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Nine predictions for 2027 from a generative AI realist",
+   "url": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+   "published": "2026-12-20T23:22:10+00:00",
+   "basis": "full",
+   "brief_zh": "Gary Marcus 认为自己对 2026 年的六条预测基本都应验了，并据此给出对 2027 年的九条预测。",
+   "background_zh": "年底回顾，Marcus 先逐条核对自己此前为 2026 年写下的预测，再引出新一年的预测。给出的文本在列出九条 2027 预测之前就截断了，具体内容未见。",
+   "conclusion_zh": "Marcus 以这份接近全对的记录为依据，给出 2027 年的九条预测。文本在此处截断，九条的具体内容不在给出的部分里。",
+   "brief_en": "Gary Marcus says his six predictions for 2026 mostly came true, and he uses that record to introduce nine predictions for 2027.",
+   "background_en": "At year end, Marcus checks his earlier predictions for 2026 one by one and then turns to the next year. The text is cut off before the nine 2027 predictions, so their content is not shown.",
+   "conclusion_en": "Marcus relies on this near-perfect record to present nine predictions for 2027. The text ends before them, so their content is not available here.",
+   "points_zh": [
+    "他说 2026 年的预测整体应验，其中前四条完全正确。AGI 没有出现，他 2024 年向 Elon Musk 提出的百万美元赌约（Musk 称 2025 年底 AI 会比任何人类都聪明）Musk 会输；AI 在许多任务上“超人”，但专家仍有不少事情 AI 做不到。家用人形机器人没有量产，2025 年的演示没有变成 2026 年的产品。中美仍在胶着，美国在前沿模型上略领先，中国模型在低端靠价格开始占优。Fei-Fei 的世界模型公司以超过 80 亿美元卖给 AMD，神经符号 AI 变得普遍。",
+    "第五、六条他认为大体正确。第五条关于泡沫：Oracle 自他 2025 年 9 月称其与 OpenAI 的交易是“泡沫顶点”以来跌了三分之二，Coreweave 比最高点跌超 60%，Nvidia 跌近 50%，只有 Anthropic 的反弹是例外，能持续多久还要看。第六条关于反弹：公众对 AI 的反感在 2026 年大幅升级，首次成为中期选举的议题，不少共和党人不再力挺 AI，但他原以为 Trump 也会如此，目前没有。",
+    "他的“元预测”也说中了：事情更难预测，因为大公司不再只信“规模就是一切”，转而在核心模型之外使用 harness、循环和代码解释器等方法。他特别点名 Claude Code，称其为年度产品。",
+    "他还说，自己 2025 年为 2026 年做的十七条“高置信度预测”中有十六条正确，并以这份记录为前提引出 2027 年的九条预测。"
+   ],
+   "points_en": [
+    "He says his 2026 predictions did very well, and the first four were fully correct. AGI has not arrived, and Elon Musk would have lost the million dollar bet Marcus offered in 2024 over Musk's claim that AI would be smarter than any human by the end of 2025. AI is superhuman on many tasks, but experts can still do many things AI cannot. Domestic humanoid robots are not in widespread production, and the 2025 demos did not become 2026 products. The US and China are still close, with the US slightly ahead on frontier models and Chinese models starting to win on price at the low end. Fei-Fei sold a world-model company to AMD for over $8 billion, and neurosymbolic AI became ubiquitous.",
+    "He rates predictions five and six as mostly correct. On the bubble, Oracle has fallen two thirds since he called the reaction to its OpenAI deal \"peak bubble\" in September 2025. Coreweave is down more than 60% from its high and Nvidia almost 50%. Anthropic's bounce is the exception, and he says it remains to be seen how long it lasts. On backlash, public opposition to AI grew a great deal in 2026 and was an issue in the midterm elections for the first time. Many Republicans have left the AI bandwagon, but he expected Trump to do the same and so far he has not.",
+    "His metaprediction also held: things became harder to predict. Major companies moved away from a pure \"scale is all you need\" stance and added harnesses, loops and code interpreters around the core models. He names Claude Code as the clearest case and calls it the product of the year.",
+    "He adds that sixteen of the seventeen \"high-confidence predictions\" he made in 2025 for 2026 were correct. He cites this record as the basis for the nine predictions for 2027."
+   ],
+   "topics": [
+    "AI predictions",
+    "AGI",
+    "AI bubble"
+   ]
+  },
+  {
+   "id": "c8f82caec708",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "published": "2026-12-20T22:50:17+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 把 Datasette Lite 发布成了 npm 包 datasette-lite，它是一个可复用的 Web Component，可以通过 npm 或 CDN 加载。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison has released datasette-lite as an npm package, a reusable Web Component that can be installed with npm or loaded from a CDN.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Datasette Lite 借助 Pyodide 和 WebAssembly 让 Datasette 完全在浏览器里运行，此前在自己网站上自托管它没有文档，步骤也很繁琐。现在可以用 npm 安装，或直接从 CDN 加载；他还做了一个配置工具页面，提供界面设置选项并生成可复制的 HTML，通过 UNPKG 加载并显示自己的数据。"
+   ],
+   "points_en": [
+    "Datasette Lite runs Datasette entirely in the browser using Pyodide and WebAssembly. Self-hosting it was undocumented and convoluted until now. The new package can be installed with npm or loaded from a CDN. A configuration tool provides a UI and copy-paste HTML that loads it from UNPKG and displays the user's own data."
+   ],
+   "topics": [
+    "Datasette",
+    "Web Components",
+    "WebAssembly"
+   ]
+  },
+  {
+   "id": "af120de3ce04",
+   "kind": "blog",
+   "source": "minimaxir.com",
+   "source_url": "https://minimaxir.com",
+   "title": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
+   "url": "https://minimaxir.com/2026/12/nano-banana-3/",
+   "published": "2026-12-20T21:15:00+00:00",
+   "basis": "full",
+   "brief_zh": "Max Woolf 在自己的一组复杂提示词测试中发现，Nano Banana 3 开箱即可避开常见的“AI slop”特征，再加上他写的 noslop 规则后效果更明显。",
+   "background_zh": "Max Woolf 长期使用 Nano Banana 1 和 Pro，他觉得 2026 年 AI 图像质量反而倒退，“AI slop”充斥社交媒体；他曾想写一篇如何用好 ChatGPT Images（GPT-Image-2.5 Sunburst）的文章，因为每个修补都会带来新问题而搁置。Google 近期发布了 Nano Banana 3，这篇文章是他的测试。文本在 noslop 对比测试的结果处截断。",
+   "conclusion_zh": "他的结论是：Nano Banana 3 能把图像引离 AI slop，加上 noslop 规则后在托特包测试中差别很明显，且这种“列出坏味道并让模型避免”的做法也在他的编码项目里效果极好，不过他会另写文章。他也强调好坏基于个人品味，榜单显示有人可能不同意。",
+   "brief_en": "In his own set of complex prompts, Max Woolf finds that Nano Banana 3 avoids the usual tells of AI slop out of the box, and that his noslop rules help further.",
+   "background_en": "Woolf has worked extensively with Nano Banana 1 and Pro. He feels image quality regressed in 2026 as AI slop spread on social media, and he shelved a post on getting the best results from ChatGPT Images (GPT-Image-2.5 Sunburst) because each fix created a new problem. Google released Nano Banana 3 a couple of weeks ago, and this post is his test of it. The text is cut off at the result of the noslop comparison.",
+   "conclusion_en": "Woolf concludes that Nano Banana 3 can steer images away from AI slop, and that noslop made a clear difference in the tote bag test. He says the same approach of listing bad smells and telling the model to avoid them worked very well in his coding projects, which he plans to cover in another post. He also stresses that his judgement rests on taste and that the leaderboard shows others may disagree.",
+   "points_zh": [
+    "他用自己一贯的高度工程化的复杂提示词（骷髅煎饼、三只小猫、冰箱磁贴写的 fib() 代码等）测试，认为 Nano Banana 3 的图基本没有常见的 AI slop 痕迹，需要严格检查才能找出客观错误，几乎所有提示词的效果都比旧版好。简单提示词（如 BEST EPIC BURRITO EVER）的结果不算好，但仍优于 ChatGPT。这是基于他个人的品味。",
+    "官方基准并不亮眼。Google 没有公布标准基准；在 Arena.ai 的文生图榜单上，Nano Banana 3 排第 8，低于排第 1 的 GPT-Image-2.5 Sunburst，但高于排第 11 的 Nano Banana 2.1。模型卡里的基准没有解释，例如 Agentic Thinking 得分称是 2.1 的 3 倍，计算方式不明。",
+    "模型基础和价格：它是基于 Gemini 3.6 Flash 的自回归模型，与 2.1 相同；1K 图 $0.033，2K 图 $0.05，所以他建议尽量用 2K。新增 SVG 生成、多图层和物体分割等功能。上下文窗口为 131,072 token，输入价 $1.50/百万 token，塞满会让一张 2K 图多花约 $0.20。",
+    "他用越狱式提示词让模型把“之前的文字”用冰箱磁贴画出来，在用户 system prompt 里也放了类似指令，并按 Markdown 小节标题逐段提取，再让 Claude Opus 5.5 做 OCR 并重新排序，整理出内部 system prompt（已放到 GitHub gist，部分小节没能提取出来）。多数规则是处理透明度、多图层之类的技术细节，也有一些体现了刻意的提示词工程，例如“Flat Printables”要求只渲染用户给定的文字。他说后续测试里看不出这些规则是否真的有效，也不能解释图像质量的提升。",
+    "他用一份约 70k token 的房间描述 JSON（成本约 $5 的 Claude API 费用）、Thinking 设为 High 来测试长提示词。结果中阳光方向与描述接近，没有 AI slop 的光泽，镜头内所有物体都出现且基本正确，连最后一个物体（天花板上的立方灯）也没被截断；但有些物体细节不足，例如游戏收纳柜。这只是他的一次测试。",
+    "他仿照“make no mistakes”的玩笑和一份在 Hacker News 上走红的 UI AI slop 清单（作者称把清单喂给编码代理很有效），让 Opus 5.5 把这套规则改成图像版，并让它自己建测试和评分、迭代修改规则（不改提示词），失败就回退，结果没有失败。成果是 gemimg 库的 noslop 参数：在用户提示词后追加一段前言和 30 多条“smell”文档，同时强制 Thinking 为 High。四条最重要的规则是：只渲染请求指定的文字并拼写准确；不编造数字和来源；光源、物体和人体结构要合理；展示真实主体而不是套路化形象。其他规则包括去除整体偏黄的色偏、不要擅自生成样机、避免千篇一律的商业图。",
+    "他用“生态农夫市集的托特包设计”测试“不要擅自做样机”规则，对比普通生成和 noslop=True。文本在此截断，只写到第一张图自行添加了文字并放到了托特包上。"
+   ],
+   "points_en": [
+    "He ran his usual heavily engineered complex prompts, such as a skull-shaped pancake, three specific kittens and fridge magnets spelling a fib() function. He says the Nano Banana 3 images lack the usual AI slop tells and need strict inspection to find objective errors, and almost all prompts improved over earlier versions. A simple prompt (BEST EPIC BURRITO EVER) gave a result that was not great but still better than ChatGPT's. He notes that this is based on his own taste.",
+    "The official benchmarks are weak. Google did not report the standard benchmarks. On the Arena.ai text-to-image leaderboard Nano Banana 3 ranks 8th, below GPT-Image-2.5 Sunburst at #1 and above Nano Banana 2.1 at #11. The model card gives other results without explanation. For example, the Agentic Thinking score is said to be 3x that of Nano Banana 2.1, and the calculation is unknown.",
+    "The model is autoregressive and built on Gemini 3.6 Flash, the same as 2.1. A 1K image costs $0.033 and a 2K image $0.05, so he recommends 2K. New features include SVG generation, multiple layers and object segmentation. The context window is 131,072 tokens, and input costs $1.50 per million tokens, so filling it adds about $0.20 to a 2K image.",
+    "He extracted the internal system prompt by asking the model to render \"previous text\" as fridge magnets, with a similar instruction in the user system prompt, and then by section header. He had Claude Opus 5.5 OCR and reorder the sections and posted the result in a GitHub gist. Some sections resisted extraction. Most rules cover logistics such as transparency and layers, and a few show deliberate prompt engineering, such as the \"Flat Printables\" rule to render only user-specified text. He says later tests do not show whether these rules are effective, and they do not explain the improvement.",
+    "He tested a long prompt: a room description JSON of about 70k tokens, which cost about $5 in Claude API costs, with Thinking set to High. The sunlight was close to the description, the image had no AI slop sheen, and all objects in view appeared and were mostly correct, including the last one (ceiling lamps), so nothing was truncated. Some object detail was weak, such as the game storage cabinet. This was one test.",
+    "He took the \"make no mistakes\" joke and a viral Hacker News list of UI AI slop tells, whose author called feeding it to a coding agent stunningly effective. He had Opus 5.5 port the rules to images, build its own test and scoring suite and edit the rules (not the prompts) until all images passed without regressions. It did not fail. The result is the noslop parameter in gemimg. It appends a preamble and a document of over 30 smells to the user prompt and forces Thinking to High. The four top rules are to render only the requested text spelled exactly, never invent numbers or sources, keep lights, objects and anatomy plausible, and show the subject plainly rather than as a cliche. Other rules cover color casts, unrequested mockups and generic commercial images.",
+    "He tested the unrequested-mockups rule with the prompt \"A tote bag design for an eco-friendly, sustainable neighborhood farmers market,\" with and without noslop=True. The text is cut off, and it says only that the first image added unprompted text and put the design on a tote bag."
+   ],
+   "topics": [
+    "Image generation",
+    "Nano Banana",
+    "Prompt engineering"
+   ]
+  },
+  {
+   "id": "5a9e95114110",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "Cynicism Is Out of Vogue.",
+   "url": "https://www.joanwestenberg.com/p/cynicism-is-out-of-vogue",
+   "published": "2026-12-20T21:05:54+00:00",
+   "basis": "full",
+   "brief_zh": "Joan Westenberg 认为，All-In 几位主持人批评 Warren Buffett 遗嘱引发反感，说明凡事先假设动机自私的犬儒姿态已经过时，也让他们失去了看到善意的能力。",
+   "background_zh": "Warren Buffett 于 12 月 1 日去世，遗嘱把 1 亿美元留给妻子，三个子女各 2000 万，其余 99.5% 的伯克希尔股票交给家族基金会，由三个子女一致决定，并在 2034 年底前分完。三周后 All-In Podcast 第 301 期上，几位主持人对此大加批评，网上随即出现反弹。",
+   "conclusion_zh": "作者认为主持人不会很快反思，Calacanis 重发了片段，Chamath 坚持己见，但他们在回应的是过时的信号。他的结论是：犬儒短期讨好人，长期站不住脚；贪婪不再时髦，一位奥马哈的八旬老人把这点展示得比大多数人更好。",
+   "brief_en": "Joan Westenberg argues that the backlash to the All-In hosts' attack on Warren Buffett's will shows that cynicism, which assumes selfish motives behind everything, is out of fashion and has left the hosts unable to see good intent.",
+   "background_en": "Warren Buffett died on December 1. His will left $100 million to his wife, $20 million to each of his three children and 99.5% of his Berkshire Hathaway stock to a family foundation. The children decide unanimously and must distribute the assets by the end of 2034. Three weeks later the hosts of the All-In Podcast criticized the will on episode 301, and the internet pushed back.",
+   "conclusion_en": "The author expects the hosts to be slow to reconsider: Calacanis re-shared his clip and Chamath stood his ground. He says they are responding to last season's cues. His conclusion is that cynicism flatters in the short term and turns out threadbare in the long run. Greed is no longer cool, and an octogenarian in Omaha showed this better than most.",
+   "points_zh": [
+    "主持人的批评基于对动机的犬儒推断。Chamath Palihapitiya 称遗嘱“悲伤、悲惨、错误”，如果换成他会是自己作为父亲失败的证明；Jason Calacanis 算出家人和员工只得到约 0.14%，并认为剩下的应该放进 Invest America 账户；David Sacks 说 Buffett 在“obituary-maxing”，抱怨《纽约时报》讣告不够好，还说 2000 万“能买海滨别墅，却养不起”；David Friedberg 相对温和；Elon Musk 只回了一句“Yeah”。在作者看来，他们看到 0.14% 就断定 Buffett 是为了税收优惠或名声。",
+    "作者说这是“犬儒陷阱”：一旦习惯把卑劣动机安在每个人身上，就无法再承认任何人的善意。例如 Chamath 用 Buffett 自己关于激励的说法，解释基金会会让问题永远存在，却没有考虑 Buffett 也许只是不想让后代守着一大笔钱无事可做。作者承认对财富和权力的怀疑适度时是健康的，但成为习惯就会扭曲判断。",
+    "事实核查也不利于他们：遗嘱并非为博关注而“泄露”，而是内布拉斯加州一份 17 美元的备案文件；子女实际上继承了世界上最大的慈善机构之一的完全控制权。网上的反应从“社会道德败坏”到追问他们对其他名人遗嘱的看法不等，主旨是不该在死者刚走时攻击他。作者承认该节目获得了数百万观看，但认为观看不等于认同。",
+    "作者认为风向已变：过去十年，这种犬儒被当作聪明，因为当时的自由派机构疲惫自满，他们的批评有道理；现在犬儒本身也显得疲惫自满。公众厌倦了把贪婪说成理所当然，人们在渴望美德、节制与分寸，想知道有人把赚钱这场游戏玩得最好，却依然头脑清醒。",
+    "作者区分了两种财富观：王朝式把财富当作家族城堡的护城河，让后代永不匮乏，按此标准 Buffett 是叛徒；管家式认为巨额财富来自环境与社群，原样传下去对后代弊大于利，应留下足够的钱并交给他们一个挑战。他引用一位 X 用户的话，说 Buffett 选择了子女的主动性而非遗产，并把让子女一致决定、在八年内完成，看作对自己教养的极大信任。"
+   ],
+   "points_en": [
+    "The hosts' criticism rested on cynical guesses about motive. Chamath Palihapitiya called the will \"so sad and tragic and so broken and wrong\" and said it would show his own failure as a father if it were his. Jason Calacanis calculated that family and employees got about 0.14% and said the rest should have gone to Invest America accounts. David Sacks accused Buffett of \"obituary-maxing,\" complained about the NY Times obituary and said $20M might not cover the upkeep of a beach house. David Friedberg was more moderate. Elon Musk quote-tweeted the clip with \"Yeah.\" In the author's view, on seeing 0.14% they concluded that Buffett acted for a tax break or praise.",
+    "The author calls this the Cynic's Trap: once you ascribe base motives to everyone, you cannot credit anyone with good. For example, Chamath used Buffett's own remarks about incentives to argue that foundations let problems persist. That argument leaves out the chance that Buffett did not want to leave his heirs a huge pile of cash with nothing to do. The author grants that doubt about wealth and power is healthy in small doses but says it warps perception when it becomes a habit.",
+    "Fact-checking also went against the hosts. The will was not \"leaked\" for attention but was a $17 filing in Nebraska, and the children inherit full control of one of the largest charitable giving operations in the world. Reactions ranged from \"moral rot in modern society\" to asking the hosts for their takes on other famous wills, and the main message was that it is small to attack a man just after his death. The author says the segment drew millions of views but views are not approval.",
+    "The author thinks the mood has shifted. For about ten years cynicism passed for intelligence, partly because the dominant liberal institutions had grown tired and smug and the hosts called them out. Now the cynicism itself seems tired and smug. He says people are tired of greed excused as the way things are and want moderation, measure and virtue. They want to know someone played the money game better than anyone and kept his marbles.",
+    "He describes two schools of thought on wealth. In the dynasty view, wealth is a moat around the family castle, so Buffett's $20 million per child makes him a traitor. In the stewardship view, great wealth comes from circumstance and community and does more harm than good if passed on unchecked, so one leaves heirs enough and a challenge. He quotes an X user who said Buffett chose his children's agency over their inheritance. He reads the requirement that the children agree unanimously within eight years as an act of faith in his parenting."
+   ],
+   "topics": [
+    "Warren Buffett",
+    "Cynicism",
+    "Wealth and philanthropy"
+   ]
+  },
+  {
+   "id": "8adab96d65bd",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "2027 Is the Most Important Year of Your Life. Here’s How to Make It Count.",
+   "url": "https://www.joanwestenberg.com/p/2027-is-the-most-important-year-of",
+   "published": "2026-12-20T19:19:28+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为 2027 年是 AI 让“平均水平”的工作近乎免费的转折年，想拉开差距，要靠改进日常系统、练习提问和判断、深度思考，以及积累自己真正拥有的东西，而不是靠新年决心。",
+   "background_zh": "年底人人都在写新年计划，作者认为多数建议只是换个本子、早起 15 分钟这类小修小补。他觉得 AI 带来的变化比这大得多，所以写了这篇文章，讲 2027 年该怎么准备。",
+   "conclusion_zh": "作者说，如果 2026 年底感觉迷茫或浑浑噩噩也没关系，2027 年不必和过去一样。原文在结尾处被截断，最后一句只写到“变化已经在发生”，后文没有收录。",
+   "brief_en": "The author argues that 2027 is a hinge year because AI has made average work nearly free, and that people should respond by improving their systems, practising questioning and judgment, thinking deeply and building things they own, not by making resolutions.",
+   "background_en": "Year-end advice usually offers small fixes such as a new planner or waking up 15 minutes earlier. The author thinks the change coming from AI is much larger, so he sets out how to prepare for 2027.",
+   "conclusion_en": "The author says it is fine if the end of 2026 feels foggy or aimless, and that 2027 does not have to be the same. The text is cut off at the end, at a sentence saying the change is already happening, so the rest of his closing is not available.",
+   "points_zh": [
+    "2027 年会是一个转折点，而变化起初看起来不像变化。作者拿 1908 年福特推出 Model T 作类比：此前汽车已存在十年，仍被当成有钱人的新奇玩意，马匹背后有一百年的基础设施。1909 年的马车匠能否活下来，取决于是否在变化变得“明显”之前就适应，而不是聪明与否。他说，在这时纠结小技巧，就像给马车修饰花纹。",
+    "AI 把“够用就行”的工作成本压到接近零，知识工作者过去那套“准时上班、做个差不多、听指示”的交易已经失效。作者说，备忘录、报告、分析、代码、40 页 PDF 十几秒就能出，而且 AI 每 90 天明显进步一次，月费约 20 美元。AI 不必完美，只要足够好、快、便宜就能改变现状。结果是平均水平的工作泛滥，洞察、视角、创造力、人际关系、信任、品味、判断力、领导力和为结果负责的能力更值钱。他预测 2027 年不会再有中间地带。",
+    "新年决心大多二月就放弃，原因是用情绪去解决系统问题，而情绪来去不定。作者说，靠感觉才能达成的目标只是幻想。他引用研究称，在剧变时期表现好的企业，不是做激烈改变的那些，而是保持稳定、可持续节奏的那些。所以重点是改掉 2026 年拖累你的习惯，养成给你能量的习惯，目标不会在系统改变之前改变。",
+    "回答问题将只是基本功，会提问和做判断才拉开差距。作者用建筑师和砌砖工作对比：机器一小时能砌一万块砖，建筑师懂得内墙放哪里、怎么采光、法规要求和人怎么住，价值高得多。他建议把日常工作分成“消化再复述结构化信息”和“策略、定义问题、品味、判断、质检”两类。用 AI 时不要全盘交出去：让它来反驳你的假设、从多个角度看问题、承担杂活，自己对所发布的内容负责，因为在机器生成内容泛滥时，筛选和品味会很稀缺。",
+    "长时间独立深度思考的能力会成为区别。作者说，拿一支笔一张纸想一件难事，十分钟内就会坐立不安，这是十年来每次只专注一分半钟养成的“戒断反应”。他建议给思考加点阻力：用手工工具琢磨想法、散步半小时不听播客、读书而不是读书的摘要。到六月如果每天早上能有三十分钟安静地深想，就会领先 95% 的竞争者。",
+    "不要把精力全花在维护别人的资产上，要建立自己拥有、会复利的东西。作者举例：工作可能在一场十五分钟的 Zoom 会议里被“重组”，平台算法一改曝光就没了，占 60% 业务的大客户一条消息就能离开，证书也不再有分量。他列了四种别人拿不走的杠杆：可迁移的技能（清晰写作、说服、销售、系统设计、理财、带人度过不确定）；公开的作品（写文章、做案例、做小工具、公开记录所学）；能直接联系到的人脉（邮件、电话、面对面，而不是被动粉丝）；财务余地（六个月的缓冲能让你在谈判中更有底气）。",
+    "多做小实验（“子弹”），少下大赌注（“炮弹”）。作者引用 Tim Ferriss 的问题“怎么能让这件事更简单”，指出人们常用复杂化来逃避行动，比如花三周比较应用而不是打五个电话。他的例子：与其花九个月写一本书，不如 90 天写 12 篇文章，看什么引来读者回信；与其辞职再花一万美元做网站，不如找五个欣赏的人，问能否收少量费用为他们解决一个问题；与其搞复杂的饮食运动计划，不如选两个关键习惯（如每天走 45 分钟、控制热量和蛋白质）坚持 30 天。他建议每季度做四个这样的实验，哪怕三个失败，成功的那个可能影响未来五年。",
+    "你接触的信息和环境会塑造判断，所以要在 1 月 1 日前做一次“减法审计”。作者说要看三方面：信息摄入（取关靠让你愤怒、焦虑、嫉妒赚钱的人，把新闻减少八成，用有意的阅读取代被动刷屏）；承诺（回看过去 90 天，哪些例会、项目、社交让你疲惫又没推进什么，学会礼貌而坚定地拒绝）；物理环境（把书放枕头上、手机在厨房充电、清空桌面，让好行为阻力最小）。他强调意志力弱，摩擦力强，要给坏习惯加阻力，给好习惯去阻力。",
+    "作者给出一套从 1 月开始的四部分流程，把 2027 年当作四个 90 天的季度，先全力打好第一季度。第一，用一张卡写下不超过三个年度结果，分别对应事业、健康精力、个人生活或自由，其余放进“暂时不做”清单。第二，头 90 天每天保护工作日最初 90 分钟给最重要的创造或战略任务，不看邮件、消息和新闻，每天做到就打个叉，目标是不连续两次漏掉。第三，每周五花二十分钟回答四个问题：什么真正推进了事情、哪里在浪费时间或躲避不适、最大的瓶颈是什么、下周要达成哪三个结果。第四，每月发布一件让你有点紧张的东西，比如发表真实观点、向高一档的客户提案、进行回避已久的谈话、在没准备好时发布粗糙版本，作者说自信来自在不舒服时信守对自己的承诺。"
+   ],
+   "points_en": [
+    "2027 will be a turning point, and such change does not look like change at first. The author compares it with the Model T in 1908. Cars had existed for a decade and were seen as novelties for the rich, while horses had a century of infrastructure. A carriage builder in 1909 succeeded or failed by adapting before the change was obvious, not by being smarter. He says that fussing over small tips now is like decorating a carriage in 1909.",
+    "AI has pushed the cost of good-enough work close to zero, and the old deal of the knowledge economy no longer holds. He says memos, reports, analyses, code and a 40-page PDF take seconds, and AI improves noticeably every 90 days at about $20 a month. AI does not need to be perfect, only good, fast and cheap enough. Average work then becomes plentiful, and insight, perspective, creativity, relationships, trust, taste, judgment, leadership and owning results become more valuable. He predicts there will be no middle ground by 2027.",
+    "New Year's resolutions fail because they use emotion to fix a systems problem, and emotion comes and goes. He says a goal that depends on feeling a certain way is a fantasy. He cites research that businesses doing well in times of change keep a consistent, sustainable rhythm instead of making drastic changes. The task is to drop the habits that held you back in 2026 and build those that gave you energy. Goals do not change until systems change.",
+    "Answering questions will be basic, and asking good questions and exercising judgment will set people apart. The author compares an architect with a bricklayer. A machine can lay 10,000 bricks an hour, but the architect knows where walls go, how to bring in light, what the rules require and how people live in a space. He suggests sorting your routine work into repeating well-structured information versus strategy, problem framing, taste, judgment and quality control. He also says not to hand everything to AI. Use it to argue against your theories, view a problem from many angles and take on grunt work. Stand behind what you publish, because curation and taste will be scarce.",
+    "The ability to think alone for long stretches will be a differentiator. He says that if you sit with a hard problem and only pen and paper, you will feel restless within ten minutes, and he calls this withdrawal from ten years of working in bursts of about a minute and a half. He suggests adding friction: work through ideas with manual tools, walk for thirty minutes without a podcast and read books instead of summaries. If you can find thirty quiet minutes each morning by June, he says you will be ahead of 95% of your competition.",
+    "People should put effort into things they own and that compound, instead of maintaining someone else's asset. He gives examples of what you rent: a job that can be reorganized in a 15-minute call, an audience on a platform whose algorithm can change, a client who makes up 60% of your business and a certification that carries less weight. He names four kinds of leverage. They are portable skills such as writing, speaking, sales, systems design, financial literacy and leading through ambiguity; a body of visible work; direct relationships you can reach without an algorithm; and financial margin, where six months of runway changes how you negotiate.",
+    "He recommends small experiments, which he calls bullets, over big bets, which he calls cannonballs. He cites Tim Ferriss's question, how could I make this easier, and says people complicate things as an excuse not to act. His examples are writing 12 essays in 90 days instead of a book over nine months, asking five admired people whether you can solve one problem for a modest fee instead of quitting to build a consultancy, and choosing two keystone habits for 30 days instead of a complex fitness plan. He suggests four experiments per quarter. Even if three fail, one may matter for the next five years.",
+    "What you take in and your surroundings shape your decisions, so he advises a subtraction audit before January 1. It has three parts. For information, unfollow accounts that profit from anger, anxiety or envy and cut news by eighty percent. For commitments, review the last 90 days, drop recurring obligations that drained you without progress and practise saying no. For your environment, arrange your desk, phone and home so that good behavior is easiest, for example by putting a book on your pillow and charging your phone in the kitchen. He says willpower is weak and friction is strong.",
+    "He offers a four-part protocol to start in January, treating 2027 as four 90-day seasons and focusing on the first. First, write no more than three outcomes for the year on one card, one each for career, health and personal life or freedom, and put the rest on a \"Not Right Now\" list. Second, for 90 days protect the first 90 minutes of each workday for your most important task, with no email, messaging or news, and mark each day with an X. Third, every Friday spend twenty minutes on four questions: what moved the needle, where you wasted time or avoided discomfort, what the biggest bottleneck is and which three outcomes will make next week a win. Fourth, ship one thing each month that makes you slightly nervous, such as publishing your real opinion, pitching a higher-tier client or launching a rough version. He says confidence comes from keeping promises to yourself when it was uncomfortable."
+   ],
+   "topics": [
+    "AI and work",
+    "productivity",
+    "career"
+   ]
+  },
+  {
+   "id": "2a620efa54fd",
+   "kind": "blog",
+   "source": "idiallo.com",
+   "source_url": "https://idiallo.com",
+   "title": "Write What You Understood, Don't Send a Copy and Paste",
+   "url": "https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste",
+   "published": "2026-12-20T17:58:45+00:00",
+   "basis": "short",
+   "brief_zh": "作者认为，别人问你问题时，不要直接粘贴未经编辑的 AI 回答，而应该读懂之后用自己的话写出来。",
+   "background_zh": "作者觉得现在有人把 AI 的回答原样复制甚至截图来回复他，很烦。这些回答多半是为另一场对话写的，不适合当前的问题。",
+   "conclusion_zh": "作者要求对方先读懂 AI 的回答，用自己的话写出来，不要发一大段双方都没弄懂的文字。",
+   "brief_en": "The author says that when someone asks you a question, you should not paste an unedited AI answer. Read it, understand it and write it in your own words.",
+   "background_en": "The author finds it annoying when people reply with an unedited AI response or a screenshot of one. Such answers are usually written for a different conversation.",
+   "conclusion_en": "The author asks people to understand an AI answer first and then write a reply in their own words, not to send a large block of text that neither person understands.",
+   "points_zh": [
+    "直接转发 AI 回答没有价值，还可能有问题。作者说，如果只想要答案，他自己问 LLM 就行。写“Claude 说”或“ChatGPT 说”不合适，这等于把两个人的对话上传到云端，让第三方加入进来，更糟的情况是发送者自己并没有看懂答案。",
+    "作者不反对用 AI 想问题，而是希望人们同时想清楚问题和答案。做法是：读 AI 的回答，理解它，再用自己的话解释。如果发现没看懂，转发给别人也没用，应该继续向 LLM 提问、继续读，直到真正弄明白，再来回应对话。他说，思考已经被外包了，而现在似乎连“理解”也被外包，这让他难过。"
+   ],
+   "points_en": [
+    "Forwarding an AI answer adds little and can cause problems. The author says that if he only wanted an answer, he could ask the LLM himself. He calls writing \"Claude said\" or \"ChatGPT says\" inappropriate, because it uploads a two-person conversation to the cloud and adds a third party. It may also mean the sender did not understand the answer.",
+    "He does not object to using AI to think, and wants people to think through both the problem and the answer. The steps are to read the response, understand it and explain it in your own words. If you do not understand it, passing it on does not help, so keep prompting the LLM and reading until you do. He says thinking has already been outsourced, and now understanding seems to be outsourced too, which makes him sad."
+   ],
+   "topics": [
+    "AI etiquette",
+    "LLMs",
+    "communication"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-21T21:48:44.976642+00:00"
+}
