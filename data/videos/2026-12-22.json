@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "id": "yt-DUvM458rSL4",
+   "kind": "video",
+   "source": "Two Minute Papers",
+   "source_url": "https://www.youtube.com/@TwoMinutePapers",
+   "title": "AI Is Running Out Of Impossible Math Problems",
+   "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+   "published": "2026-12-22T17:09:08+00:00",
+   "basis": "transcript",
+   "brief_zh": "视频称OpenAI的AI系统提交了一篇近900页的论文，声称证明了椭圆曲线Birch and Swinnerton-Dyer猜想（BSD猜想）中关于秩的部分。Lean代码检查已通过，但论文尚未经同行评审，Clay Institute也还没有把它标为已解决。",
+   "background_zh": "BSD猜想是已有约60年历史的千禧年难题之一，问的是一条椭圆曲线上有理点（整数或精确分数）是有限多个还是无穷多个。因为OpenAI发布了这篇论文，媒体大量报道，但视频作者说媒体几乎不谈论文里的数学本身，所以他尝试讲解其中的核心思路，并说明自己并不具备完全读懂的资格。",
+   "conclusion_zh": "作者的立场是谨慎的：论文是否正确还要等同行评审和Clay Institute的认定，目前只是通过了Lean检查。他认为如果它成立，就是AI又解决了一个千禧年难题，但同时提醒这建立在60年的人类数学之上，而且不会影响比特币等加密系统的安全。",
+   "brief_en": "The video says an OpenAI AI system has posted a paper of almost 900 pages that claims to prove the rank part of the Birch and Swinnerton-Dyer (BSD) conjecture. The Lean code checks passed, but the paper has not been peer reviewed and the Clay Institute has not marked the problem as solved.",
+   "background_en": "The BSD conjecture is a Millennium problem that is about 60 years old. It asks whether an elliptic curve has finitely or infinitely many rational points (whole numbers or exact fractions). The host says the media covered the OpenAI paper loudly but said little about its mathematics, so he tries to explain the core idea. He also says he is not qualified to understand all of it.",
+   "conclusion_en": "The host stays cautious. The paper has passed Lean checks but still awaits peer review and recognition by the Clay Institute. If it is correct, AI has solved another Millennium problem. He adds that it builds on 60 years of human mathematics and does not threaten the security of Bitcoin or similar systems.",
+   "points_zh": [
+    "这个问题靠暴力搜索无法解决。要在曲线上找有理点，得用越来越细的有理数网格去试，第一个恰好命中的点可能需要比原子小几万亿倍的网格。每个角点是不同的分数，逐个检查的计算量大到即使把宇宙里每个原子都变成超级计算机、从大爆炸起每秒检查一万亿个分数，也远远做不完。就算有命中，这个分数可能长达100位甚至更多，事先还得先猜出来。",
+    "问题的关键是数“种子点”有多少个。种子点是特殊的起始有理点，找到一个就可以在它上面画切线、连接其他点，自己生成无穷多个新点。所以只要知道有多少个独立的种子，就能判断有理点是有限还是无穷。视频说，60年前数学家找到一条线索，作者用磨砂玻璃后面的灯泡来比喻：没有光是0个，微弱的光是1个，两个及以上的灯泡就混成一片白光，分不出个数。",
+    "据视频介绍，AI的方案是自己发明了一种“墨镜”。这个技巧来自数学中完全不同的另一个领域，它把灯泡的光调暗，让它们的光不再互相混淆，于是可以清楚地数出来。如果成立，原则上就能精确证明种子点的数量，也就知道什么时候可以停止搜索。作者强调，这个AI尝试也建立在60年的人类数学之上，包括上面那条磨砂玻璃的线索。",
+    "视频给出了几点限定。这篇论文只声称证明了秩的部分，即有100万美元奖金的版本，并没有涉及精确的首项系数公式。它也不是保护比特币和其他加密系统的那个椭圆曲线问题，所以这项工作不会破解这些系统。如果结论正确，这会是又一个被AI解决的千禧年问题。作者说按不同的接受标准，AI已经解决了七个中的三个或四个，而在这之前只有Grigori Perelman一人在AI时代之前靠人力解决过一个。"
+   ],
+   "points_en": [
+    "Brute-force search cannot solve this problem. To find rational points, one would test finer and finer grids of fractions, and the first exact hit might need a grid trillions of times smaller than an atom. Each grid corner is a different fraction, so checking them one by one is far beyond reach, even if every atom in the universe were a supercomputer checking a trillion fractions per second since the Big Bang. A hit could also be a fraction 100 digits long or more, and one would have to guess it first.",
+    "The key question is how many \"seed\" points there are. A seed is a special starting rational point. From it, one can draw tangent lines and connect points to generate infinitely many new points. So the number of independent seeds decides whether the set of points is finite or infinite. The host says mathematicians found a clue 60 years ago, which he explains with light bulbs behind frosted glass. No light means zero bulbs and a dim glow means one bulb. Two or more bulbs merge into one white glow, so they cannot be counted.",
+    "According to the video, the AI's approach invents \"sunglasses\". This is a trick from a completely different area of mathematics. It dims the bulbs so their light no longer bleeds together, and they can be counted clearly. If the proof holds, one can in principle prove exactly how many seed points exist and know when to stop searching. The host adds that the AI attempt still stands on 60 years of human mathematics, including the frosted glass clue.",
+    "The video gives several limits. The paper claims only the rank part, which is the version with the $1 million prize, and not the exact leading coefficient formula. It is also not the elliptic curve problem that secures Bitcoin and other encrypted systems, so it does not break them. If correct, it would be another Millennium problem solved by AI. The host says the count is three or four out of seven, depending on what one accepts as a solution. Before the age of AI, only Grigori Perelman had solved one by hand."
+   ],
+   "topics": [
+    "AI for math",
+    "Birch and Swinnerton-Dyer conjecture",
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "yt-v2KfBLRvs5U",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "2027年AI再快10倍：钱可以直接买到脑力了​ | Elad Gil | AI 10倍速 | 2027年 | 智能体集群 | RSI | Token | 资本与劳动 | 企业重构 | AI安全",
+   "url": "https://www.youtube.com/watch?v=v2KfBLRvs5U",
+   "published": "2026-12-22T12:00:33+00:00",
+   "basis": "transcript",
+   "brief_zh": "Elad Gil 认为 2027 年 AI 可能再提速约 10 倍：钱第一次能直接换成 Token（智能），资本因此直接变成劳动力，但验收、追责和模糊判断仍离不开人。",
+   "background_zh": "Elad Gil 是硅谷投资人和连续创业者，做过 Twitter 企业战略副总裁，也是多家 AI 公司的早期投资人。2025 年 11 月 Claude Opus 4.5 发布后，他写了一篇长文推演 2027 年的 AI 走向，主持人大飞在视频里梳理了文章要点，并加入自己的看法。",
+   "conclusion_zh": "Gil 坦言监管和网络安全风险仍在，但此刻依然是对未来保持乐观的好时机，他预测未来十年大有可为，2027 年会是其中的大年。大飞补充了自己的看法：Klarna 等 AI 翻车案例说明现实比基准测试更脏、更模糊，人的价值会退到两端，一端是算力、电力、渠道和信任关系等资本与稀缺资源，另一端是决定解决什么问题、在信息不全或系统出错时站出来负责这类人类能力，夹在中间只按指令做标准化工作的岗位压力会越来越大。",
+   "brief_en": "Elad Gil expects AI to speed up about tenfold in 2027. For the first time, money converts directly into tokens (intelligence), so capital becomes labor, though review, accountability and ambiguous judgment still need people.",
+   "background_en": "Elad Gil is a Silicon Valley investor and serial founder. He was a VP of corporate strategy at Twitter and is an early investor in several AI companies. After Claude Opus 4.5 was released in November 2025, he wrote a long essay on where AI is heading in 2027. The host summarizes it and adds his own views.",
+   "conclusion_en": "Gil admits that regulatory and cybersecurity risks remain, but says this is still a good time to be optimistic. He predicts the next ten years will be productive, with 2027 as a big year in that run. The host adds his own view: failures such as Klarna's show that reality is messier than benchmarks. He says human value will move to two ends, which are capital and scarce resources such as compute, power, channels and trust, and human abilities such as deciding what problem to solve and taking responsibility when information is incomplete or systems fail. Roles that only follow instructions and do standard work will come under growing pressure.",
+   "points_zh": [
+    "模型能力是指数增长，传播和落地却是线性的，由此形成两道鸿沟，把世界分成三层。认知上，顶尖实验室领先硅谷其他 AI 公司半年，湾区领先整个科技界半年，科技界又领先主流社会一年以上。多数人（99%）只用 ChatGPT、Claude 做些效率提升；1%的人把 AI 用到极致，比如建数据中心、研发新药；0.0001%的人身处两三家顶尖实验室内部，能提前用到未公开的模型。Gil 认为这种割裂不会永久，也许五年左右两个世界会合到一起。",
+    "钱可以直接换成 Token，Token 等于智能，所以资本直接变成劳动力。例子是 OpenAI 曾并行调动约 1 万个智能体攻关纳维-斯托克斯方程。传统劳动力必须长在人身上，要招聘、谈薪、培养；而推理按 Token 计价，可以像水电一样按量采购，瞬间拉起几百个智能体并行再关掉。有人算过，100 万 Token 的价格约 18 个月内从 1.8 美元降到 0.0075 美元左右，便宜了 240 倍（视频中的数字表述不一）。硅谷创业公司已开始把 GPU 支出单独列入预算。",
+    "智能体集群会引发三个连锁变化。一是网络安全：普通人借助最新模型就能拥有几年前国家级黑客的攻击能力，防守方只能用同等规模的防御智能体集群，2027 年可能出现第一家重量级 AI 原生安全公司，也要提防有人借安全事件反对技术进步。二是智能体治理会成为新赛道，给自主行动的智能体设护栏，2027 年会有早期产品。三是 AI 会形成自己的“品位”，数据库、旅行等选择越来越多交给 AI，工具会分化为贴合人类习惯、方便 AI 调用、专为智能体服务三类。",
+    "技术上，各学科像一条条 S 形曲线接力。数学已过拐点，生物、物理、材料、机器人、工程规划等 2027 年有望突破。递归自我改进（RSI）目前还是弱形态，即每代模型越来越多地参与构建下一代，离强 RSI 还有距离。过去手写底层算子内核要一年，现在 AI 几天完成，所以软硬件协同设计会成为趋势。",
+    "商业上会迎来洗牌，Gil 给出三个警示。一是估值错配：引用 GIC 的 Chris Emmanuel 所说，指数型公司给指数估值，线性公司就该给线性估值，2020 至 2021 年的高估值最后一地鸡毛，现在类似错配又在重演。二是行业合流：未来两三年，编程、网络安全和知识工作的边界，以及搜索、消费智能体、资讯平台和电商的边界都会模糊，随后出现并购潮。三是创业者发现方向不对就应尽快止损，转向下一个战场。",
+    "生物医药是 Gil 单独展开的领域：他认为十年后顶尖药企会是全栈垂直整合的 AI 药企，但保守的临床体系会拖慢进展，给传统药企留出喘息窗口。患者耐心有限，个人生物黑客会兴起：可以上传分子结构，委托中国的研发外包机构合成药物或肽类寄到手上，文中提到有人用 AI 定制药物对抗自己的骨癌。风险是生物模型平权后，基因工程所需的寡核苷酸合成等环节会成为监管卡口。同样的双面性也出现在社会透明度上：用 AI 大规模核查论文错漏已在 X 上自发出现，但智能体集群也会让个人隐私保卫战更难。",
+    "此外有两股力量影响 2027 年。开源和开源权重模型约落后前沿闭源模型两到三个季度，仍是创业公司的生命线，围绕开源和数据中心的监管风险依然存在；各国要决定只做 AI 应用的买家，还是进入上游核心要素生产，电力便宜充足的国家更适合承接数据中心。Gil 用小说《迷宫之女》作比喻：99%的人活在一两年前，1%活在当下，0.0001%已经身处未来。"
+   ],
+   "points_en": [
+    "Model capability grows exponentially, but spread and adoption grow only linearly, and this creates two gaps that split the world into three tiers. On awareness, top labs lead other Silicon Valley AI firms by about six months, the Bay Area leads the wider tech industry by about six months, and tech leads mainstream society by more than a year. Most people (99%) use ChatGPT or Claude for modest efficiency gains. About 1% use AI to the full, for example to build data centers and develop drugs. The 0.0001% sit inside two or three top labs and can use unreleased models. Gil says this split will not last, and the tiers may merge in about five years.",
+    "Money can now be turned directly into tokens, tokens equal intelligence, and so capital becomes labor. One example is that OpenAI once ran about 10,000 agents in parallel on the Navier-Stokes equations. Human labor must come through hiring, salary talks and training. Inference is priced per token, so a company can buy it like electricity, start hundreds of agents at once and shut them down afterward. One calculation says the price of 1 million tokens fell about 240 times in roughly 18 months (the video states the figures inconsistently). Some Silicon Valley startups now list GPU spending as its own budget item.",
+    "Agent swarms will cause three chain reactions. First, in cybersecurity, ordinary people can now reach the attack power of state-level hackers from a few years ago, and defenders must answer with equally large swarms of defensive agents. Gil expects the first major AI-native security company in 2027, and warns that some may use security incidents to argue against technical progress. Second, agent governance will become its own field, with guardrails for autonomous agents and early products in 2027. Third, AI will develop its own taste, so choices such as databases or travel will be handed to AI, and tools will split into those suited to humans, those easy for AI to call and those built for other agents.",
+    "On the technical side, each field advances along its own S-curve. Mathematics has passed its turning point, and biology, physics, materials, robotics and engineering planning may break through in 2027. Recursive self-improvement (RSI) is still weak: each model generation helps build the next, but the field is not yet close to strong RSI. Writing a low-level kernel by hand once took a year and now takes AI a few days, so software and hardware co-design will become a trend.",
+    "Gil gives three warnings for business. First, valuation mismatch: citing Chris Emmanuel of GIC, exponential companies deserve exponential prices and linear companies linear prices. The high valuations of 2020 and 2021 ended badly, and the same mismatch is returning. Second, industries will converge: within two to three years the borders between coding, security and knowledge work, and between search, consumer agents, information platforms and e-commerce, will blur, followed by a wave of mergers. Third, founders who see the wrong direction should cut losses early and move on.",
+    "Gil treats biomedicine separately. He believes the top pharma company in ten years will be a fully vertically integrated AI drug company, though a cautious clinical system will slow progress and give incumbents some room. Patients are impatient, so personal biohackers will emerge. They can upload a molecular structure, have a Chinese contract research firm synthesize a drug or peptide, and receive it by mail. The essay mentions someone who used AI to design a drug against their own bone cancer. The risk is that once biology models are widely available, steps such as oligonucleotide synthesis become regulatory chokepoints. Transparency cuts both ways too: AI checks of papers for errors have already appeared on X, but agent swarms also make privacy harder to protect.",
+    "Two more forces shape 2027. Open and open-weight models trail closed frontier models by two to three quarters but remain a lifeline for startups, and regulatory risk around open models and data centers remains. Each country must decide whether to be only a buyer of AI applications or to enter upstream production, and countries with cheap, plentiful power suit data centers better. Gil uses a novel as a metaphor: 99% of people live a year or two in the past, 1% live in the present and 0.0001% already live in the future."
+   ],
+   "topics": [
+    "AI forecast",
+    "Agents",
+    "Capital and labor"
+   ]
+  },
+  {
+   "id": "yt-h8jgcnPX0lg",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "America Blames Russia for Serbia’s Explosion: What Next?",
+   "url": "https://www.youtube.com/watch?v=h8jgcnPX0lg",
+   "published": "2026-12-22T10:30:05+00:00",
+   "basis": "transcript",
+   "brief_zh": "美国情报评估称俄罗斯军事情报总局（GRU）可能是塞尔维亚军工厂爆炸的幕后黑手，有一定间接依据，但消息来源匿名，动机和时机也不完全吻合，目前不能下定论。",
+   "background_zh": "12月12日，贝尔格莱德西南约15英里的巴雷特（Barrett）附近一家军工厂（视频中称 Perversk 工厂）发生大爆炸。几天前后，《纽约时报》报道称美国情报评估把责任指向俄罗斯。TLDR News EU 梳理了这件事的来龙去脉，以及报道说了什么、没说什么。",
+   "conclusion_zh": "视频的立场是：俄罗斯仍是最可能的嫌疑方，但动机与时机并不完全吻合，美国情报也有出错的先例，所以证据还不足以定论；若最终证实是俄罗斯，欧洲将不得不决定如何回应。",
+   "brief_en": "A US intelligence assessment reportedly points to Russia's GRU for the deadly Serbian arms factory explosion. The video says Russia is the likeliest suspect, but the sources are anonymous and the motive and timing do not fit neatly, so the claim is not settled.",
+   "background_en": "On December 12 an explosion hit a munitions factory near Barrett, southwest of Belgrade. A few days later the New York Times reported that a US intelligence assessment blamed Russia. TLDR News EU explains what happened, what the report says and what it leaves out.",
+   "conclusion_en": "The video holds that Russia is still the most likely culprit, but the incentives do not align perfectly and US intelligence has been wrong before, so the case is not proven. If Russia is confirmed as responsible, Europe will have to decide how to respond.",
+   "points_zh": [
+    "爆炸本身伤亡惨重，而《纽约时报》的报道完全依赖匿名消息来源。爆炸造成至少16人死亡、1700多人受伤，数千人被疏散，至今不能回家。据《纽约时报》，美国把一份情报评估分享给了塞尔维亚当局，指向 GRU。塞尔维亚方面没有明确回应，临时总统表示不排除任何可能，并呼吁国际协助调查。",
+    "有几条间接理由让俄罗斯显得最可疑。一是塞尔维亚对乌克兰战争立场模糊：不参加对俄制裁，却通过土耳其等北约国家的中间人向乌克兰出售军用物资，俄方指责其背后捅刀。二是塞尔维亚近几个月向乌克兰靠拢：亲俄的武契奇（Vucic）10月因学生运动赢得议会选举而下台，新政府预计1月上台，本周末总统选举中学生名单的候选人被普遍看好；8月泽连斯基首次访问塞尔维亚。三是国际战略研究所（IISS）的研究显示，过去12个月俄罗斯支持的破坏行动在欧洲增加了16%，纵火和简易爆炸装置明显增多。四是这家工厂是欧洲仅有的两家大量生产TNT的工厂之一，而TNT本来就供应紧张，袭击会影响欧洲国防工业和对乌克兰的供应。",
+    "也有几点让俄罗斯作案说不那么顺。塞尔维亚是俄罗斯在欧洲为数不多的盟友，既不在北约也不在欧盟，俄罗斯为何要破坏这层关系不好解释；有人猜是因为它不在这两个组织内，可以降低引发协同反应的可能，但视频认为考虑到两国的历史亲近，这仍然很奇怪。时机也怪：刚刚选举完，学生名单虽不如武契奇亲俄，但其模糊态度和拒绝制裁对克里姆林宫仍有利；如果确认是俄罗斯所为，新政府几乎肯定会转向更强硬的反俄立场。",
+    "历史上仓促归咎俄罗斯曾出过错，该地区工厂事故也不少。2022年北溪管道被炸，西方很大一部分人指责俄罗斯，四年后受审的却是一名乌克兰男子。塞尔维亚和周边地区的军工厂近几个月多次发生火灾和爆炸，一些国家指责俄罗斯，另一些则指向管理疏忽。视频强调并不是说俄罗斯没做，它仍然最可能是嫌疑方，但美国情报近来也有误导的先例。",
+    "如果确属俄罗斯所为，这将是俄罗斯在欧洲领土上除乌克兰战争外最大的一次破坏行动，欧洲将面临艰难抉择：是否把它视为战争行为，以及是否要为一个既非北约也非欧盟成员的欧洲国家出手相助。"
+   ],
+   "points_en": [
+    "The blast was severe, and the New York Times report rests entirely on anonymous sources. At least 16 people died, more than 1,700 were injured and thousands were evacuated and cannot yet return home. The Times says the US shared an assessment with Serbian authorities that points to the GRU. Serbia has not commented explicitly, and its interim president said he did not rule out any scenario and asked for international help with the investigation.",
+    "Several circumstantial reasons make Russia look likely. First, Serbia has been ambiguous on the war: it refuses to join sanctions on Russia but has quietly sold arms to Ukraine through intermediaries in Turkey and other NATO countries, and Russia accused it of betrayal. Second, Serbia has moved closer to Ukraine: the pro-Russian Vucic was ousted in October after a student-led movement won the parliamentary elections, a new government is expected in January, a student-list candidate is widely expected to win the presidential vote this week, and Zelensky visited in August. Third, the IISS found that Russian-backed sabotage in Europe rose 16% over 12 months, with more arson and improvised explosive devices. Fourth, the plant is one of only two in Europe making large amounts of TNT, which was already in tight supply, so the attack hurts Europe's defence industry and its supply to Ukraine.",
+    "Some facts do not fit well with Russian involvement. Serbia is one of Russia's last European allies and is in neither NATO nor the EU. Some suggest Russia chose it for that reason, to avoid a coordinated response, but the video still finds this odd given the historical closeness. The timing, just after the election, is also strange: the student list is less friendly than Vucic, but its ambiguity and refusal to impose sanctions still helped the Kremlin, and a new government would likely turn more anti-Russian if Russia were found responsible.",
+    "Hasty blame on Russia has been wrong before, and the region has had industrial accidents. After the 2022 Nord Stream attack many in the West blamed Russia, but four years later a Ukrainian man went on trial. Fires and explosions at defence plants in the region in recent months have been blamed on Russia by some countries and on negligence by others. The video says it is not claiming Russia did not do it, but US intelligence has misled before.",
+    "If Russia is responsible, this would be its biggest act of sabotage on European soil in recent history, excluding the war in Ukraine. Europe would then have to decide whether to treat it as an act of war and whether to defend a European country that is in neither NATO nor the EU."
+   ],
+   "topics": [
+    "Serbia",
+    "Russia",
+    "Hybrid warfare"
+   ]
+  },
+  {
+   "id": "yt-ezKv7ToxU60",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "Opus is back on top?",
+   "url": "https://www.youtube.com/watch?v=ezKv7ToxU60",
+   "published": "2026-12-22T06:33:49+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 认为 Opus 5.6 是他目前日常工作中综合最强的模型，能做出前所未见的东西，但沟通方式和文案写得很差，所以他把默认模型换成了 Opus 5.6 High。",
+   "background_zh": "Theo（t3.gg 频道主，T3 Code 的开发者）拿到了 Anthropic 的早期使用权，在 Opus 5.6 和 Sonnet 5.6 发布当天发了这期视频。此前 Opus 4.5 是 2025 年底最好的写代码模型，2026 年 Gemini Neon 和 GPT 6.3 Astra 在整体体验上已经超过了它。",
+   "conclusion_zh": "Theo 的结论是 Opus 5.6 在能力上追平甚至在不少方面超过了 Astra 和 Neon，三个模型都很好，他自己会默认使用 Opus 5.6 High，同时仍然把 Opus 和 Astra 搭配使用。他希望之后能通过调整 system prompt 改善沟通问题，并期待出现既有这种能力又好沟通的新模型。",
+   "brief_en": "Theo says Opus 5.6 is the strongest model overall for his daily work and can produce things he has not seen before, but it communicates and writes copy poorly, so he is making Opus 5.6 High his default.",
+   "background_en": "Theo (t3.gg, developer of T3 Code) had early access from Anthropic and published this on the day Opus 5.6 and Sonnet 5.6 were released. Opus 4.5 was the best coding model at the end of 2025, and in 2026 Gemini Neon and GPT 6.3 Astra became better overall experiences.",
+   "conclusion_en": "Theo concludes that Opus 5.6 has caught up with Astra and Neon and goes further in many areas. He says all three models are good. He will default to Opus 5.6 High and still pair it with Astra. He hopes system prompt changes will improve its communication, and he looks forward to a model with this capability that is also pleasant to work with.",
+   "points_zh": [
+    "Opus 5.6 在难度高、周期长的工程任务上表现突出，是 Theo 用过的模型里能力最强的。他让它优化 TypeScript Rust 重写项目，结果快了 4.5 倍、体积小了 4 倍，而 Astra 几乎没有进展，Neon 只做到约 2 倍。他还让它把这个项目移植到 Anthropic 新发布的 Rattle 语言，之后又移植了 V8，移植后的版本在少数场景下比原版略快，这是因为过程中发现了性能优化点。他让模型在 T3 Code 代码库里找 10 倍性能提升的机会，36 个 PR 中已合并 27 个，例如大型 PR 的加载时间从近 6 秒降到 2 秒以内。他说这个代码库他和其他模型都已经反复优化过，这些改动是他漏掉的。",
+    "创意和设计能力很强，Theo 用它做出了完整的游戏 Slapwater。游戏主要来自一次 4 天无人值守的云端循环，之后他又花了约 2 天修整，一共发了大约 20 条提示，多数只有一两句话，还让它移植了 Unreal Engine 版。他自己玩了两个多小时，觉得很好玩，世界里有 26 处奇观，音效和音乐也不错。网页设计方面，它爱用滚动动画等有趣的交互，比其他模型更有新意，视频剪辑也比较好，但它仍然不能处理音频。他建议做游戏时让 Opus 当总指挥负责规划，由 Astra 负责实现。",
+    "它有明显的缺点：沟通方式差、信息层级混乱、文案很糟糕。回复里经常不交代背景，比如“你的 yes 正在处理中”这样的句子，而 Astra 和 Neon 会说明自己做了什么、发现了什么、建议怎么做。它不主动强调重要信息，比如跑评测时它被放在没有工具调用权限的环境里，导致成绩下降了 10% 以上，却只在中间段落里一笔带过。它写的页面文案和宣传片文案也都很空泛。它还在 3D 里会漏贴图，造成看不见的墙，建模人体也很差。Theo 认为这相对 Opus 5.5 是一点退步，而 Astra 在沟通和细节上更好。",
+    "速度慢，Max 档位基本不可用。它每步消耗更多 token，步骤之间也更慢，和 Neon 差不多慢，比 Astra 慢很多。Max 推理强度会让这些问题更严重，Theo 建议不要用，自己主要用 High，偶尔用 XHigh。价格与 Opus 5.5 相同。他认为日常使用中的实际花费和 Astra 相近，可能 Opus 略贵。Slopolytics 的数据里，Opus 5.6 XHigh 与 Astra XHigh 成本接近但得分明显更高，也好于最好的 Fable 运行结果且比最便宜的 Fable 运行更便宜。",
+    "删掉大段 CLAUDE.md 后体验明显改善。他原来的 CLAUDE.md 里有关于 ADHD、写作风格、不要用破折号等偏好，删掉后只留下身份和 PR 格式等基本信息，模型的表现好了很多。他不确定是这些指令本身影响了模型，还是 Anthropic 这次改过的 system prompt 本来就更好，但建议有大段 CLAUDE.md 的人也删掉。",
+    "基准测试上 Opus 5.6 整体领先，但并非全部。Anthropic 称它比 5.5 有明显提升，更细致，会深入读源码并检查自己的工作，视觉和空间能力也更好。在 Anthropic 公布的数据里，除商业工作流外 Opus 在多数项目上超过 Astra、Neon 和 Helium，商业工作流仍是 Neon 领先。Cursor bench 中 Astra High 在除 Max 外的档位好于 Opus。Theo 自己的评测里 Opus 和 Sonnet 比上一代跳升很大，他认为主要是因为代码审查更扎实，但他对这类评测的参考价值有所保留。他现在用 Astra 审查 Opus 写的代码，也觉得 Opus 做审查已经相当不错。Anthropic 还在假期期间把订阅用户的额度翻倍到 1 月 3 日，并给 Opus 5.6 加了针对 AI 研究和 LLM 预训练的保护措施。"
+   ],
+   "points_en": [
+    "Opus 5.6 is strongest on hard, long-running engineering work, and Theo calls it the most capable model he has used. On his TypeScript Rust rewrite it made the project 4.5 times faster and 4 times smaller, while Astra made little progress and Neon reached about 2 times. It then ported the project to Rattle, a new Anthropic language, and later ported V8. The V8 port is slightly faster in a few cases, because the model found optimizations along the way. He also asked it to look for 10x performance wins in the T3 Code codebase. Of 36 PRs it opened, 27 have landed. One example cut load time for large PRs from almost 6 seconds to under 2 seconds. He says he had already optimized this codebase heavily with other models, and it found things he had missed.",
+    "Creative and design ability is strong, shown by the full game Slapwater. It came mostly from a 4-day unattended loop in the cloud, then about 2 more days of cleanup and roughly 20 prompts, most of them one or two sentences. The model also ported it to Unreal Engine. Theo played it for over 2 hours and enjoyed it. It has 26 wonders to find, and the sound and music are good. In web design it likes scroll effects and interactions, and it is more novel than other models. It edited the intro video well, but it still cannot process audio. He suggests using Opus as the planner for games and Astra for implementation.",
+    "It has clear weaknesses in communication, information hierarchy and copy. Its replies often lack context, such as the line \"your yes is in work\", while Astra and Neon say what they did, what they found and what they suggest. It does not highlight important facts. In one benchmark run it was placed in an environment without tool calls, which cost over 10% of its scores, and it mentioned this only deep in a paragraph. Its copy for pages and the game trailer was generic and poor. In 3D it sometimes misses textures, which creates invisible walls, and it models humans badly. Theo sees this as a slight regression from Opus 5.5, and says Astra is better at communication and polish.",
+    "It is slow, and Max mode is nearly unusable. It uses more tokens per result and takes longer between steps. It is about as slow as Neon and much slower than Astra. Max reasoning effort makes this worse, so Theo advises against it and mainly uses High, with XHigh sometimes. The price matches Opus 5.5. He says day-to-day cost ends up similar to Astra, perhaps slightly higher for Opus. In the Slopolytics data, Opus 5.6 XHigh costs about the same as Astra XHigh but scores clearly higher. It also beats the best Fable runs and costs less than the cheapest Fable runs.",
+    "Deleting most of his CLAUDE.md improved the experience a lot. His file had notes about ADHD, writing style and avoiding em dashes. After he cut it down to who he is, what he does and how he likes PRs structured, the model behaved much better. He does not know whether those instructions poisoned the model or whether Anthropic's new system prompt is simply better. He advises others with a long CLAUDE.md to delete it.",
+    "On benchmarks Opus 5.6 leads overall, but not everywhere. Anthropic says it is a substantial improvement over 5.5, reads source more deeply, checks its own work more, and has better vision and spatial skills. In Anthropic's numbers it beats Astra, Neon and Helium on everything except business workflows, where Neon wins. In Cursor bench, Astra High beats Opus at every level except Max. In Theo's own benches Opus and Sonnet jumped a lot, which he credits to better code review, though he says he values these benches only moderately. He now uses Astra to review Opus code, and finds Opus a solid reviewer too. Anthropic is also doubling subscription limits until January 3 for the holidays, and Opus 5.6 has new safeguards around AI research and LLM pre-training."
+   ],
+   "topics": [
+    "Claude Opus 5.6",
+    "AI coding",
+    "Model review"
+   ]
+  },
+  {
+   "id": "yt-l6eZMqKWDNg",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "华盛顿智库CTS报告：中美造芯差73倍，模型能力只差7个月 | 中美算力差距 | AI算力 | 出口管制 | 英伟达 | 昇腾芯片 | HBM显存 | 推理算力 | DeepSeek | OpenAI",
+   "url": "https://www.youtube.com/watch?v=l6eZMqKWDNg",
+   "published": "2026-12-22T00:00:29+00:00",
+   "basis": "transcript",
+   "brief_zh": "CTS 报告称，美国在造芯环节领先中国 73 倍，但这一优势逐层缩水，到装机是 11 倍，到企业使用是 8 倍，最终只换来约 7 个月的模型能力领先。",
+   "background_zh": "2026 年 12 月，华盛顿智库 CTS 发布了一份 184 页的中美 AI 算力净评估报告。视频作者说明，这是一份带有明确政策主张的报告，不是中立的学术研究，但其账目拆得很细。报告用统一单位 B300e 把全球算力拆成制造、装机、使用三层，并用蒙特卡罗模拟给出 80% 置信区间。",
+   "conclusion_zh": "视频作者的判断是，AI 算力竞赛已过了单纯比卡数量的阶段。2030 年中美可用算力比将在 6 到 71 倍之间摆动，取决于政策选择。但几十倍的算力差已被算法、蒸馏和工程效率追到不足一年，真正的胜负手是算力结构，包括高带宽显存、低延迟互联、成熟的推理引擎、单位 token 成本，以及国产芯片能否解决多卡通信和软件栈问题。",
+   "brief_en": "A CTS report says the US leads China by 73 times in chip manufacturing, but the lead shrinks at each layer to 11 times in installed compute and 8 times in company use, and it buys only about 7 months of model capability lead.",
+   "background_en": "In December 2026 the Washington think tank CTS published a 184-page net assessment of US and China AI compute. The video's author notes that the report carries a clear policy position and is not neutral research, but that its accounting is detailed. The report uses a common unit, B300e, to split global compute into manufacturing, installed capacity and use, and it gives 80% confidence intervals from Monte Carlo simulation.",
+   "conclusion_en": "The video's author concludes that the AI compute race has moved past counting cards. The 2030 US to China usable compute ratio could swing between 6 and 71 times depending on policy. Algorithms, distillation and engineering efficiency have already cut a gap of tens of times to under a year, so the deciding factor is compute structure. This includes high-bandwidth memory, low-latency interconnect, mature inference engines, cost per token and whether Chinese chips can solve multi-card communication and the software stack.",
+   "points_zh": [
+    "算力差距从制造到使用逐层缩水：制造端 73 倍，装机端 11 倍，使用端 8 倍。2026 年底全球约有 2100 万 B300e，美国及盟友造出约 99%，中国只造出约 30 万 B300e，占 1.4%。装机方面，美国境内约 1600 万，中国境内约 150 万，占 6.9%。使用方面，美国企业约 1700 万，中国企业约 210 万。中国国内制造的芯片受限于没有 EUV 光刻机，只能用 DUV 多重曝光，良率低。2025 年华为 910C 的良率约 40%，同期台积电做 H100 约 60%。",
+    "中国靠境外渠道补足算力，完全自给的部分很少。到 2026 年底，只有约 2%（约 3.4 万 B300e）的中国境内装机用的是中国逻辑芯片加中国显存。走私进来的美国芯片累计约 55 万 B300e，占中国境内总算力的 38%，超过合法进口，是占比最高的一块。合法进口占全球 AI 芯片销售的比例从 2023 年约 9% 降到 2026 年不足 1%。使用端之所以比装机端差距小，是因为中国企业在境外租用算力也算在内：210 万中有约 67 万来自境外数据中心，其中字节跳动租用约 40 万，主要在东南亚。报告估计这些境外租用算力中，约 35% 来自与中国有关联的供应商。",
+    "换成显存带宽这把尺，差距明显变小。按显存带宽算，美国装机占比从 75.2% 降到 70.3%，中国从 6.9% 升到 12.7%，装机差距从 11 倍缩到 5.6 倍。原因是流入中国的 H20 和国产芯片峰值算力受限，但显存带宽不差。报告认为 2026 年底推理时扩展和强化学习等后训练成为主战场，这些环节更受显存带宽限制。按带宽口径，头部团队之间的差距从约 10 倍缩到 6.2 倍。",
+    "算力优势没有变成模型碾压，只换来约 7 个月的领先。报告判断 2024 年以来中国模型达到美国模型此前能力水平，平均滞后约 7 个月。报告给出的原因是算法进步，以及大规模对抗性蒸馏（借助已有强模型的输出训练新模型）。典型例子是 DeepSeek：算力池从 2025 年底约 1.5 万张涨到 2026 年底约 3.5 万张，不到 OpenAI 和 Anthropic 的 50 分之一，却能在能力上与它们接近。报告同时承认，把芯片折算成 B300e 体现不出互联能力和软件生态的差异。",
+    "报告推演了 2030 年三种管制情景，中美可用算力比在 6 倍到 71 倍之间。假设新规 2027 年 4 月生效：不加新管制，制造差距降到 17 倍，装机 6.8 倍，使用 6.2 倍。定向管制（7 项）下是 39 倍、13 倍、13 倍。全面管制（17 项）下是 260 倍、73 倍、71 倍，中国可用算力约 420 万 B300e。全面管制与不管制之间，中国可用算力相差 10 倍以上。报告认为管制必须覆盖整条供应链，上游管制是下游生效的前提，只限制销售和远程租用效果有限。报告没有做成本收益分析。2026 年 11 月美国 BIS 的新规针对境外远程租用，报告估计约一半租用算力可能受影响，但新规没有覆盖美国境内机房。"
+   ],
+   "points_en": [
+    "The compute gap shrinks from manufacturing to use: 73 times in manufacturing, 11 times in installed capacity and 8 times in use. At the end of 2026 the world has about 21 million B300e. The US and its allies make about 99% of it, and China makes about 300,000 B300e, or 1.4%. The US hosts about 16 million B300e and China about 1.5 million (6.9%). US companies use about 17 million and Chinese companies about 2.1 million. China lacks EUV lithography and relies on multiple patterning with DUV, which gives low yield. In 2025 the Huawei 910C had a yield of about 40%, against about 60% for TSMC's H100.",
+    "China fills the gap through foreign channels, and little of its compute is fully domestic. By the end of 2026 only about 2% of installed compute in China (about 34,000 B300e) uses both Chinese logic chips and Chinese memory. Smuggled US chips add up to about 550,000 B300e, or 38% of China's installed compute. This exceeds legal imports and is the largest share. Legal imports fell from about 9% of global AI chip sales in 2023 to under 1% in 2026. The use gap is smaller than the installed gap because Chinese companies' rented overseas compute counts as theirs. Of their 2.1 million, about 670,000 sits in overseas data centers, and ByteDance rents about 400,000 of it, mostly in Southeast Asia. The report estimates that about 35% of this rented compute comes from providers linked to China.",
+    "The gap narrows sharply when memory bandwidth is the measure. By bandwidth the US share of installed compute falls from 75.2% to 70.3% and China's rises from 6.9% to 12.7%, so the installed gap drops from 11 times to 5.6 times. The reason is that chips such as the H20 and Chinese chips have limited peak compute but fair memory bandwidth. The report holds that by the end of 2026 inference-time scaling and post-training such as reinforcement learning are the main workloads, and these depend more on bandwidth. On the bandwidth measure the gap between leading teams falls from about 10 times to 6.2 times.",
+    "The compute lead did not become model dominance and bought only about 7 months. The report finds that since 2024 Chinese models have reached the capability that US models had about 7 months earlier on average. It credits algorithmic progress and large-scale adversarial distillation, which trains new models on the outputs of strong ones. DeepSeek is the main example. Its compute grew from about 15,000 to about 35,000 cards between late 2025 and late 2026, under one fiftieth of OpenAI or Anthropic, yet it stays close in capability. The report also admits that converting chips to B300e does not capture differences in interconnect and software ecosystem.",
+    "The report models three export-control scenarios for 2030, with the US to China usable compute ratio ranging from 6 to 71 times. It assumes new rules take effect in April 2027. With no new controls, the gaps are 17 times in manufacturing, 6.8 in installed capacity and 6.2 in use. With targeted controls (7 measures) they are 39, 13 and 13. With comprehensive controls (17 measures) they are 260, 73 and 71, and China's usable compute falls to about 4.2 million B300e. China's usable compute differs by more than 10 times between full controls and none. The report says controls must cover the whole supply chain, and that upstream controls are what make downstream ones work. Limiting only sales and remote rental has limited effect. The report does not include a cost-benefit analysis. The November 2026 BIS rule targets overseas remote rental and could affect about half of rented compute, but it does not cover US-based data centers."
+   ],
+   "topics": [
+    "AI compute",
+    "Export controls",
+    "US-China"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-22T20:15:41.264700+00:00"
+}

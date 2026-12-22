@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-21T21:51:05.398779+00:00",
+ "last_run": "2026-12-22T20:01:18.362548+00:00",
  "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
@@ -186,18 +186,20 @@
   "Ghu6Od2nCuA": "2026-12-21",
   "04MpTEsSTHE": "2026-12-21",
   "NMTK5xYu6vE": "2026-12-21",
-  "yVSSUkXSkq4": "2026-12-21"
+  "yVSSUkXSkq4": "2026-12-21",
+  "v2KfBLRvs5U": "2026-12-22",
+  "l6eZMqKWDNg": "2026-12-22",
+  "h8jgcnPX0lg": "2026-12-22",
+  "ezKv7ToxU60": "2026-12-22",
+  "DUvM458rSL4": "2026-12-22"
  },
  "taken": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "channels": {
-   "Best Partners TV": 1,
+   "Best Partners TV": 2,
+   "TLDR News EU": 1,
    "Theo - t3.gg": 1,
-   "氪學家": 1,
-   "Lex Fridman": 1,
-   "Fireship": 1,
-   "凱文大叔AI程式設計教室": 1,
-   "废才俱乐部Club": 1
+   "Two Minute Papers": 1
   }
  }
 }
