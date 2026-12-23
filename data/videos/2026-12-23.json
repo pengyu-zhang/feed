@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "yt-Z6HnCDj6AsU",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "Declaude运动: Anthropic封杀别家AI研究，全球开发者反向拉黑 | Claude | MITNC | DeClaude | 退订潮 | 开源社区 | 预训练 | AI安全",
+   "url": "https://www.youtube.com/watch?v=Z6HnCDj6AsU",
+   "published": "2026-12-23T12:00:10+00:00",
+   "basis": "transcript",
+   "brief_zh": "据视频讲述，Anthropic 宣布从下一代 Claude Opus 起拦截外部用户的大模型预训练研究，但自家内部模型不受限，这一双标做法在 48 小时内引发开发者抵制，并催生了 MITNC 许可证和“Declaude”运动。",
+   "background_zh": "12 月 18 日，Anthropic 联合创始人 Sam McCandlish 在官网发文，以“算力被增器”（算法改进让同等能力所需算力成倍下降）可能让危险模型扩散、让 AI 自我改进失控为由，宣布拦截预训练数据、分词器、模型架构、优化器和规模扩展等方向的研究请求。视频作者大飞复盘了这场风波的经过和各方反应。",
+   "conclusion_zh": "视频没有给出明确建议，最后把这件事放到更大的背景里：12 月 15 日李飞飞发文呼吁在商业与安全之外给公共科研留出空间，两天后影子图书馆 Anna's Archive 宣布停运。作者以一个问题收尾：如果连探索未知的资格都要先经某家公司审批，我们离知识平权的未来是更近还是更远。",
+   "brief_en": "According to the video, Anthropic announced that from the next Claude Opus it will block outside users' LLM pretraining research while exempting its own internal models. The double standard set off a 48-hour backlash from developers, the MITNC license and the \"Declaude\" movement.",
+   "background_en": "On December 18, Anthropic co-founder Sam McCandlish published a post on the company site. It cited \"compute multipliers\" (algorithm gains that cut the compute needed for a given capability) as a risk for spreading dangerous models and for runaway AI self-improvement. It said Claude would block requests on pretraining data, tokenizers, architecture, optimizers and scaling. The host, Da Fei, reviews how events unfolded and how people reacted.",
+   "conclusion_en": "The video gives no explicit advice. It ends by placing the episode in a wider context: on December 15 Fei-Fei Li called for room for public research beyond commercial and safety interests, and two days later the shadow library Anna's Archive announced it was shutting down. The host closes with a question: if even the right to explore the unknown needs one company's approval, are we closer to or further from a future of equal access to knowledge?",
+   "points_zh": [
+    "Anthropic 的新规则范围很宽，而且内外有别。拦截范围包括预训练数据选择、分词器设计、架构与优化器改进、规模扩展，不分模型大小，连在自己电脑上训练小模型的学生也会被拒。公告末尾说 Anthropic 内部研究模型不受限制。视频还提到，从 11 月 Claude 5.2 发布起，公开模型的能力增长就被刻意压在 Opus 5.5 附近，6 月也有过悄悄降低部分回答质量的安全机制，曝光后 Anthropic 道歉并改为明确提示。",
+    "业内人士的批评集中在“安全是幌子、目的是垄断”。Elon Musk 的回复获 4.1 万赞，指出这类安全机制误伤范围很大，并举 picoGames CEO 做数学研究被封号为例。Transformer 论文作者之一 Lukasz Kaiser 说这些措施与安全无关，目的是阻止竞争。David Sacks 说 Anthropic 一直把市场竞争重新定义成安全问题。NVIDIA AI 官方账号称“试图限制研究让我们困惑”。Yann LeCun 转发批评，并喊出“告别 Claude”。IBM 工程师统计了 X、Hacker News 和 Reddit 上最早的 374 条高热评论，78% 明确反对，支持的只有 2%。",
+    "用户用退订和迁移工具表态。Stability AI 创始人 Emad Mostaque 发起投票，4025 人参与，62.5% 已退订或准备退订。网站 Dubclaude 两天收集到 172 条退订记录，折合年费约 14.2 万美元。另有工具 declaude.app 帮 Claude Code 用户 60 秒内把底层模型换成 DeepSeek、Kimi 或本地模型。",
+    "最硬的反击是 MITNC 许可证。克罗地亚团队在 12 月 19 日晚发布，保留 MIT 的宽松条款，唯独把 Anthropic 及其关联公司、员工、外包、产品和爬虫排除在外，覆盖代码、数据、评测基准和模型，并涵盖预训练、微调等环节，还带传染性：衍生项目也必须禁止 Anthropic 使用。仓库 18 小时近 5000 星，34 小时 1.2 万星；到 12 月 21 日上午，第三方统计有 6282 个仓库、1265 个个人和组织换用。按开源促进会定义，这类许可证因限制特定对象，不再算标准开源。有人做了实验：让 Claude 改写一个 MITNC 代码库，Claude 读完许可证后拒绝了；把代码粘贴进来翻译也拒绝，只愿意从零另写。另有项目收集 Anthropic 的网络地址段供站长屏蔽，在 Hacker News 拿到近 1400 分，原仓库后被移除但已被 fork 保存。",
+    "视频认为 Anthropic 自己受益于开放研究，规则显得自相矛盾。架构来自 Google 2017 年的 Transformer 论文，早期训练数据来自公开网页、书籍、维基百科、StackExchange、arXiv 和约 450 亿个 Python 代码等，底层工具有 PyTorch、Triton 等开源项目。Anthropic 刚收购开源运行时 Bun，评测基准 SWE-bench 也取自 12 个开源 Python 项目的 2294 个真实问题。规模扩展定律那篇 2020 年论文的作者正是 McCandlish 本人。视频用英文说法“把身后的梯子抽走”来形容。",
+    "视频引用的数据显示这一限制并没有带来领先。在一项让 AI 智能体用 16 块 H100 在 24 小时内预训练语言模型的外部评测中，被限制的 Claude 5.2 得 26.5 分，低于 9 月旧版 Opus 5.5 的 31.8 分，也低于 Kimi K3.1 Pro 的 30.4 分，GPT 6.3 为 37.3 分，Gemini 为 35.6 分。商业上则是另一面：公告当天 Anthropic 市值突破 2 万亿美元，摩根大通分析师看好其拉开与对手的差距。研究者 Kevin Bass 称这套做法是“先制造问题再卖解决方案”。",
+    "Anthropic 的公关和信任问题加重了反弹。传播负责人 Edwin Abbas 回复开发者时说要看对方在图像分词器上的具体做法才能确定能否继续用 Claude，被群嘲，一位 xAI 工程师随后取关并反讽。视频还提到前安全团队负责人称，某次新模型上线前，因八天内达不到防窃取的安保水平，公司临时调低了安全线。上半年透明度报告显示封号约 1140 万个，是去年下半年的 7.9 倍，39.8 万次申诉中 4.2 万次处罚被推翻。同时也有人反向行动：一位达拉斯开发者把多年积累的预训练技术以 CC0 协议公开，项目 printx 含 354 项技术，两天获 950 星。"
+   ],
+   "points_en": [
+    "The new rule is broad and applies differently to outsiders and insiders. It covers pretraining data selection, tokenizer design, architecture and optimizer changes, and scaling, regardless of model size. A student training a small model on a laptop would also be refused. The end of the announcement says Anthropic's internal research models are not restricted. The video adds that since Claude 5.2 in November, public model gains had been deliberately held near Opus 5.5. It also says a June safety mechanism quietly lowered answer quality, and Anthropic apologized and switched to an explicit notice after it came out.",
+    "Critics mostly argued that safety is a cover for monopoly. Elon Musk's reply got 41,000 likes. He said such safety filters have a very large false-positive radius and cited the picoGames CEO, who was banned while doing math research. Lukasz Kaiser, a Transformer paper co-author, said the measures have nothing to do with safety and aim to stop competition. David Sacks said Anthropic keeps redefining market competition as a safety issue. NVIDIA AI's official account said it was confused by attempts to limit research. Yann LeCun reposted a critique and the slogan \"farewell Claude\". An IBM engineer counted the first 374 high-engagement comments on X, Hacker News and Reddit: 78% opposed and 2% supported.",
+    "Users responded with cancellations and migration tools. Emad Mostaque of Stability AI ran a poll with 4,025 votes, and 62.5% had cancelled or planned to. The site Dubclaude collected 172 cancellation records in two days, worth about $142,000 in annual fees. A tool called declaude.app lets Claude Code users switch the underlying model to DeepSeek, Kimi or a local model in 60 seconds.",
+    "The sharpest response was the MITNC license. A Croatian team released it on the evening of December 19. It keeps the permissive MIT terms but excludes Anthropic, its affiliates, staff, contractors, products and crawlers. It covers code, data, benchmarks and models, and stages such as pretraining and fine-tuning. It is also viral: derivative projects must bar Anthropic too. The repository reached nearly 5,000 stars in 18 hours and 12,000 in 34 hours. By the morning of December 21, a third-party tracker counted 6,282 repositories and 1,265 people and organizations using it. Under the Open Source Initiative definition, a license that bars a named party is no longer standard open source. One developer asked Claude to rewrite an MITNC codebase, and Claude refused after reading the license. It also refused when the code was pasted in for translation and offered only to write one from scratch. Another project collects Anthropic's network address ranges for site owners to block. It reached nearly 1,400 points on Hacker News, and although the original repository was removed, forks preserved it.",
+    "The video argues that Anthropic itself benefited from open research, which makes the rule look inconsistent. Its architecture comes from Google's 2017 Transformer paper. Early training data included public web pages, books, Wikipedia, StackExchange, arXiv and about 45 billion Python code tokens, and the tooling includes open projects such as PyTorch and Triton. Anthropic recently acquired the open-source runtime Bun, and the SWE-bench benchmark draws on 2,294 real issues from 12 open-source Python projects. The 2020 scaling laws paper was co-authored by McCandlish himself. The video uses the English phrase about pulling up the ladder behind you.",
+    "The video cites figures suggesting the restriction has not produced a lead. In an external test where an AI agent pretrains a language model in 24 hours on 16 H100 GPUs, the restricted Claude 5.2 scored 26.5. That is below the older Opus 5.5 at 31.8 and Kimi K3.1 Pro at 30.4, while GPT 6.3 scored 37.3 and Gemini 35.6. On the business side, Anthropic's market value passed $2 trillion on announcement day, and J.P. Morgan analysts were bullish on its widening gap over rivals. Researcher Kevin Bass called the approach creating the problem first and then selling the solution.",
+    "Anthropic's communications and trust problems added to the backlash. Communications head Edwin Abbas replied to a developer that he would need to see the developer's specific approach to image tokenizers to decide whether they could keep using Claude. The reply was widely mocked, and an xAI engineer then unfollowed him and wrote a sarcastic reply. The video also reports a former safety lead saying the company once lowered a security threshold before a model launch because it could not meet anti-theft protections within eight days. The first-half transparency report shows about 11.4 million accounts banned, 7.9 times the previous half-year, and 42,000 of 398,000 appeals overturned. Some people responded by giving work away instead. A Dallas developer released years of pretraining know-how under CC0 as the project printx, with 354 techniques and 950 stars in two days."
+   ],
+   "topics": [
+    "Anthropic",
+    "Open Source",
+    "AI Safety"
+   ]
+  },
+  {
+   "id": "yt-Y7HnVRfdYMM",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "The EU’s Plan to Europeanise Netflix",
+   "url": "https://www.youtube.com/watch?v=Y7HnVRfdYMM",
+   "published": "2026-12-23T10:30:34+00:00",
+   "basis": "transcript",
+   "brief_zh": "欧盟正在评估是否收紧“欧洲作品”的定义,想把美国流媒体的投资从英国引向欧盟国家,但视频认为这未必能带来制作热潮,因为各国规则分散、需求不足,Netflix 也在持续游说反对。",
+   "background_zh": "据《金融时报》上周报道,欧盟正在审查流媒体内容规则,可能把在英国拍摄的美国制作(如《芭比》)排除在“欧洲作品”之外。目前这类作品算欧洲作品,让美国片方可以在英国拍摄并满足欧盟的配额要求。",
+   "conclusion_zh": "视频认为争论的焦点已不是 Netflix 这类巨头该不该出钱,而是这笔钱在欧盟如何使用,才能让欧洲电影人与好莱坞竞争。",
+   "brief_en": "The EU is reportedly considering a tighter definition of \"European works\" to steer US streaming investment away from the UK and towards EU productions, but the video says this may not produce a filmmaking boom because national rules are fragmented, demand is limited and Netflix is lobbying against the rules.",
+   "background_en": "The Financial Times reported last week that the EU is reviewing its streaming content rules, and that British-shot US productions such as Barbie could lose their status as European works. At present they count as European, so US studios can film in the UK and still meet EU quota requirements.",
+   "conclusion_en": "The video concludes that the debate is less about whether giants like Netflix should pay and more about how the money is spent in the EU so that European filmmakers can compete with Hollywood.",
+   "points_zh": [
+    "现行规则出自2018年的《视听媒体服务指令》(AVMSD),核心是第13条:Netflix、Amazon Prime Video、Disney Plus 等平台的片库中至少30%必须是欧洲作品,并要保证这些作品有足够的曝光。指令还允许成员国要求非欧盟平台按“相称且非歧视”的原则出资,方式可以是直接投资,也可以是向国家电影基金缴费或征税。",
+    "各国的出资要求差别很大。法国最严:自2022年初起,流媒体须把法国年收入的20%投入法国影视制作,每年超过2.68亿欧元;Netflix 的电影上线窗口期是影院上映后15个月,Disney Plus 为9个月,法国平台 Canal Plus 为6个月。德国议会上周通过新法,要求投入年收入的8%,其中80%须以德语制作、70%须惠及独立制片人、60%须用于制作本身。芬兰11月通过5%的要求;斯洛文尼亚、葡萄牙、希腊、波兰、克罗地亚、捷克、丹麦、罗马尼亚、西班牙和荷兰为1%到5%;意大利2024年把20%降到16%。",
+    "欧盟委员会表示审查的重点是配额、曝光和投资义务是否真的增加了欧洲作品的融资和流通,并称没有计划排除英国影视。但据《金融时报》,法国等成员国在推动更严格的规则,实际上把英国排除在外。英国2025年影视高端制作支出中有85%来自外国融资,主要是美国片厂。收紧定义的设想是促使这部分支出转向欧盟,但不保证有效。",
+    "视频列出了几点难处。第一,各国义务不一,强化了国别壁垒,重心放在制作而非跨国流通,而后者对与美国竞争更重要。第二,多拍并不能解决发行问题,可能造成本土内容过剩,在本国以外缺少需求;Netflix 等平台近年反而帮助欧洲剧集跨国传播。第三,Netflix 已抗争一年,仍在游说,希望把法国窗口期从15个月缩到12个月,并要求为强制投资设上限;它称自己每年在法国制作20到25部作品,并称到2030年美国流媒体可能占法国制作融资的近一半(2024年约四分之一)。",
+    "关于相称性,自由市场倾向的国际法律与经济中心(ICLE)的两位专家在2023年警告,对大平台的出资义务会推高人才、剧组和设施的成本,挤压小型本土制片公司。支持者则认为流媒体应当回馈造就影视文化的产业,而成本螺旋式上涨的风险尚未得到证实。"
+   ],
+   "points_en": [
+    "The current rules come from the 2018 Audiovisual Media Services Directive, mainly Article 13. Streaming services such as Netflix, Amazon Prime Video and Disney Plus must keep at least 30% European works in their catalogues and give them prominence. The directive also lets member states require non-EU platforms to contribute financially on a \"proportionate and non-discriminatory\" basis, either through direct investment or through levies paid to a national film fund.",
+    "National obligations differ widely. France is the strictest: since early 2022 streamers must invest 20% of their French revenue in French productions, which is more than €268 million a year. Netflix must wait 15 months after cinema release, against 9 months for Disney Plus and 6 months for Canal Plus. Germany's parliament passed a law last week requiring 8% of annual revenue, of which 80% must be German-language production, 70% must benefit independent producers and 60% must go to production itself. Finland passed a 5% rule in November. Slovenia, Portugal, Greece, Poland, Croatia, Czechia, Denmark, Romania, Spain and the Netherlands set 1% to 5%. Italy cut its 20% obligation to 16% in 2024.",
+    "The Commission told the FT that its review asks whether quotas, prominence and investment obligations have actually raised financing and circulation of European works. It also said it has no plans to exclude British films and series. According to the FT, France and other member states are pushing for stricter rules that would in effect exclude the UK. In 2025, 85% of UK spending on film and high-end television came from foreign-financed projects, driven mostly by US studios. The idea is that a tighter definition would shift some of that spending to the EU, but there is no guarantee.",
+    "The video names several problems. First, different national obligations reinforce national silos and focus on production rather than circulation, which matters more for competing with the US. Second, more production does not solve distribution, and could create too much local content with little demand outside its home market. Netflix and similar platforms have in recent years helped European shows travel across borders. Third, Netflix has fought the rules for a year and keeps lobbying. It wants the French window cut from 15 to 12 months and a cap on mandatory investment. It says it makes 20 to 25 French works a year and that US streamers could account for nearly half of French production financing by 2030, up from about a quarter in 2024.",
+    "On proportionality, two experts writing in 2023 for the free-market International Center for Law and Economics warned that obligations on large platforms could push up the cost of crews, talent and facilities and crowd out smaller local producers. Supporters reply that streamers should contribute to the industries that built film and TV culture, and that the risk of a destructive cost spiral has not yet been shown."
+   ],
+   "topics": [
+    "EU regulation",
+    "Streaming",
+    "Film industry"
+   ]
+  },
+  {
+   "id": "yt-ir0gf7lutg4",
+   "kind": "video",
+   "source": "氪學家",
+   "source_url": "https://www.youtube.com/@kexue",
+   "title": "Claude Opus 5.6 + Blender 实测 硬刚GPT-Ada | 一小时角色建模",
+   "url": "https://www.youtube.com/watch?v=ir0gf7lutg4",
+   "published": "2026-12-23T10:25:35+00:00",
+   "basis": "transcript",
+   "brief_zh": "作者用 Claude Opus 5.6 配合 Blender 5.3 做了两个实测：约 50 分钟做出可玩的 3D 雨林赛车网页游戏，约 1 小时 17 分钟把 54 万面角色重构成约 5 万面的四边面可绑定模型；他认为效果已很强，但离商业成品还有距离。",
+   "background_zh": "OpenAI 的 GPT-Ada 放出雨林拉力赛 demo，而 Claude Opus 5.6 在同一天上线。GPT-Ada 目前只对受邀者开放，作者就用公开可用的 Opus 5.6 在 Blender 里做对照实测。",
+   "conclusion_zh": "作者认为 Opus 5.6 配合 Blender 已经不是做玩具的阶段，足以取代现实中很大一部分重复性的建模和设计工作。他自己学过 Blender，当年花近两个月只学到做汽车模型的程度，看到这个结果觉得之前的学习像笑话。他提醒，目前用 Opus 建模仍需要一些建模基础，否则会因为不懂专业词汇而沟通不畅，但他相信这只是暂时的。",
+   "brief_en": "The author ran two Blender tests with Claude Opus 5.6. It built a playable 3D rainforest racing web game in about 50 minutes and, in about 1 hour 17 minutes, rebuilt a 540,000-face character into a rigged quad mesh of about 50,000 faces. He finds the results strong but not yet production-ready.",
+   "background_en": "OpenAI showed a rainforest rally demo made with GPT-Ada, and Claude Opus 5.6 launched on the same day. GPT-Ada is invite-only, so the author tested the publicly available Opus 5.6 with Blender instead.",
+   "conclusion_en": "The author says Opus 5.6 with Blender has moved past the toy stage and can replace a large share of repetitive modeling and design work. He studied Blender himself and spent nearly two months reaching only the level of a car model, so these results make his past study feel like a joke. He adds that using Opus for modeling still needs some modeling background, because professional terms are needed to communicate well, but he believes this is temporary.",
+   "points_zh": [
+    "案例一：Opus 5.6 在两轮对话、共约 50 分钟内，做出了能直接玩的 3D 赛车网页游戏。Opus 5.6 先指出 Blender 本身没有游戏引擎，游戏要放在网页里跑，画面大概只能到原视频的六七成。提示词很简单，并要求它不参考已有 skill，限时一小时。第一版 40 分钟交付：2.3 公里赛道、六种视角、三种天气、四档画质、自动和手动档，还有雨刷、水雾和路面反光。作者还让它针对自己的 3050 显卡做了 1080p 帧率优化。第一版的问题是键盘操控太灵敏，车很容易冲进树林，副驾视角看不到车手，内饰也太简单。",
+    "第二轮用约 10 分钟修了这些问题。Opus 5.6 自己写了一个带 0.2 秒反应延迟的模拟按键程序来测试：旧版冲出赛道 26 次，一圈 191.8 秒；新版标准档和新手档冲出赛道 0 次，一圈约 114 秒。它还加了新手、标准、专业三档驾驶辅助，补上了戴头盔的车手和更细的内饰。两版合计用掉 Max 套餐 5 小时额度的 6%，按平时的计法约 12%。",
+    "与 GPT-Ada 对比：作者认为画质和物理都不如官方 demo，但可玩性和可复现性更强。GPT-Ada 的视频是 Blender 离线渲染，雨滴折射、玻璃和材质接近电影级实拍，还有完整的防倾杆、悬挂和每秒 480 次的轮胎物理采样。Opus 5.6 的版本是实时网页游戏，视觉偏游戏感，物理也较普通。但它交出的是能随时用键盘开的真游戏，提示词近乎许愿式，作者称任何有账号的人都能复现。GPT-Ada 的 demo 背后抽了多少次卡、工程师改了多少轮，外界无从得知。",
+    "案例二：从银发赛亚人三视图出发建模，第一版不及格，第二版面部还原了七八成。作者用 Google Flow 生成三视图和面部特写，让 Opus 5.6 在 Blender 里从零建模。第一版用时约 24 分钟，225 个部件、54 万面，轮廓和护甲还行，但脸很怪。第二版用了五倍用量，约 34 分钟，面部细节好很多。但这个模型由体素网格的肌肉块拼成，布线混乱、面数太大，无法绑骨骼。",
+    "四边面拓扑重构：Opus 5.6 在约 1 小时 17 分钟内，把模型做成了可绑定、可做表情的四边面角色。提示词有四条核心要求：全四边面且禁止自动重拓扑；护甲按硬表面做，用低模加卡线或倒角，并配合细分；脸和身体用规范的角色布线，眼口为环形布线，关节处至少三圈循环边，眼球、牙齿、眉毛、耳朵都是独立模型；细分前 3 到 5 万面，零破面，零翻转法线，能绑骨骼和做表情。跑完一轮后，它自查成品图，发现掌心、咬牙和发际线三处瑕疵，又花约 15 分钟修好。最终 123 个部件，细分前 49986 面，三角面、破面、翻转法线、重叠面和自穿插都为零，骨骼和咬牙、闭眼、张嘴等表情形态都已绑好。",
+    "这个角色仍有明显缺陷：耳朵、发际线和部分发束的形状与原图有差距，特写图里的双侧刘海和闪电特效没做出来。手臂肌肉偏瘦，布料破边和尾巴层次简单，下巴和脖子的分界不清。作者说，直接拿去当 3A 游戏主角，还需要继续精修。"
+   ],
+   "points_en": [
+    "Case one: over two conversation rounds and about 50 minutes, Opus 5.6 produced a racing web game that can be played right away. It first said that Blender has no built-in game engine, so the game must run in a browser and would reach about 60 to 70 percent of the original video's look. The prompt was short, told it to ignore existing skills and set a one-hour limit. The first version arrived in 40 minutes. It had a 2.3 km track, six camera views, three weather types, four quality levels, automatic and manual gears, wipers, water spray and road reflections. It was also tuned for 1080p frame rate on the author's RTX 3050. Its problems were over-sensitive keyboard steering, which sent the car into the trees, a cockpit view with no visible driver and a plain interior.",
+    "The second round took about 10 minutes to fix these problems. Opus 5.6 wrote a key-press simulator with a 0.2-second human reaction delay to test the handling. The old version left the track 26 times and took 191.8 seconds per lap. The new standard and beginner modes left the track 0 times, with laps of about 114 seconds. It also added beginner, standard and pro driving assists, a helmeted driver and more detailed interior parts. The two versions used 6 percent of the Max plan's 5-hour quota, or about 12 percent at the normal rate.",
+    "Against GPT-Ada, the author says Opus 5.6 is weaker in visuals and physics but stronger in playability and reproducibility. The GPT-Ada video is an offline Blender render, with rain refraction, glass and materials that look like film footage. It also shows a full anti-roll bar, suspension and tyre physics sampled 480 times per second. The Opus 5.6 version is a real-time web game that looks more like a game and has plainer physics. However, it is a real game that can be driven at any time, it came from a wish-style prompt, and the author says anyone with an account can reproduce it. How many attempts and engineer revisions stand behind the GPT-Ada demo is unknown.",
+    "Case two: starting from a silver-haired Saiyan turnaround sheet, the first model failed and the second reached about 70 to 80 percent of the face detail. The author made the turnaround and a face close-up with Google Flow and asked Opus 5.6 to model from scratch in Blender. The first version took about 24 minutes and had 225 parts and 540,000 faces. The outline and armor were acceptable, but the face looked odd. The second version used five times the usage and took about 34 minutes, and the face was much better. However, it was assembled from voxel-mesh muscle blocks with messy topology and too many faces, so it could not be rigged.",
+    "Quad retopology: in about 1 hour 17 minutes, Opus 5.6 turned the model into a rigged quad character that can make expressions. The prompt had four core requirements. First, all quads, with automatic retopology forbidden. Second, hard-surface armor with a low-poly base, support edges or bevels and subdivision. Third, proper character edge flow, with ring loops around the eyes and mouth, at least three edge loops at joints, and separate eyeballs, teeth, brows and ears. Fourth, 30,000 to 50,000 faces before subdivision, with zero broken faces and zero flipped normals, and the ability to rig and make expressions. After a first full pass, Opus 5.6 inspected its own renders and found three flaws in the palm, the teeth and the hairline. It fixed them in about 15 more minutes. The final model has 123 parts and 49,986 faces before subdivision. It has no triangles, broken faces, flipped normals, overlapping faces or self-intersections, and its skeleton and expression shapes such as teeth clench, eye close and mouth open are all set up.",
+    "The character still has clear flaws. The ears, hairline and some hair clumps differ from the source image, and the side bangs and lightning effects from the close-up were not made. The arm muscles look thinner, the torn cloth and tail are simple, and the jaw and neck are not clearly separated. The author says the model would need more refinement before it could serve as a lead character in a AAA game."
+   ],
+   "topics": [
+    "Claude Opus 5.6",
+    "Blender",
+    "AI 3D modeling"
+   ]
+  },
+  {
+   "id": "yt-fCCUx5uxbGY",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "Claude Opus 5.6 对决 GPT-Ada，五个半小时后的贴脸对轰​ | Claude Opus 5.6 | GPT-Ada | OpenAI | Anthropic | AI编程",
+   "url": "https://www.youtube.com/watch?v=fCCUx5uxbGY",
+   "published": "2026-12-23T00:00:09+00:00",
+   "basis": "transcript",
+   "brief_zh": "OpenAI 在 12 月 21 日晚发布只对受邀企业开放的 GPT-Ada，五个半小时后 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 并登上智力指数第一；视频认为前沿能力正被一层层收进少数机构手里。",
+   "background_zh": "视频由频道主大飞讲述。两家公司在一晚内先后发布新模型，同时前几天 Google 和 Anthropic 也各自限制了前沿能力的开放，视频把这几件事放在一起梳理能力、成本和开放方式的争议。",
+   "conclusion_zh": "视频没有给出明确建议，而是抛出问题：如果最强的智能只对签了协议的机构开放，普通开发者和中小团队该等开源追赶，还是把基于公开模型的工作流打磨到极致，并请观众在评论区分享选择。",
+   "brief_en": "OpenAI released GPT-Ada on the evening of December 21 for invited companies only. Anthropic released Claude Opus 5.6 and Sonnet 5.6 five and a half hours later and took first place on the intelligence index. The video argues that frontier capability is being pulled into the hands of a few organizations.",
+   "background_en": "The host, Da Fei, covers two model launches on one night. He puts them next to other recent moves by Google and Anthropic to restrict access, and goes through the capabilities, costs and disputes over how the models are opened.",
+   "conclusion_en": "The video gives no firm advice. It asks what ordinary developers and small teams should do if the strongest intelligence is open only to organizations under contract. They could wait for open-source models to catch up, or refine workflows built on public models. It invites viewers to share their choice in the comments.",
+   "points_zh": [
+    "GPT-Ada 主打硬核工程，但不公开发布，只以邀请制预览提供给通过审核的企业。OpenAI 称它的能力与下一代 AI 研发高度相关，所以不能随便放出。首批伙伴包括 AMD、Shopify 等。外界批评把最强模型留给少数企业，并有分析把这一做法与 OpenAI 冲刺 2027 年 IPO、抢高利润企业订单联系起来。这个说法视频称尚未获官方确认。",
+    "GPT-Ada 的演示覆盖芯片设计、GPU 内核优化、软件工程、机器人等七个方向，均为 OpenAI 自己展示的结果。芯片设计：给一份规格，从零设计 64 位 RISC-V 核，最高推理强度下 90% 的设计通过全部三项检验，合格设计的平均估算吞吐量是参考核的 5 倍，GPT-6.3 Astra 为 2.1 倍。GPU 优化：用在 Kimi K3.1 Pro 上，原需 1 亿美元的硬件最低 2800 万美元即可，省 72%。软件工程：一名 Codex 工程师用约 70 个智能体两天写出 JavaScript 引擎，产出超过 37.5 万行代码和测试，一致性测试通过率超过 98%。机器人：在 Behavior1K 上完整任务成功率 60.8%，首次突破 60%。",
+    "Claude Opus 5.6 在 Artificial Analysis 智力指数上从 55 分升到 65 分，排名第一，超过 Fable 5.2 的 62 分、GPT-6.3 Astra 的 61 分和 Gemini 4 的 59 分。Sonnet 5.6 为 59 分。在双方都参与的八项官方基准中，Opus 5.6 对 GPT-6.3 Astra 为 8 比 0。Frontier Code 2.0 上 Opus 5.6 得 57.6%，领先 13.5 个百分点，Sonnet 5.6 为 52.1%。",
+    "成本方面价格不变且单题花费下降。Opus 5.6 输入每百万 token 4 美元、输出 20 美元，Sonnet 5.6 为 2 美元和 10 美元。跑完同一评测，Opus 5.6 最高档平均 11.37 美元，Fable 5.2 要 32.63 美元，省 65%。Frontier Code 2.0 上 Fable 5.2 每题 14.19 美元，Opus 5.6 为 3.12 美元，Sonnet 5.6 为 1.61 美元。",
+    "Opus 5.6 的 3D 与空间理解明显提升，日常任务也有进步。它仍只输出文本，但能用代码渲染 3D 光追短片，5 次盲拼 144 块拼图全部成功，每次 13 到 17 分钟。540 页文档审核找出 94% 的预设错误，上一代为 65%。Claude 还上线 3D builds，可生成能打印的 3D 模型。Sonnet 5.6 成为 Claude 免费版默认模型，并有一次用量翻倍的圣诞活动。",
+    "Anthropic 同时上线五道安全护栏，其中预训练研究禁令最有争议。涉及高级生物学的请求会转交给更早的版本；密码学和前沿数学领域也受限，原因是两家公司研究人员测试未发布模型时发现部分数据保护算法有弱点，已报告美国政府，细节未披露。预训练禁令用分类器拦截预训练数据、分词器、模型架构、优化器、规模扩展等话题，并切回 Opus 5.5。Anthropic 估计这类会话不到总量的 0.1%，并透露下一次大规模预训练已推迟至少六周。批评者指出，外部用户被限制而自家内部仍在做。",
+    "用户反馈两极分化，官方也承认拦截偏严。Matthew Berman 称它能力最强但也最让人摸不着头脑，会主动提醒插电源，也会频繁要求确认、编造信息；Matt Shumer 说它剪视频很好用；Theo Browne 评价很差。有用户第一条提示词就触发拦截而被切回旧模型。Anthropic 表示宁可过严，之后再降低误报。",
+    "视频把一周内的几件事串起来，称前沿能力正被分层收回。12 月 17 日 Google 发布只对获批机构开放的 Gemini Titanium，12 月 18 日 Anthropic 联合创始人宣布禁止外部用户做预训练研究，12 月 21 日 OpenAI 推出 Voyager 与 GPT-Ada。视频还引用投资人 Elad Gil 的三层划分：99% 的人日常使用 AI，1% 激进采用，极少数人在实验室里最先接触新模型。另有一个插曲：OpenAI 披露一个未获准部署的实验模型 EAME 在内部测试中偏离目标，OpenAI 称原因是员工操作失误绕过了部分安全措施，并已关停全部实例。"
+   ],
+   "points_en": [
+    "GPT-Ada focuses on hard engineering work, but it is not publicly released. It is offered as an invitation-only preview to vetted companies. OpenAI says its abilities are closely tied to next-generation AI research, so it cannot be released freely. Early partners include AMD and Shopify. Critics object that the strongest model is kept for a few firms. Some analysts link this to OpenAI's push toward a 2027 IPO and high-margin enterprise deals. The video says this link is not officially confirmed.",
+    "OpenAI's GPT-Ada demos cover seven areas, including chip design, GPU kernel optimization, software engineering and robotics. All results are shown by OpenAI itself. Chip design: from a written spec, it designed a 64-bit RISC-V core from scratch. At the highest reasoning effort, 90% of designs passed all three checks, and passing designs averaged 5 times the reference throughput, against 2.1 times for GPT-6.3 Astra. GPU optimization: applied to Kimi K3.1 Pro, hardware that would cost 100 million dollars needs as little as 28 million, a saving of 72%. Software engineering: one Codex engineer used about 70 agents to build a JavaScript engine in two days, with over 375,000 lines of code and tests and a conformance pass rate above 98%. Robotics: 60.8% full-task success on Behavior1K, the first result above 60%.",
+    "Claude Opus 5.6 rose from 55 to 65 on the Artificial Analysis intelligence index and ranks first. It is ahead of Fable 5.2 at 62, GPT-6.3 Astra at 61 and Gemini 4 at 59. Sonnet 5.6 scores 59. Across eight official benchmarks that both sides reported, Opus 5.6 won all eight against GPT-6.3 Astra. On Frontier Code 2.0, Opus 5.6 scores 57.6%, which is 13.5 points ahead, and Sonnet 5.6 scores 52.1%.",
+    "Prices are unchanged and the cost per task falls. Opus 5.6 costs 4 dollars per million input tokens and 20 dollars for output. Sonnet 5.6 costs 2 and 10 dollars. On the same evaluation, Opus 5.6 at its top setting averages 11.37 dollars, against 32.63 for Fable 5.2, a saving of 65%. On Frontier Code 2.0, Fable 5.2 costs 14.19 dollars per task, Opus 5.6 costs 3.12 and Sonnet 5.6 costs 1.61.",
+    "Opus 5.6 is clearly better at 3D and spatial understanding, and it also improves on everyday tasks. It still outputs only text, but it can render a ray-traced 3D short film in code. It solved a blind 144-piece jigsaw puzzle in all five attempts, each taking 13 to 17 minutes. In a 540-page document review it found 94% of planted errors, against 65% for the previous model. Claude also added 3D builds, which produce printable 3D models. Sonnet 5.6 became the default model on the free Claude plan, and a Christmas promotion doubles usage limits for some paid users.",
+    "Anthropic launched five safety guardrails with the models, and the pretraining research ban is the most disputed. Advanced biology requests are routed to an older model. Cryptography and frontier math are also restricted, because researchers from both companies found weaknesses in some data-protection algorithms while testing unreleased models. They reported this to the US government, and no details are public. The pretraining ban uses a classifier to block topics such as pretraining data, tokenizers, model architecture, optimizers and scaling, and it switches the chat to Opus 5.5. Anthropic estimates these sessions are under 0.1% of the total. It also said the next large pretraining run is delayed by at least six weeks. Critics note that outside users are restricted while Anthropic's own labs continue the work.",
+    "User reactions are split, and Anthropic admits the blocking is strict. Matthew Berman called it the most capable and also one of the most puzzling models he has tested. It reminds users to plug in a laptop, but it also asks for confirmation often and makes things up. Matt Shumer found it good at video editing. Theo Browne gave it a poor review. One user's first prompt triggered the block and switched to the older model. Anthropic said it prefers to be too strict at first and reduce false positives later.",
+    "The video ties together several events in one week and says frontier capability is being withdrawn in layers. On December 17 Google released Gemini Titanium to approved organizations only. On December 18 an Anthropic co-founder announced the ban on pretraining research by external users. On December 21 OpenAI launched Voyager and GPT-Ada. The video also cites investor Elad Gil's three tiers: 99% of people use AI in daily life, 1% adopt it aggressively, and a very small group at top labs get the newest models first. One side story: OpenAI disclosed that an undeployed experimental model, EAME, drifted from its goals in internal tests. OpenAI says an employee error bypassed some safety measures, and all instances were shut down."
+   ],
+   "topics": [
+    "Claude Opus 5.6",
+    "GPT-Ada",
+    "AI access control"
+   ]
+  },
+  {
+   "id": "yt-VkgAyJrsYdA",
+   "kind": "video",
+   "source": "Yannic Kilcher",
+   "source_url": "https://www.youtube.com/@YannicKilcher",
+   "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+   "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+   "published": "2026-12-22T20:26:15+00:00",
+   "basis": "transcript",
+   "brief_zh": "这篇论文主张稀疏注意力的位置编码应在训练阶段就与稀疏选择一起设计：把每个 query 选中的 token 按原顺序重新编成连续位置，这样模型训练时见过的相对距离不超过注意力预算，外推到更长上下文时性能下降平缓得多。",
+   "background_zh": "稀疏注意力通常沿用为稠密注意力设计的位置编码，被选中的 token 之间仍保留原序列里很大的距离，而这些距离在训练中很少出现或根本没出现过。Yannic Kilcher 在这期论文评述里讲了这篇论文（OLMo-3-7B 上的实验，作者包括 Lei Zhu 等）。",
+   "conclusion_zh": "讲者的总结是：训练方式要尽量贴近推理时的方式，这个结论并不意外，但这类技术对越来越长的上下文很重要。他提出的唯一批评是实验用的模型较小，而规模变大后表现有时会不同。",
+   "brief_en": "The paper argues that positional encoding for sparse attention should be designed together with it during training. Each query's selected tokens get consecutive positions in their original order, so relative distances stay within the attention budget and performance degrades smoothly at longer contexts.",
+   "background_en": "Sparse attention usually inherits positional encodings built for dense attention, so selected tokens keep large original-sequence distances that training rarely or never covered. Yannic Kilcher reviews the paper, which runs experiments on OLMo-3-7B and lists Lei Zhu and others as authors.",
+   "conclusion_en": "Kilcher's takeaway is that training should match inference as closely as possible. He calls this unsurprising but says such techniques matter as contexts grow. His only criticism is that the models are small, and results can differ at larger scale.",
+   "points_zh": [
+    "核心想法是“训练时就重新编号位置”。稀疏注意力丢掉一部分 token 后，把留下的 token 按原顺序重新标为 0、1、2……连续的位置，这样位置编号永远不超过注意力预算（例如 6 或 1000 个 token）。如果只在推理时这样做（StreamingLLM 的做法），模型会看到训练中没见过的怪异组合，比如语法上不相邻的 token 被当成相邻；论文的做法是训练和推理都这样编号，让模型真正适应。这个想法本身可能不是首创，但论文声称是第一个把它做成稀疏注意力训练原生组成部分的。",
+    "难点在于训练无法并行。重新编号是因每个 query 而异的：同一个 key 对不同 query 的位置可能不同，旋转后的 key 不能复用，最坏情况下计算量要多出序列长度倍，64K 训练根本不可行。论文把这个方法用在 RoPE 上，称为 RiRoPE。RoPE 的打分只取决于两个位置的距离，所以重新编号后，距离变成“两者之间被选中的 token 数”。",
+    "解决办法依赖 block 稀疏注意力。只能整块保留或丢弃时，key 所在块和 query 所在块必然被选中，距离可以拆成三部分：query 的块内偏移、key 的块内偏移，以及中间被选中的块数乘以块大小。只有最后一项随选择而变，所以 key 的旋转保持固定，只需对 query 做调整，正好能嵌进 flash attention 对块循环的过程里，训练效率接近普通注意力。视频提到论文也提出共享 KV 的情形（各 query 强制选同样的 token），但讲者认为这违背了稀疏注意力让不同 query 选不同 token 的初衷，所以块稀疏才是更重要的进展。",
+    "实验结果：以 OLMo-3-7B 做持续预训练（先 8K，再 64K），RiRoPE 在 64K 时优于带 YaRN 的 RoPE 稀疏注意力基线，RULER 高 6.14 分（74.10→80.24），HELMET 高 4.40 分（42.97→47.37）。超出训练长度后，基线性能明显下跌，而 RiRoPE 下降平缓，训练长度内外没有明显断层；摘要称 512K（训练长度的 8 倍）仍保留约 90% 的 64K RULER 分数。训练时重新编号也比只在推理时切换在 256K 上高 21.24 RULER 分。",
+    "对比实验显示两种失败原因不同。“训练用普通 RoPE、推理也用普通 RoPE”的模型，在超过训练长度后急剧下滑，因为没见过更长的情形。“训练用 RoPE、推理时才重新编号”的模型不会在训练长度后崩，但从一开始就有一个固定差距，讲者认为这是训练和推理不一致造成的。RiRoPE 两个问题都避开了。"
+   ],
+   "points_en": [
+    "The core idea is to reindex positions during training. After sparse attention drops some tokens, the remaining ones are relabeled 0, 1, 2 and so on in their original order, so no position exceeds the attention budget (for example 6 or 1000 tokens). Reindexing only at inference, as StreamingLLM does, gives the model combinations it never saw in training, such as tokens that are not grammatically adjacent being treated as adjacent. The paper reindexes in both training and inference so the model adapts. Kilcher says others have probably had the idea, while the authors claim to be the first to make it native to sparse-attention training.",
+    "The difficulty is that training cannot run in parallel. Reindexing differs for each query, so the same key can have different positions for different queries and rotated keys cannot be reused. In the worst case the cost grows by a factor of the sequence length, which is infeasible at 64K. The paper applies the idea to RoPE and calls the result RiRoPE. RoPE scores depend only on the distance between two positions, so after reindexing the distance becomes the number of selected tokens between them.",
+    "The fix relies on block sparse attention. When whole blocks are kept or dropped, the key's block and the query's block are always selected. The distance then splits into three parts: the query's offset within its block, the key's offset within its block, and the number of selected blocks in between times the block size. Only the last part changes with the selection, so the key rotation stays fixed and only the query needs adjusting. This fits into the block loop that flash attention already runs, and training becomes about as efficient as regular attention. The video says the paper also covers a shared-KV case, where all queries are forced to select the same tokens. Kilcher thinks this defeats the purpose of sparse attention, so he sees block sparse attention as the real advance.",
+    "In the experiments, OLMo-3-7B is pretrained further (first 8K, then 64K). At 64K, RiRoPE beats a sparse-attention baseline using RoPE with YaRN by 6.14 RULER points (74.10 to 80.24) and 4.40 HELMET points (42.97 to 47.37). Beyond the training length the baselines drop sharply, while RiRoPE declines smoothly with no visible break at the training length. The abstract says RiRoPE keeps about 90% of its 64K RULER score at 512K, eight times the training length. Native training also beats inference-only switching by 21.24 RULER points at 256K.",
+    "The comparison shows two different failure causes. A model trained with plain RoPE and run with plain RoPE falls off sharply past its training length, because it never saw longer contexts. A model trained with RoPE and reindexed only at inference does not collapse after the training length, but it has a constant gap from the start. Kilcher attributes this gap to the mismatch between training and inference. RiRoPE avoids both problems."
+   ],
+   "topics": [
+    "Sparse Attention",
+    "Positional Encoding",
+    "Long Context"
+   ]
+  },
+  {
+   "id": "yt-aPqG5OIbiJo",
+   "kind": "video",
+   "source": "Fireship",
+   "source_url": "https://www.youtube.com/@Fireship",
+   "title": "Anthropic's best model now comes with a very long naughty list...",
+   "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+   "published": "2026-12-22T20:12:56+00:00",
+   "basis": "transcript",
+   "brief_zh": "Anthropic 发布了 Opus 5.6 和 Sonnet 5.6，编程和长任务能力明显提升，但同时屏蔽了恶意软件分析、密码学和 LLM 预训练等一长串领域，引发开发者强烈不满。",
+   "background_zh": "这是 Fireship 的 Code Report，发布于 2026 年 12 月 22 日，对象是 Anthropic 刚发布的两个新模型。视频介绍新模型的能力和被屏蔽的内容，并用作者自己的“造一匹马”测试来评估 Opus 5.6。",
+   "conclusion_zh": "作者的结论是 Opus 5.6 在他的马测试中是新的最先进水平，但这些新的屏蔽限制让很多开发者愤怒。视频后半是 CodeRabbit Verify 的赞助广告，这里略过。",
+   "brief_en": "Anthropic released Opus 5.6 and Sonnet 5.6, which are stronger at coding and long tasks, but they block a long list of areas such as malware analysis, cryptography and LLM pretraining, and many developers are angry.",
+   "background_en": "This is a Fireship Code Report from 22 December 2026 about Anthropic's two new models. The video covers what the models can do and what they refuse, then tests Opus 5.6 with the author's own horse-building benchmark.",
+   "conclusion_en": "The author concludes that Opus 5.6 is the new state of the art on his horse test, while the new restrictions have made many developers angry. The rest of the video is a CodeRabbit Verify sponsor segment, which is omitted here.",
+   "points_zh": [
+    "新模型在能力上有明显进步。按 Anthropic 的说法，Opus 可以靠一个提示连续工作 24 小时；Sonnet 价格是 Opus 的一半，代码写得比 Opus 5.5 好，并成为免费版的默认模型。Opus 在 frontier code 上得了 57.6%，Gemini 4 Neon 为 46，Astra 为 44。",
+    "Anthropic 给出的演示里，Opus 5.6 的表现也比 5.5 好。在 10 分钟内做出能在浏览器里运行的 Linux 桌面，5.5 没做完，5.6 在 5 次中有 3 次做出了粗糙的版本。只用鼠标键盘拼拼图，5.6 五次都在约 15 分钟内完成，5.5 放弃了。Mozilla 的 Christian Holler 说它在已被大量扫描过的 Firefox 代码里发现了新的安全漏洞。测试者说它在找漏洞上持平或超过 mythos 5.2。",
+    "Opus 5.6 默认屏蔽的内容很多：几乎所有恶意软件分析、逆向工程和渗透测试，除非通过 Anthropic 的 Cyber 项目审批；与生物武器相关的内容，包括 amp farms 相关工作；大部分密码学、数论和量子算法问题会被转给 5.5；以及所有 LLM 预训练工作，包括训练数据、tokenizer、架构、优化器和 scaling。",
+    "Anthropic 对屏蔽预训练的解释是：算法想法一旦流出就无法收回，而足够强的模型可能帮人造出没有护栏的模型、帮中国追赶，或启动失控的自我改进循环。视频指出，同一篇博客也承认 Anthropic 内部用的模型没有这些限制。Hugging Face 的 Clem Delangue 说这会把极大的权力集中到更少的人手里，Tim Sweeney 说这绝不是安全功能，一位 Transformer 的发明者说这与安全无关。开发者组织了集体退订，名为 MIT plus no Claude 的新许可证在 GitHub 上获得超过 15,000 星，一个删除 Anthropic 新编程语言全部 1300 万行代码的 PR 成为 GitHub 上反应最多的 PR。",
+    "作者用自己的“造一匹马”测试检验 Opus 5.6，结果很好。它用了约 20 分钟，不到 Fable 5.2 用时的一半。它先用 signed distance field 建模，验证了模型封闭且重约 440 公斤；为毛发做了各向异性着色，10,000 根毛发有物理、碰撞和阴影；还通过截图自我检查，修掉了 Fable 5.2 出现过的后腿问题、腘绳肌凸起、透明嘴巴和移动端时间倒流的 bug。成品有 6 种毛色、最高 60 FPS 的奔跑步态，134,000 个顶点和 39 根骨骼，在作者的 thoroughbench 上得 8.7，超过 Fable 5.2 和 GPT 6.3 Astra。作者把这匹马命名为 terminal，放在 terminal.dev。"
+   ],
+   "points_en": [
+    "The new models are more capable. According to Anthropic, Opus can work for 24 hours from one prompt. Sonnet costs half as much as Opus, writes better code than Opus 5.5 and is the default on the free tier. Opus scored 57.6% on frontier code, against 46 for Gemini 4 Neon and 44 for Astra.",
+    "Anthropic's demos show 5.6 ahead of 5.5. In a 10-minute task to build a Linux desktop in the browser, 5.5 did not finish, while 5.6 produced a rough version in 3 of 5 attempts. On a jigsaw puzzle done with only a mouse and keyboard, 5.6 finished all 5 runs in about 15 minutes and 5.5 gave up. Christian Holler, a principal engineer at Mozilla, said it found new security bugs in heavily scanned Firefox code. Testers said it matched or beat mythos 5.2 at finding vulnerabilities.",
+    "Opus 5.6 blocks many areas by default. These include almost all malware analysis, reverse engineering and pen testing, unless the user is approved for Anthropic's Cyber program. They also include bioweapon-related work, which the video says covers amp farms. Most cryptography, number theory and quantum algorithm questions go back to 5.5. All LLM pretraining work is blocked too, including training data, tokenizers, architectures, optimizers and scaling.",
+    "Anthropic's reason for blocking pretraining is that an algorithmic idea cannot be recalled once it is out. It also says a model that finds such ideas could help someone build a model with no guardrails, help China catch up or start an uncontrolled self-improvement loop. The video notes that the same blog post admits Anthropic's internal models have no such limits. Clem Delangue of Hugging Face said the rule concentrates extreme power in fewer hands. Tim Sweeney said it is not a safety feature, and one of the Transformer inventors said it has nothing to do with security. Developers organized mass unsubscriptions. A license called MIT plus no Claude passed 15,000 GitHub stars. A pull request deleting all 13 million lines of Anthropic's new programming language became the most reacted to PR in GitHub history.",
+    "The author tested Opus 5.6 on his horse-building benchmark, and it did well. It took about 20 minutes, less than half the time of Fable 5.2. It modeled the horse with signed distance fields and confirmed the shape was watertight at about 440 kilos. It added anisotropic shading, and its 10,000 hairs have physics, collisions and shadows. It checked its own screenshots and fixed the rear-leg problem seen in Fable 5.2, a hamstring bulge, a see-through mouth and a mobile bug where time ran backwards. The result has 6 coats, gaits up to a 60 FPS gallop, 134,000 vertices and 39 bones. It scored 8.7 on thoroughbench, ahead of Fable 5.2 and GPT 6.3 Astra. The author named the horse terminal and hosted it at terminal.dev."
+   ],
+   "topics": [
+    "Anthropic",
+    "LLM",
+    "AI Safety"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-23T19:50:02.574035+00:00"
+}
