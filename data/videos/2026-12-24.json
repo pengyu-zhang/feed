@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "yt-gNyceR67wOg",
+   "kind": "video",
+   "source": "Machine Learning Street Talk",
+   "source_url": "https://www.youtube.com/@MachineLearningStreetTalk",
+   "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+   "url": "https://www.youtube.com/watch?v=gNyceR67wOg",
+   "published": "2026-12-24T17:45:02+00:00",
+   "basis": "transcript",
+   "brief_zh": "Grodzinsky 认为，大语言模型在文本流畅度和 Turing test 式测试上表现很好，但这些测试不是检验语言理解的正确基准。要弄清机器是否真正掌握语言，需要用省略（ellipsis）、移位（move）这类受语法约束的现象来测，并且让语言学和 AI 工程合作。",
+   "background_zh": "嘉宾 Yosef Grodzinsky 是神经语言学的奠基人之一，也是 Chomsky 多年的学生，著有《How Deeply Human Is Language?》。主持人带着“ChatGPT 能写出流畅语言，是否真的理解”的问题，到德国 Jülich 研究中心的脑解剖研究所采访他。起因是 Hinton 获诺贝尔奖后说，神经网络处理语言的能力远胜 Chomsky 学派。",
+   "conclusion_zh": "Grodzinsky 没有断言机器永远不可能理解语言，他说自己不会说“我们永远不会知道”。他的结论是，大模型不是按人的方式理解语言，用错了测试。他引用经济史学家 Joel Mokyr 的观点：没有科学认识基础的技术最终会收益递减。他呼吁语言学家、神经科学家与 AI 工程师合作。如果某个模型能在代词、省略和 move 上都系统地做对，并体现出语言理论的模块结构，他会视为进步而不是退让。",
+   "brief_en": "Grodzinsky argues that large language models do well on fluency and Turing-test-style checks, but these are the wrong benchmarks for language understanding. He says the right tests use grammar-constrained phenomena such as ellipsis and movement, and that linguists and AI engineers should work together.",
+   "background_en": "The guest, Yosef Grodzinsky, is one of the founders of neurolinguistics and a longtime mentee of Noam Chomsky. He wrote \"How Deeply Human Is Language?\". The host asked him whether ChatGPT understands the fluent language it produces, at a brain research institute in Jülich, Germany. The question came up because Geoffrey Hinton said, after his Nobel Prize, that neural networks process language much better than Chomsky's school ever has.",
+   "conclusion_en": "Grodzinsky does not claim that machines can never understand language, and says he would not say \"we will never know\". His position is that models do not understand language the way humans do and that they have been given the wrong tests. He cites the economic historian Joel Mokyr, who argues that techniques without a widening scientific base face diminishing returns. He calls for linguists, neuroscientists and AI engineers to work together. If a model handled pronouns, ellipsis and move systematically and respected the modular structure of linguistic theory, he would count that as progress, not a retreat.",
+   "points_zh": [
+    "Grodzinsky 认为 Hinton 的说法没有用对基准。常见的 Turing test 只看普通人觉得机器说得像不像，评测和训练用的又多是普通文本，而文本里的句法结构种类很有限。他打比方说，这像是只在笔直公路上测试自动驾驶。训练量也不可比：他估计孩子到六岁大约听过 3000 万句，大模型要用几十亿句。",
+    "省略句是他设计的检验方式，因为这类句子里没有“下一个词”可预测。例子是 John walked his dog and so did Bill and Mary：英语只允许两种读法，要么三人都遛 John 的狗，要么各遛各的狗，不能是 Bill 遛 Mary 的狗而 Mary 遛 Bill 的。他说三岁孩子就能正确补全。他自己的测试显示，Claude 仍然接受所有读法，ChatGPT 到 5.5 版只保留正确的两种，并在解释中用了语义学教科书里的 lambda 记法。他说这仍不能说明模型内部是怎么做到的，只看到输出，像一台行为主义式的机器。",
+    "大模型比人“好”并不等于像人。人对多层嵌套句（如 the man who the woman who the child kissed saw fell）会崩溃，ChatGPT 能把六层嵌套像剥洋葱一样拆开。他说，如果想要模拟人，模型就该在人崩溃的地方崩溃，而增加算力只会让差距更大。他还提到 Danny Fox 所说的“GPTN 问题”：每次拿出一个模型的结果，对方总说下一版会好。他的回应是，即使性能提高，我们也不理解为什么提高。",
+    "他认为语法规则在大脑里有对应的位置。语言学把疑问句中的 which boy 看作被一条叫 move 的操作移到句首，这种移动受严格限制，例如 which girl did John hear the rumor that Mary loves 不合语法。证据有三类：Broca 区受损的失语症患者在含 move 的句子（如 show me the girl who the boy is pushing）上只能靠猜，约一半答对；健康人的 fMRI 研究中 Broca 区被激活；他参与的清醒开颅手术中，电刺激让含 move 或额外否定的复杂句表现下降。他还提到与 Peter Pieperhoff 合作、发表于 2021 年的元分析：在经过筛选的实验里，只有 Broca 区在每个实验中都出现。否定的定位位于语言区与推理区之间。",
+    "next-word prediction 解释不了失语症的表现。英语里最常见的词 the 在 Broca 失语症中最容易被省略，而按频率预测，应该是最不常见的词先消失。他还说，从不出现的句子有两类：因为荒谬而没人说的（如 colorless green ideas sleep furiously），和因为违反语法而没人说的，只有借助语法概念才能把这两类分开。他说语言学家能帮工程师改进训练集（Wikipedia 里句型太单一）、设计基准，甚至可能通过约束 attention heads 的矩阵乘法来省电。",
+    "Chomsky 的立场更强硬。在 2023 年 6 月未公开的采访片段中，Chomsky 说，举证责任在认为大模型能告诉我们语言知识的人一方。他的理由是，训练样本是经过规整的语言产出，产出还受短时记忆等与语言无关的因素影响；如果同样的性质在硅系统里实现，也只说明有机体系统的某些一般性质，并不说明别的。Grodzinsky 的态度更温和：目标是工程，大模型的做法也许合适；目标是科学解释，就该走另一条路，大模型对科学来说像推雪的推土机。"
+   ],
+   "points_en": [
+    "Grodzinsky says Hinton did not use the right benchmarks. The Turing test only asks whether an average person finds the machine convincing. Training and testing mostly use plain text, which has a limited range of structures. He compares this to testing a self-driving car only on straight roads. The training data also differs in size: he estimates a child hears about 30 million sentences by age six, while large models see billions.",
+    "He uses ellipsis as a test because there is no next word to predict. In \"John walked his dog and so did Bill and Mary\", English allows only two readings: all three walk John's dog, or each walks their own. Bill walking Mary's dog while Mary walks Bill's is not allowed. He says children handle this at age three. In his own tests, Claude still accepts every reading, while ChatGPT 5.5 allows only the two correct ones and uses lambda notation from semantics textbooks in its explanation. He says this does not show how the model got there. Only the output is visible, so the model resembles a behaviorist machine.",
+    "He says a model that beats humans is not thereby human-like. People fail on deeply nested sentences such as \"the man who the woman who the child kissed saw fell\", while ChatGPT peeled six levels of embedding like an onion. If the aim is to mimic humans, he says, the model should fail where humans fail, and more computing power widens the gap. He also cites Danny Fox's \"GPTN problem\": every result is met with \"what about the next version\". His reply is that even when performance improves, nobody understands why.",
+    "He argues that grammatical rules have a place in the brain. Linguists treat the fronting of \"which boy\" in questions as an operation called move, and it is tightly constrained: \"which girl did John hear the rumor that Mary loves\" is ungrammatical. He cites three kinds of evidence. Patients with Broca's aphasia guess at sentences involving move, such as \"show me the girl who the boy is pushing\", and get about half right. Brain imaging of healthy people activates Broca's area. In awake brain surgery he took part in, electrical stimulation reduced performance on sentences with move or an extra negation. He also cites a 2021 meta-analysis with Peter Pieperhoff, in which Broca's area was the only region present in every selected experiment. Negation was located between the language and reasoning regions.",
+    "He says next-word prediction cannot explain aphasia. \"The\" is the most frequent English word and the one most often dropped in Broca's aphasia, yet a frequency account would predict that rare words go first. He also says unseen sentences fall into two kinds: nonsense ones such as \"colorless green ideas sleep furiously\" and truly ungrammatical ones. Only grammatical concepts can separate the two. He says linguists can help engineers build better training sets, since Wikipedia has little variety in sentence types, design benchmarks and possibly cut electricity use by constraining the matrix multiplications in attention heads.",
+    "Chomsky takes a firmer line. In previously unreleased footage from June 2023, Chomsky says the burden of proof lies on those who think language models can tell us something about language. His reasons are that the training sample is a regularized version of what people produce and that production also depends on factors such as short-term memory. He adds that if a property of organic systems were reproduced in silicon, it would only show a general property shared by both. Grodzinsky is milder. He says the engineering goal may be well served by large models, but a scientific goal needs a different path, and he likens these models to a bulldozer clearing snow."
+   ],
+   "topics": [
+    "Linguistics",
+    "Neurolinguistics",
+    "LLM Evaluation"
+   ]
+  },
+  {
+   "id": "yt-vndWIXZtD1A",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "How I'm Using My 2x Claude Usage Bonus",
+   "url": "https://www.youtube.com/watch?v=vndWIXZtD1A",
+   "published": "2026-12-24T16:46:30+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 认为 Anthropic 的 2x 用量加成是因为节日期间企业流量低、GPU 闲置，要想用完额度，关键是给 agent 下更大胆的任务、让它们能自己验证工作、并行跑多台机器，必要时用“笨”提示去清理积压事项。",
+   "background_zh": "Anthropic 在新年前后临时把所有 Claude Code 订阅计划的用量翻倍。Theo 是 T3 Code 的开发者，他有很多账号，却怎么也用不完额度，于是边实践边分享烧 token 的方法。",
+   "conclusion_zh": "Theo 的结论是，想在 2x 窗口内用完额度，就要让 agent 做更大胆、更长时间的任务，给它们验证能力和算力，并用其他模型把关；用不完时就用“笨”提示去清理 PR、issue 和无用代码。他自己的实验也没能把额度烧完。",
+   "brief_en": "Theo says the 2x Claude usage bonus exists because enterprise traffic is low over the holidays. He argues that the way to use it up is to give agents bolder tasks, let them verify their own work, spread work across machines and use blunt prompts to clear backlogs.",
+   "background_en": "Anthropic has temporarily doubled usage limits on all Claude Code subscription plans through the new year. Theo, who builds T3 Code, has many accounts and cannot use up the extra quota. He shares what he is trying as he goes.",
+   "conclusion_en": "Theo concludes that to use the 2x window you should give agents bolder and longer tasks, give them ways to verify and enough compute, and use other models as reviewers. When quota is left over, blunt prompts can clear PRs, issues and dead code. His own experiments still did not use up his quota.",
+   "points_zh": [
+    "2x 加成的原因，Theo 的判断是企业客户在假期几乎不用，Anthropic 的 GPU 闲着。平时订阅用量在工作时段会被减半，是为了给按 token 付费的企业 API 留足 GPU。他还提到 OpenAI 没做类似的事，因为 OpenAI 没有企业客户。按他的说法，200 美元的计划原本每周约 3000 美元推理量，现在是 6000 美元。他还说 100 美元的 Claude 计划现在用量接近 ChatGPT 200 美元计划的 2 倍，数据来自 T3 Code 的分析数据。",
+    "要烧掉额度，先要能同时管理大量线程。T3 Code 的侧边栏被设计成收件箱：工作中的线程折叠起来，需要你回应的才显示，完成后可以 settle（类似归档），也可以 snooze 到以后。他用 catchup 技能让模型自己总结线程状态，用 Command+Enter 发送并跳到下一个线程。给模型一长串发现时，他只用编号挑出想修的几个，让模型为每个开线程、提 PR，并让 Neon 和 Astra 这两个其他模型最多复查三轮。",
+    "给出大胆、有明确目标的提示，让 agent 能跑很久。例如他让 agent 用 swarm 把应用网络传输的字节数减少 50%，边做边提 PR，跑了 3 小时；另一次要求把首屏数据量减少约 80%。他建议给这类 PR 在标题加统一标签（如 NBR），方便之后批量关闭。他认为 /goal 往往适得其反，会让模型空转循环，说用得多的人是提示不够大胆。另外，他建议找 CI 里超过 5 分钟的环节去提速，并提到 Claude Code 的默认缓存时间现已是 1 小时。",
+    "要让产出能合并，第一是让 agent 能自己验证，第二是给足算力，第三是用多个模型互相审查。第一点需要代码库能在同一台机器上同时跑多个开发环境；他做数据库改造时，把各机器上的数据库快照放到 NAS 上共享。第二点是让 agent 能 SSH 到多台机器，他用自己的多台机器分配线程。第三点是他多次看到 Opus、Astra 和 Neon 里只有一个发现了真正的问题，所以让它们互相审查，反复到都认可为止，并建议最多循环五轮。他自己用这些方法在至少 70 个线程上跑，只用掉某个账号约 20% 的额度。",
+    "额度剩得多时，可以用“笨”提示批量清理积压事项。他让 agent 检查仓库里最老的 100 个 PR 和 issue，第一轮只建议关 10 个，他告诉 agent 代码现在很便宜，可以更大胆地关，后来扩大到最老的 1000 个，每个 PR 一个 agent 单独审查，共关掉 385 个，只用掉一个账号约 2% 的额度。同类做法还包括：把项目移植到 Rust，做“slop audit”找无用代码（他提到合并过一个删除 32.4 万行代码的 PR，团队没人注意到），以及找出从没防止过回归的单元测试并删掉。",
+    "用历史记录是他最推荐的一类提示。他让 agent 分析过去 30 天的历史，找出低效或被卡住的地方，再把反复出现的失败案例做成 eval，用来改进 skills、工具、系统提示和 CLAUDE.md 或 AGENTS.md，直到分数拉满，再让它在不降低分数的前提下压缩上下文。他建议把这些 eval 提交进仓库以便查回归，并把各工具保存历史的期限设得更长，因为 Claude Code 和 Codex 默认只保留 30 天。"
+   ],
+   "points_en": [
+    "Theo's explanation for the 2x bonus is that enterprises do little over the holidays, so Anthropic has idle GPUs. Subscription usage is normally halved during working hours so that GPUs stay free for enterprise API customers. He notes that OpenAI has not done the same because it has no enterprise customers. By his figures, a $200 plan that allowed about $3,000 of inference a week now allows about $6,000. He also says the $100 Claude plan now gives almost twice the usage of ChatGPT's $200 plan, based on T3 Code analytics data.",
+    "To burn the quota, you first need to manage many threads at once. T3 Code's sidebar works like an inbox: working threads are folded away and only threads that need a reply are shown. Finished threads can be settled, which works like archiving, or snoozed until later. He uses a catchup skill so the model summarizes a thread's state, and Command+Enter to send and jump to the next thread. When a model returns a long list of findings, he picks the ones he wants by number. Then he has the model open a thread and a PR for each one and has the models Neon and Astra review them for at most three rounds.",
+    "Give bold prompts with a clear target so agents run for a long time. One example was a swarm told to cut the bytes sent over the wire by 50% and file PRs as it went. It ran for 3 hours. Another asked for about an 80% cut in the data loaded at startup. He suggests tagging such PRs with a common title label such as NBR so they can be closed in bulk. He thinks /goal often backfires because it makes the model loop without doing work, and he says heavy users of it are not writing bold enough prompts. He also suggests finding CI steps that take over 5 minutes and shortening them. He notes that Claude Code's default cache time is now one hour.",
+    "To make the output mergeable, he gives three steps. First, let agents verify their own work. This needs a codebase that can run several dev environments on one machine. For a database overhaul he put snapshots of each machine's database on a NAS so all machines could use them. Second, give agents more compute, for example by letting them SSH into several machines. Third, use several models to review each other. He has often seen only one of Opus, Astra and Neon catch a real problem. He asks them to review until they agree and caps this at five rounds. Using these methods across at least 70 threads, he used only about 20% of one account.",
+    "When a lot of quota remains, blunt prompts can clear backlogs. He asked an agent to review the 100 oldest PRs and issues. It first suggested closing 10. He told it that code is now cheap and it should be bolder, and the count rose to 25. He then widened the task to the oldest 1,000, with one agent per PR, and 385 were closed. This used about 2% of one account. Other examples are porting a project to Rust, running a slop audit for useless code and deleting unit tests that never prevented a regression. He mentions merging a PR that deleted 324,000 lines that nobody on the team noticed.",
+    "He recommends prompts that use agent history most. He asks the agent to review the last 30 days of history for inefficiencies and blocked work. He then turns repeated failures into an eval to improve skills, tools, system prompts and CLAUDE.md or AGENTS.md until the score is perfect. After that he asks the agent to trim the context without lowering the score. He suggests committing the evals to the repo to check for regressions. He also suggests extending history retention, because Claude Code and Codex keep only 30 days by default."
+   ],
+   "topics": [
+    "Claude Code",
+    "AI agents",
+    "Developer productivity"
+   ]
+  },
+  {
+   "id": "yt-z96B6WoEELo",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "DeepSeek开源存储系统​3FS | 镇店之宝 | vnext | KV Cache | 分布式文件系统 | 纠删码 | FUSE | RDMA | DeepInfer",
+   "url": "https://www.youtube.com/watch?v=z96B6WoEELo",
+   "published": "2026-12-24T12:00:36+00:00",
+   "basis": "transcript",
+   "brief_zh": "DeepSeek 在 3FS 的 vnext 分支和首份系统论文中公开了推理 KV Cache 的存储底座：靠专用客户端、纠删码和 RDMA，用约 300 台机器的固态硬盘池把缓存命中率推到 95% 以上，代价是小 I/O 延迟、元数据写入和硬件门槛。",
+   "background_zh": "12月18日，DeepSeek 把分布式文件系统 3FS 的默认分支切到 vnext，并公开了一份15页论文。此前开源的推理框架没有放出缓存底座，这次补上。视频作者大飞逐项拆解了这份论文。",
+   "conclusion_zh": "作者认为 3FS 是给大机房和推理云用的基础设施，个人用户用不上。他的看法是，长对话成本能否压下来，很多时候拼的是工程功夫：谁能花更少的钱把缓存多留几天，把数据读得更快。",
+   "brief_en": "DeepSeek's 3FS vnext branch and its first systems paper reveal the storage base for inference KV Cache. A dedicated client, erasure coding and RDMA let an SSD pool of about 300 machines push the cache hit rate above 95%. The cost is small-I/O latency, metadata write speed and a high hardware bar.",
+   "background_en": "On December 18 DeepSeek switched the default branch of its distributed file system 3FS to vnext and published a 15-page paper. The earlier open-source inference framework did not include the cache storage layer, and this release fills that gap. The host, Dafei, walks through the paper.",
+   "conclusion_en": "The host says 3FS is infrastructure for large data centers and inference clouds, and individual users have no use for it. He concludes that whether long-conversation cost can fall often depends on engineering work: who can spend less to keep cache for more days and read data faster.",
+   "points_zh": [
+    "缓存池建得很大，是因为命中率每提高一点都能明显省钱，而且真实使用的间隔很长。论文算了一笔账：命中价只有原价的 20% 时，命中率从 95% 提到 99%，用户输入费用还能再省约 57%。线上抽样显示，超过一半请求的上下文超过 9K token，超过 10% 的请求超过 15 万 token，网页端前 1% 的复用间隔超过 12 小时。视频提到，Claude 默认缓存保留 5 分钟，OpenAI 默认 30 分钟，延长都要加钱。DeepSeek 把缓存放进独立的固态硬盘池，存算解耦，推理机器故障不会让缓存失效，也不用设死过期时间，只淘汰最久没用的。一周线上数据显示，V4 Flash 命中率约 95.0%，V4 Pro 为 97.6%，API 至少保留 2.7 天，网页端 7.7 天，不额外收费。",
+    "vnext 的第一项改动是写了 KV Cache 专用客户端，绕开文件目录。缓存块很规整：每 128 个 token 一块，V4 Flash 约 440KB，V4 Pro 约 630KB，V4.1 Flash 的一类缓存改用布隆盘后单块 112KB。系统直接复用存储机本地索引，用 128 位前缀哈希加两字节类型前缀定位数据块，与普通文件分块共用位图分配器和批量读写 RPC。淘汰缓存时只需删索引记录，再在本地文件上打洞腾出空间。V4.1 Flash 还把放在显存里的每 token KV 压到上一代的 1/4，放在固态硬盘上的压到 1/8。",
+    "第二项改动是加入纠删码 EC，省下将近一半的硬盘容量。旧版只有副本，存 100PB 要买 200PB 盘。新方案是 10+2，空间开销从 2 倍降到 1.2 倍，V4.1 Flash 因分块更小改用 4+2。新写入的数据先按副本存，写满后约 30 分钟没有被复写才转成 EC，局部复写退回副本模式以避免分布式事务。读取时多发一路请求，读 10 份发 11 路，最快的 10 路到齐即可。坏盘采用懒恢复：缓存丢了最多重算一次，只影响命中率，客户端读到残缺数据时再顺手补齐，因此避开了重建写风暴。副本模式用的是 CRAQ，每份副本都能服务读。",
+    "在这套设计下，300 台机器的缓存池日均读带宽 6.3 TB/s，峰值 10.8 TB/s，写带宽日均 530 GB/s，峰值 858 GB/s。单个请求拉齐全部缓存的中位延迟为 14.47 毫秒。",
+    "3FS 底层有两个设计支撑吞吐。一是不改内核也能跑满网卡：普通操作走常规通道，大批量读写通过共享内存直接交给 RDMA 网卡，发往同一台存储机的请求合并发出。论文称单客户端读速可到 23 GB/s，正好打满 200Gbps 网卡。纯用户态文件系统峰值只有约每秒 40 万次 IO，换算成 4KB 小块读约 1.6 GB/s。二是用平衡不完全区组设计（BIBD，视频中写作 BBD）排布副本链。论文以七节点三副本为例：每个节点在三条链里，任意两个节点恰好共处一条链，坏一台后流量均摊给其余六台。排班表提前算好，客户端本地就能算出分块位置，不必每次问元数据服务。论文记录的一次真实故障中，一块 25TB 的盘坏掉，换盘后边服务边同步，108 分钟修复，线上几乎没受影响。",
+    "除了推理缓存，3FS 还承载训练和数据处理。全公司的 3FS 约存 1EB 数据，其中 100PB 是 KV Cache，日均服务超过 100 万亿 token。240 个全闪节点的通用集群，两副本约 64PB，读带宽日均 0.96 TB/s、峰值 4.67 TB/s。单个检查点约 10TB，写带宽每 20 分钟冲到约 3 TB/s，约 6 秒写完。另有 500PB 机械硬盘存网页和备份，用三副本加 8+3 纠删码。基于 DuckDB 的 smallpond 在 50 个节点上排序 110.5TB 数据，用时 30 分 14 秒。",
+    "3FS 的取舍和边界很明确。论文说它要的是带宽、一致性和兼容性，单次 IO 延迟和元数据更新性能不在目标内。为避免网络拥塞，客户端先攒批再发，存储机发数据前要先向客户端申请授权，同时只放行 32 个在途请求，所以小请求会比较难受。元数据走 FoundationDB 的强一致事务：只读打开每秒 97 万次，建文件 6.9 万次，删文件 4.65 万次，建议把小文件打成大文件，删除时先进回收站。硬件门槛也高：单台存储机有 96 核 AMD EPYC 9A85、超过 1TB 内存、20 块 30.72TB 固态硬盘和两张 400Gbps 网卡。",
+    "这次开源的只是数据层，包括纠删码和 KV Cache 客户端，控制面仍与内部基建绑定，没有放出。缓存存储、前缀路由、预填充与解码的编排、副本均衡和淘汰策略都不在内。论文也有没讲透之处，如 BIBD 在更大集群上的适配，以及 4+2 下 112KB 单块拆成四份后每份只有 28KB 与论文所说分片大于 32KB 之间的算法。作者提醒，95% 以上命中率依靠精确前缀复用而非语义匹配，需要模型和分词器稳定以及足够多的长上下文流量，而且输入 token 计费降幅不等于整体推理成本同比下降。3FS 用 MIT 协议开源，SGLang 的 HiCache 和阿里的 Tair 已有接入验证。"
+   ],
+   "points_en": [
+    "The cache pool is large because each point of hit rate saves real money and real usage has long gaps. The paper calculates that when the hit price is 20% of the normal price, raising the hit rate from 95% to 99% cuts user input cost by about another 57%. Online samples show that more than half of requests have contexts above 9K tokens, over 10% exceed 150K tokens, and the top 1% of reuse gaps on the web app exceed 12 hours. The host notes that Claude keeps cache for 5 minutes by default and OpenAI for 30 minutes, and both charge more for longer retention. DeepSeek puts the cache in a separate SSD pool. Storage and compute are decoupled, so an inference machine failure does not lose the cache, and there is no fixed expiry; the least recently used entries are evicted. In one week of online data, V4 Flash averaged a 95.0% hit rate and V4 Pro 97.6%. The API keeps cache for at least 2.7 days and the web app for 7.7 days, at no extra charge.",
+    "The first vnext change is a dedicated KV Cache client that bypasses the file directory. Cache blocks are regular: one block per 128 tokens, about 440KB for V4 Flash and about 630KB for V4 Pro. For V4.1 Flash, one cache type moves to a Bloom-style disk layout (as the host describes it) and a block is 112KB. The system reuses the local index on each storage machine. A 128-bit prefix hash plus a two-byte type prefix locates a block, and cache blocks share the bitmap allocator and batched read/write RPCs with ordinary file chunks. To evict, it deletes the index record and punches a hole in the local file. V4.1 Flash also shrinks the per-token KV kept in GPU memory to 1/4 of the previous generation and the KV kept on SSD to 1/8.",
+    "The second change is erasure coding (EC), which saves nearly half of the disk capacity. The old version used replicas only, so 100PB of data needed 200PB of disks. The new 10+2 scheme cuts the overhead from 2x to 1.2x, and V4.1 Flash uses 4+2 because its blocks are smaller. New data is first stored as replicas and converted to EC after a chunk is full and has not been rewritten for about 30 minutes. Partial rewrites fall back to replicas to avoid distributed transactions. On reads, the client sends one extra request: 11 requests for 10 shards, and the first 10 to arrive are enough. Failed disks are handled lazily. A lost cache block costs at most one recomputation and only lowers the hit rate, so the client repairs damaged data when it reads it, and the system avoids a rebuild write storm. Replica mode uses CRAQ, where every replica can serve reads.",
+    "With this design, the cache pool of 300 machines reaches an average read bandwidth of 6.3 TB/s and a peak of 10.8 TB/s. Average write bandwidth is 530 GB/s with a peak of 858 GB/s. The median latency to fetch all the cache for one request is 14.47 ms.",
+    "Two lower-level designs support the throughput. The first fills the network card without changing the OS kernel. Ordinary operations use the normal path, while bulk reads and writes go through shared memory directly to the RDMA card, and requests to the same storage machine are merged. The paper says one client reads at up to 23 GB/s, which fills a 200Gbps card. A plain user-space file system peaks at about 400,000 IOs per second, or about 1.6 GB/s for 4KB reads. The second is the balanced incomplete block design (BIBD, written BBD in the video) for placing replica chains. In the paper's seven-node, three-replica example, each node sits in three chains and every pair of nodes shares exactly one chain, so when one node fails its load spreads over the other six. The table is computed in advance, so clients locate chunks locally without asking the metadata service. In one real failure recorded in the paper, a 25TB disk failed and the replacement was synced in 108 minutes while serving traffic, with little effect on online service.",
+    "3FS also carries training and data processing. Across the company it holds about 1 EB of data, of which 100PB is KV Cache, and it serves over 100 trillion tokens per day. A general all-flash cluster of 240 nodes holds about 64PB with two replicas, with average reads of 0.96 TB/s and peaks of 4.67 TB/s. One checkpoint is about 10TB, and write bandwidth jumps to about 3 TB/s every 20 minutes and finishes in about 6 seconds. A further 500PB of hard disks stores web data and backups, using three replicas plus 8+3 erasure coding. The DuckDB-based smallpond sorted 110.5TB on 50 nodes in 30 minutes 14 seconds.",
+    "The trade-offs and limits are clear. The paper says 3FS aims for bandwidth, consistency and compatibility, not single-I/O latency or metadata update speed. To avoid network congestion, clients batch requests, and a storage machine must get permission from the client before sending data, with only 32 requests in flight at a time, so small requests suffer. Metadata uses strongly consistent FoundationDB transactions: read-only opens run at 970,000 per second, file creates at 69,000 and deletes at 46,500. The advice is to pack small samples into large files and move deletions to a recycle bin. The hardware bar is high: each storage machine has a 96-core AMD EPYC 9A85, over 1TB of memory, 20 SSDs of 30.72TB each and two 400Gbps network cards.",
+    "Only the data layer is open-sourced, including erasure coding and the KV Cache client. The control plane is still tied to DeepSeek's internal infrastructure and is not released. Cache storage, prefix routing, prefill and decode orchestration, replica balancing and eviction policy are not included. The paper also leaves gaps, such as how BIBD adapts to larger clusters and how a 112KB block split into four 28KB shards fits the paper's statement that shards are larger than 32KB. The host cautions that a hit rate above 95% relies on exact prefix reuse, not semantic matching, and needs a stable model and tokenizer plus enough long-context traffic. A drop in input token pricing does not mean total inference cost falls by the same amount. 3FS is released under the MIT license, and SGLang's HiCache and Alibaba's Tair have verified integration benefits."
+   ],
+   "topics": [
+    "DeepSeek",
+    "Distributed Storage",
+    "KV Cache"
+   ]
+  },
+  {
+   "id": "yt-XoBZm7XkVPs",
+   "kind": "video",
+   "source": "程序员老王",
+   "source_url": "https://www.youtube.com/@programmer-wang",
+   "title": "小米MiMiMo是怎么让模型性能翻倍的？",
+   "url": "https://www.youtube.com/watch?v=XoBZm7XkVPs",
+   "published": "2026-12-24T09:00:07+00:00",
+   "basis": "transcript",
+   "brief_zh": "小米把一个7000亿参数的大模型中间22层整体循环跑两遍，并让每次循环使用独立的attention和router、只共享专家，只多了0.74%的参数，就让DeepSWE通过率从23%升到约45%，生成的token还少了约三分之一。",
+   "background_zh": "2026年12月，小米与上海交大发表论文，改造了一个7000亿参数的MoE大模型（小米未透露模型名称，视频推测可能是下一代MoE）。模型原本只有47层，遇到难题时计算深度可能不够，而从头加层训练、复制层或输出思维链都有各自的代价，所以他们尝试了循环语言模型这条路。",
+   "conclusion_zh": "作者认为，小米至少在7000亿模型上证明了循环这条路走得通，让模型按难度自适应决定循环次数是接下来最要紧的方向，至于是否有更多模型跟进，要看下一代新模型。",
+   "brief_en": "Xiaomi looped the middle 22 layers of a 700B-parameter model twice, gave each pass its own attention and router while sharing the experts, and added only 0.74% of parameters. DeepSWE pass rate rose from 23% to about 44%, and the model generated about one third fewer tokens.",
+   "background_en": "In December 2026 Xiaomi and Shanghai Jiao Tong University published a paper on a 700B-parameter MoE model. Xiaomi did not name the model, and the video guesses it may be a next-generation MoE. The model has 47 layers, which may be too shallow for hard problems. Adding layers from scratch, copying layers and chain of thought each have costs, so the team tried a looped language model.",
+   "conclusion_en": "The author says Xiaomi has shown that looping works on a 700B model. Adaptive loop counts based on difficulty are the most important next step. Whether more models follow depends on the next generation of models.",
+   "points_zh": [
+    "循环语言模型让中间层绕回去重复计算，不增加参数也不必把思考转成文字。视频对比了三种增加计算量的办法：复制中间层（47层变69层，多出约2711亿参数，显存和部署成本大涨）；思维链（要把思考转成人类可读的文字，这部分计算被浪费）；循环（模型仍是47层，参数和显存不变，但每个token的实际计算深度变成69层）。这个思路并非小米首创，谷歌DeepMind在2018年的Universal Transformer就提出过，后来多年少有人跟进，近期有马里兰大学等团队在小模型上做过实验，小米是第一次在大模型上做。",
+    "直接循环的效果取决于怎么循环。研究人员把中间22层（第2到第23层）循环两遍，之后用同一批工程数据做后训练，在DeepSWE（修bug测试）上比较：原版模型通过率23%；单层循环（每层自己连算两遍）降到22.7%；全局循环（第2到23层整体再跑一遍）升到37.2%；复制22层再后训练升到45.1%。研究人员推测，单层循环不行，是因为预训练中每层学的只是局部加工，同一层连续算两遍得不到新信息。",
+    "全局循环不如复制参数，问题出在MoE里共享的attention和router上。attention和router依赖上下文来挑选专家，而第一遍看到的是原始输入，第二遍看到的是走完22层的中间结果，两者数据分布不同，共用一套参数会在后训练时互相牵制，要么乱选专家、难以收敛，要么两遍选同样的专家。解决办法是每次循环配独立的attention和router，只共享专家。这22层里约98%的参数在专家中，所以整个模型只增加53亿参数（0.74%），通过率从37.2%升到约44%，接近复制方案的45.1%。",
+    "循环后输出的token反而更少。在DeepSWE上，原版平均要生成12.2万个token，加入循环后降到8.3万个，减少约三分之一。视频给出的解释是：原模型计算深度浅，思考不足就直接改代码，调试时出的问题多、轮数多；循环后每个token都在内部多推演一遍，代码质量更高，返工更少。每个token的计算量增加约一半，但token数量少了三分之一，总耗时基本不变。",
+    "循环有两个局限。一是简单任务（比如只回答“你好”）用不着深度思考，也省不了输出，循环只是浪费算力。二是小米只测了固定循环两遍，跑三遍、四遍是否更好还不清楚；像Universal Transformer设想的那样让模型按题目难度自己决定循环几次，目前还没有做到，也没有统一思路。"
+   ],
+   "points_en": [
+    "A looped language model sends the middle layers back through the same computation. It adds no parameters and does not turn thinking into text. The video compares three ways to add compute. Copying the middle layers (47 to 69 layers) adds about 271.1B parameters and raises memory and deployment cost. Chain of thought must convert reasoning into readable text, which wastes compute. Looping keeps 47 layers, so parameters and memory stay the same, but each token goes through an effective depth of 69 layers. The idea is not new: Google DeepMind proposed it in the 2018 Universal Transformer, and few followed for years. Teams such as the University of Maryland have tried it recently on small models. Xiaomi is the first to try it on a large model.",
+    "How the loop is built decides the result. The researchers looped the middle 22 layers (layers 2 to 23) twice, then did post-training on the same engineering data. On DeepSWE, a bug-fixing benchmark, the original model scored 23%. Per-layer looping, where each layer runs twice in a row, fell to 22.7%. Global looping, where layers 2 to 23 run again as a block, reached 37.2%. Copying the 22 layers and post-training reached 45.1%. The researchers suspect per-layer looping fails because each layer learned only local processing in pre-training. Running the same layer twice gives it no new information.",
+    "Global looping trailed copying because of the shared attention and router in the MoE. These parts depend on context to choose experts. On the first pass they see the raw input. On the second pass they see the output of 22 layers. The two data distributions differ, so shared parameters interfere during post-training. The model either picks experts at random and fails to converge, or picks the same experts on both passes. The fix is to give each loop its own attention and router and share only the experts. About 98% of the parameters in these 22 layers are in the experts. The model gains only 5.3B parameters (0.74%), and the pass rate rises from 37.2% to about 44%, close to the 45.1% of copying.",
+    "Looping also reduced the number of generated tokens. On DeepSWE the original model averaged 122,000 tokens, and the looped model averaged 83,000, about one third fewer. The video's explanation is that the shallow original model often edited code without enough thought. That led to more bugs, more debugging and more rounds. With looping, each token gets another internal pass, so the code is better and needs less rework. Compute per token rises by about half, but there are one third fewer tokens, so total time stays about the same.",
+    "Looping has two limits. First, simple tasks such as answering a greeting need no deep thought and cannot save output tokens, so looping wastes compute there. Second, Xiaomi tested only a fixed two loops. It is unknown whether three or four loops would help. Letting the model choose the number of loops by difficulty, as the Universal Transformer intended, has not been achieved, and there is no common approach yet."
+   ],
+   "topics": [
+    "Looped Language Models",
+    "Mixture of Experts",
+    "Test-Time Compute"
+   ]
+  },
+  {
+   "id": "yt-uojMAagJpcY",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "【分享】Opus 5.6 Max跑了 6个小时 纯代码生成的一分钟鹈鹕测试 | 频道观众Alex投稿",
+   "url": "https://www.youtube.com/watch?v=uojMAagJpcY",
+   "published": "2026-12-24T04:00:33+00:00",
+   "basis": "no_transcript"
+  }
+ ],
+ "generated_at": "2026-12-24T19:59:09.986259+00:00"
+}

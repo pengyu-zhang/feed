@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-23T19:42:30.677149+00:00",
+ "last_run": "2026-12-24T19:40:13.625729+00:00",
  "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
@@ -197,16 +197,21 @@
   "fCCUx5uxbGY": "2026-12-23",
   "Y7HnVRfdYMM": "2026-12-23",
   "ir0gf7lutg4": "2026-12-23",
-  "aPqG5OIbiJo": "2026-12-23"
+  "aPqG5OIbiJo": "2026-12-23",
+  "6c7IqxNwigo": "2026-12-24",
+  "z96B6WoEELo": "2026-12-24",
+  "uojMAagJpcY": "2026-12-24",
+  "vndWIXZtD1A": "2026-12-24",
+  "XoBZm7XkVPs": "2026-12-24",
+  "gNyceR67wOg": "2026-12-24"
  },
  "taken": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "channels": {
-   "Yannic Kilcher": 1,
    "Best Partners TV": 2,
-   "TLDR News EU": 1,
-   "氪學家": 1,
-   "Fireship": 1
+   "Theo - t3.gg": 1,
+   "程序员老王": 1,
+   "Machine Learning Street Talk": 1
   }
  }
 }
