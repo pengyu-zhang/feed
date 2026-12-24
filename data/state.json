@@ -496,7 +496,15 @@
   "https://simonwillison.net/2026/Dec/22/datasette-export-database/": "2026-12-23",
   "https://simonwillison.net/2026/Dec/22/llm-anthropic/": "2026-12-23",
   "https://simonwillison.net/2026/Dec/22/asgi-gzip/": "2026-12-23",
-  "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have": "2026-12-23"
+  "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have": "2026-12-23",
+  "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/": "2026-12-24",
+  "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/": "2026-12-24",
+  "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-web-server": "2026-12-24",
+  "https://simonwillison.net/2026/Dec/23/datasette-edit/": "2026-12-24",
+  "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT": "2026-12-24",
+  "https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/": "2026-12-24",
+  "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/": "2026-12-24",
+  "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/": "2026-12-24"
  },
  "seen_undated": [
   "http://www.paulgraham.com/13sentences.html",
@@ -855,5 +863,5 @@
   "xania.org",
   "xeiaso.net"
  ],
- "last_run": "2026-12-23T19:39:14.892633+00:00"
+ "last_run": "2026-12-24T19:35:20.688237+00:00"
 }

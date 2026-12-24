@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "c820671ce05e",
+   "kind": "blog",
+   "source": "jeffgeerling.com",
+   "source_url": "https://jeffgeerling.com",
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "published": "2026-12-24T15:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Jeff Geerling 让 macOS 27 在没有 Apple Silicon 的 Arm 机器（Ampere Altra 128 核的 Thelio Astra 和树莓派 5）上原生启动，还自己写了 AMD 显卡的 Metal 驱动 Windfall。他认为这是 Arm 版 Hackintosh 的回归。",
+   "background_zh": "Geerling 一直想要一台带插槽 CPU、大量 PCIe 通道的 Arm 版 Mac Pro。他与 Pectin、Project Malum 两个项目的维护者合作，在 Arm 非苹果硬件上跑 XNU 内核，并为独立 AMD 显卡补上 Metal 驱动。",
+   "conclusion_zh": "Geerling 说做这件事主要是出于兴趣，喜欢让硬件用在设计之外的场景，并榨出性能。他认为实际用途有两个：一是硬件隔离的 macOS CI（一台 175 美元的 8GB Pi 5 与二手 M1 Mac mini 相比还行，速度慢但不总是最重要），二是在 Mac 上试验 126 个 Arm 核和 128 条 PCIe 通道。他承认在这些机器上跑 Linux 更容易也可能更高效，但 macOS 的界面比他用过的任何 Linux 发行版都精致。他不认为会有很多人搭这样的 Hackintosh，但仍然为 Arm 版 Hackintosh 的回归感到高兴。",
+   "brief_en": "Jeff Geerling got macOS 27 to boot natively on non-Apple Arm machines, a 128-core Ampere Altra Thelio Astra and a Raspberry Pi 5. He also wrote a Metal driver for AMD GPUs called Windfall, and he sees this as the return of the Hackintosh on Arm.",
+   "background_en": "Geerling has long wanted an Arm Mac Pro with a socketed CPU and many PCIe lanes. He worked with the maintainers of Pectin and Project Malum to run the XNU kernel on non-Apple Arm hardware, and he added Metal drivers for discrete AMD GPUs.",
+   "conclusion_en": "Geerling says he did this mainly because he enjoys making hardware work in ways it was not meant to and squeezing out performance. He names two practical uses: hardware-isolated macOS CI, where a $175 8GB Pi 5 compares well with a used M1 Mac mini because speed is not always the main concern, and experiments with 126 Arm cores and 128 PCIe lanes on a Mac. He says Linux is easier and probably more efficient on these machines, but macOS has more UI polish than any Linux distribution he has used. He does not expect many people to build a Hackintosh like his, but he is happy to see the Hackintosh return on Arm.",
+   "points_zh": [
+    "这套系统能用，但不如苹果自家硬件流畅。界面大体顺滑，不过 Pi 5 和 Thelio Astra 的 Arm 核心较弱，多数应用启动很慢。Safari 的 Metal 加速有 bug，部分界面仍走 CPU，天气 app 尤其卡。他用了一周修了几百个渲染问题（窗口残影、角落变黑、玻璃效果变透明），做法是把报错和日志丢给 Claude。现在几乎所有应用都能正常运行，他也在 Xcode 里成功编译了自己的 BetterSystemSettings。限制也不少：苹果不支持，必须关闭 SIP，Apple TV、信息、Apple Music 暂时用不了。",
+    "128 核要靠改 XNU 内核才能用满。苹果多年来硬编码了 64 核上限，他改内核后用上 126 核，HPL 测试 FP64 达到 1.6 Tflops，与同一台机器在 Linux 下 128 核的成绩相当。他之前测过一台 M3 Ultra，是 1.3 Tflops，但没有测 M5 Ultra。单核不算强，只比 Pi 5 的 A76 核稍快，但高度并行的负载下，64 到 126 个 Neoverse N1 核超过低端 Apple Silicon，与 32 到 36 个最快的苹果核相当。",
+    "他用 AI 辅助写了名为 Windfall 的 Arm 原生 AMD Metal 驱动，目前支持 Polaris、RDNA2 和 RDNA3（RDNA3 是测试前一晚才加上的，苹果自己从未支持过），可配合 Pectin 或 Project Malum 使用。结果：Pi 上的 AMD RX 580 在 Llama 3.2 3B 这类小模型的 token 生成上超过基础款 M4 Mac mini；Thelio Astra 上的 RX 6700 XT 在 Metal 计算上超过 M4 Pro。Geekbench 帮他找出驱动 bug，修了几个就让分数提升一个数量级。M3 Ultra 在 prompt 处理上大幅领先这些显卡，文本生成只小幅领先。llama.cpp 几乎不用改就能跑，界面渲染 bug 比计算加速花的时间多得多。",
+    "PCIe 带宽决定了同一块显卡在不同机器上的表现。Thelio Astra 的 PCIe Gen 4 x16 插槽各达 252 Gbps，而 Thunderbolt 5 的 PCIe 隧道最多 64 Gbps（Gen 4 x4）。Pi 只有一条 Gen 3 x1，在需要跨总线拷贝的测试中表现更差。用 llama-bench 跑包括刚发布的 Qwen4 35B A3B MoE 在内的模型，当模型放不进显存时，Pi 上受限的 PCIe 总线会严重拖慢某些层的分配方式。他计划测试带宽更高的 RDNA4 显卡。",
+    "为了远程调试，他搭了一套几乎能从任何故障中恢复的环境：Pi 5 加 M.2 转 Oculink、GLiNet Comet KVM、JetKVM、GLiNet Fingerbot 按 eGPU 底座电源键、Zigbee 智能插座监控并控制电源、Pi Debug Probe 做 UART 调试。JetKVM 自带 MCP server，可以让 AI 工具查看和控制被测系统。Thelio Astra 自带 BMC，更容易。唯一不能远程控制的是启动盘，如果 USB SSD 上的 macOS 出问题就要手动换盘，他刚收到一个可能的解决方案。"
+   ],
+   "points_en": [
+    "The system works, but it is not as smooth as Apple hardware. Most of the UI is smooth, yet the Arm cores in the Pi 5 and Thelio Astra are weak, so most apps launch slowly. Bugs in Safari's Metal acceleration push some UI work to the CPU, and the Weather app is especially slow. He spent a week fixing a few hundred rendering problems, such as ghosting windows, black corners and translucent Glass effects, by giving errors and logs to Claude. Almost every app now works, and he built his BetterSystemSettings app in Xcode. The limits are real: Apple does not support it, SIP must be off, and Apple TV, Messages and Apple Music do not run yet.",
+    "Using all 128 cores required a change to the XNU kernel. Apple has hardcoded a limit of 64 cores for years. After his kernel change, 126 cores reached 1.6 Tflops in FP64 on his HPL benchmark, the same as all 128 cores under Linux. A single M3 Ultra he tested last year reached 1.3 Tflops, and he has not tested an M5 Ultra. Single cores are only slightly faster than the Pi 5's A76 cores. In highly parallel work, 64 to 126 Neoverse N1 cores beat the lower-end Apple Silicon chips and match 32 to 36 of the fastest Apple cores.",
+    "Windfall is an Arm-native Metal driver for AMD GPUs that he wrote with AI help. It supports Polaris, RDNA2 and RDNA3, and RDNA3 was added the evening before the post. Apple never supported RDNA3 itself. It works with Pectin or Project Malum. An AMD RX 580 on the Pi beats the base M4 Mac mini in token generation on small models such as Llama 3.2 3B. An RX 6700 XT in the Thelio Astra beats an M4 Pro in Metal compute. The M3 Ultra is far ahead in prompt processing and slightly ahead in text generation. Geekbench exposed driver bugs, and fixing a few raised the score by an order of magnitude. llama.cpp needed few changes, and the UI rendering bugs took much more time than the compute work.",
+    "PCIe bandwidth explains why the same GPU performs differently on each machine. The Thelio Astra's Gen 4 x16 slots each reach 252 Gbps, while Thunderbolt 5 PCIe tunneling tops out at 64 Gbps. The Pi has a single Gen 3 x1 lane and does worse in tests that copy data across the bus. In llama-bench runs, including the new Qwen4 35B A3B MoE model, the Pi's limited bus hurts some LLM layouts when the model does not fit in VRAM. He plans to test RDNA4 GPUs, which have more bandwidth.",
+    "He built a remote setup that can recover from almost any failure. It uses a Pi 5 with an M.2 to Oculink redriver, a GLiNet Comet KVM, a JetKVM, a GLiNet Fingerbot to press the eGPU dock's power button, Zigbee smart outlets and a Pi Debug Probe for UART. The JetKVM has a built-in MCP server, so AI tools can view and control the attached system. The Thelio Astra has a BMC, which makes it easier. The one gap is the boot media: if the USB SSD running macOS fails, he must swap it by hand. He has a possible fix on the way."
+   ],
+   "topics": [
+    "Hackintosh",
+    "Arm",
+    "GPU drivers"
+   ]
+  },
+  {
+   "id": "597136a6f81a",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "published": "2026-12-24T12:34:39+00:00",
+   "basis": "full",
+   "brief_zh": "作者测试了一款约 3.5 到 6.35 英镑的四合一 Zigbee 传感器（_TZE284_gnpflcoq TS0601），认为它的毫米波存在检测很出色，温度勉强可用，照度够用，湿度不能用，给了 2.5 星（满分 5 星）。",
+   "background_zh": "这款传感器集成了毫米波存在检测、照度、温度和湿度，价格很低。作者想知道它实际好不好用，于是接入 Home Assistant 的 ZHA 测试，并与自己的 Awair 传感器对比读数。",
+   "conclusion_zh": "作者的结论是：作为存在传感器它很出色，温度调整偏移后尚可，照度够用，湿度很差。如果需要穿墙检测运动（PIR 做不到），毫米波是便宜有效的办法。这款传感器在 AliExpress 上常见，价格 3.5 到 7.5 英镑。",
+   "brief_en": "The author tested a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) that costs about £3.50 to £6.35. He found its mmWave presence detection excellent, its temperature passable, its light sensing adequate and its humidity useless, and he gave it 2.5 stars out of 5.",
+   "background_en": "The sensor combines mmWave presence, illuminance, temperature and humidity at a very low price. The author wanted to know how well it works, so he used it with Home Assistant's ZHA and compared its readings with his Awair sensor.",
+   "conclusion_en": "The author concludes that the sensor is excellent as a presence detector, acceptable for temperature if an offset can be set, good enough for light and poor for humidity. He says mmWave is a cheap and effective way to sense motion through walls, which PIR sensors cannot do. The sensor often appears on AliExpress for £3.50 to £7.50.",
+   "points_zh": [
+    "毫米波存在检测是最大的优点。设备在 ZHA 里默认不能用，需要加一个自定义 quirk。所谓“存在”其实更像运动检测：站着不动一段时间后会判定房间无人，但手指稍微动一下就立刻触发。灵敏度调到中档后，放在离关着的木门约 1 米处，仍能检测到门外走过的人，这是普通 PIR 做不到的。平放在桌上时它甚至能感应到楼上房间的动静，所以摆放位置和朝向要仔细考虑。“保持时间”（判定无人前的等待时间）也可以调。",
+    "温湿度读数不可靠。与 Awair 并排放了一天：Awair 显示 20.1℃ 和湿度 42.27%，这款传感器显示 19.2℃ 和 55%。温度的走势跟得不错，但一直偏低；湿度偏差很大，作者称之为“a bit of a disaster”。设备底部只有一个很小的开口，作者也不清楚它怎么取样。他的评价是大致够用，但不能依赖。",
+    "照度和电池表现一般。照度传感器够用：用手遮住读数会下降，台灯亮度变化时读数也随之变化，不过外壳看不到透明窗或开口。电池方面，作者装了两节电池，原本预期至少撑一年，但电量读数几天内降到 90%，随后在 80 到 90 之间波动，又过几天在 70 到 80 之间波动。他怀疑是固件问题，也可能是自己打字被当成持续运动而不断触发，会之后再汇报实际续航。",
+    "quirk 的功能不完整。盒子和背面贴纸写的型号是 LQ-Y09，看起来像一款通用遥控器。温湿度偏移本应可以手动调整，但这个 quirk 没有暴露出来；也无法设置温湿度的上报频率，尽管设备理论上支持。"
+   ],
+   "points_en": [
+    "The mmWave detection is the main strength. The device did not work in ZHA by default and needed a custom quirk. The \"presence\" reading behaves more like motion detection: if he stood very still, it eventually reported the room as clear, but a small finger movement triggered it at once. At medium sensitivity it detected people walking past a closed wooden door from about 1 metre away, which a standard PIR sensor cannot do. When it lay flat on a table, it even sensed movement in the room above. Placement and direction therefore need care. The \"Hold Time\", which is how long it waits before reporting the area as clear, is adjustable.",
+    "The temperature and humidity readings are not reliable. He left it next to his Awair sensor for a day. The Awair showed 20.1℃ and 42.27% humidity, while this sensor showed 19.2℃ and 55%. The temperature tracked well but stayed consistently low. The humidity was, in his words, a bit of a disaster. The case has only a tiny opening at the bottom, and he is not sure how it takes its readings. He rates it as good enough for broad strokes, but not something to rely on.",
+    "Light sensing and battery life were mixed. The illuminance sensor was adequate: the reading dropped when he covered it with his hand and followed his lamp's brightness, although he could see no window or opening in the casing. He expected the two batteries to last at least a year. The reported level fell to 90% after a few days, then moved between 80 and 90, and a few days later between 70 and 80. He suspects poor firmware, or that his typing counts as constant movement. He plans to report back on the real battery life.",
+    "The quirk is incomplete. The box and the sticker on the back give the model as LQ-Y09, which appears to be a universal remote control. Temperature and humidity offsets should be adjustable, but the quirk does not expose them. There is also no way to set how often temperature and humidity are reported, although the device is supposed to support it."
+   ],
+   "topics": [
+    "Zigbee",
+    "Home Assistant",
+    "mmWave"
+   ]
+  },
+  {
+   "id": "a876c07716da",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "The first web server",
+   "url": "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-web-server",
+   "published": "2026-12-24T12:00:14+00:00",
+   "basis": "full",
+   "brief_zh": "第一台 web 服务器大约在 1990 年 12 月下旬由 Tim Berners-Lee 在 CERN 的 NeXT 工作站上投入可用，网站地址是 info.cern.ch。",
+   "background_zh": "作者 David Farquhar 在这篇文章里回顾 1990 年底万维网诞生的时刻。当时 Berners-Lee 是在瑞士工作的英国计算机科学家，几个月内发明了 HTML、浏览器和 web 服务器，目的是让信息共享更容易。",
+   "conclusion_zh": "文章没有给出明确的论断，结尾是 web 从 CERN 的内部项目一路发展到今天的网络世界。作者提到当时没人意识到这个时刻的重要，直到几年后才有人察觉。",
+   "brief_en": "Tim Berners-Lee's first web server became usable in late December 1990 on a NeXT workstation at CERN, at the address info.cern.ch.",
+   "background_en": "Author David Farquhar looks back at the end of 1990, when the World Wide Web began. Berners-Lee was a British computer scientist working in Switzerland, and over a few months he invented HTML, the web browser and the web server to make sharing information easier.",
+   "conclusion_en": "The post does not state an explicit conclusion. It ends with the web growing from an internal CERN project into the online world of today. The author notes that nobody involved realized how pivotal that moment was until a few years later.",
+   "points_zh": [
+    "第一台 web 服务器在 1990 年 12 月下旬可用，具体日期说法不一。有的说法是 12 月 20 日，作者找到的至少一种说法是 12 月 25 日。早期工作都在 NeXT 工作站上完成，Berners-Lee 的工作站地址是 info.cern.ch。CERN 是欧洲核子研究组织，作者称这可能是史上最有影响的“影子 IT 项目”。",
+    "最早的网页没有留下截图，作者只找到 1992 年样子的近似版本。第一个网页是关于万维网本身的技术资料，包括 HTML、web 服务器和浏览器如何工作。archive.org 上能找到的最早副本来自 2000 年，上面写着该网页和托管它的计算机已经不存在了。2006 年 8 月，CERN 专门做了一个页面来纪念第一个网页和第一台服务器。",
+    "Berners-Lee 的初衷是让信息更易获取。当时有价值的数据以各种格式分散在组织内的不同计算机里，他希望把这些数据解放出来，让它们能相互链接，并且在任何机器上都能读取。",
+    "万维网花了几年才真正普及。到 1993 年 1 月，跨平台浏览器 NCSA Mosaic 已经出现，之后催生了 Netscape。借助能在当时各主流平台上运行的浏览器，web 在大学校园里很快流行起来。商业化的尝试带来了互联网泡沫，并最终演变成今天的在线世界。"
+   ],
+   "points_en": [
+    "The first web server became usable in late December 1990, and sources disagree on the exact date. Some say December 20, and at least one source the author found says December 25. The early work ran on NeXT workstations, and Berners-Lee's machine lived at info.cern.ch. CERN is the European Organization for Nuclear Research. The author calls the project possibly the most momentous shadow IT project in history.",
+    "No screenshots of the earliest page exist. The author found only an approximation of how it looked in 1992. The first page held technical information about the web, including how HTML, web servers and browsers worked. The earliest copy he found on archive.org dates from 2000 and says the page and its host computer no longer exist. In August 2006, CERN published a page to memorialize the first page and server.",
+    "Berners-Lee wanted to make information more accessible. Valuable data sat in different formats on computers across the organization. His goal was to unlock that data so it could be linked together and read from any machine.",
+    "The Web took a few years to become worldwide. By January 1993, the cross-platform browser NCSA Mosaic was available, and it led to Netscape. The web spread quickly on college campuses because browsers ran on all the major platforms of the time. Efforts to commercialize it led to the dotcom boom and eventually to today's online world."
+   ],
+   "topics": [
+    "Web history",
+    "CERN",
+    "Tim Berners-Lee"
+   ]
+  },
+  {
+   "id": "61a9eafa0d27",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "published": "2026-12-23T23:55:15+00:00",
+   "basis": "short",
+   "brief_zh": "Datasette Edit（edit.datasette.io）是 Datasette 的一种新用法，用来创建、修改和清理 SQLite 数据库文件，编辑工具完全在浏览器里运行。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Datasette Edit, at edit.datasette.io, is a new way to use Datasette for creating, modifying and cleaning SQLite database files, with editing tools that run entirely in the browser.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Datasette Edit 由 Datasette Lite（用 WebAssembly 和 Pyodide 在浏览器里运行的 Datasette）演变而来，新目标是用完全在浏览器里运行的编辑工具来私密地处理文件。它还可以选择使用 Datasette Agent 后端，借助你现有的 OpenRouter 账号提供 AI 辅助的探索和清理操作。"
+   ],
+   "points_en": [
+    "Datasette Edit evolved from Datasette Lite, which runs Datasette in the browser using WebAssembly and Pyodide. Its new goal is private file manipulation with tools that run entirely in the browser. It can optionally offer AI-powered exploration and cleaning operations through a Datasette Agent backend that uses the reader's existing OpenRouter account."
+   ],
+   "topics": [
+    "Datasette",
+    "SQLite",
+    "WebAssembly"
+   ]
+  },
+  {
+   "id": "d47f67857e45",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Clint Eastwood Dies at 96",
+   "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
+   "published": "2026-12-23T22:19:49+00:00",
+   "basis": "full",
+   "brief_zh": "Clint Eastwood 去世，享年96岁。Gruber 转引《华尔街日报》的讣告，强调他的作品进入了流行文化，而且晚年创作力不减。",
+   "background_zh": "Daring Fireball 的 John Gruber 转载了 Chris Kornelis 在《华尔街日报》上写的 Eastwood 讣告，并加了几句个人看法。",
+   "conclusion_zh": "Gruber 没有另外下结论。他把 Eastwood 的长寿和晚年的高质量作品与 Michael Caine 和 Warren Buffett 相提并论，并认为《Unforgiven》是他最好的作品。",
+   "brief_en": "Clint Eastwood has died at 96. John Gruber quotes a Wall Street Journal obituary that stresses how his films entered popular culture and how productive he stayed in old age.",
+   "background_en": "John Gruber of Daring Fireball quotes Chris Kornelis's obituary of Eastwood in The Wall Street Journal and adds a few personal remarks.",
+   "conclusion_en": "Gruber gives no separate conclusion. He places Eastwood's long life and strong late work alongside Michael Caine and Warren Buffett, and he names Unforgiven as Eastwood's best film.",
+   "points_zh": [
+    "Eastwood 的电影成了文化用语。从《荒野大镖客》里披着斗篷的“无名客”，到“Dirty Harry”里手持 Magnum 的形象都是如此。讣告说，“The Good, the Bad and the Ugly”这个说法几乎天天有人用来分析各种局面。Reagan 在1985年的一次演讲中借用 Dirty Harry 的台词“Go ahead, make my day”，警告自己会否决加税。",
+    "Eastwood 到老不衰。他的11次奥斯卡提名都是在60岁以后获得的。他在70多岁和80多岁时平均几乎每年拍一部电影，90多岁仍在工作。1995年领取 Irving G. Thalberg Memorial Award 时，他说拍电影靠的是一点专业和很多运气。",
+    "Gruber 个人最爱的是 Sergio Leone 的《The Good, the Bad, and the Ugly》，看过无数遍，还让儿子很小就看了“无名客”三部曲。他认为 Eastwood 最好的电影几乎可以肯定是《Unforgiven》。这部片由 Eastwood 主演并导演，献给了 Leone。它更直观，也更沉重，因为讲的是残酷的真相，所以才伟大。它解构了西部神话，但并不轻视或对抗这些神话。"
+   ],
+   "points_en": [
+    "Eastwood's films became part of everyday language. The examples run from the poncho-wearing Man With No Name in A Fistful of Dollars to the Magnum-wielding Dirty Harry. The obituary says that hardly a day passes without someone describing a situation as \"The Good, the Bad and the Ugly\". In a 1985 speech, Ronald Reagan used Dirty Harry's line \"Go ahead, make my day\" to warn that he would veto tax increases.",
+    "Eastwood kept working well into old age. All 11 of his Oscar nominations came after he turned 60. He made nearly a film a year in his 70s and 80s and was still working in his 90s. When he received the Irving G. Thalberg Memorial Award in 1995, he said that making films takes a little expertise and a lot of luck.",
+    "Gruber's own favorite is Sergio Leone's The Good, the Bad, and the Ugly. He has watched it more times than he can count and showed his son the Man With No Name trilogy at a young age. He thinks the best Eastwood film is almost certainly Unforgiven, which Eastwood starred in, directed and dedicated to Leone. Gruber calls it more visceral and emotionally hard to watch. He says it is great because it is about hard truths, and that it deconstructs Western mythology without dismissing it or opposing it."
+   ],
+   "topics": [
+    "Obituary",
+    "Film"
+   ]
+  },
+  {
+   "id": "4c0cc72722f2",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆",
+   "url": "https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/",
+   "published": "2026-12-23T12:34:18+00:00",
+   "basis": "full",
+   "brief_zh": "作者花约3英镑买了一个 Zigbee 积水传感器，放进花园的公共污水管检修口，用来在污水溢出前报警。设备便宜，但有不少局限，能否真正起作用还要等下次水位上涨才知道。",
+   "background_zh": "作者家的公共污水管偶尔堵塞，马桶会倒灌，这次打开花园里的检修口，看到的情形很糟。Thames Water 派人清理后说还可能再堵，所以作者想在污水真正溢到花园之前得到提醒。",
+   "conclusion_zh": "作者承认这只是个便宜货，不会完美，真正效果要等下次污水水位上涨才能验证。他也说，自己顺便买了个小玩意，算是一次购物消遣。",
+   "brief_en": "The author bought a Zigbee water sensor for about £3 and placed it in the shared sewage pipe's access hatch in the garden to get an alert before sewage overflows. It is cheap and has several limits, and it will only be tested for real the next time the sewage level rises.",
+   "background_en": "The shared sewage pipe at the author's home gets blocked from time to time, and this time the toilet backed up. Thames Water cleared it but said it would likely happen again, so the author wanted a warning before sewage overflows into the garden.",
+   "conclusion_en": "The author accepts that this is a cheap sensor that will not be perfect, and the real test will come when the sewage level next rises. The author also says the purchase was a bit of retail therapy.",
+   "points_zh": [
+    "这个传感器型号是 Z3-SJ，在 AliExpress 上约3英镑，带一根1米长的线，线端是双金属探针，用两节 AAA 电池供电。作者说每天检测10次的话可以用一年。HomeAssistant 立刻识别了它，不过把它认成了 SNZB-05P。作者先把探针放进一杯清水测试，写了自动化，告警很快就发了出来。",
+    "安装时有几处要注意。设备是为室内设计的，没有 IP 防护等级，只有薄塑料外壳，所以作者用塑料袋包好，放在塑料桶下面。从地面到污水管底的落差超过1米，作者把线垂下去试过。探针如果放得太低，每次有液体流过都会报警。检修盖很重，本应密封以防异味，但设施老旧破损，作者找到一条够宽的裂缝让线穿过，没有损伤线。",
+    "这个设备有几个已知的不足。它只在状态变化时发送信号，所以掉线时不会立刻告警，需要用 ZHA 设置设备失联提醒，作者看起来它每小时做一次网络检查。花园离房子较远，不过作者家的 Zigbee 网状网络覆盖较好，装好后手动测试了几次。发射端不防水，作者也不知道便宜电池在英国冬天表现如何。它自称 Zbeacon SNZB-05P，但看起来不是正品，Zbeacon 官网上没有，只在其批发平台上有一个约2英镑的变体。包装上写的制造商是 Shenzhen New Green Energy Technologies，网上几乎查不到信息，作者不知道它会不会有固件更新。",
+    "作者认为水务公司本来可以用工业级水位探测器或流量计，通过 LoRaWAN 来做这件事。他不完全确信国有化的成本值得，但认为多数水务公司没有做好维护和改善管网的基本职责，并建议有强烈看法的读者写信给议员。"
+   ],
+   "points_en": [
+    "The sensor is a Z3-SJ, sold for about £3 on AliExpress. It has a 1 metre cable ending in two prongs and runs on two AAA batteries. The author says the batteries should last a year at 10 detections per day. HomeAssistant detected it at once, although it identified the device as an SNZB-05P. The author dipped the prongs in a glass of clean water, wrote an automation and received the custom alert quickly.",
+    "The installation needed some care. The device is made for indoor use, has no IP rating and only a thin plastic case, so the author wrapped it in a plastic bag and put it under a plastic bucket. The drop from ground level to the bottom of the sewer is more than a metre, and the author dangled the cable down to check. If the prongs sit too low, they will send an alert every time liquid passes through. The access panel is heavy and should seal the hole to keep out odours, but the old, crumbly structure had a crack wide enough for the wire to pass through without damage.",
+    "The device has several known weaknesses. It transmits only when its status changes, so it will not alert at once if it drops off the network. The author says ZHA must be set up to report a missing device, and the sensor seems to run a network check once per hour. The garden is away from the house, but the author's Zigbee mesh is fairly comprehensive, and the author tested the sensor manually a couple of times after fitting it. The transmitter is not waterproof, and the author does not know how the cheap batteries will cope with a British winter. It claims to be a Zbeacon SNZB-05P but does not look official and is not on the Zbeacon website, although a variant of about £2 is on their wholesale platform. The packaging names Shenzhen New Green Energy Technologies as the maker, there is almost no information about it online, and the author does not know whether it will get firmware updates.",
+    "The author says the water company could set up industrial-strength water level detectors or flow-rate meters that broadcast over LoRaWAN. The author is not fully convinced that nationalisation would be worth the cost, but says most water companies are clearly failing at their basic duty to maintain and improve the network. The author suggests that readers with strong feelings write to their MP."
+   ],
+   "topics": [
+    "Zigbee",
+    "Home Assistant",
+    "DIY"
+   ]
+  },
+  {
+   "id": "839d83cacdfc",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
+   "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/",
+   "published": "2026-12-22T12:34:30+00:00",
+   "basis": "short",
+   "brief_zh": "HOBEIAN ZG-106Z 是一款约3英镑的 Zigbee 照度传感器，功能单一但做得好，唯一的毛病是电池电量读数不稳定，作者给了4星（满分5星）。",
+   "background_zh": "作者在 AliExpress 上买了这个传感器，同一款在那里有很多不同的名字。这是他对廉价 Zigbee 设备系列评测的一篇，前一篇评测的是人体存在传感器。",
+   "conclusion_zh": "作者认为这是一款物美价廉的单一功能传感器，只有电池读数这一个缺点，给4星。",
+   "brief_en": "The HOBEIAN ZG-106Z is a Zigbee light sensor that costs about £3. It does one thing well, and its only flaw is an unstable battery reading. The author gives it 4 stars out of 5.",
+   "background_en": "The author bought the sensor on AliExpress, where the same model is sold under many names. This is one of a series of reviews of cheap Zigbee devices, and the previous one covered a presence sensor.",
+   "conclusion_en": "The author sees it as a cheap sensor that does its single job well. The unreliable battery reading is the only fault, and the rating is 4 stars.",
+   "points_zh": [
+    "它只做一件事，就是报告它感知到的光照强度，并定期把数值上报给 Home Assistant。使用时拧开底部，装入随附的 CR2450 纽扣电池，再用随附的小回形针工具插进小孔，就可以和 Zigbee 网络配对。作者用 HA 写了个自动化：照度低于5 lx 并且检测到有人时，把灯打开到50%。",
+    "唯一让作者不满的是电池读数。刚拿到时显示90%，过去几周起伏很大。作者不知道是固件有问题还是电池本身不好。",
+    "这款设备在 AliExpress 上有很多不同名字，作者猜它们里面都是同一颗芯片。附带一小片双面胶，但设备很轻，作者认为用 BluTak 就够了。"
+   ],
+   "points_en": [
+    "The sensor does one thing, which is to report the amount of light it sees, and it does so regularly to Home Assistant. The user twists off the bottom, inserts the included CR2450 coin cell and pushes the included paper-clip tool into the small hole to pair it with the Zigbee network. The author wrote a quick HA automation that turns the lights on at 50% when the sensor reads below 5 lx and presence is detected.",
+    "The only annoyance is the battery reading. It showed 90% when the author received the device, and it has fluctuated a lot over the last few weeks. The author does not know whether the cause is dodgy firmware or a duff battery.",
+    "The device is sold under a variety of names, and the author suspects they all have the same chip inside. It comes with a small piece of double-sided tape, but it weighs so little that a piece of BluTak will do."
+   ],
+   "topics": [
+    "Zigbee",
+    "Home Assistant",
+    "Hardware Review"
+   ]
+  },
+  {
+   "id": "1d3e4b78e04a",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Gadget Review: Cheap ZigBee Presence Detector ★★★★☆",
+   "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/",
+   "published": "2026-12-21T12:34:42+00:00",
+   "basis": "short",
+   "brief_zh": "AOYAN AY-204Z 是一款很便宜的 Zigbee 红外人体存在传感器，用起来省心，作者给了4星（满分5星）。",
+   "background_zh": "作者在 AliExpress 上以1.85英镑的特价买了这个传感器，它平时售价约4英镑，在那里也有上百种不同的名字。作者关心的只是有没有人进屋，以及电池要不要换。",
+   "conclusion_zh": "作者认为这个设备没有更多可说的，就是一件让人省心的普通设备，评分4星。",
+   "brief_en": "The AOYAN AY-204Z is a very cheap Zigbee passive infrared presence sensor that is easy to live with. The author gives it 4 stars out of 5.",
+   "background_en": "The author bought the sensor on AliExpress on sale for £1.85. It normally sells for about £4 and is listed there under a hundred different names. The author only cares whether someone enters the home and whether the battery needs replacing.",
+   "conclusion_en": "The author says there is nothing else to add. The device is plain and trouble-free, and the rating is 4 stars.",
+   "points_zh": [
+    "这是一个被动红外传感器，体积很小，通过 ZHA 立刻连上了 HomeAssistant。据 Zigbee2MQTT，它有一些可设置的选项，包括灵敏度和基本计时。它不是毫米波之类的高级款，用随附的回形针戳小孔就能重置，重置时红灯会闪。",
+    "供电用的是 CR2450 纽扣电池，拧开末端就能更换。作者希望电池能用 USB-C 充电，但猜测那样成本会翻倍。它很轻，可以用 3D 打印的配件固定，用 BluTak 也行。",
+    "作者说这是“boring technology”的典型：贴在墙上，写个脚本在检测到人时触发动作，然后就不用管它，直到电池没电。"
+   ],
+   "points_en": [
+    "The device is a small passive infrared sensor, and it connected to HomeAssistant instantly through ZHA. According to Zigbee2MQTT, it has several settings, including sensitivity and basic timekeeping. It does not use millimetre-wave or other advanced technology. Poking the included paper-clip into the small hole resets it, and a red LED flashes.",
+    "It runs on a CR2450 coin cell, which the user replaces by twisting off the end. The author would prefer a USB-C rechargeable battery but suspects that would double the cost. The sensor is light enough to be held with BluTak, and there are 3D printable accessories for mounting it.",
+    "The author calls it the epitome of \"boring technology\". The user sticks it on a wall, writes a script to act when it detects presence and forgets about it until the battery dies."
+   ],
+   "topics": [
+    "Zigbee",
+    "Home Assistant",
+    "Hardware Review"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-24T19:37:00.202779+00:00"
+}
