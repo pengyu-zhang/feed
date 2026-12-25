@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "d383c390fcb4",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Pelican brass band Christmas carols",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "published": "2026-12-25T15:45:33+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 在圣诞节让 Claude（Opus 5.6）做了一个动画场景：一支鹈鹕铜管乐队向一群舔棒棒糖的海豹观众演奏圣诞颂歌。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "For Christmas Day, Simon Willison had Claude (Opus 5.6) create an animated scene of a pelican brass band playing Christmas carols to an audience of harbor seals.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这个动画场景由 Claude（Opus 5.6）生成，内容是鹈鹕铜管乐队演奏经典圣诞颂歌，观众是一群舔着棒棒糖的港湾海豹。作者还提示，场景后方的礼物盒里藏着一只“主唱”鹈鹕。"
+   ],
+   "points_en": [
+    "Claude (Opus 5.6) generated the animated scene. The pelican band plays classic carols for harbor seals that are eating lollipops. The author adds that a diva pelican is hidden in the gift box at the back of the scene."
+   ],
+   "topics": [
+    "Claude",
+    "generative art"
+   ]
+  },
+  {
+   "id": "a089e9aa6253",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
+   "url": "https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/",
+   "published": "2026-12-25T12:34:38+00:00",
+   "basis": "full",
+   "brief_zh": "作者给 Robin Wall Kimmerer 的《The Serviceberry》打了四星（满分五星），认为这是一本篇幅精炼、务实而不说教的小书，讲的是“礼物经济”。",
+   "background_zh": "朋友 Sal Kimmich 把这本带插图的小书送给了作者，作者读后写下书评。",
+   "conclusion_zh": "作者认为这是一份美好的礼物，并表示愿意把自己的这本书送给想读的人。",
+   "brief_en": "The author gives Robin Wall Kimmerer's The Serviceberry four stars out of five. He calls it a short, practical and thoughtful book about a gifting economy.",
+   "background_en": "A friend, Sal Kimmich, gave the author this illustrated book. He wrote the review after reading it.",
+   "conclusion_en": "The author calls the book a beautiful gift. He says he is happy to give his copy to anyone who would like to read it.",
+   "points_zh": [
+    "书里用唐棣（serviceberry）树来说明礼物经济：树结出富含糖分的果子送给鸟，鸟把种子传播出去；花蜜送给蜜蜂和蝴蝶，它们回报以传粉。树不向鸟收费，就像母亲不会记账，算自己喂奶让孩子欠了多少。",
+    "作者担心这类书容易沦为陈腐的“道理故事”，但这本书实际上务实而有思考。书中认为，列举自己收到的馈赠会让人觉得富足、知道已经拥有所需，而认识到“够了”在一个总催人多消费的经济里是一种激进的行为。",
+    "作者把书中的观点与开源文化联系起来：我们公开代码，是为了让别人也这样做，大家互相帮助，一起改善世界。书中说，在礼物经济里，地位取决于送出多少而不是积累多少，流通的“货币”是关系，表现为感恩、相互依存和不断循环的回报。",
+    "作者称赞这本书篇幅集中，没有为凑页数硬写几百页，尊重读者的时间。"
+   ],
+   "points_en": [
+    "The book uses the serviceberry tree to explain a gift economy. The tree gives sugar-rich berries to birds, and the birds spread the seeds. It gives nectar to bees and butterflies, and they carry its pollen. The tree does not charge the birds, just as a mother does not keep a tally of what her baby owes her for milk.",
+    "The author feared that such books turn into corny \"just-so\" wisdom, but he found this one practical and thoughtful. It says that listing the gifts you have received creates a sense of abundance and the knowledge that you already have what you need. It also says that recognising \"enoughness\" is a radical act in an economy that urges people to consume more.",
+    "The author links the book's ideas to Open Source culture. People share code so that others will do the same, so that they can help one another and improve the world together. In a gift economy, status depends on how much one gives away, not how much one accumulates. The currency is relationship, shown as gratitude, interdependence and ongoing cycles of reciprocity.",
+    "The author praises the book for its tight focus. It could have been stretched by several hundred pages, but it respects the reader's time and is succinct."
+   ],
+   "topics": [
+    "book review",
+    "gift economy",
+    "open source"
+   ]
+  },
+  {
+   "id": "1219a869abde",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Time names the computer its person of the year, 1982",
+   "url": "https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/?utm_source=rss&utm_medium=rss&utm_campaign=time-names-the-computer-its-person-of-the-year-1982",
+   "published": "2026-12-25T12:00:05+00:00",
+   "basis": "full",
+   "brief_zh": "1982 年 12 月 26 日《时代》周刊把计算机选为年度“人物”，作者认为这反映了个人电脑刚开始进入大众生活的那个时代。",
+   "background_zh": "作者 David Farquhar 回顾这期《时代》封面：这是该奖自 1927 年设立以来第一次颁给非人类，作者亲身经历过那个年代，写下自己的看法。",
+   "conclusion_zh": "作者认为，1982 年的年度人物计算机带来的影响好处多于坏处，但其中有些后果非常糟糕。",
+   "brief_en": "On December 26, 1982, Time magazine named the computer its Machine of the Year. The author, David Farquhar, sees this as a sign that personal computers were starting to enter public life.",
+   "background_en": "Farquhar looks back at the Time issue. It was the first time since the award began in 1927 that Time chose a non-human recipient. He lived through that period and gives his own view.",
+   "conclusion_en": "The author says the computer's influence since 1982 has been more good than bad, but that some of what has happened has been very bad.",
+   "points_zh": [
+    "1982 年的“年度机器”是《时代》第一次把这个称号给非人类，第二次是 1988 年的地球。1999 年之前，这个奖叫 Man of the Year。作者还指出，获奖未必是荣誉，历史上得主包括 Hitler（1938）、Stalin（1939 和 1942）、Khrushchev（1957）和 Khomeini（1979），他本人还想再加上几位。",
+    "当年的文章显示，公众对计算机刚有初步认识。文中称 80% 的美国人预期“在不远的将来，家用电脑会像电视机或洗碗机一样普遍”，而当时很多家庭只有一两台电视。文章花了不少篇幅解释家用电脑能做什么，重点之一是通信和电子邮件。调制解调器当时昂贵且少见，但价格在下降，CompuServe 等服务起着类似后来万维网的作用，而万维网还要 8 年才出现。同年 Tracy Kidder 写计算机研发的《The Soul of a New Machine》获得普利策奖。",
+    "文章给出的销量数据：美国个人电脑销量 1980 年为 72.4 万台，1981 年翻倍到 140 万台（IBM 入局，原计划 1981 年 8 至 12 月卖 800 台，实际约 48,000 台），1982 年再翻倍到 280 万台，部分得益于 Commodore VIC-20 和 Timex Sinclair 1000 畅销。1982 年的新面孔包括 Compaq（便携式 IBM 兼容机，卖出 50,000 台，作者说它到八十年代中期影响很大）和 Commodore 64（累计销量 1200 万台，后来成为史上最畅销的电脑型号）。",
+    "后来的普及情况：2001 年美国人口普查局报告 51% 的家庭至少有一台电脑，上网的比例与此相近；2013 年开始连续统计时是 84%；如果把智能手机算作电脑，现在接近 92%。",
+    "文章以 MIT 计算机科学家 Marvin Minsky 的话作结，他预言桌面革命会把原本只有专业人士才有的工具交到大众手中。作者说这个预言是对的，但他提到 Minsky 与 Jeffrey Epstein 有关联，所以引用时有所犹豫。"
+   ],
+   "points_en": [
+    "The 1982 pick was the first non-human winner. The second was planet Earth in 1988. Before 1999 the award was called Man of the Year. The author notes that winning is not always an honor. Past winners include Hitler (1938), Stalin (1939 and 1942), Khrushchev (1957) and Khomeini (1979), and he would add a few others.",
+    "The 1982 essay shows that the public was only starting to understand computers. It said 80 percent of Americans expected home computers to be as common as television sets or dishwashers in the fairly near future. At that time many households had only one or two televisions. The essay spent much space explaining what a home computer could do, with attention to telecommunications and e-mail. Modems were expensive and uncommon but getting cheaper. Services such as CompuServe filled a role like the later World Wide Web, which was still 8 years away. Tracy Kidder's The Soul of a New Machine also won the Pulitzer Prize that year.",
+    "The essay gave sales figures. US personal computer sales were 724,000 in 1980 and 1.4 million in 1981, when IBM entered. IBM hoped to sell 800 units from August to December 1981 and sold about 48,000. Sales doubled again to 2.8 million in 1982, helped by the Commodore VIC-20 and the Timex Sinclair 1000. Newcomers that year included Compaq, which sold 50,000 of its IBM-compatible luggable PC and became very influential by mid-decade, and the Commodore 64, which sold 12 million units in its lifetime and became the best-selling computer model of all time.",
+    "Home ownership later grew. The US Census Bureau reported in 2001 that 51 percent of US homes had at least one computer, and about as many had Internet access. In 2013, when it began asking consistently, the figure was 84 percent. It is closer to 92 percent today if a smartphone counts as a computer.",
+    "The essay ended with a quote from MIT computer scientist Marvin Minsky. He predicted that the desktop revolution would put tools once limited to professionals into the hands of the public. The author says the prediction was correct. He hesitates to quote Minsky because of his connections with Jeffrey Epstein."
+   ],
+   "topics": [
+    "computing history",
+    "Time magazine",
+    "personal computers"
+   ]
+  },
+  {
+   "id": "c8c84f9757f2",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "published": "2026-12-25T11:31:54+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 发布了一段视频，演示他构建并发布 Datasette 插件的完整流程，示例插件是 datasette-sparklines。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison shares a video of his full process for building and releasing a Datasette plugin, using datasette-sparklines as the example.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "流程用到 datasette-plugin cookiecutter 模板、GitHub Actions，以及 Claude Code 的一点帮助。视频中构建的 datasette-sparklines 能把 JSON 数字数组变成行内小图表，已上传 PyPI，也可以在 Datasette Lite 里试用。这是 Datasette Advent 系列的第 25 天。"
+   ],
+   "points_en": [
+    "The process uses the datasette-plugin cookiecutter template, GitHub Actions and a little help from Claude Code. The plugin built in the video, datasette-sparklines, turns JSON arrays of numbers into small inline charts. It is on PyPI and can be tried in Datasette Lite. The post is Day 25 of Datasette Advent."
+   ],
+   "topics": [
+    "Datasette",
+    "plugins",
+    "Claude Code"
+   ]
+  },
+  {
+   "id": "2330c4381e53",
+   "kind": "blog",
+   "source": "michael.stapelberg.ch",
+   "source_url": "https://michael.stapelberg.ch",
+   "title": "My vibe-coded Go WiFi supplicant gets me online!",
+   "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+   "published": "2026-12-25T08:36:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者用 Claude 和 Gemini 等编程 agent，加上一个自建的 WiFi 实验室做自动验证，几天内写出了纯 Go 的 WiFi supplicant（vibe-supplicant），取代了 gokrazy 依赖的网卡固件 supplicant，并认为这类项目的关键是搭好开发环境和自动化验证。",
+   "background_zh": "gokrazy 是作者做的 Go 语言 Linux 设备平台，除内核外全是 Go 代码，所以 WiFi 加密一直是难点。2026 年 11 月，Raspberry Pi 内核 6.18.65 为了修 WPA3 关掉了 Pi Zero 2 W 等芯片的固件 supplicant，gokrazy 的 WiFi 因此面临失效。",
+   "conclusion_zh": "作者认为这个 supplicant 应该能长期照现状使用，出问题可以让 agent 修，WiFi 7 等大版本出现时再做大改。他欢迎详细的 issue 而不是 PR，因为真正的工作是在自己的实验室里验证改动。",
+   "brief_en": "The author used coding agents and a home WiFi lab for automated testing to write a pure Go WiFi supplicant, vibe-supplicant, in a few days. It replaces the chip firmware supplicant that gokrazy relied on. He concludes that a good development environment and automated verification are the main work in such projects.",
+   "background_en": "gokrazy is the author's Go appliance platform for Linux devices, where all software except the kernel is written in Go, so encrypted WiFi was long a gap. In November 2026, Raspberry Pi kernel 6.18.65 switched off the firmware supplicant on chips such as the Pi Zero 2 W, which put gokrazy's WiFi at risk.",
+   "conclusion_en": "The author expects the supplicant to work as it is for years, with agents fixing problems and major changes needed mainly for new WiFi versions such as WiFi 7. He prefers detailed issue reports to pull requests, because the real work is validating changes in his own WiFi lab.",
+   "points_zh": [
+    "gokrazy 的 WiFi 支持原本靠社区摸索出来的固件 supplicant 方案，现在这条路被上游堵了。2017 年作者认为 supplicant 太复杂，没法用 Go 重写。2020 年他加入了开放 WiFi 支持。Justin Azoff 后来发现只需向内核发一条正确的 nl80211 消息，gokrazy 从 2022 年 3 月 1 日起能连 WPA-PSK 网络。内核 6.18.65 关掉固件 supplicant 后，作者先给 gokrazy/kernel.rpi 打了个临时补丁把改动还原，但认为长期不能靠它。他觉得过去的瓶颈主要是动力和耐心，于是决定让 coding agent 来试。",
+    "实现过程是先模拟、再上真机，并让两个 agent 互相审查。先用 Linux 的 mac80211_hwsim 和 hostapd 在虚拟机里模拟，之后搭了 WiFi 实验室：一台 NixOS 控制机，一块 Alfa USB 网卡，Pi 4B、Pi Zero 2 W 和 OpenWrt One 接入点，设备都接在智能插座上，agent 可以自己断电重启并测功耗。工作流是先让 Claude Opus 5.5 出原型，再让它把提交挪到新分支、分小步重做，然后交给 Gemini 4 Neon 审查，意见回给改用 Claude Fable 5.2 的实现 agent，反复到基本收敛。几天后的第一个版本约 13k 行 Go 代码加 14k 行测试。",
+    "功能包括 WPA2-PSK、WPA3-Personal（SAE）、WPA2/WPA3 企业网络（PEAP、TTLS、EAP-TLS）、PMF、AP 间漫游与 BSS transition management、随机 MAC 扫描，以及休眠恢复后的快速重连。作者说固件 supplicant 只支持 WPA2-PSK。",
+    "验证分四层：内核里配置的密钥与 hostapd 算出的一致；Pi、USB 网卡和笔记本等真实设备都能连上；通过 RFC 测试向量和 Google Project Wycheproof；通过 fuzz 测试。作者自己用了几周，连过各种网络（包括 Deutsche Bahn 的列车 WiFi），都连上了。他也发现了缺口，比如遇到每 90 秒踢人下线的 AP 才补上 BSS transition management。他读过全部非测试代码，觉得合理，但提醒审查代码不等于理解代码。",
+    "安全方面，作者逐类列出了对策。Go 是内存安全语言，最坏情况是 panic 导致 WiFi 短暂断开。加密基本来自标准库、x/crypto 和 Filippo Valsorda 的模块，只有 AES-CMAC 和 AES Key Unwrap 是自己实现的。同一个密钥不会装两次以防 KRACK，SAE 代码是常数时间以防 Dragonblood，支持 Transition Disable 以防降级攻击，支持 PMF 和 beacon protection 但需要 AP 配合。evil twin 对密码网络无法防，对企业网络可以靠验证 RADIUS 服务器。他认为功能少、用 Go，使它相比 wpa_supplicant 和 iwd 有更小的攻击面，并说这与他之前 gokrazy/rsync 的经验一致。",
+    "成本方面，三个模型都用订阅额度，按 API 价格算大约 1000 美元。Claude Opus 5.5 输出 5.7M token，Claude Fable 5.2 输出 3.9M，Gemini 4 Neon 输出 0.7M。WiFi 实验室花了约 200 瑞士法郎：OpenWrt One 130，USB 网卡约 67，Pi 等设备是旧物。",
+    "使用方式：gokrazy 设备按 README 从 gokrazy/wifi 切换过来。作者给了在 Chaos Communication Congress 连 40C3 网络的 wifi.json，其中指定 RADIUS 服务器名，这样遇到假 AP 会验证失败并换下一个。NixOS 有 flake 可用，其他 Linux 可配合 NetworkManager 或在命令行一次性使用。",
+    "作者总结了这个项目体现的模式：搭好开发环境和高效的自动化验证是主要工作，剩下的空白 agent 在少量引导下很快补齐。他也强调这建立在 Jouni Malinen（hostapd、wpa_supplicant、mac80211_hwsim）和 Johannes Berg（Linux 802.11 栈）等人的开源工作之上，并说看到 agent 在有完整源码时的能力后，他认为开源的价值比以前想的更大。"
+   ],
+   "points_en": [
+    "gokrazy's WiFi support rested on a firmware supplicant approach that the community found, and upstream has now closed that path. In 2017 the author judged supplicants too complex to rewrite in Go. He added open WiFi support in 2020. Justin Azoff later found that one correct nl80211 message was enough, so from 1 March 2022 gokrazy could join WPA-PSK networks. After kernel 6.18.65 turned off the firmware supplicant, the author added a temporary patch to gokrazy/kernel.rpi that reverts the change, but he does not consider that a lasting solution. He saw the past bottleneck as motivation and patience, so he decided to let coding agents try.",
+    "The build went from simulation to real hardware, with two agents reviewing each other. First the agent used Linux mac80211_hwsim and hostapd to simulate a network inside a VM. Then the author built a lab: a NixOS controller VM, an Alfa USB WiFi stick, a Pi 4B, a Pi Zero 2 W and an OpenWrt One access point. Each device sits on a smart plug, so the agent can power-cycle it and measure power use. In the workflow, Claude Opus 5.5 made a prototype and then redid it as small commits on a new branch. Gemini 4 Neon reviewed the result, and the feedback went to Claude Fable 5.2 as the implementer, repeated until they mostly agreed. After a few days the first usable version had about 13k lines of Go and 14k lines of tests.",
+    "The features are WPA2-PSK, WPA3-Personal (SAE), WPA2/WPA3 enterprise (PEAP, TTLS, EAP-TLS), PMF, roaming and BSS transition management, scanning with randomized MAC addresses, and fast reconnect after suspend. The author notes that the firmware supplicant supports only WPA2-PSK.",
+    "Verification has four layers: the keys set in the kernel match what hostapd computes, real devices connect (the Pis, the USB stick and laptops), the code passes RFC test vectors and Google's Project Wycheproof, and it survives fuzz tests. The author has used it for weeks on many networks, including Deutsche Bahn train WiFi, and it connected to all of them. He also found gaps: he added BSS transition management only after meeting an AP that disconnected him every 90 seconds. He read all the non-test code and found it reasonable, but he cautions that reviewing code is not the same as understanding it.",
+    "The author lists the attack classes and the response to each. Go is memory safe, so the worst case is a panic and a brief WiFi drop. Nearly all cryptography comes from the Go standard library, x/crypto and Filippo Valsorda's modules. Only AES-CMAC and AES Key Unwrap are written in the project. It never installs the same key twice (KRACK), runs SAE in constant time (Dragonblood), supports Transition Disable against downgrades, and supports PMF and beacon protection, which need access point support. An evil twin cannot be stopped on password networks, but enterprise networks can be protected by checking the RADIUS server. He argues that fewer features and Go give it a smaller attack surface than wpa_supplicant or iwd, which matches his gokrazy/rsync experience.",
+    "On cost, all three models ran under flat-rate subscriptions. At API rates the tokens would have cost about 1000 USD. Claude Opus 5.5 produced 5.7M output tokens, Claude Fable 5.2 produced 3.9M and Gemini 4 Neon produced 0.7M. The WiFi lab cost about 200 CHF: 130 for the OpenWrt One and about 67 for the USB stick. The Pis and other equipment were left over from earlier projects.",
+    "For use, gokrazy devices switch over from gokrazy/wifi by following the README. The author gives a wifi.json for the 40C3 network at Chaos Communication Congress. It pins the RADIUS server name, so a rogue AP fails verification and the supplicant moves to the next AP. NixOS has a flake, and other Linux systems can use it with NetworkManager or on the command line for one-off tests.",
+    "The author names the pattern this project shows: a good development environment and efficient automated verification are the main work, and with some steering the agents fill in the rest quickly. He stresses that the project builds on the open source work of Jouni Malinen (hostapd, wpa_supplicant, mac80211_hwsim) and Johannes Berg (the Linux 802.11 stack). He adds that seeing agents work with full source access made him value open source even more."
+   ],
+   "topics": [
+    "coding agents",
+    "WiFi",
+    "Go"
+   ]
+  },
+  {
+   "id": "5e8980d749c2",
+   "kind": "blog",
+   "source": "filfre.net",
+   "source_url": "https://filfre.net",
+   "title": "This Week on The Analog Antiquarian",
+   "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/",
+   "published": "2026-12-25T08:16:59+00:00",
+   "basis": "short",
+   "brief_zh": "Jimmy Maher 发布了 The Analog Antiquarian 的新文章《The Sonnets, Part 1 (127-154)》，并说下一篇将在两周后发布。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Jimmy Maher announced a new article on The Analog Antiquarian, \"The Sonnets, Part 1 (127-154)\", and said the next one will appear in two weeks.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这是一条很短的更新通知：新文章是《The Sonnets, Part 1 (127-154)》，发在 The Analog Antiquarian 上。作者祝大家节日快乐，并说下一篇文章会在两周后出现，因为他需要先从大量糖果、饼干、啤酒和 schnapps 中恢复过来。"
+   ],
+   "points_en": [
+    "This is a short update notice. The new article, \"The Sonnets, Part 1 (127-154)\", is on The Analog Antiquarian. The author wishes readers happy holidays and says the next article will come in a fortnight, after he recovers from too much candy, cookies, beer and schnapps."
+   ],
+   "topics": [
+    "blog update"
+   ]
+  },
+  {
+   "id": "3d701240aba1",
+   "kind": "blog",
+   "source": "computer.rip",
+   "source_url": "https://computer.rip",
+   "title": "advent of places - colmor cutoff",
+   "url": "https://computer.rip/2026-12-25-advent-25.html",
+   "published": "2026-12-25T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Colmor Cutoff 是 Santa Fe 铁路为缩短新墨西哥州干线而修的一条支线，但最后 35 英里始终没修完，1942 年被拆除，成了一条从 Dodge City 通到“Nowhere, New Mexico”的无用铁路。",
+   "background_zh": "这是作者“Advent of Places”节日系列的最后一篇，该系列每天写一个对他个人有意义的地方。这一篇写的是新墨西哥州东北部这条没修成的铁路。",
+   "conclusion_zh": "作者说事情大概是出于意图而发生，却靠偶然而留存，或者反过来；你不能因为有人尝试而责怪他，成功或失败都能成为有意思的故事。",
+   "brief_en": "The Colmor Cutoff was a Santa Fe Railroad line meant to shorten the route across New Mexico. Its last 35 miles were never built, and it was abandoned in 1942 as a line from Dodge City to \"Nowhere, New Mexico\".",
+   "background_en": "This is the last of the author's Advent of Places series, with one short article each day on a place that matters to him. This one covers an unfinished railroad in northeastern New Mexico.",
+   "conclusion_en": "The author says things may happen by intention but endure by accident, or the other way around. He adds that one cannot fault someone for trying, since success and failure both make interesting stories.",
+   "points_zh": [
+    "这条路线在工程上更好，但当初没被选中。进入新墨西哥州有两条老路，Santa Fe 铁路干线走了 Raton Pass，而 Cimarron 路线弯道少、坡度缓，勘测员也说它从工程角度更优，当初没选是出于财务和政治原因。1910 年起的几次勘测把它定为从 Mount Dora 分出、在 Colmor 回到干线的方案，可缩短近 50 英里，最大坡度从 4% 降到 1%，大部分路段在 0.6% 以下。这类缩短路线的工程在 Santa Fe 铁路叫 cutoff，所以得名 Colmor Cutoff。",
+    "修建过程断断续续。1913 年 Santa Fe 为了卖掉在 Kansas 买下的大片土地，先修了 Dodge City 到 Elkhart 的一段。一战后 1921 年复工，1924 年到达 Oklahoma 的 Felt。Texas 发现石油后，Permian Basin 货运拥挤，1929 年铁路正式决定完工。1931 年修到新墨西哥州的 Farley，增加约 60 英里，但其中一半是靠与 Colorado & Southern 的协议而非新建。最难的最后 35 英里被慢慢拖着，大萧条又让人没兴趣在几乎无人的地区投资。",
+    "它没有存在的必要。1908 年建成的 Belen Cutoff 已经满足了大部分同类需求，足以抵消石油货运。作者说 Colmor Cutoff 至少从 1910 年前后起就是“没有问题可解的方案”。",
+    "最终成了一条不通向任何地方的路。铁路在 Farley 附近的一片田野里结束，没到 Colmor。它与沿途一些短线铁路相连，但没有形成可用的运输通道。Santa Fe 在 1942 年正式废弃并拆了铁轨，今天只剩路基、混凝土涵洞和桥，以及几处建筑。原本的 50 英里捷径变成了 300 英里的往返。郡道沿着旧线走，Sofia 附近有一户人家在旧车站地上，还有一节守车停在一小段孤立的铁轨上。Farley 因铁路而生，也随之消失，最显眼的是 WPA 为从未繁荣的铁路镇建的废弃学校。",
+    "作者借此收尾整个系列：请留意身边的世界，因为它是有原因才变成现在这样的。他列举了军方、电子行业和旅游创业者（包括 Santa Fe 铁路）的作用，说是几代人的战时恐惧、和平时期的野心和许多异想天开的计划塑造了西部。"
+   ],
+   "points_en": [
+    "The route was better in engineering terms but was not chosen at first. There were two old ways into New Mexico, and the Santa Fe mainline took Raton Pass. The Cimarron route had fewer tight curves and gentler grades, and the Santa Fe's own surveyor called it preferable. The choice against it was financial and political. Surveys from 1910 defined a line that would leave the mainline at Mount Dora and rejoin it at Colmor. It would cut almost 50 miles and lower the maximum grade from 4% to 1%, with most of the line at 0.6% or better. The Santa Fe called such shortcuts cutoffs, and so the line became the Colmor Cutoff.",
+    "Construction was slow and stopped often. In 1913 the Santa Fe built Dodge City to Elkhart to help sell land it owned in Kansas. Work resumed in 1921 after the First World War and reached Felt, Oklahoma, in 1924. Oil in Texas crowded the southern mainline, and in 1929 the railroad formalized a plan to finish the line. In 1931 it reached Farley, New Mexico, adding about 60 miles, but half of that came from an agreement with the Colorado & Southern and not from new construction. The last 35 miles were the hardest and moved slowly. The Great Depression left little interest in an expensive project in undeveloped country.",
+    "The line was not needed. The Belen Cutoff, finished in 1908, already met much of the same demand and offset the oil traffic. The author says the Colmor Cutoff was a solution in search of a problem, at least from about 1910.",
+    "The result was a railroad that led nowhere. The tracks ended in a field a little less than a mile west of Farley and never reached Colmor. They connected to some short lines but not to anything that formed a viable corridor. The Santa Fe abandoned the line in 1942 and pulled up the rails. Only the right of way, concrete culverts, bridges and a few buildings remain. A planned 50-mile shortcut became a 300-mile out-and-back. County roads follow most of the old route. A house near Sofia seems to sit on a former depot site, with a caboose on a patch of rail. Farley existed only because of the railroad. Its most prominent feature is a large abandoned schoolhouse that the WPA built for a boom that never came.",
+    "The author closes the series with its theme: pay close attention to the world around you, because it is like that for a reason. He names the military, the electronics industry and tourism entrepreneurs, including the Santa Fe Railroad, and says wartime fear, peacetime ambition and many harebrained schemes made the West."
+   ],
+   "topics": [
+    "railroad history",
+    "New Mexico"
+   ]
+  },
+  {
+   "id": "de6aba71d115",
+   "kind": "blog",
+   "source": "mjg59.dreamwidth.org",
+   "source_url": "https://codon.org.uk/~mjg59/blog",
+   "title": "Anacron was backdoored, what now",
+   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "published": "2026-12-24T23:33:45+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为 Anacron 后门事件说明 xz 事件之后提出的多数防御办法都不管用，而 LLM 已经能轻易发现这类后门，因此开源社区需要认真讨论要不要借助专有 LLM 来保护用户。",
+   "background_zh": "Anacron 被植入后门，约一年没人发现，最后是 Google 发现的。它进了 Debian Testing 和 Ubuntu 26.10，可能还进了其他衍生发行版。作者借此问：以后怎么避免这种事？",
+   "conclusion_zh": "作者说他不知道正确答案，也许社会层面能解决，但他认为拒绝讨论这个问题对用户没有好处。",
+   "brief_en": "The author says the Anacron backdoor shows that most defenses proposed after the xz incident would not have helped. He notes that LLMs can now find such backdoors easily, so free software needs to discuss whether to rely on proprietary LLMs to protect users.",
+   "background_en": "Anacron was backdoored and nobody noticed for about a year, until Google found it. It reached Debian Testing and Ubuntu 26.10 and likely other derivatives. The author asks how to avoid this in future.",
+   "conclusion_en": "The author says he does not know the right answer and may be wrong that the social level cannot fix this. He does not think refusing to discuss the question serves users.",
+   "points_zh": [
+    "这次事件有几处与 xz 不同，也更难防。Anacron 的上游实际上就是 Debian 维护者；后门写得足够奇怪，维护者审查未必会标出来；没有证据显示有 xz 那样的社会工程施压；它没有 xz 后门那种运行时性能影响，不容易被偶然发现。好的一面是它看起来是本地提权而非立即可用的远程入口，所以作者说鉴于今年的情况，不清楚它是否改变了普通 Linux 系统的安全状况。但作者仍认为问题严重：它进了 Debian、Testing 和 Ubuntu 26.10，只是因为 Google 发现了什么才被找出，本可能更糟、潜伏多年。",
+    "针对 xz 提出的缓解办法大多对这次无效：没有人通过社会工程取得职责位置，后门就在 git 代码里而不是只存在于 git 之外的构建产物，代码在合入前也被另一个人审查过。",
+    "传统的社会层面办法都有问题。作者不认为该怪维护者：公开的只有 bug 上的讨论，看不到促成提交的对话，有人被说服存在问题，并得到一个不用重构整个代码库的解决方案，这虽增加了复杂度，但这类取舍通常交给维护者判断。要求提交补丁的人先赢得信任也不行：赢得信任最简单的办法就是提交修 bug 的补丁，而 xz 说明赢得信任并不足以防住攻击。多人审查也不现实，人手不够让每个包的每个补丁都有两个签核，连内核也只是名义上要求。",
+    "LLM 可能是出路，作者自己做了尝试。他把补丁交给一个中档 LLM，它立即标为可疑；把二进制文件交给同一厂商最低档的模型，它在没看源码的情况下找到了后门。作者据此认为，现在发现专有软件后门可能已经和发现自由软件后门差不多容易。",
+    "作者提出一个他承认有争议的问题：如果社会层面解决不了，自由软件社区应当依赖专有 LLM（即使本地运行）来保护用户，还是避免使用而承受更大风险。他说因为自己的雇主，这个问题值得有人质疑，但他的雇主的社交媒体政策不允许他在文中提名，请读者自己查。"
+   ],
+   "points_en": [
+    "This incident differs from xz in ways that make it harder to prevent. The effective upstream is the Debian maintainer. The backdoor was embedded oddly enough that maintainer review might not have flagged it. There is no evidence of a social coercion campaign like the xz one. It had no runtime performance impact, so it was unlikely to be noticed by accident. On the bright side, it seems to be local privilege escalation and not an immediate remote vector, so the author says it is unclear whether it changed the security posture of an average Linux system this year. He still calls it bad that it reached Debian, Testing and Ubuntu 26.10 and was found only because Google noticed something. It could have been worse and could have sat there for years.",
+    "Many of the mitigations suggested after xz would not have helped here. Nobody socially engineered their way into a position of responsibility. The backdoor was in the codebase and not in artifacts missing from git. Someone else reviewed the code before it landed.",
+    "The usual social fixes each have problems. The author does not think the maintainer is to blame. The public record shows the bug conversation but not the one that led to the commit. Someone was convinced that an issue existed and was offered a fix that avoided restructuring the codebase. It added complexity, but such choices are left to the maintainer. Requiring patch authors to earn trust first would not work, since the easiest way to earn trust is to offer bug fixes and xz shows that trust is not enough. More reviewers would not work either, because there are not enough people to require even two signoffs per patch, and the kernel does not require that except nominally.",
+    "The author tried LLMs, and they worked. A mid-tier LLM flagged the patch as suspicious at once. The lowest-tier model from the same vendor found the backdoor in the binary without seeing the source. He says we are plausibly at the point where backdoors in proprietary software are about as easy to find as in free software.",
+    "The author asks a question he calls heretical. If the social level cannot fix this, should free software lean on proprietary LLMs, even if run locally, to protect its users, or avoid them and accept greater risk? He says his employer makes the question one that readers may doubt. His employer's social media policy bars him from naming it, so he asks readers to look it up."
+   ],
+   "topics": [
+    "supply chain security",
+    "LLMs",
+    "Debian"
+   ]
+  },
+  {
+   "id": "bc6e3fc9b9f6",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "published": "2026-12-24T22:58:15+00:00",
+   "basis": "short",
+   "brief_zh": "Alex Garcia 做的 dbshare.town 用 AT Protocol(Bluesky 背后的协议)发布 SQLite 数据库,所以他运营这个服务,自己却不用托管任何被分享的文件。",
+   "background_zh": "这是 Simon Willison 的 Datasette Advent 系列第 24 天的链接帖,介绍 Alex Garcia 的视频演示。dbshare.town 是 Alex Garcia 的项目,用来向他人分享 SQLite 数据库。",
+   "conclusion_zh": "",
+   "brief_en": "Alex Garcia's dbshare.town publishes SQLite databases through the AT Protocol, which backs Bluesky, so he runs the service without hosting any of the shared files himself.",
+   "background_en": "This is a link post for Day 24 of Simon Willison's Datasette Advent series. It points to a video in which Alex Garcia demonstrates his project dbshare.town, which is used to share SQLite databases.",
+   "conclusion_en": "",
+   "points_zh": [
+    "dbshare.town 基于 AT Protocol 发布 SQLite 数据库。AT Protocol 也是 Bluesky 所用的协议。当天的 Datasette Advent 视频里,Alex 演示了它的工作方式,也演示了它与 Datasette Lite 的整合。",
+    "因为用了 AT Protocol,Alex 不需要自己托管共享的文件。他运营 dbshare.town 这项服务,文件却不放在他那里。"
+   ],
+   "points_en": [
+    "dbshare.town publishes SQLite databases using the AT Protocol, the protocol behind Bluesky. In the Datasette Advent video, Alex shows how it works and how it integrates with Datasette Lite.",
+    "Because the service uses the AT Protocol, Alex does not have to host the shared files. He operates dbshare.town, but the files are not stored with him."
+   ],
+   "topics": [
+    "SQLite",
+    "Datasette",
+    "AT Protocol"
+   ]
+  },
+  {
+   "id": "4df04d7a26e5",
+   "kind": "blog",
+   "source": "oldvcr.blogspot.com",
+   "source_url": "https://oldvcr.blogspot.com",
+   "title": "Another Southern Hemisphere classic computer Christmas",
+   "url": "https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html",
+   "published": "2026-12-24T21:17:05+00:00",
+   "basis": "full",
+   "brief_zh": "作者在澳大利亚度假期间做了三个老电脑项目:Bush Food Loader 不用改就能在 VZ-300 上跑,Commodore 128DCR 的彩色 RAM 问题靠换掉两颗芯片解决了,Dick Smith Wizzard 的花屏则很可能是显存有坏位。",
+   "background_zh": "作者来自美国,在澳大利亚度圣诞假期时,带着自己的老电脑修复和改造项目做事。这篇是上一篇 VZ200 长文的延续,同时继续他远程修复一台 PAL 版 Commodore 128DCR 的工作。",
+   "conclusion_zh": "作者的计划是:订购 4116 显存芯片来修 Wizzard,下次带上可用的 CIA 和 74LS06 来修 128DCR 的 IEC 问题。他还附了几张澳大利亚 Telstra 电话亭的图片,并向读者致以圣诞祝福。",
+   "brief_en": "During a Christmas visit to Australia, the author worked on three classic computer projects. The Bush Food Loader works unchanged on the VZ-300, two replaced chips fixed the colour RAM on a Commodore 128DCR, and a Dick Smith Wizzard's garbled video most likely comes from bad video RAM.",
+   "background_en": "The author lives in the United States and spent a Christmas holiday in Australia working on vintage computers. The post follows his long article on the VTech VZ200 and continues his long-distance repair of a PAL Commodore 128DCR.",
+   "conclusion_en": "The author plans to order 4116 DRAMs for the Wizzard and to bring a working CIA and 74LS06 on the next trip for the 128DCR's IEC problem. He closes with photos of Simpsons-themed Telstra telephone booths and Christmas wishes to readers.",
+   "points_zh": [
+    "VZ-300 比 VZ-200 好用,但升级并不彻底。VZ-300 只有 PAL 制式,CPU 频率由 17.734475MHz 主晶振五分频得到 3.546895MHz,比 VZ-200 的 3.5795454MHz 略慢。键盘好很多,但仍没有复位键,也仍不支持小写字母。作者认为它只做到了够用,没做到应有的水平。",
+    "Bush Food Loader(作者按周期数精确计时的高速串口自动加载器)不用改就能在 VZ-300 上工作。“ASCII” 示例是 300bps 的接收测试,需要改:VZ-200 上每位 11931 个周期、两侧各约 5953 和 5954 个周期,在 VZ-300 上会出乱码,重新算成每位 11822 个周期、每侧 5899 个周期后就正常了。57.6kbps 时,VZ-200 约每位 62.144 个周期,VZ-300 约 61.578 个周期;按后者取整反而出错,直接沿用 VZ-200 的数值却能无误地传完整个 VZ-300 Wordpro。作者推测是两者数值接近,加上 Xmodem 半双工分包有利于自我同步,半个周期的差别在这个用途里无关紧要。他已把文档改为支持 VZ-300,并把 “ASCII” 示例的改动推到了 GitHub。",
+    "Commodore 128DCR 的彩色 RAM 问题通过换掉两颗芯片解决。机器原来的症状是彩色 RAM 像总线噪声,访问 IEC 串行总线(包括内置 1571 磁盘驱动器)就卡死。作者先换了 U19 的 Oki 2128,画面变稳但更难看,拿回去测发现这颗芯片本来是好的。接着换了 U56(74LS74)和 U20(4066 模拟开关),拆 4066 时弄起了很多走线,要用飞线补。最后他自己用了手边的 6116 代替 2128。换完后显示干净,彩色 RAM 测试通过,他据此认为这两颗芯片都坏过。",
+    "128DCR 的 IEC 卡死问题,作者怀疑是 CIA #2(U4)坏了,目前还没有修好。CIA #2 的 VIC 内存分区位正常,在 C64 模式下也能切到高分辨率屏幕。但 56576($dd00)的值不对:启动时是 23,正常应为 151;POKE 3 读回 3,正常应为 195。作者还测量了 IEC 口的各条线,并拉出了直连 CIA #2 的 PA2 的用户口 M 脚:启动时是 +5V,但写入 255 和 0 都变成 0V,写入 23 又回到 +5V。因为这个引脚与用户口之间什么都没有,他认为这说明 CIA 本身坏了,同时也怀疑 U30 的 74LS06 也有问题。这两颗芯片在整机里都很难检测,因为电源盖在上面,他准备下次带来可用的替换品。他还提到 Jaycar 有在售的热风返修台,问读者有没有用过。",
+    "新到手的 Dick Smith Wizzard(VTech CreatiVision 的换牌版)显示异常,作者怀疑是显存有坏位。它用 2MHz 的 6502 加 TMS9929 视频芯片(TI 9918A 的 PAL 版)和 SN76489AN 声音芯片。这台机器上电能开机,游戏看起来能运行,但画面乱码。作者推断电源正常、6502 能启动。他另外买了一台没有电源的 CreatiVision,开机只发出一个音调和载波,没有画面。他拆开后发现 6502 虽然有插座却被胶粘住,9929 则是加散热片、粘胶并焊死的。他把两台机器的 6502 对调,结果没有变化,说明 CPU 没问题。他认为 9929 多半没问题,怀疑的对象是两颗 2114 SRAM 或系统 EPROM。",
+    "Wizzard 的 CreatiVision BASIC 开机画面里,字符错得有规律,可以推出是哪几位坏了。正确文字是 “CREATIVISION BASIC BY VTL COPYRIGHT 1983” 和 “PRINT 5”,屏幕上实际显示的是 “CRAAPIRISIKJ BASIC BY RPH CKPYRICHP 1983 PRIJP 1”。作者还给了一段 Perl 脚本,逐位对比正确与错误的字符编码,并邀请读者在评论里猜是哪一位出了问题。下一步是用连通性测试找出 9929 数据总线各线对应的显存芯片,但他得先订购 4116 DRAM。"
+   ],
+   "points_en": [
+    "The VZ-300 is better to use than the VZ-200, but it is not a full upgrade. It is PAL-only and divides a 17.734475MHz master crystal by five to get 3.546895MHz, slightly slower than the VZ-200's 3.5795454MHz. The keyboard is much better, but there is still no reset button and no lowercase support. The author says the machine is only as much as it needed to be.",
+    "The Bush Food Loader, the author's cycle-counted high-speed serial autoloader, works on the VZ-300 without changes. The \"ASCII\" sample, a 300bps receive test, needed changes. The VZ-200 values of 11931 cycles per bit and about 5953 and 5954 cycles per side gave mangled characters on the VZ-300. Recalculated values of 11822 cycles per bit and 5899 cycles per side worked. At 57.6kbps the figures are about 62.144 cycles per bit on the VZ-200 and about 61.578 on the VZ-300. Rounding down the VZ-300 figure broke the transfer, but the VZ-200 values transferred the whole VZ-300 Wordpro with no errors. The author guesses that the figures are close and that Xmodem's half-duplex packets help self-synchronisation, so a half-cycle difference does not matter here. He updated the documentation and pushed the \"ASCII\" change to GitHub.",
+    "Two replaced chips fixed the colour RAM on the Commodore 128DCR. The original symptoms were colour RAM that looked like bus noise and a freeze on any IEC serial bus access, including the internal 1571 drive. Replacing the Oki 2128 at U19 made the picture stable but arguably worse, and the removed chip tested fine. The author then replaced the 74LS74 at U56 and the 4066 analogue switch at U20. He lifted many traces while removing the 4066 and needed bodge wires. He also used a 6116 he had on hand in place of the 2128. The display became clean and the colour RAM test passed, so he concludes that both chips had failed.",
+    "The IEC freeze on the 128DCR is not fixed, and the author suspects CIA #2 at U4. The VIC-II banking bits work, and he could switch to a hi-res screen in C64 mode. However, the value at 56576 ($dd00) starts at 23 instead of the normal 151, and POKE 56576,3 reads back 3 instead of 195. He also exposed pin M of the user port, which connects directly to PA2 on CIA #2. It reads +5V at startup but 0V after writing either 255 or 0. Since nothing sits between that pin and the user port, he takes this as a sign that the CIA itself is faulty. He also suspects the 74LS06 at U30. Both chips are hard to test in the machine because the power supply sits over them, so he will bring working replacements next time. He also notes that Jaycar has a hot air rework station on sale and asks if anyone knows whether it is good.",
+    "The new Dick Smith Wizzard, a rebadged VTech CreatiVision, has video defects, and the author suspects bad video RAM. It uses a 2MHz 6502, a TMS9929 VDP (the PAL version of the TI 9918A) and an SN76489AN sound chip. The machine powers up and games appear to run, but the picture is garbled. The author infers that the power supply is good and the 6502 starts. He also bought a CreatiVision without a power supply, which only played a tone and emitted a carrier. Inside it, the 6502 is socketed but glued, and the 9929 is heatsinked, glued and soldered. Swapping the CPUs between the two machines made no difference, so the CPU is not at fault. He thinks the 9929 is probably fine and suspects one or both 2114 SRAMs or the system EPROM.",
+    "The garbled text on the Wizzard's CreatiVision BASIC screen follows a pattern, so the bad bit can be worked out. The correct text is \"CREATIVISION BASIC BY VTL COPYRIGHT 1983\" and \"PRINT 5\", while the screen shows \"CRAAPIRISIKJ BASIC BY RPH CKPYRICHP 1983 PRIJP 1\". The author includes a Perl script that compares the character codes bit by bit and asks readers to guess in the comments. His next step is to continuity-test the 9929 data bus lines to find which chip holds which bit, but he must first order some 4116 DRAMs."
+   ],
+   "topics": [
+    "Retrocomputing",
+    "Commodore 128",
+    "VZ-300"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-25T19:25:08.819972+00:00"
+}
