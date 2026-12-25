@@ -1,6 +1,18 @@
 {
- "last_run": "2026-12-24T19:40:13.625729+00:00",
- "waiting": {},
+ "last_run": "2026-12-25T19:27:40.970009+00:00",
+ "waiting": {
+  "sc-jtlUkm-8": {
+   "video_id": "sc-jtlUkm-8",
+   "title": "「Github一周热点143期」谷歌开源 3D 数字人模型、Anthropic 自己做了一门编程语言、用代码做动画的 Skill",
+   "url": "https://www.youtube.com/watch?v=sc-jtlUkm-8",
+   "published": "2026-12-25T17:00:12+00:00",
+   "description": "1、项目名称：GNM – 谷歌开源的 3D 数字人模型\nGitHub 链接：https://github.com/google/GNM\n2、项目名称：Rattle – Anthropic 的新编程语言\nGitHub 链接：https://github.com/anthropics/rattle\n3、项目名称：Cinetic – 让 AI 用代码做动画的 Skill\nGitHub 链接：https://github.com/Leonxlnx/cinetic\n4、项目名称：Anarlog – 可以离线使用的 AI 会议笔记\nGitHub 链接：https://github.com/fastrepl/anarlog\n5、项目名称：Argus – 现代化的 Windows 任务管理器\nGitHub 链接：https://github.com/Ray-lea/Argus",
+   "channel": "IT咖啡馆",
+   "channel_url": "https://www.youtube.com/@it-coffee",
+   "short": false,
+   "tries": 1
+  }
+ },
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
   "jP9yjEDlc4k": "2026-11-24",
@@ -203,15 +215,21 @@
   "uojMAagJpcY": "2026-12-24",
   "vndWIXZtD1A": "2026-12-24",
   "XoBZm7XkVPs": "2026-12-24",
-  "gNyceR67wOg": "2026-12-24"
+  "gNyceR67wOg": "2026-12-24",
+  "O2dQYPlIf8E": "2026-12-25",
+  "JzdounB-MYM": "2026-12-25",
+  "b7nPgPrfq9w": "2026-12-25",
+  "QHU1URoa2JQ": "2026-12-25",
+  "xho5_Mi8M_o": "2026-12-25"
  },
  "taken": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "channels": {
    "Best Partners TV": 2,
-   "Theo - t3.gg": 1,
-   "程序员老王": 1,
-   "Machine Learning Street Talk": 1
+   "氪學家": 1,
+   "硅谷101": 1,
+   "IT咖啡馆": 1,
+   "凱文大叔AI程式設計教室": 1
   }
  }
 }
