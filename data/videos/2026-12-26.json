@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "yt-71Vn2SIDHH0",
+   "kind": "video",
+   "source": "Latent Space",
+   "source_url": "https://www.youtube.com/@LatentSpaceTV",
+   "title": "Intellect 4: Training Recursive Language Models | Paper Club",
+   "url": "https://www.youtube.com/watch?v=71Vn2SIDHH0",
+   "published": "2026-12-26T11:01:34+00:00",
+   "basis": "transcript",
+   "brief_zh": "Prime Intellect 的 Intellect 4 是在 DeepSeek V4 Flash 基座上做后训练得到的模型，原生被训练成 RLM（递归语言模型），用 Python 管理自己的上下文并派生子 agent，在 13 项基准中的 12 项上超过 DeepSeek 自己的后训练版本。",
+   "background_zh": "这是 Latent Space Paper Club 的一期讨论，由 Vibhu Sapra 主讲 Prime Intellect 的 Intellect 4 技术报告。问题是：如何不做预训练，只靠后训练，把一个现成基座变成能长时间运行、自己管理上下文的 agent。本期时间不够，只讲到论文的 RL 算法部分，后半部分留到下一次。",
+   "conclusion_zh": "讲者的立场是，这篇报告给出了后训练到底需要多少 SFT 和 RL 数据的具体数字，而且工具基本开源，小规模也能复现。选基座时可参考三条：稀疏、压缩能力强（bits per byte 好）、长上下文效率高。训练 agent 时用轻量 harness 比深度绑定某个 harness 更好。论文的 RL 算法、异步训练等内容留待下周的第二部分。",
+   "brief_en": "Prime Intellect's Intellect 4 is a post-train of DeepSeek V4 Flash, trained natively as an RLM (recursive language model) that manages its own context through Python and spawns sub-agents. It beats DeepSeek's own post-training on 12 of 13 benchmarks.",
+   "background_en": "This is a Latent Space Paper Club session led by Vibhu Sapra on the Intellect 4 technical report. The question is how to turn an existing base model into a long-running agent that manages its own context, using post-training only. The session ran out of time at the RL algorithm section, so the second half is left for a later session.",
+   "conclusion_en": "The presenter's position is that the report gives concrete numbers for how much SFT and RL a post-train needs, and that the tooling is open enough to reproduce at small scale. For choosing a base, he lists three criteria: sparse, a good compressor (bits per byte) and efficient at long context. For training agents, he prefers a light harness to one tied closely to a single product. The RL algorithm and async training details are left for part two next week.",
+   "points_zh": [
+    "Intellect 4 的核心是把模型原生训练成 RLM，让它通过 Python 管理上下文。模型只有 IPython 等极少工具，其余能力（MCP 工具、文件系统、shell、搜索）都通过一个持久的 Python kernel 调用。讲者举的例子：检索几千篇论文时，中间结果存在 Python 变量里，模型只看到“找到多少篇、前 10 个标题”这类输出，约 300 token；如果把全文塞进上下文，每篇至少 10 万 token，窗口马上就满。模型还能通过 Python 派生子 agent，子 agent 有深度和执行限制，共享工作区。",
+    "上下文超过 1M 时，模型自己写交接摘要来压缩。Python 变量、文件系统状态、后台任务、子 agent 和对话历史都能跨压缩保留。RL 训练时模型只有一次机会生成有效的压缩摘要，摘要不可用就受到很重的负奖励，导致失败的 token 仍参与训练。讲者的解读是，上下文管理因此成了一种学出来的能力。",
+    "训练流水线分三步：先用合成数据做 SFT，再做大规模异步 RL，最后在 Prime Agent 下使用。数字：约 500 万条 SFT 序列（SFT 语料 740 亿 token，其中约 350 亿是可训练 token）；约 2.1 万个 RL 任务，约 500 万次 rollout、约 6000 亿 RL token；最多 2 万个并发 rollout；在 456 张 B200 上训练约 10 天；SFT 约 1000 步。RL token 量远大于 SFT。训练用的是轻量的 NanoRLM harness，而不是完整的 Prime Agent，讲者认为这样做是为了不让模型过度适配某个 harness。",
+    "数据由 Data Factory 自动合成。RL 任务的生成流程是：选领域和种子、提出任务、实现环境、写 verifier、用 solver 检验是否有效，再用参考模型多次 rollout 来标定难度，大致一半简单、一半中等和困难。RL 任务约 1.5 万个软件工程、3300 个终端任务、3300 个企业知识任务，另有少量科学任务。软件工程靠自动测试，企业知识类较模糊，用多个 judge 和 rubric 取平均。讲者说 verifier 质量最关键。",
+    "基座选 DeepSeek V4 Flash 有几条理由。它是稀疏模型（总参数约 284B，13B 激活），RL 几乎全是推理，稀疏能省算力。它的混合注意力（滑动窗口、压缩稀疏注意力、重压缩注意力交替）适合 1M 长上下文。在 Uncheatable Eval 上，按 bits per byte（可跨不同 tokenizer 比较）它的 held-out 表现最好。讲者还说，DeepSeek 这个名字本身也更好讲。",
+    "结果方面：最低推理档的 Intellect 4 已超过基座最高推理档的最好成绩（基座最好 38%，来自讲者提到的一项反作弊类评测），且用的 token 明显更少。讲者认为这说明 RL 教会模型更高效地解题。训练基础设施（Prime RL、verifiers、Data Factory、Prime Agent）基本开源。另外，同一周 Prime Intellect 宣布将开始自己预训练 Intellect 5 Mini，在 H100 上训练了约 5.5 天，并说这是他们最后一个后训练别人基座的模型。",
+    "RL 部分，讲者说算法看起来是较通用的 GRPO（他表示需要再核对）：所有可训练 token 共享同一个组相对优势，没有逐步的价值函数，奖励里可加 token 惩罚。难点在异步：任务时长从几分钟到几小时不等，不能让 GPU 空等。讲者说整个后训练只花了约 9 天，团队据 Sammy 所说只有两个半人。"
+   ],
+   "points_en": [
+    "The core of Intellect 4 is native RLM training, so the model manages context through Python. The model has very few tools, such as IPython, and everything else (MCP tools, file system, shell, search) is reached through a persistent Python kernel. In the presenter's example, a search over thousands of papers stores results in Python variables, and the model sees only a count and ten titles, about 300 tokens. Loading the full papers would take at least 100,000 tokens each and fill the window at once. The model can also launch sub-agents through Python, within depth and execution limits, and they share a workspace.",
+    "Beyond 1M tokens of context, the model writes its own hand-off summary to compact. Python variables, file system state, background jobs, sub-agents and conversation history survive compaction. In RL the model gets one attempt to produce a valid compaction summary. An unusable summary gets a heavy negative reward, and the tokens behind the failure stay trainable. The presenter reads this as context management becoming a learned capability.",
+    "The training pipeline has three steps: SFT on synthetic data, large-scale asynchronous RL, and use under Prime Agent. The numbers are about 5 million SFT sequences (a 74 billion token SFT corpus, of which about 35 billion tokens are trainable), about 21,000 RL tasks, about 5 million rollouts, about 600 billion RL tokens, up to 20,000 concurrent rollouts, about 10 days on 456 B200s, and about 1,000 SFT steps. RL tokens far outnumber SFT tokens. Training used a lightweight harness called NanoRLM rather than the full Prime Agent. The presenter thinks this avoids overfitting the model to one harness.",
+    "The Data Factory generates data automatically. An RL task is made by choosing a domain and seed, proposing a task, building an environment, writing a verifier and checking validity with a solver. Difficulty is then calibrated with repeated rollouts from a reference model, aiming for roughly half easy and half medium and hard. The RL mix is about 15,000 software engineering tasks, 3,300 terminal tasks, 3,300 enterprise knowledge tasks and a few science tasks. Software engineering uses automated tests. Enterprise tasks are vaguer, so several judges and rubrics are averaged. The presenter says verifier quality is what matters most.",
+    "DeepSeek V4 Flash was chosen as the base for several reasons. It is sparse (about 284B total and 13B active parameters), which saves compute because RL is mostly inference. Its hybrid attention (sliding window, compressed sparse and heavily compressed attention, alternating) suits 1M context. On Uncheatable Eval, measured in bits per byte, which can compare models with different tokenizers, it had the best held-out result. The presenter adds that the DeepSeek name is also easier to explain to users.",
+    "On results, the lowest reasoning setting of Intellect 4 beats the best base-model score at maximum reasoning (the base best was 38% on an anti-cheating style eval the presenter mentioned), and uses far fewer tokens. The presenter takes this to mean that RL teaches more efficient problem solving. The tooling (Prime RL, verifiers, Data Factory, Prime Agent) is largely open source. In the same week Prime Intellect announced it will start pre-training Intellect 5 Mini itself, which trained for about 5.5 days on H100s, and said this is the last model it will post-train from someone else's base.",
+    "On the RL algorithm, the presenter says it looks like fairly generic GRPO (he says he needs to double-check). All trainable tokens share the same group-relative advantage, there is no per-step value function, and the reward can include a token penalty. The hard part is asynchrony: tasks run from minutes to hours, and GPUs must not sit idle. The presenter says the whole post-training took about 9 days, and that the team was two and a half people according to Sammy."
+   ],
+   "topics": [
+    "RLM",
+    "Post-training",
+    "Agents"
+   ]
+  },
+  {
+   "id": "yt-otiXuaf4XoA",
+   "kind": "video",
+   "source": "Latent Space",
+   "source_url": "https://www.youtube.com/@LatentSpaceTV",
+   "title": "Finetuning with Sampling: Can SFT Learn Without Forgetting? | Paper Club",
+   "url": "https://www.youtube.com/watch?v=otiXuaf4XoA",
+   "published": "2026-12-26T11:01:04+00:00",
+   "basis": "transcript",
+   "brief_zh": "这篇论文提出，先让模型按自己的分布改写专家推理轨迹，再做SFT，就能学到新知识而较少遗忘。在论文报告的任务上，效果接近RL，并优于on-policy self-distillation（OPSD）。",
+   "background_zh": "这是 Latent Space Paper Club 对论文《Finetuning with Sampling: SFT Learns Better Than You Think》（Aayush Karan、Sitan Chen、Yilun Du）的讨论。常规看法是SFT负责记忆、RL负责泛化，而直接让模型逐字输出专家文本，往往让它在其他任务上变差，也就是灾难性遗忘。",
+   "conclusion_zh": "主讲人认为这是一篇很好的论文，在所测任务上可以替代OPSD，但证据面较窄，也缺少与新近OPSD变体的对比。RL仍有价值，他自己的实验里GRPO依然有用。",
+   "brief_en": "The paper proposes that rewriting expert reasoning traces toward the base model's own distribution before SFT lets the model learn new material with less forgetting. On the reported tasks it comes close to RL and beats on-policy self-distillation (OPSD).",
+   "background_en": "This is a Latent Space Paper Club discussion of \"Finetuning with Sampling: SFT Learns Better Than You Think\" by Aayush Karan, Sitan Chen and Yilun Du. The usual view is that SFT memorizes and RL generalizes. Training a model to output expert text word for word often makes it worse at other tasks, which is catastrophic forgetting.",
+   "conclusion_en": "The presenter thinks the paper is very good and that the method can replace OPSD on the tasks tested. He notes that the evidence is narrow and lacks comparison with recent OPSD variants. RL still has value, and GRPO remains useful in his own experiments.",
+   "points_zh": [
+    "核心做法是让模型把专家轨迹改写成自己更可能生成的版本，再用普通loss训练。先给一段文本打分，看模型自己生成它的可能性有多大。然后在保留专家信息的约束下，反复改写其中的片段，直到得分升高。主讲人认为，这样没有把模型分布推离原有方式，所以遗忘的风险更小。论文把这一步叫projection sampling，改写过程用了Metropolis-Hastings式的更新。",
+    "论文报告的结果是：在新任务上，这种SFT接近RL，有时优于OPSD。主讲人说，OPSD也有遗忘问题，而这个方法更不容易出现，他觉得这有点出人意料，因为OPSD用的是模型自己的输出。把这个方法与RL结合，效果还会更好，所以不等于不再需要RL。主讲人认为可以用它代替OPSD。",
+    "主讲人指出实验范围有限：模型大小都在7B左右，领域有医学、数学、化学等几个，模型种类不多。论文也没有和近期改进过的OPSD变体比较，他想看到这类比较，并说自己很快会做。他的任务是训练决策模型，不是语言类问题，所以他想自己测试。",
+    "关于“谁更on-policy”，参与者有不同看法。有人直觉上认为这个方法比OPSD更on-policy。主讲人回应说，两者都在上下文里给了专家信息。他提到一种理论：in-context learning相当于改动“虚拟权重”，可能让OPSD偏离得更远，但论文没有直接比较两者的on-policy程度。",
+    "另一位参与者提出，若把OPSD理解为用专家轨迹作privileged information，让模型重写一次，那就相当于只跑一步的Metropolis-Hastings。论文则是反复改写，直到对数概率得分升高。主讲人认同这一对应，但说那是早期的OPSD做法，后来已有不少降低策略漂移的改进。",
+    "关于理论保证：参与者说Metropolis-Hastings跑得够久就会收敛到on-policy分布，这一点优于只让LLM改写的做法。主讲人反驳说实际不会跑那么久，因为效率太低，所以保证在实践中不一定成立，是否真的优于其他方法他还不确定。他在自己的实验中发现GRPO仍然有价值，认为GRPO还带来了这个方法没有的东西。"
+   ],
+   "points_en": [
+    "The method asks the model to rewrite the expert trace into a version it is more likely to produce, then trains on it with the normal loss. The model first scores how likely it is to generate a piece of text. Then it repeatedly rewrites parts of the trace, under a constraint that keeps the expert information, until the score rises. The presenter says this keeps the model's distribution close to its usual behavior, so forgetting is less likely. The paper calls this projection sampling and uses Metropolis-Hastings-style updates.",
+    "The paper reports that this SFT comes close to RL on new tasks and sometimes beats OPSD. The presenter says OPSD also suffers from forgetting and this method is less prone to it. He finds that surprising, because OPSD trains on the model's own outputs. Combining the method with RL does better still, so RL remains worthwhile. He thinks the method can be used in place of OPSD.",
+    "The presenter notes that the experiments are limited. The models are all around 7B, there are a few domains such as medicine, math and chemistry, and not many different models were tried. The paper also does not compare against newer OPSD variants that aim to reduce forgetting. He would like to see that comparison and says he will run one himself soon. His own work is a decision model, not a language task, so he wants to test it there.",
+    "The participants disagreed on which approach is more on-policy. One participant's intuition was that this method is more on-policy than OPSD. The presenter replied that both give the model expert information in context. He mentioned a theory that in-context learning acts like a change to virtual weights, which could pull OPSD further from the policy. He said the paper does not directly compare the two on this point.",
+    "Another participant described OPSD with a golden trace as privileged information as a single iteration of the Metropolis-Hastings procedure, where the paper iterates until the log-probability score rises. The presenter agreed with this reading. He added that this is how OPSD was done early on, and later work has added ways to reduce policy drift.",
+    "On theory, a participant said Metropolis-Hastings converges to the on-policy distribution if run long enough, which rewrite-only methods do not guarantee. The presenter replied that in practice the chain is not run that long because it is too inefficient, so the guarantee may not hold, and he is unsure the method beats other techniques. In his own experiments GRPO still adds value, and he sees it as supplying something this method does not."
+   ],
+   "topics": [
+    "SFT",
+    "Catastrophic Forgetting",
+    "Sampling"
+   ]
+  },
+  {
+   "id": "yt-FR_V3qnmmbE",
+   "kind": "video",
+   "source": "凱文大叔AI程式設計教室",
+   "source_url": "https://www.youtube.com/@pg-kt",
+   "title": "Astra 6.3 一直在敷衍你！同一台機器人，只多一句話效果截然不同",
+   "url": "https://www.youtube.com/watch?v=FR_V3qnmmbE",
+   "published": "2026-12-26T11:00:31+00:00",
+   "basis": "transcript",
+   "brief_zh": "同一个 Astra 6.3 照同一张设计图建模，只要多要求一步“每次改完自己拿设计图比对正面、侧面、背面，有差异就继续改”，成品就从一堆积木变成 730 个零件的机器人。",
+   "background_zh": "作者是频道主，用 Codex 里的 Astra 6.3 照一张三视图做机器人模型。他先把别人做的规格（2968 个零件、131 万个三角面、167 根骨骼）贴给它，结果得到的模型像积木，他想看问题出在哪里、怎么补救。",
+   "conclusion_zh": "作者认为 AI 的能力一直都在，差别在于你有没有给它标准答案，并要求它自己对答案；最好再加上量化的停止条件。整台模型是用 Codex 的 Astra 6.3、推理强度只开 low 做的。他猜换成 Claude Opus 5.6 结果差不多，但还没用这个题目测过，不下定论。",
+   "brief_en": "Using the same Astra 6.3 and the same design drawing, one extra instruction made the difference: after each edit, compare the model with the drawing and keep fixing any differences. This turned a block-like first version into a robot of 730 parts.",
+   "background_en": "The author runs the channel. He used Astra 6.3 in Codex to build a robot from a three-view drawing. He first pasted in the specs of another person's robot (2,968 parts, 1.31 million triangles, 167 bones) and got a model that looked like blocks.",
+   "conclusion_en": "The author says the AI's ability was there all along. What differs is whether you give it a reference answer and ask it to check its own work, ideally with a measurable stop rule. The model was built in Codex with Astra 6.3 at low reasoning effort. He guesses Claude Opus 5.6 would give a similar result but has not tested this task and draws no conclusion.",
+   "points_zh": [
+    "没有给出“做到什么程度算完成”的标准，AI 就会很早认定“已经很像”然后交差。作者一开始贴规格，第二版数字全部达标，但多出来的零件几乎都塞在关节齿轮里，外壳没有变好看；动作也卡顿，出拳最快时关节一格跳 12 公分。第三版有了腰身，但圆滚滚像玩具，把每秒 24 格改成 60 格后，一格最多只移动 4 公分。作者问它有没有比较过，它承认前几版比得不够严谨。",
+    "解法是多给一个动作：以设计图为标准，用同样角度渲染正面、侧面、背面，把轮廓叠起来找出太宽或太窄的地方，再回去修，不像就继续改。第一版 12 分钟交出，之后两次自己比对共约 45 分钟（只算 Codex 工作时间）。半小时改了六轮，正面轮廓重叠度从 91% 升到 95%。第二轮分数曾略降，它没有退回旧版，而是分段量出膝盖和小腿内侧比图窄约 10 像素，下一轮补回。",
+    "轮廓相似不等于细节相似。放大后四根手指黏在一起，鞋底没有足弓，所以作者让它用同一招再比对面罩、手指、髋关节和鞋底，又改了三轮。它最后还想继续改，是作者叫停的。作者认为更好的做法是一开始就给量化的停止条件，例如轮廓相似度到 98% 就停，细节另列条件。",
+    "建模思路是把零件切成许多片，每片记下宽度、厚度、高度再接起来：正面决定宽度，侧面决定厚度，背面用来检查。步骤是先画三视图，再用 Python 控制 Blender 建模，把外壳和关节拆成独立零件、修边角，最后上材质和灯光，并加上比对要求和停止条件。",
+    "作者也让它不开 Blender，直接用 C++ 再做一台。730 个零件中 440 个由 C++ 重新生成，290 个沿用 Blender 的模型。逐点比对 15000 多个顶点，最大差 0.0002 毫米；换成金属材质放大后，C++ 版边角较锐利，Blender 版反光较柔顺。好处是生成模型时不用开 Blender，改几个数字重跑即可换形状。",
+    "拆解图也是第一次没做好：他只说“展开所有零件”，结果全部平铺、看不出原位置。改成沿组装方向分层拉开并加虚线后才清楚。整台共 730 个零件，手指和手腕一组就有 122 个；主要关节 14 个，加两手 30 个手指关节，打拳版本共 44 个关节。最后这台是静态模型，还没接骨架，打拳画面用的是第三版。",
+    "Codex 新增了 Sound 音效生成功能，ChatGPT 付费方案可用，只能用文字描述，不能上传录音修改。作者让它做 6 秒的机器人音效，提示词由 Codex 写成，要求 0.75 秒和 1.5 秒各一步脚步、第 3 秒一拳。生成结果有分量，但时间没对准，出拳落在约 4.6 秒，于是 Codex 写程序把声音剪开重新对齐，马达声另做成一轨跟着动作变化。"
+   ],
+   "points_en": [
+    "Without a stated standard for \"done\", the AI decided too early that the model was close enough and handed it in. In the second version every number in the spec was met, but the extra parts were mostly packed into joint gears and the outer shell did not improve. Motion was also jerky, with a joint jumping 12 cm in one frame during the fastest punch. The third version had a waist but looked round like a toy. Changing from 24 to 60 frames per second cut the largest jump to 4 cm. When asked, the AI admitted that its earlier comparisons were not rigorous.",
+    "The fix was one added step. Using the drawing as the standard, the AI renders the front, side and back at the same angles, overlays the outlines, finds where the model is too wide or too narrow, and edits again until it matches. The first version took 12 minutes. Two self-comparison rounds took about 45 minutes of Codex working time. In six rounds over half an hour, front outline overlap rose from 91% to 95%. In the second round the score dropped slightly. The AI did not go back to the old version. It measured section by section and found the knee and inner calf were about 10 pixels narrower than the drawing, then corrected this in the next round.",
+    "A similar outline does not mean similar detail. Zoomed in, the four fingers were stuck together and the sole had no arch. The author asked for the same comparison on the mask, fingers, hip joints and soles, which took three more rounds. The AI still wanted to continue when the author stopped it. He says a better approach is to give a measurable stop rule from the start, such as outline similarity of 98%, with separate conditions for details.",
+    "The modelling idea is to cut a part into many slices, record the width, thickness and height of each, and join them. The front view sets width, the side view sets thickness and the back view is a check. The steps are: draw three views, ask for Blender modelling through Python, split the shell and joints into separate parts, clean up sharp edges, then add materials and lighting. The comparison requirement and a stop condition go in the prompt.",
+    "The author also asked for the same robot built in C++ without opening Blender. Of the 730 parts, 440 were regenerated in C++ and 290 reused the Blender models. A vertex-by-vertex check of one part with over 15,000 vertices showed a maximum difference of 0.0002 mm. With a metal material and zoomed in, the C++ edges were sharper and the Blender reflections smoother. The benefit is that no Blender is needed to generate the model, and changing a few numbers and rerunning changes the part's shape.",
+    "The exploded view also failed the first time. He only said to spread out all parts, so everything was laid flat and the original positions were unclear. After he asked for layers pulled apart along the assembly direction with dashed lines, it became readable. There are 730 parts in total, with 122 in the finger and wrist group alone. There are 14 main joints plus 30 finger joints in the two hands, so the punching version has 44 joints. The final model is static with no skeleton yet, so the punching footage uses the third version.",
+    "Codex gained a sound generation feature called Sound, available on paid ChatGPT plans. It works from text only and cannot edit an uploaded recording. The author asked for a 6-second robot sound with footsteps at 0.75 and 1.5 seconds and a punch at 3 seconds, using a prompt written by Codex. The result had weight but the timing was off, with the punch landing at about 4.6 seconds. Codex then wrote code to cut the sounds apart and realign them, and made the motor sound a separate track that follows the action."
+   ],
+   "topics": [
+    "Codex",
+    "3D modeling",
+    "AI agents"
+   ]
+  },
+  {
+   "id": "yt-02Z95D7g4M4",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "中国的西德州，内蒙古34GW数据中心市场​ | 内蒙古数据中心 | 乌兰察布 | 和林格尔 | 东数西算 | 算力枢纽 | 蒙西电网 | 数据中心建设 | 源网荷储一体化 | 昇腾950DT",
+   "url": "https://www.youtube.com/watch?v=02Z95D7g4M4",
+   "published": "2026-12-26T10:00:00+00:00",
+   "basis": "transcript",
+   "brief_zh": "内蒙古乌兰察布与和林格尔两个集群的签约加公告容量约34GW，需求和机柜都是真的，但短期真正卡住投运的是变电站排队、土地指标和用水，而不是电源。",
+   "background_zh": "SemiAnalysis 基于覆盖中国70多家运营商、1000多座设施的项目库，逐个项目自下而上测算了内蒙古这两个集群。视频据此回答一个问题：草原上这批算力是真实需求，还是空楼。",
+   "conclusion_zh": "视频认为草原上的算力需求是真的，各项数据互相咬合，但34GW的签约量短期内不会都变成通电的机柜。2027年两地电力接入偏紧，电网扩建集中在2028年才跟上，土地指标让建设只能分批放出，芯片交付节奏又增加了不确定性。后续要看的是：2027年下半年察哈尔高新区园区变电站投运后新增负载能否顺利接上，和林格尔主站何时向第三方托管客户开放，以及察右中旗、商都等远郊地块从平整场地到主体封顶要多久。",
+   "brief_en": "The Inner Mongolia clusters of Ulanqab and Horinger have about 34GW of signed and announced capacity. The demand and the racks are real, but the near-term limits are substation queues, land quotas and water, not power generation.",
+   "background_en": "SemiAnalysis built a bottom-up estimate of the two clusters from a project database covering more than 70 operators and over 1,000 facilities in China. The video uses it to ask whether the compute on the grassland reflects real demand or empty buildings.",
+   "conclusion_en": "The video concludes that the demand on the grassland is real and that the data fit together, but the 34GW of signed capacity will not all become powered racks soon. Power access is tight in both clusters in 2027, and grid expansion only catches up in 2028. Land quotas release construction in batches, and chip delivery timing adds more uncertainty. The items to watch are whether new load connects smoothly after the Chahar park substations start operating in the second half of 2027, when Horinger's main substations open to third-party colocation customers, and how long outlying sites such as Chayouzhongqi and Shangdu take from site preparation to topping out.",
+   "points_zh": [
+    "34GW是签约加公告口径，大头只是意向，实际投运会在2026到2028年涨到约3倍。约4GW已建成投运，约4GW在施工，约7GW有明确建设时间表，约19GW还停留在土地和用能指标的早期阶段。预计投运容量从2026年的3.6GW升到2027年的6.8GW，再到2028年的10.7GW。",
+    "内蒙古被称为“中国的西德州”，因为六个条件同时具备。一是蒙西电网独立于国家电网和南方电网，自己办电力市场。二是电多到本地用不完，数据中心综合电价约每千瓦时0.05到0.055美元，约为一线城市的一半。三是离北京300到400公里，察哈尔高新区到北京单向时延约2.1毫秒。四是土地面积约为德州的1.7倍，人口只有德州的75%左右。五是2022年被列为东数西算八大算力枢纽之一。六是年均气温约4℃，一年近十个月可用室外空气散热，PUE能压到1.2以下。宁夏、甘肃离北京超过1000公里，山西绿电和政策支持较弱，河北资源已基本饱和，相比之下只有内蒙古能同时拿高分。",
+    "需求是真的，数据上互相印证。乌兰察布签约容量从2025年底约10GW涨到2026年11月超过25GW，已建成约2GW，约为英国全国在运容量（约1.9GW）的水平，其中约1.3GW已装芯片投运。2024年5月到2026年8月，建成容量涨到3.6倍，实际IT负载涨到4.9倍，负载率从2025年约60%升到80%。和林格尔建成约1.3GW，投运比例约76%，签约超过9GW。两地按浮点算力口径超过95%的算力跑AI负载，阿里巴巴的真武M890超节点和中国电信的万卡昇腾950DT集群都落在这里。",
+    "两个集群的格局不同。乌兰察布集中在察哈尔高新区，规划约24平方公里，已开发约10平方公里，核心区入驻率超过90%，华为、苹果、快手、中心数据、世纪互联等在此。新项目正向外走，如25公里外的察右前旗、50公里外的察右中旗，最远到70公里外的商都县，万国数据的项目计划2028年年中交付。和林格尔集中在离市区约30公里的云谷片区，原本做金融机构灾备，2025年字节跳动进来后转为云厂商的第二可用区。字节一期规划约220MW，2026年10月已交付26MW，2026年8月又签了1GW投资协议。目前体量最大的是运营商和华为，中国电信园区规划3GW，中国移动园区设计容量1GW。",
+    "真正的瓶颈是把电送进园区的变电能力，而不是发电。乌兰察布2026年前三季度用电同比增长18%，发电只增长2%，约六分之一的电要从别处调入；数据中心占用电约8%，耗电同比增长84%，10月单月用电超过全市居民生活用电的六倍。察哈尔高新区现有主变电站按N-1扣除备用后可用约3.6GW，数据中心只能分到其中一部分。第二座主变电站2026年底前后送电，但下游园区变电站要等它送电才能开工，所以2027年察哈尔高新区能给数据中心新增的供电只有500MW到1GW。推演认为到2028到2029年可支撑约3到4GW的IT容量。和林格尔云谷片区现有容量约1.3GW已基本分完，新增电力优先给运营商和大厂自建项目，第三方托管客户2028年前基本拿不到。按推算，到2030年和林格尔能供给数据中心的电力约5GW，可支撑约5.3GW的IT容量，仍低于超过9GW的签约量。积极的一面是新主变电站从开工到送电现在约需一年。",
+    "当地在试两条绿电新思路，但都不能取代主网。源网荷储一体化是用专线把风光和储能直接接到数据中心：和林格尔已有全国第一个面向数据中心的项目，360MW风光对应约240MW的IT容量；乌兰察布公布了五个项目，风光合计约1.9GW，其中中心数据的项目配300MW风光和45MW储能，约覆盖40%用电。增量配电网是把产业园从蒙西主网划出，由内蒙古能源集团建专网，2026年7月获批，两地各能新增约1.5到1.8GW的IT容量，计划2027年投运。这两条路与主网是重叠而非相加，风光不出力时仍要靠主网兜底，主网该给园区留多少备用容量还没有定论。",
+    "土地和水是另外两道硬约束。用地指标全国一本账，内蒙古2021到2035年的国土空间规划把城镇开发边界限制在2020年规模的1.3倍以内，估算察哈尔高新区核心区2027年能放出的土地只够建2到3GW的数据中心，所以新项目被推向商都等远郊。乌兰察布中心城区自2021年起禁止用地下水冷却，也不再向新园区供应冷却用自来水，新建大型数据中心设计用水上限为每千瓦时IT用电0.9升。应对方式有两派：一派用间接蒸发冷却，只在夏季最热的几天喷再生水；另一派走干冷，几乎不耗水，如元景的银河园区用液冷机柜加风墙，热量由屋顶干冷器排给室外空气。"
+   ],
+   "points_en": [
+    "The 34GW figure counts signed and announced capacity, and most of it is still letters of intent. Operating capacity is expected to grow about threefold between 2026 and 2028. About 4GW is built and running, about 4GW is under construction, about 7GW has a published schedule and about 19GW is still at the early land and energy-quota stage. Operating capacity is projected at 3.6GW in 2026, 6.8GW in 2027 and 10.7GW in 2028.",
+    "Inner Mongolia is called China's West Texas because six conditions hold together. The Mengxi grid is separate from State Grid and China Southern Grid and runs its own power market. Power is in surplus locally, and data center electricity costs about 0.05 to 0.055 US dollars per kWh, roughly half the price in tier-one cities. The region is 300 to 400 km from Beijing, with a one-way latency of about 2.1 ms from the Chahar zone. Its area is about 1.7 times that of Texas with about 75% of the population. It is one of the eight national compute hubs under the East Data West Compute policy from 2022. The average temperature is about 4℃, so outdoor air can cool racks for nearly ten months a year and PUE can fall below 1.2. Ningxia and Gansu are over 1,000 km from Beijing, Shanxi has weaker green power and policy support, and Hebei's resources are largely used up. Only Inner Mongolia scores high on all factors.",
+    "The demand is real, and several data sets agree. Ulanqab's signed capacity rose from about 10GW at the end of 2025 to over 25GW in November 2026. About 2GW is built, similar to the whole of the UK (about 1.9GW), and about 1.3GW of it is running with chips installed. From May 2024 to August 2026, built capacity grew 3.6 times and actual IT load grew 4.9 times, and the load rate rose from about 60% in 2025 to 80%. Horinger has about 1.3GW built, a running share of about 76% and over 9GW signed. By floating-point compute, over 95% of the compute in both cities runs AI workloads. Alibaba's Zhenwu M890 supernode and China Telecom's 10,000-card Ascend 950DT cluster are both located here.",
+    "The two clusters differ in shape. Ulanqab is centered on the Chahar zone, which plans about 24 square kilometers, has developed about 10, and is over 90% occupied in its core. Huawei, Apple, Kuaishou, Zhongxin Data and VNET operate there. New projects are moving outward: 25 km away in Chayouqianqi, 50 km away in Chayouzhongqi and up to 70 km away in Shangdu, where a GDS project is planned for delivery in mid-2028. Horinger is centered on the Yungu area about 30 km from the city. It began as a financial disaster-recovery site, and it became a second availability zone for cloud providers after ByteDance arrived in 2025. ByteDance's first phase plans about 220MW, with 26MW delivered in October 2026, and it signed a 1GW investment agreement in August 2026. The largest players are the carriers and Huawei. China Telecom's campus plans 3GW and China Mobile's campus is designed for 1GW.",
+    "The real bottleneck is the substation capacity that delivers power into the parks, not generation. In the first three quarters of 2026, Ulanqab's electricity use rose 18% while its generation rose 2%, so about one sixth of its power is imported. Data centers use about 8% of power, and their consumption rose 84%. In October their use was over six times that of all households in the city. The Chahar zone's existing main substation has about 3.6GW usable after the N-1 reserve, and data centers get only part of it. A second main substation is due around the end of 2026, but the park substations downstream cannot start construction until it is energized. As a result, the Chahar zone can add only 500MW to 1GW of supply to data centers in 2027. The projection is about 3 to 4GW of IT capacity by 2028 to 2029. Horinger's Yungu capacity of about 1.3GW is largely allocated already. New power goes first to the carriers and large companies' own projects, so third-party colocation customers are unlikely to get new power before 2028. By 2030, Horinger is estimated to supply about 5GW to data centers, supporting about 5.3GW of IT capacity, which is still below its 9GW of signed capacity. New main substations now take about one year from start of construction to energizing.",
+    "Two green power approaches are being tried, and neither replaces the main grid. The first is integrated source-grid-load-storage, which connects wind, solar and storage directly to data centers by dedicated lines. Horinger has the first such project in China for data centers, with 360MW of wind and solar for about 240MW of IT capacity. Ulanqab has announced five projects with about 1.9GW of wind and solar, and Zhongxin Data's project has 300MW of wind and solar plus 45MW of storage, covering about 40% of its demand. The second is the incremental distribution network, which carves an industrial park out of the Mengxi grid under a dedicated network built by Inner Mongolia Energy Group. It was approved in July 2026 and could add about 1.5 to 1.8GW of IT capacity in each city, with operation planned for 2027. Both overlap with the main grid instead of adding to it, because the grid must back up the parks when wind and solar do not produce. How much reserve the main grid should hold for them is not settled.",
+    "Land and water are two further hard limits. Land quotas are set nationally, and Inner Mongolia's 2021 to 2035 plan caps urban development at 1.3 times the 2020 size. The estimate is that the Chahar core can release land for only 2 to 3GW of data centers in 2027, which pushes new projects to outer areas such as Shangdu. Since 2021, Ulanqab's central city has banned groundwater cooling and no longer supplies tap water for cooling to new parks. New large data centers have a design limit of 0.9 liters of water per kWh of IT power. Operators follow two approaches. One uses indirect evaporative cooling and sprays reclaimed water only on the hottest summer days. The other uses dry cooling with almost no water, such as the Yuanjing Galaxy park, which uses liquid-cooled racks and air walls with rooftop dry coolers."
+   ],
+   "topics": [
+    "Data Centers",
+    "AI Infrastructure",
+    "China Power Grid"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-26T19:05:12.390432+00:00"
+}

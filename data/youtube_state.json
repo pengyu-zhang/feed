@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-25T19:27:40.970009+00:00",
+ "last_run": "2026-12-26T18:22:07.249095+00:00",
  "waiting": {
   "sc-jtlUkm-8": {
    "video_id": "sc-jtlUkm-8",
@@ -11,6 +11,39 @@
    "channel_url": "https://www.youtube.com/@it-coffee",
    "short": false,
    "tries": 1
+  },
+  "ONqzhQ4bGvQ": {
+   "video_id": "ONqzhQ4bGvQ",
+   "title": "聊聊大睡理论 20261226",
+   "url": "https://www.youtube.com/watch?v=ONqzhQ4bGvQ",
+   "published": "2026-12-26T08:37:13+00:00",
+   "description": "",
+   "channel": "Best Partners TV",
+   "channel_url": "https://www.youtube.com/@bestpartners",
+   "short": false,
+   "tries": 0
+  },
+  "56-axAbq5yQ": {
+   "video_id": "56-axAbq5yQ",
+   "title": "You're Learning the Wrong Things as a Developer in 2027",
+   "url": "https://www.youtube.com/watch?v=56-axAbq5yQ",
+   "published": "2026-12-25T21:46:40+00:00",
+   "description": "🔥 Developer Bootcamp & Mentoring Program — Start or level up your career with my proven training and personal mentoring:\nhttps://unclestef.com/\n\n#unclestef #SoftwareDevelopment #Coding #AI #Programming #DeveloperCareer #LearnToCode #SoftwareEngineering #TechCareers #AIProgramming #2027\n\nStudioweb AI Literacy curriculum:\nhttps://blog.studioweb.com/2026/08/12/studioweb-ai-principles/\n\n🦎 Lizard Wizard Course\nMaster the psychology of learning, habits, and performance — a must for developers and entrepreneurs:\nhttps://school.studioweb.com/store/course/lizard_wizard\n\n🚀 1-on-1 Mentoring & Consultations\n\nCareer Consult — $99 for 15 minutes:\nhttps://calendly.com/uncle-stef/consultation-with-stefan\n\nEntrepreneur / Business Consult — $250 for 30–45 minutes:\nhttps://calendly.com/uncle-stef/entrepreneurs-consult\n\nSponsored Video — Get your questions answered in a video:\nhttps://unclestef.com/blog/2025/03/04/sponsored-video-request/\n\n💻 Popular Courses\n\nPython 3 Foundations & Certification:\nhttps://school.studioweb.com/store/course/python_3_foundations__&_certification_package\n\nFull Stack Web Developer:\nhttps://school.studioweb.com/store/course/complete_web_developer\n\nComplete Freelancer:\nhttps://school.studioweb.com/store/course/complete_freelancer\n\nComplete Entrepreneur:\nhttps://school.studioweb.com/store/course/complete_web_entrepreneur\n\n📱 Stay Connected\nInstagram: https://www.instagram.com/stefanmischook/?hl=en\n\nBusiness Channel: https://www.youtube.com/channel/UCZdr0ql_B240VBVINAX7Acg\n\nGoogle Review: https://g.page/studioWebedu/review?mt",
+   "channel": "Stefan Mischook",
+   "channel_url": "https://www.youtube.com/@StefanMischook",
+   "short": false,
+   "tries": 0
+  },
+  "AZRRuA5ywLY": {
+   "video_id": "AZRRuA5ywLY",
+   "title": "Astra 6.3 vs Opus 5.6 實測：同一場打戲，兩個 AI 各贏兩關",
+   "url": "https://www.youtube.com/watch?v=AZRRuA5ywLY",
+   "published": "2026-12-26T05:38:32+00:00",
+   "description": "🎄 Higgsfield Christmas Plan: up to 70% OFF + 20,000 credits 👉 https://higgsfield.ai/ab/jneapx\n（20,000 credits 屬於 Christmas 方案；70% 是年繳方案的最高折扣，以官網為準，優惠到 12/27）\n\nChatGPT 的 Astra 6.3 和 Claude 的 Opus 5.6，拿同一份工具、同一段提示詞，各導一場動畫打戲。從分鏡表、C++ 灰模、風格圖、5 秒測試做到 30 秒成片，四關比完，再算總共花了多少。\n\nMotion Guide 工具包免費下載：https://rooftop-fight.pages.dev/assets/higgsfield-motion-guide-v2.zip\n\n上一支：Opus 5.6 × Muse Video 2 動畫打戲 https://youtu.be/xho5_Mi8M_o\n\n連接指令\nCodex：codex mcp add higgsfield --url https://mcp.higgsfield.ai/mcp\nClaude Code：claude mcp add --scope user --transport http higgsfield https://mcp.higgsfield.ai/mcp\n\n章節\n0:00 上一支用 Opus 5.6，換 Astra 6.3 會更好嗎？\n0:11 猜猜看，哪邊是 ChatGPT？\n1:05 兩個模型與比賽規則\n1:59 註冊與連接 MCP\n2:59 聖誕優惠\n3:13 第 1 關：分鏡表\n4:15 第 2 關：用 C++ 算灰模\n6:35 第 3 關：風格圖\n7:41 第 4 關：16 支五秒測試\n9:17 30 秒成片比較\n10:06 對照：只用文字，不給灰模\n10:36 總共花了多少點\n11:02 兩支完整成片\n12:11 結論：哪種工作用哪個\n12:58 優惠與免費下載\n\n本影片由 Higgsfield 贊助，第一行是我的專屬連結。比較結果照實際測試講，只代表這一場打戲。\n片中動畫由 HappyWan 與 Seedance 2.6 經 Higgsfield MCP 生成，風格圖用 Nano Banana 3。\n口白為 AI 配音；測試流程與剪輯由 Claude 協助執行，終端機畫面是執行紀錄的重播。\n\n#ChatGPT #Claude #AI動畫\n\n================================================\n成為這個頻道的會員並獲得專屬福利：\nhttps://www.youtube.com/channel/UClPN2rjY4im2LC9vG3Y8vkg/join\n\n推薦共享帳號平台 FlixSeek，除了能使用 Youtube Premium、Disney+ 等影音頻道共外，還有AI服務，例如ChatGPT、Perplexity、Canva也能共享，最近更加入Adobe\n影片說明：https://youtu.be/bqRz1e1Ke2I\n透過邀請鏈結，購買時輸入折扣碼：【kevin】就能立刻打95折\n邀請鏈結：https://www.flixseek.net/?code=pg-kt",
+   "channel": "凱文大叔AI程式設計教室",
+   "channel_url": "https://www.youtube.com/@pg-kt",
+   "short": false,
+   "tries": 0
   }
  },
  "done": {
@@ -220,16 +253,19 @@
   "JzdounB-MYM": "2026-12-25",
   "b7nPgPrfq9w": "2026-12-25",
   "QHU1URoa2JQ": "2026-12-25",
-  "xho5_Mi8M_o": "2026-12-25"
+  "xho5_Mi8M_o": "2026-12-25",
+  "02Z95D7g4M4": "2026-12-26",
+  "71Vn2SIDHH0": "2026-12-26",
+  "otiXuaf4XoA": "2026-12-26",
+  "FR_V3qnmmbE": "2026-12-26"
  },
  "taken": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "channels": {
    "Best Partners TV": 2,
-   "氪學家": 1,
-   "硅谷101": 1,
-   "IT咖啡馆": 1,
-   "凱文大叔AI程式設計教室": 1
+   "Stefan Mischook": 1,
+   "Latent Space": 2,
+   "凱文大叔AI程式設計教室": 2
   }
  }
 }
