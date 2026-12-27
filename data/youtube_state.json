@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-26T18:22:07.249095+00:00",
+ "last_run": "2026-12-27T18:35:54.984287+00:00",
  "waiting": {
   "sc-jtlUkm-8": {
    "video_id": "sc-jtlUkm-8",
@@ -44,6 +44,17 @@
    "channel_url": "https://www.youtube.com/@pg-kt",
    "short": false,
    "tries": 0
+  },
+  "lLYHbagSFko": {
+   "video_id": "lLYHbagSFko",
+   "title": "Traditional X-Mas Stream",
+   "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+   "published": "2026-12-27T16:58:34+00:00",
+   "description": "Letsgooo",
+   "channel": "Yannic Kilcher",
+   "channel_url": "https://www.youtube.com/@YannicKilcher",
+   "short": false,
+   "tries": 1
   }
  },
  "done": {
@@ -257,15 +268,19 @@
   "02Z95D7g4M4": "2026-12-26",
   "71Vn2SIDHH0": "2026-12-26",
   "otiXuaf4XoA": "2026-12-26",
-  "FR_V3qnmmbE": "2026-12-26"
+  "FR_V3qnmmbE": "2026-12-26",
+  "1O_OzyG6AuQ": "2026-12-27",
+  "9H8YXc87cKs": "2026-12-27",
+  "2lGCLGju9xk": "2026-12-27",
+  "NAhxVLp0K2g": "2026-12-27"
  },
  "taken": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "channels": {
-   "Best Partners TV": 2,
-   "Stefan Mischook": 1,
-   "Latent Space": 2,
-   "凱文大叔AI程式設計教室": 2
+   "Yannic Kilcher": 1,
+   "Theo - t3.gg": 1,
+   "凱文大叔AI程式設計教室": 2,
+   "马克的技术工作坊": 1
   }
  }
 }
