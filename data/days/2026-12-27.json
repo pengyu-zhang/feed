@@ -1,0 +1,264 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "id": "32cb80e14df0",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "\"Goodbye, World!\" A funeral for coding",
+   "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+   "published": "2026-12-27T12:34:35+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为程序员和其他行业一样需要仪式来送别逝去的东西，于是参加了一场在泰晤士河边为“编程”办的葬礼；他说这场葬礼悼念的其实是大家曾以为会有的那个未来，编程本身并没有消失。",
+   "background_zh": "作者受邀参加了在伦敦泰晤士河岸举办的“Funeral for Coding”（编程的葬礼）。程序员群体几乎没有自己的仪式，项目上线、项目结束时也缺少一个收尾的场合，作者借这次经历写下感想。",
+   "conclusion_zh": "作者的建议是，遇到这类结束时，和朋友、亲近的人聚在一起，把背着的担子放到河里。想自己办一场的人，可以去 FuneralForCoding.com 了解做法。",
+   "brief_en": "The author says programmers need rituals to mark endings, and describes a funeral for coding on the Thames. In his view it mourned the future people once expected, not coding itself, which he says is not going away.",
+   "background_en": "The author was invited to the \"Funeral for Coding\" on the bank of the Thames in London. Programmers have almost no rituals, and projects often end without any closure, so he wrote about the event.",
+   "conclusion_en": "The author advises gathering with friends and loved ones at such endings and leaving one's burdens in the river. He points readers who want to run their own ceremony to FuneralForCoding.com.",
+   "points_zh": [
+    "葬礼在冬至前夜的雨中举行，形式很完整。参加者各自带一页打印的源代码，有人带的是自己最早从书上抄的几行 BASIC，有人带测试代码，作者带的是一个已经停掉的项目的漏洞披露政策。大家捏碎迷迭香，焚烧鼠尾草，轮流念悼词，说出对未来的担心，由合唱团伴唱，旁人低声安慰。最后大家跪在河滩上挖坑埋下香草，把打印稿放进潮水里，宣纸一碰到河水就化了，只剩一小团墨迹浮了一下就沉下去。之后大家在酒馆守灵，聊旧事，往地上洒酒致意。",
+    "作者说这是为“曾经以为属于我们的未来”办的葬礼，而不是说编程已死。他写道，项目会结束，社区会散，职业身份可能一夜消失，就像点煤气灯的人几乎一夜之间没了工作。他们自以为是未来的建造者，也确实造出了新世界，但这个世界像孩子一样长大后把创造者晾在一边。同时他认为编程不会消失，就像木工和家庭烹饪在机械化之后依然存在。编程是不是死了，他觉得并不要紧，因为葬礼是办给活人的。",
+    "作者认为程序员其实一直在做仪式，只是自己没承认。他举例说，站会像世俗的祷告会，复盘像忏悔，能背下整套 API 的人受到的敬重不亚于背诵经文的人。他认为应该为各种结束找到标记方式，包括项目失败、好用的服务突然关停、创业公司被大公司吞并后慢慢消亡，以及才能被整体贬值。"
+   ],
+   "points_en": [
+    "The ceremony took place in the rain on the eve of the solstice and was fully staged. Each person held a printed page of code, such as the first lines of BASIC copied from a book, a test harness or a responsible disclosure policy from a defunct project. People crushed rosemary, burned sage, read eulogies, spoke their fears about the future and were comforted by others, with a choir singing. They buried herbs in the mud and laid the printouts in the tide. The rice paper dissolved at once and left a patch of ink that sank. Afterwards they held a wake in a pub.",
+    "The author says it was a funeral for the future people thought they had, not for coding itself. Projects end, communities break up and a professional identity can vanish quickly, as the gas-lamp lighters' trade did. He says programmers thought they would build the future and did build a new world, but it outgrew them. He expects coding to continue, as woodworking and home cooking have continued. He is not sure whether coding is dead and says it may not matter, since funerals are for the living.",
+    "The author argues that programmers already have rituals but do not admit it. A stand-up resembles a secular prayer meeting, a retrospective resembles a confession, and people who know a whole API by heart are revered much as memorisers of scripture are. He says people need ways to mark ends such as a failed project, a service shut down without warning, a startup absorbed by a large company or the devaluation of their skills."
+   ],
+   "topics": [
+    "software culture",
+    "programming",
+    "rituals"
+   ]
+  },
+  {
+   "id": "f3df2abbd988",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "published": "2026-12-27T12:25:25+00:00",
+   "basis": "short",
+   "brief_zh": "Alex Chan 把自己的公开项目从 GitHub 迁到了自己的静态托管上，用的是 Git 的“哑协议”：把仓库做成静态文件，通过 HTTP 提供只读访问。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Alex Chan moved their public projects from GitHub to their own static hosting by using Git's \"dumb protocol\", which serves a read-only copy of a repository as static files over HTTP.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Simon Willison 在链接博客里推荐了 Alex Chan 的这篇文章，称这是一件很漂亮的工作。按他的描述，Alex Chan 利用 Git 的哑协议，让静态文件服务器就能提供仓库的只读副本，因此不再依赖 GitHub。"
+   ],
+   "points_en": [
+    "Simon Willison links to Alex Chan's article in his link blog and calls it a lovely piece of work. He says Alex Chan used Git's dumb protocol, so a plain static file server can host a read-only copy of a repository without GitHub."
+   ],
+   "topics": [
+    "git",
+    "static sites"
+   ]
+  },
+  {
+   "id": "1660fcc687a5",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Should I take a pay cut for a new job?",
+   "url": "https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job",
+   "published": "2026-12-27T12:00:02+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为降薪跳槽在逃离恶劣环境、换掉不合适的工作或省下通勤成本时说得通，但不该变成习惯，因为他最大的加薪和晋升都来自换工作。",
+   "background_zh": "作者 David Farquhar 是做了多年 IT 和安全的从业者。他回答“要不要为新工作接受降薪”这个问题，依据是自己的几次经历：两次降薪入职，也有拒绝降薪的 offer。",
+   "conclusion_zh": "他的结论是：为了脱离糟糕的处境或转行而降薪可以理解，但不要贱卖自己。有时离开坏环境还能同时涨薪，而一家非要压价招你的公司，自己也可能变成坏环境。",
+   "brief_en": "The author says taking a pay cut can make sense to leave a bad workplace, escape a poor fit or save on commuting costs, but it should not become a habit, because his biggest raises and promotions came from changing jobs.",
+   "background_en": "David Farquhar is a long-time IT and security professional. He answers the question of whether to take a pay cut for a new job, based on his own experience of taking two cuts and turning down a third.",
+   "conclusion_en": "The author says a pay cut to leave a bad situation or to change careers is understandable, but people should not sell themselves short. He adds that a company that insists on a discount despite one's record could itself become a bad situation.",
+   "points_zh": [
+    "他第一次降薪是在 2012 年，约 4%，目的是离开恶劣的工作环境。原来的上司是个满嘴脏话的中校，他还得额外替别人写方案，每月出差，每周干 60 到 70 小时却只拿 40 小时的钱。新工作可以做 9-80 工作制（每两周多一个三天周末），每周在家办公一天，不出差，周工时就是 40 小时，还有比自己开车便宜得多的通勤面包车。算下来实际降幅不到 4%。",
+    "第二次降薪是为了离开一份高薪的销售工作。那份工作要求至少 25% 的时间在路上，公司人员流动大，每隔几个月换一个上司，对他的健康造成了损耗。他知道新工作赚不到销售那样的钱，但有一个季度因为不可控的原因没有拿到提成，日子也过得去，所以他找到一份薪水和原来去掉提成后差不多的工作。他说，新工作里几乎每天都有人夸他，这比每周被骂一次好得多，他还认为危害寿命的工作，多少钱都不值。",
+    "关于为居家办公降薪，他从 2015 年起一直在家工作，算过账：省下约 3000 美元的油费和车辆保养，约 300 美元服装费，以及至少几百美元的餐费。他曾因为一个要求每周去办公室 2 到 3 天的 offer 而拒绝它，两者薪水差约 5000 美元。他说如果差距超过 10000 美元，决定就会很难。在家工作也有代价，容易把工作拖到很晚或一口气干 12 小时，他用表格分配每周工时来控制。他还提到员工监控是需要留意的一点，他不喜欢要求全程开摄像头的做法。",
+    "他有一次拒绝了降薪 12% 的 offer。当时他所在公司丢了合同，中标的公司给他开的薪水比原来低 12%，他听说别人的降幅在 10% 到 15% 之间。他手上有别的面试，预计能拿到 3% 到 5% 的涨幅，所以没有先接下来再继续找，担心之后有更好的 offer 时处境尴尬。他用了约三周找到新工作，涨薪幅度超过了这三周没有收入的损失。",
+    "他不建议把降薪跳槽当成习惯。同一个地方可能多年不涨薪，换工作往往是涨薪或晋升的唯一办法，他最大的几次涨薪和晋升都来自新公司，而旧雇主没有看到他的价值。"
+   ],
+   "points_en": [
+    "His first cut was about 4% in 2012, to leave a hostile workplace. His boss was a Lieutenant Colonel who swore at staff, he had to write proposals on the side, he travelled monthly and he worked 60 to 70 hours for 40 hours of pay. The new job offered a 9-80 schedule, one day a week at home, no travel, a 40-hour week and a cheap van pool. He says the real cut was smaller than 4%.",
+    "His second cut was to leave a high-paying sales job that was a poor fit. It required being on the road at least 25% of the time, the company had high turnover with a new boss every few months and his health suffered. He knew he would not earn sales money elsewhere, but he had once gone a quarter without commissions and managed. He found a job paying about what he earned without commissions. He says no amount of money is worth a job that shortens one's life.",
+    "On working from home, he has done it since 2015 and estimates savings of about $3,000 a year on fuel and car maintenance, $300 on clothes and several hundred dollars on meals. He turned down an offer that required 2 to 3 office days a week, because the pay difference was about $5,000. He says a gap above $10,000 would have made the decision hard. Working from home has costs, such as working too late or for 12 hours, and he uses a spreadsheet of weekly hours to control this. He also says he would dislike an employer who requires the webcam to be on all the time.",
+    "He once declined a 12% cut. His company lost a contract and the winning company offered him 12% less, and he heard that others received cuts of 10% to 15%. He expected offers elsewhere with raises of 3% to 5% and did not want to accept and then face a second decision. He found a job in about three weeks and says the raise more than made up for the gap.",
+    "He does not recommend making pay cuts a habit. A person can stay in one place for years without a raise, and changing jobs is often the only way to get one. His biggest raises and promotions have all come from new employers when his old one did not see his worth."
+   ],
+   "topics": [
+    "career",
+    "compensation",
+    "remote work"
+   ]
+  },
+  {
+   "id": "c131aa7ec72d",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "published": "2026-12-27T11:54:04+00:00",
+   "basis": "short",
+   "brief_zh": "Simon Willison 赞同 Armin Ronacher 的担忧：选择不参与 AI 这个新局面的人，恰恰是最需要出来帮大家把握方向的人。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Simon Willison shares Armin Ronacher's concern that the people who have opted out of the new AI world are the ones whose voices and experience are most needed to guide it.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Simon 引用了 Armin Ronacher 的一段话。Armin 说，他以前共事、向其学习的不少人做了相反的选择，在他们看来他已经“走偏了”，但他仍要写，因为这项技术即将对他所在的社区产生令人痛苦的冲击，无论是 Python、Rust 还是 JavaScript。他认为开源和自由软件社区争取开放软件、宽松许可的斗争很重要，而且已经赢了；现在的环境完全不同，大模型靠公开的信息训练，但先行的公司在身后关上了门。很多社区把这看成生存威胁，他们对风险的判断没错，但眼下发生的很多事也符合当初争取开放时所持的价值。正因为有道德上的难题，也可能出现劳动方式的整体重构，他希望现在选择不参与讨论的人能加入进来。"
+   ],
+   "points_en": [
+    "Simon quotes Armin Ronacher. Armin says many people he worked with and learned from made the opposite choice, and some of them think he has lost the plot. He writes anyway, because he says the technology is about to have a painful impact on his communities, whether Python, Rust or JavaScript. He says the open source and free software fight for freely available software under liberal licences was important and was won. The new environment is very different, because large language models are trained on openly shared information while the companies that came first close the doors behind them. He says many communities see this as a threat to their existence and are right about the risks, but much of what is happening also fits the values they fought for. Because of the moral challenges and a possible reconfiguration of labour, he wishes that many of those who now opt out would join the conversation."
+   ],
+   "topics": [
+    "open source",
+    "AI",
+    "coding agents"
+   ]
+  },
+  {
+   "id": "1f42131e05e1",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "published": "2026-12-27T10:05:56+00:00",
+   "basis": "short",
+   "brief_zh": "作者说，自从大量使用 coding agent 之后，他对技术债的容忍度大幅下降，因为还债的成本已经变得很低。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "The author says that since using coding agents heavily, the author tolerates much less technical debt, because paying it down has become cheap.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "以前欠技术债是拿开发时间换短期好处，之后再还。现在让 agent 把某个方法重构成新类，再更新测试、文档和所有调用处，只是一条提示。它可以作为支线任务去跑，几分钟后作者就能审查结果。作者因此不再愿意留着技术债。这是作者在 Hacker News 上的一条个人评论，没有给出数据。"
+   ],
+   "points_en": [
+    "Technical debt used to be a trade of development time for a short-term gain, to be paid down later. Now a request such as restructuring a method into a new class and updating the tests, docs and all call sites is just a prompt. The agent can run it as a side task, and the author reviews the result a few minutes later. This is a personal comment on Hacker News and gives no data."
+   ],
+   "topics": [
+    "technical-debt",
+    "coding-agents"
+   ]
+  },
+  {
+   "id": "3353aaeacb82",
+   "kind": "blog",
+   "source": "seangoedecke.com",
+   "source_url": "https://seangoedecke.com",
+   "title": "Managers, here's why you should still hire human engineers",
+   "url": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+   "published": "2026-12-27T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为现在还不是用 LLM 取代人类工程师的时候，管理者应该继续招聘工程师，让人和 LLM 配合工作。",
+   "background_zh": "作者是一名软件工程师，写这篇文章回答科技公司管理者的疑问：能不能上“软件工厂”，把昂贵的工程师都裁掉。作者承认自己立场有偏。",
+   "conclusion_zh": "作者的结论是 LLM 目前还不能干净利落地取代人类工程师，管理者应当据此招聘。",
+   "brief_en": "The author argues that it is not yet time to replace human engineers with LLMs, and that managers should keep hiring engineers who work together with LLMs.",
+   "background_en": "The author is a software engineer who writes for tech managers wondering whether they can roll out software factories and drop their engineers. The author admits to being biased.",
+   "conclusion_en": "The author concludes that LLMs cannot yet cleanly replace human engineers and that managers should hire accordingly.",
+   "points_zh": [
+    "LLM 还不够好，而且它放大的是使用者本身的专业能力。工程师每天都在纠正明显的架构错误，把模型拉回公司的方向。作者说，同一个 Claude Opus 5.6，在很能干的工程师手里和在非技术人员手里，表现完全不同。",
+    "LLM 不能被信任去提出新想法。作者说，在自己熟悉的领域让强模型建议该做什么新功能，得到的是显而易见的想法和糟糕想法的混合，模型还会偏爱其中的糟糕想法，推也推不开。如果使用者分辨不出哪些想法糟糕，后果可想而知。",
+    "LLM 会做出人不会做的怪事。现在这不成问题，因为工程师每隔几个小时就会问一句“你为什么这么干”。把人拿掉之后，这些怪事会持续存在并越积越大。作者举 Gas Town 为例，说明放手让模型做会得到什么。",
+    "没人知道 LLM 能不能把软件维护好几年。vibecoded 的产品能否像 Chrome 或 JIRA 那样长寿，五年后会不会缠成一团，能不能干脆整体重写并迁移数据，现在都说不准。而人类工程师团队可以把高利润的软件产品维护几十年，现有的高利润软件产品全都属于这一类。作者认为用 LLM 取代这些团队有风险，建议等第一家真正 vibecoded 的独角兽出现。",
+    "演示不能衡量真实的工程工作。作者承认这些话大多归结为“请相信我”，依据是自己每天都在费力地把 coding agent 保持在正轨上。作者列出演示的四个不同之处：像“把 ffmpeg 改写得更快”这样的演示没有持久数据，错误很容易修；没有客户，也就没有相互冲突的需求和紧急救火；不必遵守法规；也不需要长期维护。作者还说，模型正越来越多地针对产出演示来优化。",
+    "大模型实验室自己也还在大量招人。作者说，Anthropic 和 OpenAI 能用到领先公众几个月的模型，也大规模使用 agent 集群，却仍在积极招聘工程师。作者称现在是“半人马时代”，人加 LLM 的组合比任何一方单独工作都有效。"
+   ],
+   "points_en": [
+    "LLMs are not yet good enough, and they reward the expertise of the person using them. Engineers catch obvious architectural mistakes and keep the models aligned with the company's direction. The author says the same Claude Opus 5.6 behaves very differently in the hands of a skilled engineer and in the hands of a non-technical person.",
+    "LLMs cannot be trusted to come up with new ideas. The author says that asking a strong model for new product features in a familiar domain gives a mix of obvious and bad ideas. The model also favors some bad ideas and resists being pushed away from them. A person who cannot spot the bad ideas would be misled. The author cites Gas Town as an example of what happens when the model is let loose.",
+    "LLMs do strange things that humans would not do. This is not a problem now, because engineers ask every few hours why the model did something odd. Without the humans, the author expects these oddities to persist and grow over time.",
+    "Nobody knows whether LLMs can maintain software over many years. A vibecoded product may last as long as Chrome or JIRA, or it may become too tangled in five years. A full rewrite with data migration may or may not work. Teams of human engineers have maintained very profitable products for decades, and every current very profitable product is in that group. The author calls replacing them a big risk and suggests waiting for the first truly vibecoded unicorn.",
+    "Demos are a poor yardstick for real engineering. The author admits that much of the argument amounts to \"trust me\", based on daily work keeping coding agents on track. The author lists four differences. Demos such as rewriting ffmpeg to be faster have no persistent data, so mistakes are easy to fix. They have no customers and so no conflicting demands or urgent fire drills. They need not comply with regulations. They do not have to be maintained. The author adds that models are increasingly optimized to produce demos.",
+    "The big labs still hire human engineers. The author notes that Anthropic and OpenAI have models months ahead of the public and use very large agent swarms, yet both are still hiring engineers aggressively. The author calls this the centaur age, in which human and LLM pairs work better than either alone."
+   ],
+   "topics": [
+    "LLMs",
+    "software-engineering",
+    "hiring"
+   ]
+  },
+  {
+   "id": "b14445a6c025",
+   "kind": "blog",
+   "source": "lucumr.pocoo.org",
+   "source_url": "https://lucumr.pocoo.org",
+   "title": "Endings and Beginnings",
+   "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+   "published": "2026-12-27T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，agent 编程带来的改变是根本性的，争论技术是否有效的阶段已经过去，开源社区与其抵制，不如参与进来，推动它往好的方向发展。",
+   "background_zh": "作者是 Armin Ronacher，Python 开源社区的长期参与者，现在在 Earendil 工作。这篇年终文章回顾了他这一年的转变：1 月他还认为模型已经到顶，年底则完全改变了看法。他也在回应身边不少选择离开或抵制这项技术的同行。",
+   "conclusion_zh": "作者说自己是乐观的，相信下一代总会找到出路，但他们是否生活在我们参与塑造的世界里，取决于我们。作者希望开源社区参与塑造未来而不是逐渐枯萎，并认为有几十年经验、怀念旧方式的人，恰恰是接下来最缺的声音。",
+   "brief_en": "The author argues that agent-driven programming has changed the field at a basic level, that the debate over whether it works is over, and that open source communities should take part in shaping it rather than resist it.",
+   "background_en": "The author is Armin Ronacher, a long-time member of the Python open source community who now works at Earendil. This year-end post looks back on a change of view: in January he thought models had peaked, and by December he had changed his mind. He also responds to colleagues who are leaving or refusing the technology.",
+   "conclusion_en": "The author says he is an optimist and believes the next generation will find its way. Whether that happens in a world we helped shape is up to us. He wants open source communities to shape the future rather than fade, and he says experienced people who miss the old ways are the voices most needed now.",
+   "points_zh": [
+    "作者年初的判断错了，瓶颈已经从人转到了系统。1 月他认为模型已经到顶，对软件工程的改变基本已经发生。年初他写过“人是瓶颈”，年底他认为人正在逐渐退出循环，拖慢进度的是低效的系统：开发者的 MacBook 风扇狂转，云端的临时开发机也一样，验证要花几分钟，而理想是几毫秒。因此现在有人推动对 agent 更高效的语言，以及迭代更快的编程环境。作者举例：Blood 这门语言有 150 万行代码，两个月写成，作者认为不能简单地当成垃圾代码。",
+    "编程语言和工具正在不再为人而设计。作者说，不再有人读源码的路径已经出现：有人在运行时里试验形式化验证，有人做去掉语法和源码的语言。这些语言的编译器输出极简，人读不懂，但对 agent 很合适；文档也常常被针对 agent 优化到简短难读，甚至不提供。作者认为这并非有意排斥谁，但结果必然会把不愿或不能用 agent 的人挡在外面。有些完全由 agent 做出来的项目，连开发者自己没有 agent 也不知道怎么参与，因为构建脚本已经没人维护，甚至不存在。",
+    "部分人会选择不跟上，作者表示理解，但认为不会因此停下。作者说，认识的人里，这多半不是能力或钱的问题，而是一种选择，往往有原则。他认为技术是否有效的争论已经结束，证据压倒性，连怀疑者也已转向道德、社区和心理健康的讨论。这些顾虑都真实，作者自己也在意，但他说世界不会等这些问题想清楚。作者提到，不少同事半开玩笑或认真地说要去当农民、住小屋。",
+    "现有的开源项目会受到冲击，Rust 是作者举的例子。作者说，人们从一开始就抱怨 rustc 的性能，他确知现在靠 agent 就能很快解决其中大部分，因为已有人这样做了。但 Rust 项目靠严格的代码审查和 RFC 共识流程，维护者对代码有责任感，不可能像 Blood 那样运作，项目和社区都还没准备好，而这个问题不可能一直回避。作者还说，现在可以让 agent 克隆一个现有项目，得到的不只是副本，而是更快、更合心意、没有历史包袱的更好版本。",
+    "创造软件变得廉价后，成果本身不再令人惊艳。作者三个月里做了新的 Python 和 JavaScript 实现、几门编程语言、自定义路由器固件、3D 游戏、AirPlay 实现、在旧 iPhone 上跑 Linux、自写操作系统等，还用 vibecoded 软件替代了 Photoshop 和 Premiere。但他说今年真正有分量的是 Pi 和 Roam，因为它们有受众。别的东西他大多没再放上 GitHub。周末就能做出令人印象深刻的 3D 游戏，别人手工做两年的成果也看起来一样，所以已经无法从投入的人类创造力去判断作品。作者说，接受这一点之后，问题就变了，已经全力投入的人不再争论要不要用，而在探索新的领域，并且玩得开心。",
+    "未来有两条路，走哪条取决于人。一条是开源被大量低质量生成代码淹没、社区受致命伤。另一条是做出以前做不到的大型项目：更好的操作系统、为冷门硬件写的开源驱动、更安全易用的软件，以及被翻译、让小众职业也能用上的软件。作者说后一条路需要人与人协作。作者也指出，这项技术目前偏向付得起每月 200 美元的西方富人，有条件的人应该推动开放权重模型、更低的 token 价格，以及保护公共资源而非破坏它的法律。他还说，开源和自由软件社区争取自由许可的战斗已经赢了，现在的环境是模型用公开的信息训练，而先行的公司正在身后关门。",
+    "作者呼吁持反对态度的朋友认真参与这场讨论。训练模型的人认为这些模型强大到不能交给普通人，作者不认同这种看法，也不认为该由两个国家的私营公司决定对错。他说决定必须来自社会，而社会要决定得好，需要懂技术、思想开放的人做中间人。作者请持反对立场的朋友利用假期想一想，这项技术是否值得认真对待，同时把资本、政治和道德问题都当真，但不让它们成为讨论的终点。他还提到自己的孩子在有会写程序的搜索引擎和能生成学习材料的聊天机器人的环境里长大，社交媒体已经搞砸过一次，这次不应该没有成年人参与。"
+   ],
+   "points_en": [
+    "The author was wrong at the start of the year, and the bottleneck has moved from people to systems. In January he thought models had peaked. Early in the year he wrote that humans are the bottleneck. Now he thinks humans are leaving the loop, and slow systems hold things back. Laptop fans spin in every room, and cloud dev boxes have the same problem, because verification takes minutes instead of milliseconds. There is now a push for languages that suit agents and for environments that iterate faster. As an example, the language Blood has 1.5 million lines of code written in two months, and the author says it is wrong to dismiss it as slop.",
+    "Languages and tools are being built less and less for humans. The author describes experiments with formal verification in runtimes and with languages that drop syntax and source code. Their compiler output is minimal and unreadable to people but suits agents. Documentation is often tuned for agents and is terse or absent. The author says nobody intends to exclude people, but the result excludes anyone unwilling or unable to use agents. Some projects are made entirely with agents, and their own developers cannot contribute without agents, because build scripts are no longer maintained or do not exist.",
+    "Some people will choose not to come along. The author understands this and says it is often a principled choice, not a matter of ability or money. He considers the argument over whether the technology works settled, as the evidence is overwhelming, and says even skeptics now argue about ethics, communities and mental health. He takes these concerns seriously but says the world will not pause until they are resolved. He notes that some colleagues say they will become farmers or live in a cottage.",
+    "Existing open source projects will be affected, and the author uses Rust as the example. People have complained about rustc performance from the start, and he says agents could fix most of it quickly, because people already do this. But Rust relies on code review, the RFC consensus process and maintainers who feel responsible for their code, so it cannot run like Blood. Neither the project nor its community is ready, and the author says it cannot avoid the question forever. He adds that an agent can now clone an existing project into a better version that is faster, fits one's wishes and avoids legacy cruft.",
+    "When software becomes cheap to make, the results stop impressing people. In three months the author built new implementations of Python and JavaScript, several languages, custom router firmware, 3D games, an AirPlay implementation, Linux on an old iPhone and his own operating system. He also replaced Photoshop and Premiere with vibecoded software. Yet he says the work that moved the needle this year was Pi and Roam, because they have an audience. He no longer puts most of the other things on GitHub. A 3D game built in a weekend looks the same as one built by hand over two years, so human creative effort can no longer be judged from the result. He says people who have accepted this no longer debate whether to use agents and are exploring new ground, and they are having fun.",
+    "There are two possible futures, and the author says the outcome depends on people. In one, open source dies under an avalanche of low-quality generated code. In the other, people build far more ambitious projects: better operating systems, open source drivers for obscure hardware, more secure and friendly software, and software translated and made usable for niche professions. The second needs human collaboration. He notes the technology skews toward rich Westerners who can pay 200 USD a month. He says those with means should push for open weight models, lower token prices and laws that protect the commons. He also says the open source fight for liberal licenses was won, but that models trained on open information now sit behind doors that the first companies are closing.",
+    "The author asks his skeptical friends to engage. The people training the models say the models are too powerful to trust to ordinary people. He does not share that view, and he does not believe private companies in two countries should decide right and wrong. He says the push must come from society, and that society needs technical, open-minded people to mediate. He asks friends who reject his position to use the holidays to consider whether the technology deserves real engagement, one that takes the money, politics and moral questions seriously without ending the talk there. He also points to his own children, who grow up with a search engine that programs and a chatbot that makes learning material, and says adults should not repeat the mistake made with social media."
+   ],
+   "topics": [
+    "coding-agents",
+    "open-source",
+    "software-engineering"
+   ]
+  },
+  {
+   "id": "234506205f3c",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "★ Textism, Retooled and Rejoiced",
+   "url": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced",
+   "published": "2026-12-26T23:08:16+00:00",
+   "basis": "full",
+   "brief_zh": "Joel Dueck 在 textism.org 复活了 Dean Allen 的 Textism 网站，Gruber 认为这件事做得极好，网站的内容至今仍然出色。",
+   "background_zh": "Dean Allen 是 Gruber 的朋友，也是 Textism 的作者，2018 年去世。Textism 此前已多年停更，域名也被抢注，Gruber 和 Dean 的其他朋友一直想让它回来，却没有进展。",
+   "conclusion_zh": "Gruber 感谢 Dueck 给世界的这份礼物，认为 Textism 现在依然是好东西，最后一句写的是“这一切永远不要结束”。",
+   "brief_en": "Joel Dueck has revived Dean Allen's site Textism at textism.org, and Gruber says the work is excellent and the writing is still great.",
+   "background_en": "Dean Allen was Gruber's friend and the author of Textism, and he died in 2018. The site had been dormant for years and its domain had been taken by squatters. Gruber and other friends of Dean wanted to bring it back but made no progress.",
+   "conclusion_en": "Gruber thanks Dueck for the gift and says Textism is still good. His last line says none of this should end, ever.",
+   "points_zh": [
+    "多年来复活 Textism 的计划一直停在细节上。Dean 去世前，网站就已掉出互联网，域名被人抢注。朋友们讨论过多少数据能从 Dean 的服务器救回、多少要靠 Internet Archive 抓取，也讨论过用哪一版设计，因为网站的侧栏、版式和风格多次变化。想把域名拿回来的人也毫无结果。Om Malik 与 Dean 更亲近，他今年也去世了，Textism 一直下线，这让 Om 始终不安。",
+    "Joel Dueck 在 12 月 21 日宣布已复活 Textism 和 Dean 的 Cardigan Industries 网站，得到了 Dean 长期伴侣 Gail Armstrong 的许可。网站放在 textism.org，项目细节在 GitHub 仓库里。Gruber 翻看后说内容几乎都在，比他期望的完整。他还认为用 textism.org 代替仍被占用的 textism.com，很合适，像把作品放进博物馆。",
+    "Dueck 用一个办法解决了“该用哪一版设计”的问题：每篇文章默认用它当年发布时的设计，首页则按“当前时间减 25 年”实时更新。因此 2026 年 12 月 26 日的首页，就是 2001 年 12 月 26 日 Textism.com 的样子。2027 年访客会看到 2002 年的新文章出现，之后每五年循环一次。Gruber 称之为完美，还说当前首页最上面那篇写于 2001 年平安夜过后的文章，和此刻异常贴合。",
+    "Gruber 重读存档后发现，文字仍然很好，也不显得过时。这让他想起 Jason Kottke 讲过的 Dean 的剩汤故事：汤不用担心，放着，之后热一热就好。Gruber 说 Dueck 做的就是这件事，虽然工作量远大于点火搅汤，但 Textism 热起来后依然很棒。Gruber 还说，自己 2018 年在 Twitter 上与 Dueck 简单聊过复活 Textism 的想法，后来确认没有漏掉对方的邮件。"
+   ],
+   "points_en": [
+    "For years the plan to revive Textism stalled on details. The site had dropped off the Internet before Dean died, and squatters took the domain. Friends discussed how much data could be saved from Dean's server and how much must come from the Internet Archive. They also discussed which design to use, because the layout changed many times. Those who tried to recover the domain had nothing to show. Om Malik, who was closer to Dean, died this year, and the unplugged site never sat well with him.",
+    "On 21 December Joel Dueck announced that Textism and Dean's Cardigan Industries site were back, with permission from Gail Armstrong, Dean's longtime partner. The site is at textism.org, and the details are in a GitHub repo. Gruber found that almost everything is there, more complete than he hoped. He also considers textism.org a fitting substitute for the still-stolen textism.com, like moving the work into a museum.",
+    "Dueck solved the question of which design to use. Each post appears by default in the design it had when first published. The homepage updates live minus 25 years, so on 26 December 2026 it looks as Textism.com did on 26 December 2001. In 2027 new posts will appear as they did in 2002, and the cycle repeats every five years. Gruber calls this perfect. He adds that the topmost post, written just after midnight on Christmas Day 2001, fits the moment very well.",
+    "Gruber re-read parts of the archive and found it still fresh and very good. He recalls Jason Kottke's story of Dean's leftover soup: leave it out, heat it up and it will be good. Gruber says Dueck has done this, with far more work than heating a pot, and Textism is still great. He also notes that he briefly exchanged messages with Dueck on Twitter in 2018 about reviving the site, and he checked that he had missed no later email."
+   ],
+   "topics": [
+    "Textism",
+    "web-archive",
+    "blogging"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-27T18:33:25.211416+00:00"
+}
