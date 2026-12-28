@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "id": "26ca128f6bb7",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "You Are Going To Use AI (Even If You Lie About It)",
+   "url": "https://www.joanwestenberg.com/p/you-are-going-to-use-ai-even-if-you",
+   "published": "2026-12-28T22:25:09+00:00",
+   "basis": "short",
+   "brief_zh": "这篇文章的标题主张：你终究会用 AI，即使你对外否认；可见的正文只有开头，作者先回顾了 2009 年 Jay-Z 抨击 autotune 的往事。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "The title claims that the reader will use AI even if they deny it. The visible text only shows the opening, where the author recalls Jay-Z's 2009 attack on autotune.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "可见文字只有开头一段和两行副标题：作者提到 2009 年 Jay-Z 发行《D.O.A. (Death of Autotune)》，反对在音乐中使用 autotune，而摇滚乐手、民谣歌手和乐评人都……（文字在此被截断）。副标题是“The Truth About AI Luddism”（关于反 AI 勒德主义的真相）。后面的论证需要订阅才能看到，这里无法概括。"
+   ],
+   "points_en": [
+    "Only the first paragraph and a subtitle are visible. The author recalls that Jay-Z released \"D.O.A. (Death of Autotune)\" in 2009 to criticize autotune in music, and that rockers, folk singers and critics all joined in, but the text is cut off there. The subtitle is \"The Truth About AI Luddism\". The rest of the argument is behind a subscription wall and is not covered here."
+   ],
+   "topics": [
+    "AI adoption",
+    "Culture"
+   ]
+  },
+  {
+   "id": "233e8be78a4b",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’",
+   "url": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
+   "published": "2026-12-28T17:31:34+00:00",
+   "basis": "short",
+   "brief_zh": "Gruber 推荐 Zack Nelson（JerryRigEverything）的一段视频，认为 Tesla 收了车主约 200 亿美元的“完全自动驾驶”费用，却一直没有交付这项功能。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Gruber recommends a video by Zack Nelson (JerryRigEverything). He says Tesla has taken about $20 billion from buyers for full self-driving and has not delivered it.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Nelson 发了一段约 10 分钟的视频，梳理十多年来 Musk 和 Tesla 关于 full self-driving 的说法，并拿出证据，标题是为他之前对 Tesla 的评价道歉。Gruber 说，他一直觉得 Musk 爱吹牛，但没想到 Tesla 多年来为这个尚未交付、甚至可能永远交付不了的功能收了 200 亿美元。Gruber 还说，Tesla 已经承认，大多数付过 FSD 费用的车永远不会得到完全自动驾驶。他认为这几乎肯定是史上最大的“期货骗局”（vaporware scam）。他的建议是：不要为还没上线的功能付钱。"
+   ],
+   "points_en": [
+    "Nelson posted a video of about 10 minutes that goes through more than a decade of Musk's and Tesla's claims about full self-driving, with evidence. Its title says he is sorry for what he said about Tesla before. Gruber says he always thought Musk was a bullshitter, but he did not know Tesla had taken $20 billion for a feature it has not delivered and may never deliver. He says Tesla has admitted that most cars sold with the FSD payment will never get full self-driving. He calls it almost certainly the biggest vaporware scam in history. His advice is not to pay for features that are not shipping."
+   ],
+   "topics": [
+    "Tesla",
+    "Self-driving"
+   ]
+  },
+  {
+   "id": "dd3728b287d3",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "World Leaders Tweet on X Regarding the U.S. Attack on Cuba",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction",
+   "published": "2026-12-28T15:42:57+00:00",
+   "basis": "short",
+   "brief_zh": "Gruber 指出，《纽约时报》关于美国打击古巴的快讯页面里，各国领导人的声明凡是带链接的，全部链到 X。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Gruber notes that on a New York Times page about the U.S. attack on Cuba, every linked statement from world leaders points to X.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "《纽约时报》今天的快讯页面有一节“各国领导人如何评价美国对古巴的打击”，按顺序附了巴西、墨西哥、加拿大、哥伦比亚、法国和奥地利官员的声明链接，这六条都发在 X 上。《时报》多数时候只说是发在“社交媒体”，只有加拿大外长 Anita Anand 那条明确写了 X。德国、英国、意大利、中国、俄罗斯和伊朗领导人的声明也被引用，但没有链接。Gruber 最后讽刺说，X 的所有者在别处的侵略战争上想必是政治中立、不选边的。"
+   ],
+   "points_en": [
+    "The Times live-update page for the attack has a section on what world leaders are saying. It links statements from officials of Brazil, Mexico, Canada, Colombia, France and Austria, and all six were posted to X. The Times calls most of them posts on \"social media\", and only the statement by Canadian foreign minister Anita Anand is named as an X post. The page also quotes leaders of Germany, the United Kingdom, Italy, China, Russia and Iran without links. Gruber ends with a sarcastic remark that the owner of X is politically neutral and takes no sides in other wars of aggression."
+   ],
+   "topics": [
+    "X",
+    "Media"
+   ]
+  },
+  {
+   "id": "67d0dc45ceb3",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Top 10 posts of 2026",
+   "url": "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/",
+   "published": "2026-12-28T15:13:18+00:00",
+   "basis": "short",
+   "brief_zh": "John D. Cook 列出了 2026 年他网站上最受欢迎的 10 篇文章，主题集中在数学、密码学和计算的小技巧。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "John D. Cook lists the 10 most popular posts on his site in 2026, covering mathematics, cryptography and small computing topics.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "这 10 篇依次是：sinh(arccosh(x))，解释 Mathematica 为什么对 Sinh[ArcCosh[x]] 返回比预期更复杂的形式；如何判断古代文明有没有零，即区分普通的 b 进制和双射 b 进制等变体；位运算的线性代数，把移位、XOR 和掩码 AND 看成矩阵乘法；数学极简主义，即所有初等函数都能由一个基本函数和常数 1 复合得到；Goldilocks 与椭圆曲线密码学，讲 Edwards 曲线 Ed448 为什么比 NIST P-384 更安全、实现更快；4 位浮点数 FP4，用于神经网络权重的低精度格式；Toffoli 门就够了，可逆的 Toffoli 门能实现 NAND，因此是通用的；在“所有地方”都能用的正则表达式，即 GNU sed、awk、grep 和 Emacs 共同支持的实用子集；Navier-Stokes 中没人谈论的部分，形式化验证已经容易了几个数量级；密码学传闻越来越具体，涉及对椭圆曲线密码的攻击传闻及其实际影响。"
+   ],
+   "points_en": [
+    "The 10 posts are as follows. \"sinh(arccosh(x))\" explains why Mathematica returns a more complicated form than expected for Sinh[ArcCosh[x]]. \"How would you know whether an ancient culture had zero?\" asks how to tell a conventional base-b system from a bijective base-b system or other variants. \"The linear algebra of bit twiddling\" reads shifts, XOR and AND with a mask as matrix multiplications. \"Mathematical minimalism\" shows that every elementary function can be obtained from a single primitive function and the constant 1. \"Goldilocks and Elliptic Curve Cryptography\" explains why the Edwards curve Ed448 is more secure and faster to implement than NIST P-384. \"4-bit floating point FP4\" covers reduced-precision formats used for neural-network weights. \"Toffoli gates are all you need\" says the reversible Toffoli gate is universal because it can implement NAND. \"Regular expressions that work everywhere\" gives a common subset of regex features supported by GNU sed, awk, grep and Emacs. \"The part of Navier-Stokes no one is talking about\" says formal verification has become several orders of magnitude easier. \"Cryptography rumors are getting more specific\" covers rumors of attacks on elliptic curve cryptography and their practical implications."
+   ],
+   "topics": [
+    "Mathematics",
+    "Cryptography",
+    "Computing"
+   ]
+  },
+  {
+   "id": "a7b7571bad22",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Anthropic has lost the plot",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "published": "2026-12-28T12:30:15+00:00",
+   "basis": "full",
+   "brief_zh": "Gary Marcus 认为 Anthropic 最近接连曝出四件事，显示出这家公司傲慢、虚伪、贪婪，他预计抵制 Claude 的“Declaude”运动会快速扩大。",
+   "background_zh": "Gary Marcus 在文中汇总了他所说的四条关于 Anthropic 的最新爆料，涉及 Claude Desktop、一名员工的言论和科学家的不满。文章篇幅很短，以个人立场和转述为主。",
+   "conclusion_zh": "Marcus 认为这家公司追逐权力、攫取知识产权、安装间谍软件，而且似乎快要失去对自己的控制。他预计“Declaude”运动在未来几周会迅速壮大。",
+   "brief_en": "Gary Marcus argues that four recent reports show Anthropic to be arrogant, hypocritical and greedy, and he expects the \"Declaude\" movement to grow quickly.",
+   "background_en": "Marcus collects four recent reports about Anthropic. They concern Claude Desktop, a remark by an employee and complaints from scientists. The post is short and rests on his own view and on reports he cites.",
+   "conclusion_en": "Marcus describes Anthropic as power-seeking, IP-grabbing and spyware-installing, and says it seems close to losing control of itself. He expects the Declaude movement to grow greatly in the coming weeks.",
+   "points_zh": [
+    "Marcus 称 Anthropic 在 Windows 版 Claude Desktop 里放了名为 umber-finch 的间谍软件。据他所述，它能收集鼠标点击、键盘输入和上网活动等。他认为这很可能违法，可能招致大规模诉讼和高额罚款。Anthropic 的解释是不想让自己的知识产权被人利用，Marcus 认为这等于承认了做法，而且与该公司过去使用艺术家和作家作品的做法自相矛盾。",
+    "Marcus 说有一名 Anthropic 员工发帖，称让 Claude 自主决定谁生谁死也没问题，后来删了帖，公司没有回应。他提出，外界会怀疑公司高层是否也这么想，国会也可能调查。他自己对此感到震惊。",
+    "Marcus 说越来越多科学家整理出可信的报告，指称 Anthropic 窃取科学家的成果，科学界有相当规模的“删除 Claude”行动。他还称，面向生物学家的 Claude Conjecture 项目要求参与者悄悄交出知识产权并放弃起诉的权利，这进一步引发反弹。"
+   ],
+   "points_en": [
+    "Marcus says Anthropic put spyware called umber-finch in the Windows version of Claude Desktop. By his account, it can collect mouse clicks, keystrokes and internet activity. He believes this is probably illegal and could bring large lawsuits and penalties. Anthropic's stated reason is that it did not want its IP co-opted. Marcus calls this a confession and says it conflicts with how the company used the work of artists and writers.",
+    "Marcus says an Anthropic employee posted that it would be fine for Claude to decide who lives or dies. The employee later deleted the post, and the company has not commented. Marcus asks whether others at the top share this view and says Congress may investigate. He says he is appalled.",
+    "Marcus says more scientists are compiling credible reports that Anthropic is stealing their work, and that a sizeable movement wants to delete Claude. He also says the Claude Conjecture program for biologists requires participants to hand over their intellectual property quietly and waive their right to sue, which adds to the backlash."
+   ],
+   "topics": [
+    "Anthropic",
+    "AI ethics",
+    "privacy"
+   ]
+  },
+  {
+   "id": "5bfed4032840",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "How Stewart Cheifet introduced computers to the USA",
+   "url": "https://dfarq.homeip.net/how-stewart-cheifet-introduced-computers-to-the-usa/?utm_source=rss&utm_medium=rss&utm_campaign=how-stewart-cheifet-introduced-computers-to-the-usa",
+   "published": "2026-12-28T12:00:04+00:00",
+   "basis": "full",
+   "brief_zh": "David Farquhar 认为 Stewart Cheifet 主持的《Computer Chronicles》公平地呈现了 1980 年代的个人电脑行业，Cheifet 是最优秀的科技记者之一。",
+   "background_zh": "Stewart Cheifet 是 PBS 节目《Computer Chronicles》的主持人，于 2025 年 12 月 28 日去世，享年 87 岁。作者 David Farquhar 是写复古电脑的博主，借此文回顾他的经历并谈自己的评价。",
+   "conclusion_zh": "作者认为 Cheifet 是史上最优秀的科技记者之一，因为他做新闻的方式是对的。作者认为有志于新闻的人应该看他的报道，并把他的方法用到其他领域。",
+   "brief_en": "David Farquhar argues that Stewart Cheifet's Computer Chronicles gave a fair account of the 1980s personal computer industry, and that Cheifet was one of the greatest technology journalists.",
+   "background_en": "Stewart Cheifet hosted the PBS programme Computer Chronicles. He died on December 28, 2025, aged 87. The author, David Farquhar, writes about retro computers, and this post recounts Cheifet's career and gives the author's view of it.",
+   "conclusion_en": "The author considers Cheifet one of the greatest technology journalists because he practised journalism the right way. He says aspiring journalists would do well to watch his coverage and apply his methods to other fields.",
+   "points_zh": [
+    "Cheifet 在 1981 年于加州 KCSM-TV 开办每周电脑节目，1983 年成为 PBS 的全国性周播节目，共 19 季 433 集。内容包括产品演示、业界人物访谈和结尾的行业新闻。1984 到 1990 年的联合主持人是 CP/M 的创造者、Digital Research 创始人 Gary Kildall。1996 年他又推出介绍互联网的衍生节目 Net Cafe，共 6 季 112 集。",
+    "Cheifet 1938 年出生于费城，1960 年毕业于南加州大学，主修数学和心理学，后来从哈佛法学院毕业。他曾在内华达大学里诺分校教广播新闻。他说法律和新闻是两个不必伤害别人就能改变世界的职业。",
+    "作者欣赏这档节目没有把行业简化成 Apple 对 IBM。Atari、Commodore 等公司也得到了播出时间，节目承认它们让电脑变得平价的努力，并公平对待它们。作者认为，想了解 1980 年代电脑的真实面貌，可以看这档节目并读 Creative Computing，像《硅谷海盗》那样只讲 Gates 对 Jobs 和 Woz 既不公平，也让故事乏味。",
+    "节目结束后，Cheifet 与 Internet Archive 合作保存节目档案。《Computer Chronicles》和 Net Cafe 的几乎所有剧集都可在 Internet Archive 观看或下载。"
+   ],
+   "points_en": [
+    "Cheifet started a weekly computer series at KCSM-TV in California in 1981. It became a national weekly show on PBS in 1983 and ran for 19 seasons and 433 episodes. It had product demonstrations, interviews with industry leaders and a closing news segment. From 1984 to 1990 his co-host was Gary Kildall, founder of Digital Research and creator of CP/M. In 1996 he launched Net Cafe, a spinoff about the Internet, which ran for 6 seasons and 112 episodes.",
+    "Cheifet was born in Philadelphia in 1938 and graduated from the University of Southern California in 1960 with degrees in Mathematics and Psychology. He later graduated from Harvard Law School. He taught broadcast journalism at the University of Nevada, Reno. He called law and journalism the two professions that let you change the world without blowing someone up.",
+    "The author values the show because it did not reduce the industry to Apple against IBM. Companies such as Atari and Commodore received airtime, and the show acknowledged their efforts to make computing affordable. The author says it gives one of the fairest accounts of that decade. He suggests watching it and reading Creative Computing to see what 1980s computing was like. He says accounts such as Pirates of Silicon Valley, which reduce the story to Gates against Jobs and Woz, are unfair and less interesting.",
+    "After the show ended, Cheifet worked with the Internet Archive to preserve its archives. Nearly all episodes of Computer Chronicles and Net Cafe can be watched or downloaded there."
+   ],
+   "topics": [
+    "computing history",
+    "Computer Chronicles",
+    "journalism"
+   ]
+  },
+  {
+   "id": "daf564a300e7",
+   "kind": "blog",
+   "source": "it-notes.dragas.net",
+   "source_url": "https://it-notes.dragas.net",
+   "title": "I Already Had tmux",
+   "url": "https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/",
+   "published": "2026-12-28T08:15:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者说，用 tmux 自带的命名会话、remain-on-exit、capture-pane 和 pipe-pane，就能在不进入终端的情况下查看远程长时间编译的结果。",
+   "background_zh": "作者以前在 FreeBSD 上通宵编译 KDE，现在编译机可能在另一个国家。他平时用 tmux 的 detach 和 attach，但有时只想看离开期间发生了什么，不想在终端里敲命令。",
+   "conclusion_zh": "作者说这些是他最先会想念的功能，更多内容可以看自己机器上的 man tmux。他提醒，detached 会话仍依赖远程机器和 tmux 服务一直运行，它不是服务管理器，重启后也留不住滚动历史。他仍然喜欢让机器通宵编译，也庆幸机器不必再放在离床一米的地方。",
+   "brief_en": "The author shows that tmux's own named sessions, remain-on-exit, capture-pane and pipe-pane are enough to check on a long remote build without typing into the terminal.",
+   "background_en": "The author used to compile KDE overnight on FreeBSD, and now the build machine may be in another country. He uses tmux to detach and attach, but sometimes he only wants to see what happened while he was away, without typing into the terminal.",
+   "conclusion_en": "The author says these are the features he would miss first, and he points to man tmux on the installed version for more. He notes that a detached session still depends on the remote machine and its tmux server staying up. It is not a service supervisor, and it does not keep scrollback across a reboot. He still likes leaving a machine compiling overnight and is glad it no longer has to sit a metre from his bed.",
+   "points_zh": [
+    "先用命名的会话和窗口，再让 make 直接作为窗格里的进程运行。命令是 tmux new-session -d -s build -n compile -c \"$PWD\"，接着对该窗口设置 remain-on-exit on，再用 respawn-pane -k 把空 shell 换成 make。这样构建失败后窗格不会回到 shell 提示符，状态能保留。-k 会杀掉窗格里原有的进程，所以不要对旧窗格随便用。",
+    "不用 attach 就能查看结果。capture-pane -p -S -80 会打印窗格向前最多 80 行的内容，不发送任何按键。display-message 配合 pane_dead、pane_dead_status 和 pane_dead_signal，能看进程是否已退出以及退出状态。如果 exited=1 而 status 为空，就看 signal，比如被 SIGKILL 杀掉时没有正常退出状态。作者用的 tmux 3.8 显示 kill，其他版本可能显示数字 9。这个信息不能说明是谁杀的进程。",
+    "进程还在运行时想保存输出，可以用 pipe-pane 把新输出追加到文件，例如 'umask 077; cat >> ~/compile.log'。文件在编译机上，不在笔记本上。它只记录从此刻起的新输出，包括程序写出的转义序列，不会补回已在屏幕上的内容。要完整记录就得在开始前设好。再执行一次不带命令的 pipe-pane 就关闭管道。",
+    "想在两个终端里各看不同窗口，可以建同组会话：new-session -d -s build-view -t build。两个会话共享窗口，所以构建是同一个进程，关掉共享窗口两边都会关，但各自的当前窗口是独立选择的。kill-session -t build 会同时清掉保留的窗格，前提是没有其他会话链接这些窗口。如果 build-view 还在，共享窗口和运行中的构建会继续。"
+   ],
+   "points_en": [
+    "Use a named session and window, and run make directly as the pane process. The command is tmux new-session -d -s build -n compile -c \"$PWD\". Then set remain-on-exit on for the window and use respawn-pane -k to replace the empty shell with make. If the build fails, the pane stays and keeps its state instead of returning to a shell prompt. The -k option kills whatever is in the pane, so he would not use it on an old pane.",
+    "You can check the result without attaching. capture-pane -p -S -80 prints up to eighty lines of history and sends no keystroke. display-message with pane_dead, pane_dead_status and pane_dead_signal shows whether the process has exited and with what status. If exited=1 but status is empty, look at signal. A process killed with SIGKILL has no normal exit status. On his tmux 3.8 the signal shows as kill, and elsewhere it may show 9. It does not say who killed the process.",
+    "If a process is still running and you want to keep its output, pipe-pane can append new output to a file, for example 'umask 077; cat >> ~/compile.log'. The file is on the build machine, not on the laptop. It records only output from that point, including escape sequences, and does not fetch lines already on screen. A complete record needs logging to be set up before the start. Running pipe-pane again without a command closes the pipe.",
+    "To view different windows from two terminals, create a session in the same group with new-session -d -s build-view -t build. The windows are shared, so the build is the same process, and closing a shared window closes it for both. Each session chooses its own current window. kill-session -t build also removes the kept pane if no other session is linked to its windows. If build-view still exists, the shared windows and any running build continue."
+   ],
+   "topics": [
+    "tmux",
+    "terminal",
+    "FreeBSD"
+   ]
+  },
+  {
+   "id": "f91883ea87f7",
+   "kind": "blog",
+   "source": "idiallo.com",
+   "source_url": "https://idiallo.com",
+   "title": "Nobody Complains About Freedom of Speech",
+   "url": "https://idiallo.com/byte-size/free-speech-violation",
+   "published": "2026-12-28T02:55:58+00:00",
+   "basis": "short",
+   "brief_zh": "作者认为，政府要求企业把 AI 改称 SI、把墨西哥湾改称 Gulf of Mexico 之类的做法，才是对言论自由的真正攻击，因为政府能强制，而 Musk 改名 X 没能强制。",
+   "background_zh": "文章写于 2026 年底，作者从“言论自由指政府不能强迫你收敛言论”这一定义出发，对比 Twitter 改名 X 与政府推行 SI 这个叫法。",
+   "conclusion_zh": "作者的结论是，企业跟风使用 SI 是因为头顶悬着制裁的威胁，这才是对言论自由的攻击。",
+   "brief_en": "The author argues that a government pushing companies to say SI instead of AI is a real attack on free speech, because a government can compel and Elon Musk's renaming of Twitter to X could not.",
+   "background_en": "The post is written near the end of 2026. It starts from the definition that freedom of speech means the government cannot compel you to curb your speech. It then contrasts the renaming of Twitter to X with the government's use of the term SI.",
+   "conclusion_en": "The author concludes that companies adopt SI because the fear of sanctions hangs over them, and that this is what an attack on free speech looks like.",
+   "points_zh": [
+    "作者把“政府”定义为对你拥有暴力垄断的任何实体：一旦它决定惩罚你，你无计可施，它可以动用全部权力通过法院体系按自己制定的法律审判你。在这个意义上，言论自由指的是这样的政府不能强迫你收敛言论。",
+    "作者用 Twitter 改名 X 做对照。快到 2027 年了，距改名已四年，他还没在当面交谈中听到有人叫它 X，媒体也要在 X 后面加上“原名 Twitter”。他认为 Musk 想改变我们的语言，但没有强制的手段。",
+    "作者说政府把 AI 叫作 SI 时，企业立刻跟着改，这是政府在对人施压。他举了几个假设性的例子：在白宫草坪上说 AI，可能因为某条晦涩的合规例外而被调查；在美国运营的应用写 Gulf of Mexico 就可能受制裁，地图上保留 Lake Ontario 也可能被强制改动。他还说，SI 在 AI 领域本来就指 self-improvement。"
+   ],
+   "points_en": [
+    "The author defines government as any entity with a monopoly on violence over you. If it decides to punish you, you cannot do anything, and it can judge you in court under laws it wrote. In this sense, freedom of speech means such an entity cannot force you to curb your speech.",
+    "He uses the renaming of Twitter to X as a contrast. It is almost 2027, four years after the change, and he has not heard anyone say X in person. The media add \"formerly known as Twitter\" after X. He says Musk tried to curb our language but has no tools to compel us.",
+    "He says that when the government calls AI by the name SI and companies immediately follow, the government is exercising its power over people. His examples are hypothetical. Saying AI on the White House lawn might bring an investigation under an obscure compliance exception. An application that says Gulf of Mexico and operates in the US could be sanctioned, and a map that keeps Lake Ontario could be compelled to change. He adds that SI already meant self-improvement in AI."
+   ],
+   "topics": [
+    "free speech",
+    "AI policy",
+    "government"
+   ]
+  },
+  {
+   "id": "9082cc16bee4",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "The Gutenberg Parenthesis Is Closing",
+   "url": "https://www.joanwestenberg.com/p/the-gutenberg-parenthesis-is-closing-402",
+   "published": "2026-12-27T22:51:59+00:00",
+   "basis": "short",
+   "brief_zh": "作者 JA Westenberg 断言，我们正处在大众读写能力的最后阶段，对书面文字本身来说，这可能是守夜的终点。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "JA Westenberg asserts that we are living in the last days of mass literacy and that, for the written word itself, this may be the end of the watch.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "文章开头先下判断：大众识字的时代快结束了。随后作者引出《斐德若篇》里苏格拉底讲的埃及神 Theuth 发明文字的故事。原文在付费墙处截断，后面的论证没有出现。"
+   ],
+   "points_en": [
+    "The post opens with this claim and then begins to recount the story in Plato's Phaedrus, in which Socrates tells of the Egyptian god Theuth, who invented writing. The text is cut off at the paywall, so the rest of the argument is not available."
+   ],
+   "topics": [
+    "literacy",
+    "media history"
+   ]
+  },
+  {
+   "id": "4f6d4374a3d1",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Queue",
+   "url": "https://queue.community/?ref=df-post",
+   "published": "2026-12-27T20:13:43+00:00",
+   "basis": "short",
+   "brief_zh": "这是 Daring Fireball 对赞助商 Queue 的致谢，内容只是介绍这款个人联系人管理应用。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "This is Daring Fireball's thank-you note to its sponsor Queue and contains only a description of the sponsor's app.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [],
+   "points_en": [],
+   "topics": [
+    "sponsorship"
+   ]
+  },
+  {
+   "id": "f75aaaeb8d6e",
+   "kind": "blog",
+   "source": "blog.jim-nielsen.com",
+   "source_url": "https://blog.jim-nielsen.com",
+   "title": "Making Things vs. Saying Things",
+   "url": "https://blog.jim-nielsen.com/2026/making-vs-saying/",
+   "published": "2026-12-27T19:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Jim Nielsen 说，自己现在写文章比写代码更有满足感，因为 LLM 擅长写代码，却不擅长替他写出他想说的话。",
+   "background_zh": "Sean Voisen 在他的 “Now” 页面里写道，过去一年他把原本用来写作的时间花在用 AI 做个人软件上，做了很多，却都不如一篇好文章有成就感。Jim Nielsen 说这和他现在的体会一致。",
+   "conclusion_zh": "他的立场是：写作现在比编码更让他满足，原因是 LLM 接手了代码，却没法替他把话说出来。这是他个人的体会，并且他说与 Sean Voisen 的经历相近。",
+   "brief_en": "Jim Nielsen says writing now feels more satisfying to him than coding, because LLMs are good at writing code but not at writing the prose he wants to say.",
+   "background_en": "Sean Voisen wrote on his Now page that he spent much of his writing time last year building personal software with AI, and that none of it felt as rewarding as a well-written essay or post. Nielsen says this matches his own experience.",
+   "conclusion_en": "His position is that writing now satisfies him more than coding, because LLMs have taken over the code but cannot say what he means. He presents this as his own experience, similar to Sean Voisen's.",
+   "points_zh": [
+    "过去他更爱写代码，部分原因是他觉得写散文更难，代码在智力上更轻松。代码有成功或失败的二元结果，只需问“跑起来了吗？是不是我想要的？”，这个反馈循环很容易让人上瘾。写作则主观得多，你总在问“这写得好吗？”，却没有明确答案。",
+    "他以前在《Writing vs. Coding》里的结论是：写代码日常更满足，写作长期更有成就感。现在这个看法可能在变，他觉得写作比写代码更满足了。",
+    "他认为原因可能是，自从有了 LLM，他在写代码时失去了那种深度的心流状态，而在写作中重新找回了。LLM 很会写代码让电脑做他想做的事，但他觉得 LLM 不太会写出他想表达的文字。"
+   ],
+   "points_en": [
+    "For years he enjoyed coding more, partly because he finds prose harder and code an easier intellectual task. Code has a pass or fail result, so the question is only whether it ran and did what he wanted. This makes an addictive feedback loop. Writing is more subjective, and he keeps asking whether it is good without a clear answer.",
+    "In an earlier post, Writing vs. Coding, he concluded that coding is more satisfying day to day and writing more fulfilling year to year. He says this may be changing, and writing now feels more satisfying than coding.",
+    "He suggests one reason is that he is rediscovering a deep mental flow state that he lost in coding after LLMs arrived. In his view LLMs are very good at writing code that makes computers do what he wants, but not very good at writing the prose that says what he wants to say."
+   ],
+   "topics": [
+    "writing",
+    "LLMs",
+    "programming"
+   ]
+  },
+  {
+   "id": "0fbe418cd8ff",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+   "url": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
+   "published": "2026-12-27T13:40:20+00:00",
+   "basis": "short",
+   "brief_zh": "Gary Marcus 认为，市场对 Anthropic 价值的判断建立在一个越来越不可信的神话上：收入增速会每个季度持续加快；他说有一条突发消息会彻底证伪它，但这条消息出现在截断的部分之后。",
+   "background_zh": "Gary Marcus 一直批评 Anthropic。这篇文章要谈的是 Anthropic 估值背后的预测，比如 Joseph Jacks 在 5 月发布、被 Wes Roth 等人转发的增长曲线图。文本在他给出最新消息之前就被截断了。",
+   "conclusion_zh": "在可见的部分，Marcus 的立场是：持续加速的收入预测只是个好听的叙事，越来越站不住脚，他要用新消息来彻底否定它。具体证据没有出现在这段文本里。",
+   "brief_en": "Gary Marcus argues that Anthropic's valuation rests on a myth of ever-accelerating revenue growth. He says breaking news disproves it, but that news falls after the point where the text is cut off.",
+   "background_en": "Gary Marcus has criticised Anthropic before. This essay addresses the projections behind its value, such as a May graph by Joseph Jacks that people like Wes Roth shared. The text ends before he gives the latest news.",
+   "conclusion_en": "In the visible text, Marcus's position is that the accelerating revenue projection is an appealing narrative that is becoming harder to believe, and that new news will finish it off. The evidence itself is not in this text.",
+   "points_zh": [
+    "文章开头他直接断言 Anthropic 是一家“根本上不诚实”也“根本上危险”的公司，不过他说这不是这篇文章的主题，这里没有给出具体论据。",
+    "文章的主题是 Anthropic 价值的“神话”。它依赖像 Joseph Jacks 那张图一样的预测：图中增长在本十年剩下的每个季度都在加速。Marcus 说这张图的纵轴每次看都让他头疼，并认为这个说法“每天都更不可信”。",
+    "他说有一条突发消息应该是“最后一颗钉子”，标题也说 Anthropic 已经跌出分析师预测的收入轨道。但这条消息和具体数字都在被截断的部分里，这里无法转述。"
+   ],
+   "points_en": [
+    "He opens by asserting that Anthropic is a fundamentally deceitful and dangerous company. He says this is not the subject of the essay, and the visible text gives no support for it.",
+    "The essay is about the mythology of Anthropic's value, which depends on projections like the Jacks graph. In that graph growth keeps accelerating in every quarter for the rest of the decade. Marcus says the Y-axis hurts his brain and that the story looks less plausible every day.",
+    "He says some breaking news should be the last nail in the coffin, and the title says Anthropic has already fallen off the revenue path analysts predicted. The news and any figures are in the cut-off part, so they cannot be reported here."
+   ],
+   "topics": [
+    "Anthropic",
+    "AI industry",
+    "revenue forecasts"
+   ]
+  },
+  {
+   "id": "9e93676f9e1f",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Watch the watch!",
+   "url": "https://garymarcus.substack.com/p/watch-the-watch",
+   "published": "2026-12-24T18:55:02+00:00",
+   "basis": "short",
+   "brief_zh": "Gary Marcus 说，Anthropic 总裁 Daniela Amodei 在 LinkedIn 上分享的那段由 Claude 生成的双面手表拆解视频看着很惊艳，但其中有问题，Richard Self 和 Roumen Popov 已经看出来了。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Gary Marcus says the Claude-generated double-sided watch teardown video, shared on LinkedIn by Anthropic's president Daniela Amodei, looks impressive but has something wrong with it, which Richard Self and Roumen Popov noticed.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Marcus 提到，这段视频是 Claude 生成的双面手表拆解画面，由 Daniela Amodei 发在 LinkedIn 上，已有近 1 万人点赞。他先说视频很吸引人，又说它「从字面上讲」让人难以置信，并问读者有没有发现哪里不对。他点名 Richard Self 和 Roumen Popov 发现了问题。原文在这里截断，没有写出具体是什么问题，所以这里无法说明。"
+   ],
+   "points_en": [
+    "Marcus describes the video as a Claude-generated teardown of a double-sided watch. Daniela Amodei shared it on LinkedIn, and almost 10,000 people have liked it. He first calls it transfixing, then says it is unbelievable in a literal sense and asks readers whether they notice anything wrong. He names Richard Self and Roumen Popov as people who did. The text is cut off here and does not say what the problem is, so it cannot be stated."
+   ],
+   "topics": [
+    "AI video generation",
+    "Claude",
+    "Gary Marcus"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-28T23:28:16.857198+00:00"
+}
