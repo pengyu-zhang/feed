@@ -149,3 +149,4 @@
 {"ts": "2026-12-29T00:07:27+00:00", "workflow": "youtube", "run": "52408750635", "attempt": "1", "kind": "yt_saved", "video_id": "qzx17BUTM2A", "channel": "凱文大叔AI程式設計教室", "title": "Opus 5.6 用罵的 vs 用教的，做出來的機器人竟然差不多?!", "max_tries": 3, "outcome": "added"}
 {"ts": "2026-12-29T00:07:27+00:00", "workflow": "youtube", "run": "52408750635", "attempt": "1", "kind": "run_end", "trigger": "schedule", "status": "success", "started": "2026-12-28T23:30:45+00:00", "seconds": 2203}
 {"ts": "2026-12-29T20:51:42+00:00", "workflow": "daily", "run": "52611257672", "attempt": "1", "kind": "run_skipped", "trigger": "schedule", "gate": "skip", "gate_reason": "already done today"}
+{"ts": "2026-12-29T20:57:12+00:00", "workflow": "youtube", "run": "52612184804", "attempt": "1", "kind": "run_skipped", "trigger": "schedule", "gate": "skip", "gate_reason": "already done today"}
