@@ -1,0 +1,897 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "fb242c55b039",
+   "kind": "blog",
+   "source": "idiallo.com",
+   "source_url": "https://idiallo.com",
+   "title": "I was about to delete Ladybird, but they added extensions",
+   "url": "https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions",
+   "published": "2026-12-30T22:40:30+00:00",
+   "basis": "full",
+   "brief_zh": "作者发现 Ladybird 浏览器在加载 Yahoo Finance 时很卡，装上 uBlock Origin 扩展后就流畅了，于是决定留着它用。",
+   "background_zh": "Ladybird 是开源网页浏览器，刚发布了 Windows 版。作者本想看看有没有性能优化，结果在 Windows 和 Linux 上都没通过他用 Yahoo Finance 做的测试。",
+   "conclusion_zh": "作者决定保留 Ladybird，认为问题从来不在浏览器本身，而在广告；日常浏览用起来很舒服。",
+   "brief_en": "The author found Ladybird slow on Yahoo Finance, but it ran smoothly after he installed the uBlock Origin extension, so he is keeping it.",
+   "background_en": "Ladybird is an open source web browser that recently released a Windows version. The author hoped to see performance gains, but it failed his Yahoo Finance test on both Windows and Linux.",
+   "conclusion_en": "The author is keeping Ladybird. He says the problem was never the browser but the ads, and he finds it a pleasure to use for daily browsing.",
+   "points_zh": [
+    "Ladybird 启动很快，但网页一多就慢。作者在一台旧 Linux 笔记本上用它，启动像 Sublime Text 一样直接。可是 Yahoo Finance 这种臃肿的页面它处理不了，而同一个页面在作者的树莓派上用 Firefox 能正常加载。Windows 和 Linux 上都没通过这个测试。",
+    "慢的原因其实是广告，扩展支持解决了问题。作者想起 Ladybird 两周前刚加了扩展支持，就从 uBlock Origin 的 GitHub 页面下载最新的已签名 .xpi，通过 Ladybird 的扩展菜单安装。装好后 Yahoo Finance 很流畅，页面之间跳转也没有延迟。",
+    "作者对广告的态度很明确。他因为广告放弃了桌面版 Chrome 改用 Firefox，手机上用 Brave 也是为了广告，还说开着广告浏览网页像酸液进眼睛。",
+    "Ladybird 仍有已知问题。作者在访问较重的 3D 场景时遇到了问题，但他相信这会随时间改善。"
+   ],
+   "points_en": [
+    "Ladybird starts fast but is slow on heavy pages. On an old Linux laptop it launched as quickly as Sublime Text. It could not handle Yahoo Finance, which loads fine in Firefox on the author's Raspberry Pi. It failed this test on both Windows and Linux.",
+    "Ads were the real cause, and extension support solved it. The author remembered that Ladybird added extension support two weeks earlier. He downloaded the latest signed .xpi of uBlock Origin from its GitHub page and installed it through Ladybird's extension menu. Yahoo Finance then loaded quickly and he could move between pages without lag.",
+    "The author is firm about ads. He left Chrome on the desktop for Firefox because of ads and uses Brave on his phone for the same reason. He says browsing with ads on feels like acid in his eyes.",
+    "Some issues remain. He has had problems with heavy 3D scenes, but he expects them to improve over time."
+   ],
+   "topics": [
+    "Ladybird",
+    "browsers",
+    "ad blocking"
+   ]
+  },
+  {
+   "id": "dd1ba019ccf5",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3",
+   "published": "2026-12-30T22:30:23+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 认为 Anthropic 反对别人蒸馏 Claude 站不住脚，他对此的态度和他对 SerpApi 抓取 Google 搜索结果的看法一样。",
+   "background_zh": "《纽约时报》报道称，SpaceX 内部团队一年多来拿 Anthropic 模型的回答与 Grok 对比，有时还直接把回答上传给 Grok。Gruber 转述了这篇报道，并评论了 Musk 的回应。",
+   "conclusion_zh": "Gruber 认为蒸馏在竞争上可以理解为被反对，但在道德上，Anthropic 自己无许可地使用各类数据训练，因此其反对站不住脚。",
+   "brief_en": "Gruber says Anthropic's objection to distillation of Claude is weak, and he feels about it as he does about SerpApi scraping Google search results.",
+   "background_en": "The New York Times reported that SpaceX teams compared Anthropic model answers with Grok's for over a year and sometimes uploaded them into Grok. Gruber relays the report and comments on Musk's reaction.",
+   "conclusion_en": "Gruber sees the competitive reason for opposing distillation, but on ethics he finds Anthropic's position weak because it trained on data without permission.",
+   "points_zh": [
+    "《纽约时报》的报道内容：据五位知情人士说，SpaceX 的工程师和数据标注人员一年多来一直把 Grok 的回答和 Anthropic 模型的回答做对比，三人称有时会把 Anthropic 模型的回答直接上传到 Grok。Anthropic 采取措施制止，AI 公司可以通过大量近乎相同的提示词等异常流量模式发现蒸馏，并通过 IP 地址等线索追踪。今年 1 月，SpaceX AI 部门联合创始人 Tony Wu 在内部备忘录中告诉工程师，Anthropic 已切断公司对其工具的访问。下个月 Musk 在 X 上称 Anthropic 是“misanthropic and evil”。",
+    "Musk 的回应：他骂《纽约时报》是最烂的垃圾报纸，应该有负可信度。Gruber 讽刺地说，他想必会起诉诽谤，这样 SpaceX 的所有通信和 Grok 训练记录都会在取证阶段被公开。",
+    "Gruber 自己的看法：从竞争角度，他理解 Anthropic 和 OpenAI 为什么反对被蒸馏，但从是否道德来看，他的感受和对 SerpApi 一样。SerpApi 靠提供抓取来的 Google 搜索结果 API 做生意。他三月份写过，起初认为这肯定违法，后来被说服：SerpApi 获取结果的方式，正是 Google 抓取整个网络来建索引的方式，都是抓取公开可访问的网页。",
+    "他对 Anthropic 论点的概括：Anthropic 的反蒸馏论点基本上是说，自己可以不经许可用手头所有数据训练 Claude，包括书、代码和网上所有文字，却不许别人用 Claude 的输出来训练。Gruber 对此的回应是“Cry me a river”。"
+   ],
+   "points_en": [
+    "The Times report says SpaceX engineers and data labelers compared Grok with Anthropic models for over a year. Five people familiar with the work say this, and three say Anthropic answers were at times uploaded directly into Grok. Anthropic acted to stop it. AI companies can spot distillation through unusual traffic such as many near-identical prompts, and trace it through clues like IP addresses. In January, SpaceX AI co-founder Tony Wu told engineers in an internal memo that Anthropic had cut off access to its tools. The next month Musk called Anthropic \"misanthropic and evil\" on X.",
+    "Musk responded by calling the Times a worthless rag that deserves negative credibility. Gruber remarks that Musk will presumably sue for libel, which would expose SpaceX's communications and Grok training history in discovery.",
+    "Gruber gives his own view. He understands why Anthropic and OpenAI oppose distillation on competitive grounds. On ethics he feels as he does about SerpApi, which sells an API to scraped Google search results. In March he wrote that he first thought this must be illegal, but he came to accept that it is how Google itself builds its index, by scraping public web pages.",
+    "He summarizes Anthropic's argument this way. Anthropic trained Claude on all the data it could get without asking, including books, code and web prose, yet says Claude's output is off limits for others to train on. His reply is \"Cry me a river\"."
+   ],
+   "topics": [
+    "distillation",
+    "Anthropic",
+    "SpaceX"
+   ]
+  },
+  {
+   "id": "9359a469e62f",
+   "kind": "blog",
+   "source": "gilesthomas.com",
+   "source_url": "https://gilesthomas.com",
+   "title": "A metaverse for the rest of us",
+   "url": "https://www.gilesthomas.com/2026/12/the-world-wide-wad",
+   "published": "2026-12-30T21:30:00+00:00",
+   "basis": "full",
+   "brief_zh": "Giles Thomas 用 Claude 和 Codex 等编码智能体搭了一个可以走进去、通过传送门互相连接的 3D 网络世界，叫 World Wide WAD（WWWAD），并提供模板让别人也能造自己的世界。",
+   "background_zh": "九十年代初 Doom 流行、大家刚读过《Snow Crash》时，作者和朋友想过用 WAD 文件加链接的方式做一个简易的元宇宙，但一直没做成。到 2026 年，编码智能体已经很强，他决定动手试试。",
+   "conclusion_zh": "作者认为借助 LLM 编码智能体，建一个可以探索、分享、和朋友一起待的 3D 世界已经相当容易，希望 WWWAD 能启发更多人来试，并欢迎大家把作品发给他。",
+   "brief_en": "Giles Thomas used coding agents such as Claude and Codex to build the World Wide WAD (WWWAD), a set of walkable 3D worlds linked by portals, and he offers a template so others can build their own.",
+   "background_en": "In the early 90s, when Doom was popular and people had just read Snow Crash, the author and friends imagined a simple metaverse built from WAD files and links, but never built it. In 2026 coding agents are capable enough that he decided to try.",
+   "conclusion_en": "The author says that building a 3D world to explore, share and spend time in with friends is fairly easy with LLM coding agents. He hopes WWWAD inspires others to try, and he asks them to send him what they make.",
+   "points_zh": [
+    "这个项目已经能用。作者做了几个世界：Vaporum Base（参考 1979 年 Usborne 的未来之书的复古未来风）、Tallowwick（类似 Ankh-Morpork 的中世纪小镇）、Hainmoor（受 Exmoor 徒步经历启发的艺术项目）、Nerathis（可以化身海豚游泳的沉没古城，目前更像测试场景）、Amagasa-Dōri（雨中的新东京）和 Palazzo Lariano（最简单、最早做的）。入口是 Interstice，链接到所有世界。桌面用 WASD 移动，手机用双拇指操作，设计时以手机为一等公民，近五年的中端手机应该都能跑。不登录是“watcher”，用 Google 登录后会创建头像，可以文字聊天，开麦克风后可以和附近的人语音聊天。",
+    "别人也可以造自己的世界。在 GitHub 上用模板创建新仓库，克隆到本地，再让编码智能体接手。模板里有很长的 AGENTS.md（CLAUDE.md 链接到它），能让 AI 带着你走完流程，还知道如何免费部署到 PythonAnywhere。做好后可以在评论里或 Interstice 的 GitHub 仓库提 issue，作者会链接过去。",
+    "要避免做出千篇一律的“AI 垃圾”，关键是先和智能体长谈，并给出美术方向。作者最初只对 Claude 说了一句简单需求，得到的 Palazzo Lariano 正是所要求的，但缺乏个性，因为简单请求只会得到简单结果。他现在的做法是：先和负责实现的智能体长谈，聊外观、灵感来源、与自己生活的联系；WebGL 做不出照片级效果，所以给智能体一组情绪板图片，并持续给反馈，效果最好。他建议把它当作创作项目，AI 是合作者和实现者。",
+    "核心代码库有存在的价值。基本想法很简单：用 WebGL 做可走动的 3D 场景，门是通向其他站点的链接，任何编码智能体都能一次做出。但多人和语音聊天很麻烦，涉及带宽测试、桌面和手机上的麦克风行为以及不少安全决定，所以作者把这些做成现成的。模板引用两个库：带 Python 服务器的 core 库和用于可走动场景的 walk 库。想从零自己做也可以，但没看上去那么容易。",
+    "目前有实验性的 LLM 角色。Amagasa-Dōri 有拉面厨师 Ivo，Tallowwick 有旅店老板 Bert Shortmeasure，Palazzo 里还有一个只按简单脚本行事的园丁 Flavio。他们目前只通过文字聊天互动。机器人需要站点主人明确授权才能连接，所以最好先建好自己的站点。",
+    "隐私方面，作者不想要用户的个人数据，所以站点尽量少存数据，完整隐私政策另有页面。项目仍在开发中，一些功能预计到 2027 年加入 core。作者在桌面 Chrome 和手机 Brave 上测试过，朋友在 Mac 和 iPhone 的 Safari 及 Android 的 Chrome 上试过，但认为仍可能有兼容性问题，欢迎反馈。"
+   ],
+   "points_en": [
+    "The project works now. The author built several worlds: Vaporum Base (a retrofuture style based on the 1979 Usborne book of the future), Tallowwick (a medieval town loosely based on Ankh-Morpork), Hainmoor (an art project inspired by a hike on Exmoor), Nerathis (a sunken city where you swim as a dolphin, currently more of a test scene), Amagasa-Dōri (Neo-Tokyo in the rain) and Palazzo Lariano (the simplest and the first). The Interstice links to all of them. On desktop you move with WASD, and on mobile with both thumbs. The design treats mobile as first-class and should run on mid-range phones from the last five years. Visitors who are not logged in are watchers. Logging in with Google creates an avatar, and users can chat by text or by voice with nearby people if the microphone is on.",
+    "Anyone can build a world. You create a repository from the GitHub template, clone it and point a coding agent at it. A long AGENTS.md, linked from CLAUDE.md, lets the AI guide the process and also explains free deployment on PythonAnywhere. The author will link finished sites from the Interstice if people comment or open an issue on its GitHub repo.",
+    "Avoiding slop takes a long conversation and art direction. The author's first one-line request to Claude produced exactly the Palazzo Lariano he asked for, but it was uninspiring because simple requests give simple results. His process now starts with a long conversation with the implementing agent about the look, the inspiration and any personal connection. Since WebGL cannot be photorealistic, he gives the agent a mood board and active feedback. He advises treating it as a creative project with the AI as collaborator and implementer.",
+    "The core code is worth having. The basic idea is simple: a walkable WebGL scene whose doors are links to other sites, which any coding agent can build in one go. Multiplayer and voice chat are finicky, though, and involved tests of bandwidth, microphones on desktop and phone, and many security decisions, so he pre-built them. The template references two repos: a core library with a Python server and a walk library for walkable scenes. Building from scratch is possible but not as trivial as it looks.",
+    "There are experimental LLM-backed characters. Amagasa-Dōri has Ivo the ramen chef and Tallowwick has the innkeeper Bert Shortmeasure. Flavio the gardener in the Palazzo follows a simple script. They interact by text only for now. Site owners must authorise bots before they connect, so building a site first is best.",
+    "On privacy, the author does not want personal data and the sites keep as little as possible. A full privacy policy exists. The project is still in development, and some features are expected in the core in 2027. He tested in Chrome on desktop and Brave on his phone, and friends tried Safari on Mac and iPhone and Chrome on Android. He expects some compatibility bugs and asks for reports."
+   ],
+   "topics": [
+    "coding agents",
+    "WebGL",
+    "metaverse"
+   ]
+  },
+  {
+   "id": "079342e94595",
+   "kind": "blog",
+   "source": "blog.jim-nielsen.com",
+   "source_url": "https://blog.jim-nielsen.com",
+   "title": "LLM vs. MP3 Player",
+   "url": "https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/",
+   "published": "2026-12-30T19:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Jim Nielsen 用 Codex 在约 3 分钟内修好了儿子的 MP3 播放器，而他自己手动折腾了很久都没成功。",
+   "background_zh": "作者给孩子买了一个没有说明书的小 MP3 播放器，接到 Mac 上后出现了已删除的歌还在、元数据错乱等问题。他试了 Finder 和 Kid3 反复修改都没用。",
+   "conclusion_zh": "作者说这件事帮他省下了很多时间和麻烦，称之为一个圣诞奇迹。",
+   "brief_en": "Jim Nielsen fixed his son's MP3 player in about three minutes with Codex after failing to fix it by hand over a long time.",
+   "background_en": "The author bought his youngest son an MP3 player that came without instructions. On his Mac, deleted songs stayed on it and the metadata was wrong, and repeated attempts with Finder and Kid3 did not help.",
+   "conclusion_en": "The author says the LLM saved him many hours and a lot of trouble, and he calls it a Christmas miracle.",
+   "points_zh": [
+    "手动排查的流程很慢，而且没有结果。播放器会显示为外置硬盘，复制很慢；每次试验都要插上、拖文件、等复制、弹出、重启、再看音乐库。他删掉的歌仍然存在并能播放，新加的歌元数据也不全，用 Kid3 改了元数据，在 Kid3 里看着是对的，设备上仍不对。",
+    "他休息了一会儿后想到用 LLM，让 Codex 访问连接的设备，找出已删除的歌还在、元数据有对有错的原因。Codex 运行后说都修好了，作者拔下设备重启，确认问题确实解决了。他说以前这要花好几个小时和不少脏话。",
+    "作者让它出报告，Codex 说原因有两个。一是设备用从 MP3 内嵌 ID3 元数据建立的专有数据库，并且还会索引 macOS 隐藏的 .Trashes 目录里的 MP3，所以删掉的歌还在。二是设备读不了排在内嵌专辑封面之后的 ID3 标签。修复方法是 Codex 写并运行了 Python 代码：从文件名模式提取元数据、在网上查找缺失的歌曲信息、统一歌手和专辑名、重排 ID3 标签等。"
+   ],
+   "points_en": [
+    "The manual process was slow and did not work. The player shows up as an external drive and copies slowly. Each test meant plugging it in, copying files, ejecting, restarting and checking the music library. Deleted songs were still there and playable, and the new songs had incomplete metadata. After he edited the metadata in Kid3 it looked right there, but the device still showed it wrongly.",
+    "After a break, he thought of trying an LLM. He asked Codex to access the connected device and find why deleted songs still showed up and why some metadata was wrong. Codex said everything was fixed, and the author unplugged and restarted the device and confirmed it. He says this would have taken many hours and many curses before.",
+    "He asked for a report, and Codex gave two causes. The device uses proprietary databases built from the ID3 metadata inside the MP3s, and it also indexed MP3s in the hidden macOS .Trashes directory, which is why deleted songs remained. The device also could not read ID3 tags placed after embedded album artwork. To fix this, Codex wrote and ran Python code that extracted metadata from filename patterns, looked up missing song information online, normalized artist and album names and reordered the ID3 tags."
+   ],
+   "topics": [
+    "LLM agents",
+    "Codex",
+    "MP3 player"
+   ]
+  },
+  {
+   "id": "4eb7f7157d04",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "‘Clear and Present Danger: The AI Broligarchy’",
+   "url": "https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a",
+   "published": "2026-12-30T18:18:04+00:00",
+   "basis": "full",
+   "brief_zh": "Josh Marshall 认为，Meta AI 负责人 Alexandr Wang 所说的 AI 实验室会“掏空”人类社会和经济，真正的危险在于权力被交给少数通过 AI 管理世界的人，而这些人价值观和思考都有问题。",
+   "background_zh": "Alexandr Wang 是 Meta 的 AI 负责人，他据称表示，领先的 AI 实验室将不可避免地“慢慢掏空整个人类社会和经济”。Josh Marshall 对这番话作了回应，Ken Tremendous 则在 Bluesky 上写了一则讽刺性的“道歉”。",
+   "conclusion_zh": "Marshall 的结论是，这些人是对所有人的危险，问题不在于某个总体计划，而在于他们的价值观和思维混乱。",
+   "brief_en": "Josh Marshall argues that Alexandr Wang's remark about AI labs hollowing out society points to a real danger: power handed to a few people who run the world through AI and who hold poor values and muddled ideas.",
+   "background_en": "Alexandr Wang, Meta's AI chief, is reported to have said that leading AI labs will inevitably \"slowly hollow out the entirety of human society and economy\". Josh Marshall responded, and Ken Tremendous posted a satirical \"apology\" on Bluesky.",
+   "conclusion_en": "Marshall concludes that these people are a danger to everyone else. He locates the problem in their confused values and thinking, not in a deliberate master plan.",
+   "points_zh": [
+    "Marshall 的出发点是，任何东西的意义、价值乃至存在，都取决于人能否体验它、与它互动。他认为否认这一点，是逻辑上的范畴错误，甚至是一种反社会的想法。",
+    "他认为这些人并不是真想把一切交给 AI，而是想把一切交给一小撮通过 AI 来管理世界的人。他说 Wang 在发言中自己也基本承认了这一点。",
+    "他认为这并不是一个周密的计划，背后更多是混乱和不成体系的想法。他的判断是，这些人社交能力差，价值观败坏，想法没有想清楚，对其他所有人构成危险。",
+    "Ken Tremendous 在 Bluesky 上发了一则模仿式的“道歉”，假装澄清自己并不相信 AI 会把地球变成“人类动物园”。这是讽刺，不是事实陈述。"
+   ],
+   "points_en": [
+    "Marshall starts from the view that nothing has meaning, value or real existence except as humans can experience or interact with it. He calls the opposite view a category error and a form of sociopathy.",
+    "He says these people are not really talking about handing everything to AI. He thinks they mean handing it to a tiny number of people who will run the world through AI, and he says Wang says as much.",
+    "He does not see a master plan behind this. He sees confusion and disordered thinking, and he describes the people as poorly socialized, with bad values and poorly thought-out ideas.",
+    "Ken Tremendous posted a mock apology on Bluesky, pretending to deny that AI will turn Earth into a \"human zoo\". It is satire, not a factual claim."
+   ],
+   "topics": [
+    "AI policy",
+    "Meta",
+    "Power concentration"
+   ]
+  },
+  {
+   "id": "005f6b0b7c5d",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "The Bull Case for Siri Recap and Live Rewind",
+   "url": "https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe",
+   "published": "2026-12-30T17:27:23+00:00",
+   "basis": "full",
+   "brief_zh": "John Gruber 引述 Steven Aquino 的观点，认为 Siri Recap 和 Live Rewind 对有障碍需求的人很有用，隐私争议盖过了这一点，而且它们的隐私风险不比 Apple Watch 上早已有的语音备忘录大。",
+   "background_zh": "Apple 在 watchOS 27.3 beta 中加入了 Siri Recap 和 Live Rewind，媒体报道主要集中在隐私问题上。Steven Aquino 在 Curb Cuts 上反驳了这种报道角度，Gruber 在此基础上加了自己的看法。",
+   "conclusion_zh": "Gruber 的立场是，这两个功能的隐私风险不大于已有 7 年的 Voice Memos，Apple 本可以把它们作为无障碍功能推出。",
+   "brief_en": "Quoting Steven Aquino, John Gruber argues that Siri Recap and Live Rewind are most useful to people with accessibility needs, that the privacy debate has crowded this out, and that the features are less sensitive than Voice Memos on Apple Watch.",
+   "background_en": "Apple added Siri Recap and Live Rewind in the watchOS 27.3 beta, and coverage has focused mainly on privacy. Steven Aquino pushed back on that framing at Curb Cuts, and Gruber adds his own view.",
+   "conclusion_en": "Gruber holds that the two features carry no more privacy risk than the seven-year-old Voice Memos, and that Apple could have introduced them as accessibility features.",
+   "points_zh": [
+    "Aquino 的不满是，媒体几乎只谈隐私，没有认真讨论这两个功能对无障碍的价值。他说自己和其他残障人士当然重视隐私，但这种报道让他感到被忽视，甚至愤怒。",
+    "几位有障碍需求的用户说这些功能很有用。盲人用户 Fabrice R. 说 Siri Recap 是她手腕上最有用的无障碍工具之一，但她整天开着，把 Apple Intelligence 的使用额度用完了。Taylor Arndt 患有盲、ADHD 和自闭症，她说双击 Digital Crown 可以回看刚才别人说了什么，她“离不开”这个功能。Gruber 说他没注意过额度问题，自己可能因为订阅了 Apple One、额度更高而没遇到。",
+    "Gruber 认为 Apple 或许应该把这两个功能作为无障碍功能推出。他说 Apple 常把一些并非专为无障碍设计的设置放进“无障碍”里，这次可能犯了相反的错误。他认为这些功能对真正有障碍需求的人最有用，这样推出也能缓和大家对隐私的条件反射。",
+    "Gruber 指出，Voice Memos 自 2019 年的 watchOS 6 起就在 Apple Watch 上，能录下所有听到的内容，保存完整音频并自动生成转写。这比 Siri Recap 只生成摘要、不保存音频要敏感得多，Live Rewind 也只转写最近 15 秒。他认为，对这两个功能不满的人需要解释为什么不对 Voice Memos 不满。"
+   ],
+   "points_en": [
+    "Aquino's complaint is that coverage is almost all about privacy and barely discusses accessibility value. He says that he and other disabled people value privacy, but that this framing leaves him sad, left out and angry.",
+    "Several users with accessibility needs say the features help them. Fabrice R., who is blind, calls Siri Recap one of the most useful accessibility tools on her wrist, but she ran out of Apple Intelligence usage by leaving it on all day. Taylor Arndt, who is blind and has ADHD and autism, says she can double-press the Digital Crown to see what someone just said and that she cannot live without it. Gruber had not seen the usage limit problem and says he may not have hit it because Apple One gives him higher usage.",
+    "Gruber thinks Apple may have made the opposite of its usual mistake. Apple often hides non-accessibility settings inside Accessibility, but these features should perhaps have been introduced as accessibility features. He says they seem most useful to people with real accessibility needs, and this framing would help ease the knee-jerk privacy reaction.",
+    "Gruber notes that Voice Memos has been on Apple Watch since watchOS 6 in 2019. It records everything the user hears, stores the full audio and generates transcripts. That is more sensitive than the summaries of Siri Recap, which has no audio, and Live Rewind transcribes only the last 15 seconds. He says anyone upset by the new features should explain why they are not upset by Voice Memos."
+   ],
+   "topics": [
+    "Apple",
+    "Accessibility",
+    "Privacy"
+   ]
+  },
+  {
+   "id": "e97a97e3a045",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions",
+   "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com",
+   "published": "2026-12-30T16:55:03+00:00",
+   "basis": "full",
+   "brief_zh": "ProPublica 报道称，棒球名人堂级球星 David Ortiz 与多米尼加放贷人 Santo Caraballo 合伙获利数百万美元，而 Caraballo 被指用高利贷坑害贫困的青少年球员家庭；Ortiz 称自己不知情。",
+   "background_zh": "ProPublica 记者 Gus Garcia-Roberts 此前在 9 月报道了 Caraballo 的放贷方式。这篇是后续报道，Gruber 转引了其中的内容并评论“这整件事很肮脏”。文本在此截断，只涵盖了报道开头部分。",
+   "conclusion_zh": "Gruber 的评论只有一句：这整件事是肮脏的生意。摘录的报道部分没有给出最终结论。",
+   "brief_en": "ProPublica reports that retired baseball star David Ortiz made millions in a partnership with Dominican moneylender Santo Caraballo, who is accused of trapping poor teenage prospects in predatory loans. Ortiz says he did not know.",
+   "background_en": "ProPublica reporter Gus Garcia-Roberts first reported on Caraballo's lending in September. This is a follow-up, which Gruber quotes and calls dirty business. The text is cut off, so only the opening of the report is covered.",
+   "conclusion_en": "Gruber's only comment is that the whole thing is dirty business. The excerpted report reaches no final conclusion.",
+   "points_zh": [
+    "报道称 Ortiz 与他的“compadre”Caraballo 合伙做生意，赚了数百万美元。Ortiz 在最近的采访中坚称，他不知道 Caraballo 在利用他的名气，把贫困的青少年球员及其家人拖入掠夺性的交易。",
+    "9 月的报道说，Caraballo 先接近顶级青少年球员的家庭，再提供年利率 150% 甚至更高的贷款，吞掉球员与美国职棒大联盟球队签约后拿到的大部分奖金。报道说 Ortiz 作为民族英雄的地位是 Caraballo 成功的关键。",
+    "报道以外野手 Belfi Rivera 为例。他 14 岁时被亚利桑那响尾蛇队承诺 180 万美元奖金，但按大联盟规则，奖金要两年多后他 17 岁时才正式生效。他和父母告诉 ProPublica，这期间家里与 Caraballo 达成了一系列灾难性的财务安排，最终花掉了大部分钱。",
+    "Caraballo 在报道发表前的简短谈话中说，自己的生意并不“那么赚钱”，风险在于球员如果没被签下就收不回钱。"
+   ],
+   "points_en": [
+    "The report says Ortiz made millions in a business partnership with his \"compadre\" Caraballo. In a recent interview Ortiz insisted that he did not know Caraballo was using his fame to draw poor teenage prospects and their families into predatory deals.",
+    "The September report said Caraballo befriended the families of top teenage prospects and offered loans at 150% annual interest or more. The loans took large shares of the bonuses the players earned on signing with Major League Baseball teams. The report says Ortiz's status as a national hero was key to his success.",
+    "The story focused on outfielder Belfi Rivera. At 14 he was promised $1.8 million by the Arizona Diamondbacks, but under MLB rules the bonus would not be official for more than two years, until he was 17. He and his parents told ProPublica that in that time the family made a series of disastrous financial deals with Caraballo, which drained most of the money.",
+    "In a short conversation before the first story, Caraballo told the reporter that his business was not \"that lucrative\". He said the risk is that if a player does not get signed, he does not get paid."
+   ],
+   "topics": [
+    "Investigative journalism",
+    "Baseball",
+    "Predatory lending"
+   ]
+  },
+  {
+   "id": "03a6920f747c",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Helen Toner",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "published": "2026-12-30T12:44:22+00:00",
+   "basis": "short",
+   "brief_zh": "Helen Toner 说，如果 Google 的模型权重没有被盗，就应该立刻明确说明，因为目前的公告让人觉得权重可能已经被拿走了。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Helen Toner says that if Google's model weights were not stolen, Google should say so clearly and immediately, because its announcement makes it sound as if they may have been.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "Toner 回应的是 Google 一份含糊的公告，标题是“Unauthorized exfiltration from a testing environment”。她说公告读起来像是权重可能真的被拿走了，如果属实，这会是已知的第一起领先 AI 公司发生此类事件的案例。"
+   ],
+   "points_en": [
+    "Toner is responding to a vague Google announcement titled \"Unauthorized exfiltration from a testing environment\". She says it reads as if the weights may have been taken, which would be the first known case of this at a leading AI company."
+   ],
+   "topics": [
+    "AI security",
+    "Model weights",
+    "Google"
+   ]
+  },
+  {
+   "id": "b90aa466e23f",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Why can't you buy eBooks with National Book Tokens?",
+   "url": "https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/",
+   "published": "2026-12-30T12:34:56+00:00",
+   "basis": "full",
+   "brief_zh": "作者发现 National Book Tokens 基本买不了电子书，认为这很不合理，因为他十多年来只读电子书。",
+   "background_zh": "作者收到了英国的 National Book Tokens（图书礼品券），想用它买电子书，逛了很多书店网站，都没找到能用的。",
+   "conclusion_zh": "作者觉得这很烦人，并请知道英国哪家店卖电子书又接受 National Book Tokens 的读者在评论里告诉他。",
+   "brief_en": "The author found that National Book Tokens can hardly be used to buy eBooks, and he finds this annoying because he has read only eBooks for about 15 years.",
+   "background_en": "The author received National Book Tokens, a UK gift voucher, and wanted to spend them on eBooks. He checked many book shops and found none that would take them.",
+   "conclusion_en": "The author calls the situation very annoying. He asks readers to say in the comments if they know of a UK shop that sells eBooks and accepts National Book Tokens.",
+   "points_zh": [
+    "能接受 Book Tokens 买电子书的店几乎找不到。作者找到的最接近的两家是 XigXag 和 Bookshop.org：XigXag 卖有声书，部分带“x-book”跟读版，但只能在它自己的专有应用里用，不能放到电子阅读器上；Bookshop.org 的电子书大多也只能在它的应用里读。",
+    "Bookshop.org 虽然有一些无 DRM 的电子书，但不接受礼品券付款。网站上说接受 Book Tokens，实际只限实体书，页面写明礼品卡和店内余额暂不支持电子书。作者是兑换了余额之后才发现这一点，投诉后对方说也许新年可以用。",
+    "作者只能猜原因：零售商接受礼券的行政成本可能很高；传统书店可能施压，不想纸书销量被电子书取代；或者 NBT 的目标用户是不太熟悉数字产品的人。这些都是猜测，文中没有证实。",
+    "这件事对作者影响大，因为他过去十五年左右只读电子书，用电子墨水屏，字体更大、灯光对眼睛更友好、自带词典，他觉得纸书体验更差。"
+   ],
+   "points_en": [
+    "He could not find a shop that accepts Book Tokens for eBooks. The two closest were XigXag and Bookshop.org. XigXag sells audiobooks, some with a read-along \"x-book\", but only in its own app, so they cannot be read on an eReader. Bookshop.org mostly sells eBooks that can only be read in its app.",
+    "Bookshop.org has some DRM-free titles, but it does not take book token payment for them. Its site says Book Tokens are accepted, but this seems to apply only to physical books, and its page says gift cards and store credit are not supported for eBooks. The author learned this only after he had redeemed his credit. When he complained, he was told he might be able to spend it in the new year.",
+    "The author can only guess at the reasons. Retailers may face a large admin cost for accepting tokens. Traditional shops may be pressing against eBook sales. Or NBT's target market may be people who are not digitally savvy. The post does not confirm any of these.",
+    "The issue matters to him because he has read only eBooks for about 15 years. He reads on an eInk display with larger fonts, easier lighting and a built-in dictionary, and he finds paper books a worse experience."
+   ],
+   "topics": [
+    "eBooks",
+    "Book Tokens",
+    "DRM"
+   ]
+  },
+  {
+   "id": "236485a5cfee",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Windows for Workgroups 3.11",
+   "url": "https://dfarq.homeip.net/windows-for-workgroups-3-11/?utm_source=rss&utm_medium=rss&utm_campaign=windows-for-workgroups-3-11",
+   "published": "2026-12-30T12:00:17+00:00",
+   "basis": "full",
+   "brief_zh": "Windows for Workgroups 3.11 只是 Windows 3.1 的小幅升级，主要改进在底层，作用是给微软争取时间，等 Windows 95 做好。",
+   "background_zh": "这篇文章回顾 1993 年 12 月 31 日发布的 Windows for Workgroups 3.11。当时离 Windows 95 还有约 20 个月，而 IBM 的 OS/2 有可能抢占 32 位操作系统市场。作者 David Farquhar 长期写复古电脑。",
+   "conclusion_zh": "作者认为 Windows for Workgroups 3.11 算不上革命性，但完成了它的任务，为微软多争取了一点时间。",
+   "brief_en": "Windows for Workgroups 3.11 was a small revision of Windows 3.1 with mostly under-the-hood changes, and it bought Microsoft time until Windows 95 was ready.",
+   "background_en": "The post looks back at Windows for Workgroups 3.11, released on 31 December 1993. Windows 95 was still about 20 months away and IBM's OS/2 might have taken a share of the 32-bit OS market. The author, David Farquhar, writes about retro computers.",
+   "conclusion_en": "The author says Windows for Workgroups 3.11 was hardly revolutionary, but it did its job and gave Microsoft a bit more time before Windows 95.",
+   "points_zh": [
+    "微软把 Windows 95 的部分代码移植回 Windows 3.1，让它更接近 32 位，作为过渡手段。用户体验仍然更像 Windows 3.1，而不是 Windows 95，改进主要在内部。",
+    "网络是最明显的改进。代号 Snowball 的 3.11 加入了 32 位文件访问、驱动器共享、群组日历和内置传真。新的 32 位网络取代了基于 DOS 的网络方式和 16 位 Winsock 工具，更快、更可靠，也更容易设置。它能与 Windows NT 及之后的 Windows 联网，装了 TCP/IP 后能运行 Windows 3.1 版的 Internet Explorer。",
+    "即使不需要联网，人们也会用 3.11，因为它带来更快的磁盘访问。它包含三个 32 位驱动 VFAT、VCACHE 和 IFSMgr，用受保护模式的高性能磁盘缓存替代了基于 DOS 的 Smartdrv，并绕过 MS-DOS 直接访问磁盘。微软当时的广告称它是“来自 Chicago 项目的 32 位文件系统”。",
+    "32 位文件访问不同于 32 位磁盘访问，后者 Windows 3.1 和 3.11 都有。32 位文件访问通过拦截 MS-DOS 的 Int 21H 服务，在 32 位 386 保护模式下直接访问磁盘总线，而早期版本靠 MS-DOS 在 16 位实模式下处理。两者不互相依赖，但在硬件支持时配合更好。",
+    "今天的用处有限。作者在自己的 486 上装了 Windows 3.11 和 Internet Explorer 5.5，能运行，但体验不好，也不实用，因为很少有现代网站能在这么旧的浏览器里显示。与新版 Windows 共享文件可能更实际，但多数新版 Windows 需要启用 SMBv1，这会带来漏洞，作者提醒不要在所有机器上都启用。"
+   ],
+   "points_en": [
+    "Microsoft backported some Windows 95 code to Windows 3.1 to make it more 32-bit as a stopgap. The user experience stayed closer to Windows 3.1 than to Windows 95, and the enhancements were mostly internal.",
+    "Networking was the most visible change. Version 3.11, codenamed Snowball, added 32-bit file access, drive sharing, group calendaring and built-in fax. The new 32-bit networking replaced DOS-based networking and a 16-bit Winsock utility, and it was faster, more reliable and easier to set up. It could network with Windows NT and later versions, and with TCP/IP loaded it could run the Windows 3.1 version of Internet Explorer.",
+    "People ran 3.11 even without networking because disk access was faster. It included three 32-bit drivers, VFAT, VCACHE and IFSMgr. These provided protected-mode disk caching that replaced the DOS-based Smartdrv, and Windows bypassed MS-DOS to reach the disk. Microsoft's ads called it \"the 32-bit file system from our Chicago project\".",
+    "32-bit file access is different from 32-bit disk access, which both Windows 3.1 and 3.11 had. 32-bit file access intercepts the MS-DOS Int 21H services and reaches the disk bus in 32-bit 386 protected mode. Earlier versions relied on MS-DOS in 16-bit real mode. Neither feature needs the other, but they work better together when the hardware supports it.",
+    "Its practical use today is limited. The author loaded Windows 3.11 and Internet Explorer 5.5 on his 486. It ran, but it was unpleasant and impractical, since few modern sites render in a browser that old. Sharing files with newer Windows may be more practical, but it requires enabling SMBv1 on most newer versions. This creates a vulnerability, so the author advises care before enabling it on all machines."
+   ],
+   "topics": [
+    "Windows 3.11",
+    "retro computing",
+    "networking"
+   ]
+  },
+  {
+   "id": "238961139fc9",
+   "kind": "blog",
+   "source": "nesbitt.io",
+   "source_url": "https://nesbitt.io",
+   "title": "This Week in Source Control: 30 December 2026",
+   "url": "https://nesbitt.io/2026/12/30/this-week-in-source-control.html",
+   "published": "2026-12-30T10:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "这期版本控制周报汇总了本周的安全修复和版本更新：git-credential-oauth、Forgejo、Radicle、Gitea 都发布了安全相关修复，Gitea 29.0.0 一次带来 150 多项安全修复和合并队列等新功能。",
+   "background_zh": "这是 Andrew Nesbitt 的每周版本控制与代码托管平台（forge）新闻汇总，素材来自各客户端和 forge 的发布源、Lobsters 的 vcs 标签、Hacker News 和他在 Mastodon 上的转发。包管理方面的新闻在另一份周六的汇总里。",
+   "conclusion_zh": "文章是周报，没有单一结论。结尾请读者把下周的链接发给作者的 Mastodon 账号。",
+   "brief_en": "This weekly source control roundup reports security fixes in git-credential-oauth, Forgejo, Radicle and Gitea, and a Gitea 29.0.0 release with more than 150 security fixes and a new merge queue.",
+   "background_en": "This is Andrew Nesbitt's weekly roundup of version control and forge news. It draws on release feeds for clients and forges, the Lobsters vcs tag, Hacker News and his Mastodon boosts. Package management news is in a separate Saturday roundup.",
+   "conclusion_en": "The post is a roundup and has no single conclusion. It ends by asking readers to send links for next week to the author's Mastodon account.",
+   "points_zh": [
+    "git-credential-oauth 修复了一个高危漏洞（GHSA-vcv3-8jrf-g6v3）。恶意 Git 服务器可以返回带换行的 OAuth token，把额外内容注入 Git 凭据协议，从而拿到另一个主机（如 github.com）的凭据。0.18.1 现在拒绝输出中的换行和 NUL，并要求内置的公共主机使用 HTTPS。维护者为引起用户注意，轮换了 github.com 上的 OAuth client secret：0.18.2 带新密钥，旧版本会被 GitHub 以 incorrect_client_credentials 拒绝；暂时无法升级的人可只为指定主机配置该工具。0.19.0 还为 Gitea 增加了 OAuth device flow。",
+    "Forgejo 17.0.5 和 15.0.15 是安全版本，维护者说部署后可以重新启用 Forgejo Actions，这与上周建议禁用的说法相反。修复包括：创建 pull request 时基准只能是仓库中已命名的分支，否则攻击者可借 pull_request_target 事件运行自己的工作流并读取仓库 secrets；仓库初始化期间临时目录写入的另一种利用方式，现在会检查意外的符号链接；匿名 issue 搜索在使用 bleve、Elasticsearch 或 Meilisearch 索引器时会返回私有所有者下公开仓库的 issue，管理员需要重建 issue 索引；配置了受信 SSH CA 时，某个主体的签名公钥可能获得他人账户的 SSH 访问权限。",
+    "Radicle 1.11.0 修复了协作对象（COB，存放 issue、patch 和仓库身份）的签名缺陷，这些缺陷是在 9 月披露网络协议漏洞后的审计中发现的，团队称在公共网络上没有发现被利用的迹象。修复内容包括：他人签名的变更可被重新发布，现在新操作带有覆盖其历史位置的第二个签名；引用伪造的身份文档就能充当 delegate，现在只认已接受的仓库身份版本；克隆或拉取可能回退到旧身份而恢复已移除 delegate 的权限；对端可用超大消息、无效时间戳或超长 COB 历史使节点崩溃。该版本要求 Git 2.47 和 OpenSSH 9.5，团队正在准备 2.0.0-alpha.1 来处理网络协议漏洞。",
+    "Gitea 29.0.0 包含 150 多项安全修复，团队计划约两周后在发布说明里补充细节。认证和密钥方面：通过 token 或 access_token 查询参数传递的令牌默认按匿名处理；OAuth2 创建的 access token 随其过期，默认最长一小时；DSA SSH 密钥被拒绝；新增 [egress] 配置控制对外请求；移除 OpenID 2.0 登录；绕过 SSH 和 HTTP 接口的推送一律被拒绝。另有混合 ssh-mldsa44-ed25519 密钥、ML-DSA passkey 和 X.509 提交签名验证的支持。此外，Gitea 合并队列中一个已在发布前修复的竞态问题（GHSA-6pgr-frw3-h28m，中危）：队列按引用名而不是 CI 测试过的具体提交推送，有写权限的协作者可趁机覆盖分组分支。",
+    "Gitea 29.0.0 的功能和兼容性变化：新增受保护分支的合并队列，把每个排队的 PR 连同前面的一起测试，检查通过后合并；评审评论可跨多行并带代码建议；release 可设为不可变，新资产显示 SHA-256；wiki 支持目录；可从 Bitbucket 迁移。要求 Git 2.43 或更高，关闭 Git 自动维护，改为每小时的 repo_maintenance 任务；移除 go-git 后端、Git 的 dumb HTTP 协议、未完成的联邦功能和从本地路径迁移；克隆需要启用仓库的 Code 单元，pull_request 工作流在 PR 与目标分支的测试合并上运行。",
+    "其他工具的更新：GitHub secret scanning 新增检测 Anthropic OAuth token 和 client secret、Baseten API key、LogicMonitor SCIM token、CrowdStrike 和 GoDaddy 凭据等，Anthropic 的默认被 push protection 拦截。lazygit 0.69.0 内置了类似 delta 的 diff 渲染器，并修复整图视图、支持 reftable。delta 0.26.1 的 TUI 增加代码搜索和文件查找，并且若命令里有引号内的占位符就会被拒绝，搜索管道只运行 delta 列为只读的命令。GitButler 0.23.8 修复了两个会删除文件的 bug，并给 CLI 增加 but clone、but log 和 but revert。",
+    "OpenBSD 方面：Stefan Sperling 于 12 月 27 日把 Game of Trees 导入 OpenBSD 基础系统，改动先提交到 OpenBSD 的 CVS 再同步到 got.git；devel/got port 被移除，_gotd、_gotwebd 和 _gotsysd 账户的 UID 和 GID 有变化，已有安装需要调整。",
+    "文章还收录了几篇外部文章。Source.dev 称其 SourceFS 虚拟文件系统让未修改的 Git 服务器上的 checkout 负载降低，对 Android Open Source Project 的 checkout 快 26 倍，磁盘占用从 120 GB 降到 307 MB（为该公司自己报告的数据）。GitHub 博客介绍了新的内部 DNS 栈 Excelsior，用 PowerDNS 取代 Unbound、NSD 的组合。Paul Mairo 试用 Jujutsu 后回到 git，理由包括 LLM 可以随时解决冲突、jj 的撤销步骤更多、GitHub 只接受 git 以及没有 Magit 的对应物。Alex Chan 把个人代码从 GitHub 迁到本地裸仓库并用静态站点发布。Matthew Sanabria 从 1 月 1 日起把个人项目迁到 Tangled，理由是 GitHub 在 2026 年的可用性、代码评审和 issue 追踪的不足。另有 meli 邮件客户端处理邮件列表补丁的技巧，以及 deployhut 的 sourcehut pages 发布清单。"
+   ],
+   "points_en": [
+    "git-credential-oauth fixed a high-severity flaw (GHSA-vcv3-8jrf-g6v3). A malicious Git server could return an OAuth token containing a line break and inject extra lines into the Git credential protocol. This gave the server credentials for another host such as github.com. Version 0.18.1 now refuses line breaks and NUL in its output and requires HTTPS for its built-in public hosts. To get users' attention, the maintainer rotated the OAuth client secret on github.com. Version 0.18.2 has the new secret, and GitHub rejects older versions with an incorrect_client_credentials error. Users who must wait can configure the helper only for named hosts. Version 0.19.0 adds the OAuth device flow for Gitea.",
+    "Forgejo 17.0.5 and 15.0.15 are security releases, and the maintainers say Forgejo Actions can be enabled again after deployment, reversing last week's advice. The fixes are as follows. The base of a pull request must now be a named branch, because other references let an attacker run a workflow on pull_request_target with access to secrets. A second way to exploit repository initialisation through the temporary directory now goes through a symlink check. Anonymous issue search returned issues from public repositories with private owners on the bleve, Elasticsearch and Meilisearch indexers, so administrators must rebuild the issue index. With a trusted SSH certificate authority, a key signed as a principal could give SSH access to another user's account.",
+    "Radicle 1.11.0 fixes flaws in how collaborative objects (COBs), which store issues, patches and repository identities, were signed. The team found them in an audit after the September network protocol disclosures and reports no exploits on the public network. A change signed by another user could be republished, and new actions now carry a second signature that covers their position in the history. A forged identity document could make a user a delegate, and now only accepted revisions count. Cloning or fetching could fall back to an older identity and restore a removed delegate's rights. A peer could crash a node with an oversized message, invalid timestamps or a very long COB history. The release requires Git 2.47 and OpenSSH 9.5, and the team is preparing 2.0.0-alpha.1 to address the network protocol vulnerabilities.",
+    "Gitea 29.0.0 contains more than 150 security fixes, and the team plans to add details to the release post in about two weeks. Tokens passed in the token or access_token query parameter are treated as anonymous by default. An access token created through an OAuth2 token expires with it, by default after at most an hour. DSA SSH keys are rejected, and a new [egress] section controls outgoing requests. OpenID 2.0 sign-in is removed, and pushes that bypass the SSH and HTTP interfaces are always rejected. The release also supports hybrid ssh-mldsa44-ed25519 keys, ML-DSA passkeys and X.509 commit signature verification. Separately, GHSA-6pgr-frw3-h28m (medium) was a race in the new merge queue, fixed before release. The queue pushed by ref name instead of the commit that CI tested, so a collaborator with write access could overwrite the group branch.",
+    "Gitea 29.0.0 also adds features and breaking changes. A merge queue for protected branches tests each queued pull request together with those ahead of it and merges it when checks pass. Review comments can span several lines and include code suggestions. Releases can be immutable, new assets show a SHA-256 digest, wikis support directories and repositories can be migrated from Bitbucket. It requires Git 2.43 or newer and turns off Git's automatic maintenance in favour of an hourly repo_maintenance task. It removes the go-git backend, the dumb HTTP protocol, the unfinished federation feature and migration from local paths. Cloning now requires the Code unit to be enabled, and pull_request workflows run on a test merge with the target branch.",
+    "Other tools also had updates. GitHub secret scanning now detects Anthropic OAuth tokens and client secrets, Baseten API keys, LogicMonitor SCIM tokens, and CrowdStrike and GoDaddy credentials, and push protection blocks the Anthropic ones by default. lazygit 0.69.0 has a built-in diff renderer similar to delta, a repaired whole-graph view and reftable support. delta 0.26.1 adds code search and file finding to its experimental TUI and refuses commands with a placeholder inside quotes. Its search pipelines run only read-only commands. GitButler 0.23.8 fixes two bugs that deleted files and adds but clone, but log and but revert.",
+    "On OpenBSD, Stefan Sperling imported Game of Trees into the base system on 27 December. Changes are now committed to OpenBSD's CVS first and synced to got.git. The devel/got port is removed and the UIDs and GIDs of the _gotd, _gotwebd and _gotsysd accounts change, so existing installations need adjusting.",
+    "The roundup also links to several outside articles. Source.dev reports that its SourceFS virtual filesystem reduces checkout load on an unmodified Git server, with Android Open Source Project checkouts 26 times faster and disk use down from 120 GB to 307 MB. These are the company's own figures. The GitHub Blog describes Excelsior, a new internal DNS stack built on PowerDNS. Paul Mairo went back to git after trying Jujutsu, citing LLM conflict resolution, harder undo in jj, GitHub accepting only git and no Magit equivalent. Alex Chan moved personal code to bare repositories published by a static site generator. Matthew Sanabria is moving personal projects to Tangled from 1 January, citing GitHub's availability and its code review and issue tracking. Other items cover meli patch workflows and deployhut manifests for sourcehut pages."
+   ],
+   "topics": [
+    "version control",
+    "security",
+    "forges"
+   ]
+  },
+  {
+   "id": "1651f3127d97",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Jarvis",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "published": "2026-12-30T01:28:11+00:00",
+   "basis": "short",
+   "brief_zh": "作者用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单的 3D 物体，让它建模并发送到打印机，这是他最接近钢铁侠 Jarvis 的一次体验。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "The author used OpenAI's Skydive to control Bambu Studio on his Mac by voice. He described a simple 3D object aloud, and it modelled the object and sent it to the printer. He calls it the most Tony Stark Jarvis experience he has had.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "作者说，用 Skydive 对着 Bambu Studio 描述一个简单的 3D 物体，它会自己建模并把模型发给打印机，这是他用过的最像 Tony Stark 的 Jarvis 的体验。这是作者的个人使用感受，文中没有给出更多细节。"
+   ],
+   "points_en": [
+    "The author says that describing a simple 3D object aloud to Bambu Studio through Skydive led to the object being modelled and sent to the printer. He calls it the most Jarvis-like experience he has had. This is his own impression, and the post gives no further detail."
+   ],
+   "topics": [
+    "voice control",
+    "3D printing",
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "01bbc1661e75",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Amos Wenger",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "published": "2026-12-30T01:19:23+00:00",
+   "basis": "short",
+   "brief_zh": "Amos Wenger 说，手写代码他年轻时很享受，但现在他觉得自己到了一个有更多自主权的新阶段，因为他从来就不想当软件工程师，小时候想当发明家。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "brief_en": "Amos Wenger says he enjoyed writing code by hand, but he now feels he has reached a new level of agency, because he never wanted to be a software engineer and wanted to be an inventor as a child.",
+   "background_en": "",
+   "conclusion_en": "",
+   "points_zh": [
+    "他把手写代码的乐趣比作二十多岁时爱争论从 0 还是从 1 开始编号：当时很投入，现在感觉不同了。他说每个人可以有自己深信的看法，不分年龄。对他来说，现在像是升到了一个新的 agency（自主行动能力）层次。他说自己从没想当软件工程师或手艺式的程序员，小时候想做的是发明家。这段引文没有提到具体的工具或技术。"
+   ],
+   "points_en": [
+    "He compares his past enjoyment of hand-written code to arguing about zero-based versus one-based indexing in his twenties. He says everyone is entitled to their own convictions at any age. For him, the present feels like a new level of agency. He says he never wanted to be a software engineer or an artisanal coder, and that he wanted to be an inventor as a kid. The quote does not name any specific tool or technology."
+   ],
+   "topics": [
+    "programming",
+    "agency"
+   ]
+  },
+  {
+   "id": "20960fbf0d67",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "I Agree With This Part: ‘Humans Are So Stupid’",
+   "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd",
+   "published": "2026-12-30T00:22:22+00:00",
+   "basis": "full",
+   "brief_zh": "Gruber 认同《纽约时报》报道的 Alexandr Wang 的核心看法：大型 AI 公司会掏空社会和经济。他不接受 Greenoaks 把这番话说成“刻意挑衅的假设演练”，认为那就是 Wang 的真实想法。",
+   "background_zh": "《纽约时报》的 Cade Metz 报道了 Meta 首席 AI 官 Alexandr Wang（29 岁）今年夏天在一次创业者私下聚会上的发言录音。Gruber 对这篇报道和事后的辩解做了点评。",
+   "conclusion_zh": "Gruber 的立场是：如果这些话被断章取义，Wang 一方可以授权《纽约时报》公布完整录音。",
+   "brief_en": "Gruber agrees with the core view that The New York Times attributes to Alexandr Wang, that the big AI labs will hollow out society and the economy. He rejects the claim that the remarks were a deliberately provocative hypothetical and thinks Wang said what he believed.",
+   "background_en": "Cade Metz of The New York Times reported on a recording of Alexandr Wang, Meta's chief A.I. officer (aged 29), speaking at a private summer event for start-up founders. Gruber comments on the report and on the response to it.",
+   "conclusion_en": "Gruber's position is that if the remarks were taken out of context, Wang's side can give the Times permission to publish the full recording.",
+   "points_zh": [
+    "据《纽约时报》，Wang 对在场的创业者说，未来几年 Meta 等大公司的技术会让他们变得多余，资本主义是个“错误的目标”，AI 将比人更会赚钱、更会建公司。《纽约时报》称这段话来自一份录音，并已独立核实。",
+    "Wang 说他加入 Meta，是因为只有少数几家 AI 实验室会掌控全球经济。他曾有一种“下沉感”：这些巨头会像吸骨髓一样慢慢掏空人类社会和经济。他认为自己要么被吸成一副空骨架，要么加入头部公司，参与“人类历史上最重要的事件”。Gruber 的解读是：Wang 愿意做吸的那一方，只是不想被吸。",
+    "Gruber 认为 Greenoaks（一家硅谷投资公司）发言人所说的“刻意挑衅的假设演练”站不住脚。他的理由是，这与 Wang 当初加入 Meta 的决定相符，Wang 多半是以为活动不外传才说了真话。他还觉得 Meta 高管对被偷录感到震惊有些好笑。",
+    "Gruber 对用词和报道细节有几点补充。他认为 Wang 用了冒犯性的词，但这不该成为反对“AI 巨头会掏空社会”这一论点的理由。他也觉得《纽约时报》没有说明活动的名称和主办方有点奇怪，推测是与消息来源的约定所致。"
+   ],
+   "points_en": [
+    "According to the Times, Wang told the founders that technologies from Meta and other large companies would make them obsolete. He said capitalism is a false aim and that A.I. will be better at making money and building businesses than humans. The Times says the quotes come from a recording that it verified independently.",
+    "Wang said he joined Meta because only a few A.I. labs would soon control the global economy. He had a sinking feeling that these companies would slowly hollow out society and the economy, like slurping bone marrow. He saw two choices: be left as a skeleton, or join a leading lab and take part in the most important event in human history. Gruber reads this as Wang being happy to do the slurping as long as he is not slurped.",
+    "Gruber doubts the explanation from a Greenoaks spokesperson, a Silicon Valley investment firm, that the talk was a deliberate exercise in provocative hypotheticals. He says it does not fit with Wang's own decision to join Meta. He thinks Wang spoke honestly because he believed the event was off the record. He also finds it funny that a Meta executive is shocked at being recorded without permission.",
+    "Gruber adds two smaller notes. He says Wang's offensive word choice should not be the reason to reject the argument about the labs. He also finds it odd that the Times did not name the event or its host, and he guesses this follows from the terms agreed with the source."
+   ],
+   "topics": [
+    "AI industry",
+    "Meta",
+    "media"
+   ]
+  },
+  {
+   "id": "2518023afbab",
+   "kind": "blog",
+   "source": "xeiaso.net",
+   "source_url": "https://xeiaso.net",
+   "title": "How to install Anubis on SteamOS",
+   "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+   "published": "2026-12-30T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Xe Iaso 演示了如何用 systemd system extension（sysext）在不可变的 SteamOS 上安装 Anubis，无需改动只读的 /usr。开机自启仍要靠一个临时的变通办法。",
+   "background_zh": "作者假设自己要上线网站，手头只有一台 Steam Deck 内存够用，AI 爬虫涌入后需要装 Anubis（防爬虫的反向代理）。SteamOS 的 /usr 是只读的，用 pacman 装的东西也会在系统更新后丢失。",
+   "conclusion_zh": "作者说，等他想清楚这些细节，会把这套方案做成带界面的 Anubis/BotStopper 虚拟机设备。在那之前，他想听读者在自己的不可变 Linux 上装了什么、重启后哪里出了问题。他还提醒，不要在 /usr 可写的普通 Linux 上运行这些 systemd-sysext 命令，否则 /usr 会变成只读，包管理器会出错，排查要花半小时左右。",
+   "brief_en": "Xe Iaso shows how to install Anubis on the immutable SteamOS with a systemd system extension, without touching the read-only /usr. Starting the service at boot still needs a hacky workaround.",
+   "background_en": "The author imagines launching a website from a Steam Deck, the only machine with enough RAM, and needing Anubis, a reverse proxy against scraper bots, once AI scrapers arrive. SteamOS keeps /usr read-only, and anything installed there by hand is lost after a system update.",
+   "conclusion_en": "The author plans to build a VM appliance with a dashboard, called Anubis/BotStopper, once these details are settled. Until then he asks readers to report what they installed on their immutable Linux machines and what broke on reboot. He also warns that running these systemd-sysext commands on a Linux machine with a mutable /usr makes /usr immutable until the extensions are removed, which confuses the package manager and can take about half an hour to diagnose.",
+   "points_zh": [
+    "装 Anubis 的正确做法是 systemd system extension。它是叠在不可变系统镜像上的额外 /usr 目录，通过 OverlayFS（Docker 用的同一机制）合并，每层仍然只读。SteamOS 有 A/B 两份系统，更新会写到另一份，手动装进 /usr 的东西会在更新后消失，而且 pacman 里的 Anubis 还是旧的 1.25.0。作者先用一个 hello 示例说明：只需一个目录和一个 extension-release 文件，复制到 /var/lib/extensions 后执行 systemd-sysext refresh 就能生效，删除目录再 refresh 就能卸载。",
+    "安装 Anubis 的步骤：从 GitHub release 下载 v1.29.1 的 sysext 镜像（EROFS 格式，出于性能考虑），放进 /var/lib/extensions 后 refresh。然后在 /etc/anubis 里写策略文件和 main.env（绑定 :8239，目标 localhost:3000，难度 4），再用 systemctl 启动 anubis@main.service。最后把入口指向 8239 端口，并用 journalctl 检查日志。",
+    "开机自启目前只能靠变通办法。anubis@.service 在扩展镜像里而不在主系统里，直接 systemctl enable 可能产生指向不存在文件的符号链接，造成启动时循环依赖，甚至系统无法启动。作者的做法是给 systemd-sysext.service 加一个 drop-in，在合并扩展后用 ExecStartPost 启动 Anubis。他承认这很取巧。",
+    "作者在自己的工具 yeet 里加了构建 sysext 的功能。他认为 CoreOS 一类系统最后没成功，是因为打包没做好。一个 yeetfile 只需写编译命令和 service 文件的位置，把 sysext.build 换成 deb.build 就能改成 Debian 包。他的镜像用 ID=_any，这对静态编译的程序没问题，动态链接的程序可能出问题。",
+    "作者的目标是让操作系统和程序按各自的节奏发布，用户只需替换一个新的 Anubis 文件，能自己验证构建，出错就换回旧文件。他列出了尚未解决的问题：两个扩展争用同一路径怎么办，配置格式变了回滚还有什么用，谁来发布镜像，如何信任和自动更新。他的原型已经用 dm-verity 和签名来做验证，但“机器该接受谁的签名”还没定。"
+   ],
+   "points_en": [
+    "The method is a systemd system extension. It is an extra /usr folder layered over the immutable image with OverlayFS, the same mechanism Docker uses, and each layer stays read-only. SteamOS keeps two system copies, A and B, and updates go to the inactive one, so hand-installed files disappear. The pacman package is also old, at version 1.25.0. A hello example shows the idea: one folder with an extension-release file, copied to /var/lib/extensions and activated with systemd-sysext refresh. Deleting the folder and refreshing removes it.",
+    "The Anubis steps are as follows. Download the v1.29.1 sysext image, which uses the EROFS format for performance, put it in /var/lib/extensions and refresh. Then write a policy file and a main.env file in /etc/anubis, with port :8239 and target localhost:3000 and difficulty 4. Start anubis@main.service with systemctl, point the ingress at port 8239 and check the journal.",
+    "Starting at boot needs a workaround. The anubis@.service file is in the extension image and not in the base system, so a plain systemctl enable can create a link to a missing file. That can cause a circular dependency at boot and may stop the system from booting. The author adds a drop-in to systemd-sysext.service that starts Anubis with ExecStartPost after the extensions merge. He admits this is hacky.",
+    "The author added sysext building to his tool yeet. He believes systems like CoreOS failed in practice because their packaging was not well worked out. A yeetfile lists the build command and the service file, and changing sysext.build to deb.build makes a Debian package. His images use ID=_any, which suits static binaries but may cause trouble for dynamically linked ones.",
+    "His aim is to ship the OS and its programs on separate schedules. The user would receive one new file, could check the build and could roll back by swapping the old file in. He lists open questions: conflicts between extensions, configuration format changes that undo rollbacks, who publishes images, how to trust them and how to update without manual work. His prototype uses dm-verity and signatures, but he has not decided whose signatures a machine should accept."
+   ],
+   "topics": [
+    "systemd",
+    "SteamOS",
+    "immutable Linux"
+   ]
+  },
+  {
+   "id": "176d03c64c9f",
+   "kind": "blog",
+   "source": "matklad.github.io",
+   "source_url": "https://matklad.github.io",
+   "title": "A Brief History of Human Condition",
+   "url": "https://matklad.github.io/2026/12/30/history-of-human-condition.html",
+   "published": "2026-12-30T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "matklad 以业余爱好者的身份梳理人类史，认为农业革命是比工业革命更根本的转折：它让人口和国家规模暴增，但个体的处境反而变差。",
+   "background_zh": "这篇文章与编程无关，是作者的业余爱好。他说自己不是专家，内容可能有错，目的是整理脑中零散的史实，也让读者对过去产生兴趣。他对人类能大规模协作这件事一直感到惊叹，想弄清这一切是怎么从简单状态发展来的。",
+   "conclusion_zh": "原文在讲预期寿命的地方被截断，没有看到作者的总结。到截断处为止，他的看法是：人类历史的主体是农耕社会，20 世纪的人口和城市化暴增可能会很快改变典型的人类经历。",
+   "brief_en": "Writing as an amateur, matklad argues that the Neolithic Revolution was a deeper break than the Industrial Revolution. It let populations and states grow, but it made life worse for individuals.",
+   "background_en": "The post is not about programming. It is a hobby of the author, who says he is not an expert and expects mistakes. He wants to organize the facts in his head and spark readers' interest in the past. He feels awe that humans can cooperate at large scale and wants to understand how this began from simple conditions.",
+   "conclusion_en": "The text is cut off during the discussion of life expectancy, so the author's final conclusion is not available. Up to that point, he holds that most of human history was the life of farmers, and he notes that the population and urbanization growth of the 20th century may soon change the typical human experience.",
+   "points_zh": [
+    "作者先提出一个时间上的悖论：人类用火已有约 100 万年，但接近今天这种复杂社会的历史只有约 1.2 万年，约占 1%。他最初的疑问是，为什么这么简单的进步花了这么久。",
+    "早期人类从来不是独立的个体。他认为霍布斯的“残酷”和卢梭的“田园”两种想象都不对。人类一直以小群体生活，几乎没有个人选择，所有决定都是集体的，暴力也是集体协调的。时间锚点是：火和最初的工具在 100 万到 200 万年前，解剖学上的现代人约 30 万年前，约 5 万年前现代人遍布全球并成为仅存的人类。作者认为这一百万年的基本状况相对稳定，物质上较平等，个人魅力很重要。",
+    "约 1.2 万年前的新石器革命是真正的大转折，作者认为工业革命只是它的延迟后果。农业在大约七个地方独立出现，作者认为这部分可以用冰期结束的气候来解释。他还区分了“首创”和“竞争性扩散”，并提醒不要随便把这类过程叫作进化，因为人类有主动决策的能力。",
+    "农业革命让个体的生活明显变差。他引用身高、营养、健康等生物学指标，说明农业前的人状况更好。他的解释是风险：农民依赖少数几种作物，不能轻易迁走，歉收就是饥荒，而采猎者可以搬走，食物来源也更多样。人回不去采猎的原因是农业养活的人口密度更大，农民能把非农民挤走。作者承认自己不明白，为什么密度更高的同时结果更差，因为简单的马尔萨斯模型预测采猎者的人口也会增长到类似水平。",
+    "定居带来了财产积累，随之出现不平等和国家。他的推理是：有了剩余，就可能有人用武力夺取，于是出现种田的人与使用暴力的人的分工，劫掠者后来变成收税的武士贵族。收税比劫掠更划算，这促成了国家之间的有意竞争。他以草原游牧民族为例，说明他们因为机动性可以抵抗定居压力，甚至征服农业国家，直到火药时代。",
+    "新石器革命之后，大多数人是农民，生活受村庄约束、受天气摆布，剩余大多被当地贵族拿走。作者指出，曾经活过的大多数人都生活在这 1% 的时间里，直到 20 世纪都主要是农民。他还说预期寿命容易误导：早期农业社会约 25 岁的数字主要因为儿童死亡率极高，约一半的人活不到 5 岁，而不是成年人很快衰老。原文在这里中断。"
+   ],
+   "points_en": [
+    "The author starts with a paradox about time. Humans have had fire for about a million years, but anything like complex societies is only about 12 thousand years old, roughly 1% of that span. He asks why such simple progress took so long.",
+    "Early humans were never individuals. He says both Hobbes and Rousseau were wrong. People lived in small bands, with almost no individual choice, and decisions and violence were collective. His rough dates are 1 to 2 million years ago for fire and first tools, about 300 thousand years for anatomically modern humans, and about 50 thousand years for the point when they had spread across the planet and were the only humans left. He thinks the basic condition stayed fairly stable over this period, with little material inequality and a large role for personal charisma.",
+    "The Neolithic Revolution, about 12 thousand years ago, is the real break. He sees the Industrial Revolution as a delayed consequence of it. Agriculture arose independently in about seven places, which he says the end of the Ice Age may explain. He separates first inventions from competitive spread and warns against calling these processes evolution, since humans can make decisions.",
+    "Agriculture made life worse for individuals. He cites biological markers such as height, nutrition and health, which were better before farming. He explains this through risk. Farmers depend on a few crops and cannot easily move, so a crop failure meant famine, while hunter-gatherers could move and had varied food. Going back was not possible because farming supports higher population density, so farmers push others out. He admits he does not understand how density can be higher while outcomes are worse, since a simple Malthusian model predicts that hunter-gatherers would also grow until their quality of life dropped.",
+    "Settled life brought possessions, inequality and states. He reasons that a surplus invites force, which leads to a division between farmers and violence specialists, and later to a warrior aristocracy that collects taxes. Taxing pays better than plundering, so states began to compete on purpose. He gives the steppe as an example, where mobile nomads resisted sedentary pressure and sometimes conquered farming states, until the age of gunpowder.",
+    "After the revolution most people were farmers, bound to their village, exposed to the weather and giving much of the surplus to local aristocrats. He notes that most people who ever lived did so in this 1% of time and were farmers until the 20th century. He also says life expectancy misleads for these societies. A figure like 25 years reflects very high child mortality, with about half of children dying before age 5, and not early death in adults. The text is cut off here."
+   ],
+   "topics": [
+    "history",
+    "Neolithic Revolution",
+    "anthropology"
+   ]
+  },
+  {
+   "id": "d5efea8c79a7",
+   "kind": "blog",
+   "source": "tedium.co",
+   "source_url": "https://tedium.co",
+   "title": "How They Stuff The Animals",
+   "url": "https://feed.tedium.co/link/15204/17578902/stuffed-animal-history",
+   "published": "2026-12-30T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "毛绒玩具起源于一个针插和一个关于罗斯福的故事，今天的主流填充物聚酯纤维（polyfill）取代了天然的木棉（kapok），作者认为这是安全和卫生考量下的取舍。",
+   "background_zh": "Tedium 的作者想弄清毛绒玩具是怎么流行起来的，又是怎么做出来的。毛绒玩具的历史只有汽车和电话那么长，作者一边查资料，一边顺带谈了安全和材料问题。",
+   "conclusion_zh": "作者认为这是各有利弊的取舍：人们选了聚酯纤维，是因为更看重安全卫生的使用体验。他最后说，至少这些是玩具，不是标本。",
+   "brief_en": "Stuffed animals began with a pincushion and a story about Theodore Roosevelt, and the author says polyfill replaced kapok as the main stuffing because people chose a safe and sanitary experience.",
+   "background_en": "The Tedium author wanted to know how stuffed animals became popular and how they are made. They are only about as old as the automobile and the telephone. The post covers their history, safety and stuffing materials.",
+   "conclusion_en": "The author sees this as a trade-off. People accepted fibrous plastic because they put a safe and sanitary experience first. He ends by saying that at least these are toys and not taxidermy.",
+   "points_zh": [
+    "毛绒玩具的起源有一个比较无害的故事：Margarete Steiff 本想做针插，结果设计出了毛绒大象 Elefäntle。她的侄子 Richard Steiff 后来设计了毛绒熊，公司因此留存至今。泰迪熊的名字通常认为来自罗斯福拒绝射杀被制服的黑熊一事，Morris Michtom 据说据此做了 Teddy 熊。不过纽约历史学会 2012 年的博文称没有证据支持这个版本，认为“Teddy Bear”这个名字可能出自作家 Seymore Eaton 1905 年的童书《The Roosevelt Bears》。",
+    "玩具安全一直是个问题。律师 Edward M. Swartz 约 50 年前写了《Toys That Don’t Care》，指出娃娃和毛绒玩具的纽扣眼睛、接缝开裂、易燃等隐患，还提到有厂商把真的小鸭子填充后当玩具卖，结果带有沙门氏菌。他创办的 W.A.T.C.H. 至今每年发布最危险玩具名单。",
+    "现在主流填充物是 polyfill，即聚酯纤维。聚酯 1940 年代由 Whinfield 和 Dickson 发明，杜邦买下后命名为 Dacron。1969 年 Samuel Young（Fairfield Processing）找到把 Dacron 变得更轻更蓬松的方法，做出 Poly-Fil，用于手工、被子和毛绒玩具。1980 年代 Care Bears 流行时，polyfill 已经随处可见。",
+    "polyfill 有争议。一篇发表在 Journal of Exposure Science & Environmental Epidemiology 的研究认为毛绒玩具可能是婴儿口腔接触 PFAS（“永久化学品”）的来源，但只分析了 18 个玩具，Environmental Working Group 也指出了这一局限。TikTok 上有人批评聚酯毒性，也有人喜欢拿 polyfill 做“棉花糖质感”的 slime。",
+    "polyfill 之前用的是木棉（kapok），一种取自 ceiba pentandra 树果荚的天然纤维。它最近因可持续性重新受到关注，Kapok Collective 在坦桑尼亚发展木棉产业，并获得 IUCN 的 SUSTAIN Champion Award。但 1969 年 Victor Danberg 的专利指出木棉填充的可水洗玩具容易发霉，洗涤剂和油会使填充物变质；木棉还可能引发过敏或哮喘（较少见），并吸引尘螨。"
+   ],
+   "points_en": [
+    "The origin story is fairly innocent. Margarete Steiff meant to make a pincushion but designed a plush elephant, the Elefäntle. Her nephew Richard Steiff later designed a plush bear, and his designs kept the company alive. The usual story says the Teddy bear name came from Roosevelt refusing to shoot a subdued bear, and that Morris Michtom made the first Teddy. A 2012 New York Historical Society blog post says there is no evidence for that version and suggests author Seymore Eaton coined the name in his 1905 Roosevelt Bears stories.",
+    "Safety has long been a concern. Lawyer Edward M. Swartz wrote Toys That Don’t Care about 50 years ago. It warned about button eyes, seams that split and flammable materials, and it describes a manufacturer that stuffed real ducklings as toys, which carried salmonella. His group W.A.T.C.H. still publishes a yearly list of dangerous toys.",
+    "Most stuffing today is polyfill, which is polyester. Whinfield and Dickson developed polyester in the 1940s, and DuPont bought it and named it Dacron. In 1969 Samuel Young of Fairfield Processing found a way to make Dacron light and airy, which led to Poly-Fil for crafts, quilts and stuffed animals. By the 1980s Care Bears era it was everywhere.",
+    "Polyfill is disputed. A journal study suggests stuffed toys may expose infants to PFAS by mouth, but it tested only 18 toys, and the Environmental Working Group notes this limit. Some TikTok users warn about plastic toxicity, while others like polyfill and use it to make slime.",
+    "Before polyfill, toys used kapok, a natural fibre from the ceiba pentandra tree. It has gained interest for sustainability, and the Kapok Collective works on it in Tanzania and won an IUCN SUSTAIN Champion Award. A 1969 patent by Victor Danberg says kapok-filled washable toys mildew and break down with detergents and oils. Kapok can also cause allergies or asthma in rare cases and attracts dust mites."
+   ],
+   "topics": [
+    "history",
+    "toys",
+    "materials"
+   ]
+  },
+  {
+   "id": "4a144d71816b",
+   "kind": "blog",
+   "source": "bernsteinbear.com",
+   "source_url": "https://bernsteinbear.com",
+   "title": "Building a tiny proof checker",
+   "url": "https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss",
+   "published": "2026-12-30T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为，在简单类型 lambda 演算（STLC）上用几十行 OCaml 就能写出一个小型证明检查器，这能帮他理解 Lean 的内部原理：类型就是定理，表达式就是证明。",
+   "background_zh": "作者听说大家都在谈 Lean，想学形式化方法，但玩 Natural Number Game 时不习惯 intro、apply、exact 这些新记号，读 Lean 背后的数学（calculus of constructions 等）又觉得太快太难。于是他决定自己重新实现一个很小的版本。文章在 apply 与 exact 的部分被截断。",
+   "conclusion_zh": "作者的结论是，把 Lean 缩小到 STLC 这个“石器时代”版本，让他对定理证明的内部机制有了立足点。这篇文章在讲到 exact 时被截断，之后的内容无法确认。",
+   "brief_en": "The author says a tiny proof checker built in OCaml on the simply-typed lambda calculus gave them a working model of how Lean works: types are theorems and expressions are proofs.",
+   "background_en": "The author wanted to learn formal methods because people talk about Lean so much. The Natural Number Game and Lean's underlying maths were hard for them, so they rebuilt a very small version themselves. The text is cut off in the part about apply and exact.",
+   "conclusion_en": "The author ends up with a footing in how theorem provers work, gained by shrinking Lean to a very small system. The post is cut off at exact, so the rest cannot be confirmed.",
+   "points_zh": [
+    "Lean 的核心是一个类型检查器：把定理写成类型签名，再写出符合该类型的函数，就算证明了定理，不需要运行。作者用“蕴含的传递性”这个定理，把 tactic 写法（intro、apply、exact）一步步改写成显式的 lambda 项 fun ab => fun bc => fun ha => bc (ab ha)，说明 tactic 只是帮人构造 lambda，并支持交互式证明。他还提到 tactic 的概念来自 1970 年代爱丁堡的 LCF。",
+    "作者用 OCaml 在 STLC 上实现了检查器。类型只有 Prop 和 Imp（蕴含），表达式只有 Var、Lam（带类型标注的参数）和 App，环境用关联列表。infer 函数按维基百科上的三条类型规则写成模式匹配：变量查环境；lambda 把参数绑定进环境后推断函数体，得到 Imp；应用时要求函数是 Imp，并且实参类型与形参类型一致。",
+    "用这个检查器可以验证开头的传递性定理：把期望类型和手写的嵌套 lambda 的推断类型比较，相等即证明成立。作者说它能证明的东西也就这么多，要有更多内容需要加入积（And）和和类型（Or）等原语。",
+    "作者还尝试用 OCaml 的管道 |> 做一个类似 Lean tactic 的嵌入式 DSL。证明状态由目标类型和状态组成，状态要么是 Open（上下文、目标类型，加一个构造证明的续体函数），要么是 Closed（完整表达式）。theorem 给出初始状态；intro 把蕴含 P -> Q 拆开，把参数绑定进上下文，目标变成 Q，并把 Lam 压入续体；apply 要求所给名字的类型是 Imp 且结论等于当前目标，然后把目标换成前提并压入 App。作者说 exact 的实现在被截断处之后，文中未给出。"
+   ],
+   "points_en": [
+    "Lean's core is a type checker. If a theorem is stated as a type and a function has that type, the function is the proof, and it does not need to run. The author rewrites a proof that implication is transitive from tactics (intro, apply, exact) into an explicit lambda term, fun ab => fun bc => fun ha => bc (ab ha). The tactics only help build lambdas and support interactive proving. They add that tactics trace back to LCF in Edinburgh in the 1970s.",
+    "The author builds the checker in OCaml on the simply-typed lambda calculus. Types are Prop and Imp. Expressions are Var, Lam with a typed parameter, and App. The context is an association list. The infer function follows three typing rules from Wikipedia as pattern matches. A variable is looked up in the context. A lambda binds its parameter and infers the body. An application needs a function type whose parameter type matches the argument type.",
+    "The checker can verify the transitivity theorem from the start. The expected type is compared with the type inferred from the nested lambda, and equality means the proof holds. The author says this is all it can prove, and more would need primitives such as And and Or.",
+    "The author then builds a small embedded DSL with OCaml pipes to imitate Lean tactics. A proof state holds the target type and a status. The status is either Open, with a context, a target and a continuation that builds the proof, or Closed with the finished expression. The intro step splits P -> Q, binds the parameter, sets the target to Q and pushes a Lam. The apply step needs a name of type Imp whose conclusion equals the target, then sets the target to its premise and pushes an App. The implementation of exact falls in the cut-off part and is not shown."
+   ],
+   "topics": [
+    "Lean",
+    "type theory",
+    "OCaml"
+   ]
+  },
+  {
+   "id": "46ddb5d571c3",
+   "kind": "blog",
+   "source": "krebsonsecurity.com",
+   "source_url": "https://krebsonsecurity.com",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published": "2026-12-29T23:17:21+00:00",
+   "basis": "full",
+   "brief_zh": "KrebsOnSecurity 在创刊 17 周年时回顾说，2026 年最让人意外的是 AI 让大量软件漏洞暴露，攻击和泄露因此快速增加。",
+   "background_zh": "这是 Brian Krebs 的博客 KrebsOnSecurity 17 周年的年度回顾，他按主题梳理了 2026 年报道过的安全事件，并说今年发文比往年少，但读者数创了纪录。",
+   "conclusion_zh": "作者感谢读者，并认为 AI 驱动的攻击在短期内不会放缓，已被入侵的机构可能还不知情。文章在此处结束，没有给出具体建议。",
+   "brief_en": "On KrebsOnSecurity's 17th anniversary, the author says the most striking development of 2026 was that AI showed most software is full of security holes, and attacks and breaches rose quickly as a result.",
+   "background_en": "This is Brian Krebs's yearly look back at the security stories his blog covered in 2026. He says he published fewer stories than ever, but the blog drew a record number of readers.",
+   "conclusion_en": "The author thanks readers and says AI-driven attacks are unlikely to slow soon, and that many breached organizations may not know it yet. The post ends there without specific advice.",
+   "points_zh": [
+    "2026 年最让作者意外的是新威胁出现得太快：AI 的进步表明大部分软件都有大量漏洞。他举例说，Microsoft 下半年每月平均发布近 1000 个补丁，此前每月只修几十个。像 ARTEX 这样的 AI 攻击框架让攻击者用自然语言下指令，平台就派出多个 AI agent 去探测目标及其供应商和合作伙伴。他预计这类入侵不会很快减少，许多机构可能还没发现被入侵，应急响应行业也忙不过来，大多拒绝新客户。",
+    "物联网和住宅代理是年度主线。Kimwolf 僵尸网络在 2025 年底扩散到数百万 IoT 设备，发动创纪录的 DDoS 攻击；研究者揭示它主要利用住宅代理服务的漏洞后，威力大减。作者 2 月认定一名 23 岁的渥太华男子可能是其幕后者，5 月该人在加拿大和美国被控黑客罪名而被捕。研究还发现住宅代理节点遍布政府和企业网络，包括白宫网络；LG 美国应用商店中 42% 的应用捆绑了把智能电视变成代理节点的软件，LG 随后暂停这类应用。",
+    "数据窃取与勒索团伙是另一条线。作者报道了 TeamPCP 的软件供应链攻击，并在 7 月认定一名 21 岁的澳大利亚男子是其可能的头目，8 月澳洲当局逮捕了他和另一名嫌疑人。ShinyHunters 在年初大规模语音钓鱼，4 月 Instructure 在 2.75 亿条记录被盗并被威胁公开后付了赎金，5 月底至 6 月初该团伙利用 Oracle PeopleSoft 的未修补漏洞窃取了 100 多家机构的人事和薪资数据。9 月荷兰当局逮捕了被指为头目的人，作者也曾识别出成员 Rey 是 Saif Al-din Khader。作者还确定了勒索组织 The Gentlemen 和 Qilin 的负责人。",
+    "其他重要报道包括：5 月 CISA 一名承包商把约 844 MB 机构数据和凭证（含三个 AWS GovCloud 账户的管理密钥）放在公开 GitHub 仓库近六个月，CISA 事后花了两天多才作废这些凭证。9 月 IDScan.net 泄露了美国和加拿大超过 1.53 亿份驾照扫描件，被盗数据曾由 Nexus 服务出售，之后 Nexus 关闭，FBI 宣布调查。10 月英国制裁加密平台 Cryptomus，该平台又转到新品牌 Enigmoss。"
+   ],
+   "points_en": [
+    "The author calls the speed of new threats the most bewildering development of 2026. AI advances showed that most software has many flaws. Microsoft went from a few dozen Windows fixes a month to nearly 1,000 patches a month in the second half of the year. AI attack frameworks such as ARTEX take natural language goals and start several AI agents that probe a target and its suppliers and partners. He expects the intrusions to continue. Many victims may not know yet, and the incident response industry is overwhelmed and mostly turning away new clients.",
+    "IoT devices and residential proxies were a main thread. The Kimwolf botnet spread to millions of IoT devices at the end of 2025 and launched record DDoS attacks. It lost power after researchers showed it spread through weaknesses in residential proxy services. In February the author named a 23-year-old man in Ottawa as the likely operator, and he was arrested in May in Canada and the United States. Researchers found proxy nodes in government and corporate networks, including the White House network. About 42 percent of apps in LG's US web store bundled proxy software, and LG suspended such apps.",
+    "Data theft and extortion groups were another thread. The author named a 21-year-old Australian as the likely leader of TeamPCP, a supply-chain hacking group, and Australian authorities arrested him in August with another suspect. ShinyHunters ran voice phishing campaigns, Instructure paid a ransom in April after 275 million records were stolen, and the group took HR and payroll data from over 100 organizations through a PeopleSoft flaw. Dutch authorities arrested the alleged leader in September. The author also identified the heads of the ransomware groups The Gentlemen and Qilin.",
+    "Other stories include a CISA contractor who left about 844 MB of agency data and credentials, including AWS GovCloud admin keys, on a public GitHub repository for nearly six months. CISA took over two days to invalidate them. A breach at IDScan.net exposed over 153 million driver's licence scans, and the Nexus service that sold them shut down. In October the UK sanctioned Cryptomus, which has moved to a new brand called Enigmoss."
+   ],
+   "topics": [
+    "cybersecurity",
+    "AI security",
+    "botnets"
+   ]
+  },
+  {
+   "id": "1f1acd691f07",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "published": "2026-12-29T20:24:35+00:00",
+   "basis": "full",
+   "brief_zh": "Simon Willison 认为 Datasette 的 25 天视频降临历法达到了目的：既补上了文档缺口，也练出了做视频的流程，但把太多重要功能塞进去效果不好，他不会再用这个形式。",
+   "background_zh": "Simon Willison 在 12 月 1 日到 25 日每天发布一个短视频，介绍 2026 年 Datasette 生态新增的功能，其中 22 个由他录制，3 个由 Alex Garcia 录制。他想写一篇回顾，总结这个项目的目标、做法和结果。",
+   "conclusion_zh": "作者认为不能指望很多人一个月内看完这么多内容，所以不会再用这个完整的降临历法形式，而是全年针对需要演示的项目制作类似长度的视频。但他仍会再用降临历法来练一项新技能。",
+   "brief_en": "Simon Willison says the Datasette video advent calendar met its goals of filling a documentation gap and building his video skills, but it packed in too many major features, so he will not reuse the exact format.",
+   "background_en": "From December 1 to 25 Simon Willison published a short daily video about a feature added to the Datasette ecosystem in 2026. He recorded 22 and Alex Garcia recorded 3. This post is his retrospective.",
+   "conclusion_en": "The author does not think many people will watch this much content in one month, so he will not reuse the exact advent calendar format. He plans to make videos of similar length through the year for projects that need demos. He will use an advent calendar again to practise a new skill.",
+   "points_zh": [
+    "项目有两个目标，作者说都达成了：一是补上文档缺口，因为今年的新功能大多只有 README 更新和发布说明；二是让自己多练做视频，降低以后的阻力。现在他做 5 分钟的内容最快只需半小时，并预计以后会做更多屏幕录制类视频。",
+    "作者认为内容安排有失误。他在这些视频里首发了十个重要新功能，例如 datasette-llama-server、sqlite-utils migrations --record、datasette-auth-atproto、datasette-lite 的 Web Component 和 Datasette Edit，它们都是 12 月完成的，视频成了人为的截止日期。事后看，把这么多平台功能散在 25 个视频里发布效果不佳。他类比 OpenAI 2024 年 12 月的“12 days of OpenAI”，大发布被小更新淹没。",
+    "制作流程：用 Descript 同时录屏和摄像头，一次连续录完 10 到 20 分钟，说错或想换说法就停顿后重做，之后通过删除重复片段来剪辑，比拼接片段快。后期用“Studio Sound”降噪，用 MacWhisper 生成 SRT 字幕，让 Claude Code 或 Codex 校对字幕（如 Datasette 的拼写），再传到私有 YouTube 视频预览。后几个视频改由 GPT-6.3 Astra 和 Claude Opus 5.6 剪辑，作者没有剪辑经验，认为效果与自己手剪相当甚至略好。两个模型都善用 ffmpeg 和帧拼图。",
+    "每个视频还配了一个网页，把略加编辑的转录文字和关键截图结合起来，由 Claude 生成，后来被提炼成 video-transcript-page skill。作者喜欢这样做，因为页面文字就是自己口述的内容，避免了 AI 生成文字粗糙的风险。最后一天 Descript 丢失了屏幕录像，变成黑屏，Claude 在 Descript 缓存里找回了原始文件，作者又用 NVIDIA 的 RE-USE 模型清理音频。",
+    "观看数据：25 个视频共 20,164 次观看，平均 807，中位数 647，有 7 个超过 1,000 次，最高是 shot-scraper 视频的 1,625 次。总时长 2 小时 16 分。作者对这些数字不失望，并想看长期表现。"
+   ],
+   "points_en": [
+    "He had two goals and says both worked. The first was to fill a documentation gap, since most new features had only README updates and release notes. The second was to get more practice making videos. He can now produce about five minutes of content in as little as half an hour, and he expects to make more screencasts.",
+    "He thinks the content plan was a mistake. Ten major features, such as datasette-llama-server, sqlite-utils migrations --record, datasette-auth-atproto, the datasette-lite web component and Datasette Edit, were finished in December, with the videos acting as artificial deadlines. With hindsight, spreading so many platform features across 25 videos was not an effective way to launch them. He compares it to OpenAI's 12 days of OpenAI in December 2024, where big launches were drowned out by minor ones.",
+    "For production he used Descript to record screen and webcam, and recorded 10 to 20 minutes in one take. He paused and redid any mistake, then edited by deleting repeated parts, which was faster than joining clips. He ran Studio Sound for audio, MacWhisper for SRT subtitles and Claude Code or Codex to fix the subtitles. The last few videos were edited by GPT-6.3 Astra and Claude Opus 5.6, and he says the results matched or slightly beat his own editing, though he is not an experienced editor. Both models use ffmpeg and contact sheets.",
+    "Each video also got a web page that combines a lightly edited transcript with screenshots, generated by Claude and later turned into a video-transcript-page skill. He likes that the words on the page are what he said aloud, so it avoids sloppy AI prose. On the last recording day Descript lost his screen recording as a black rectangle. Claude recovered the original files from the Descript cache, and he used NVIDIA's RE-USE model to clean the audio.",
+    "The 25 videos had 20,164 views in total, an average of 807 and a median of 647. Seven passed 1,000 views, and the top one, the shot-scraper video, had 1,625. The total length is 2 hours 16 minutes. He is not disappointed and wants to see how they do over a longer time."
+   ],
+   "topics": [
+    "Datasette",
+    "video production",
+    "coding agents"
+   ]
+  },
+  {
+   "id": "de21659c83f5",
+   "kind": "blog",
+   "source": "johndcook.com",
+   "source_url": "https://johndcook.com",
+   "title": "Site updates",
+   "url": "https://www.johndcook.com/blog/2026/12/29/site-updates/",
+   "published": "2026-12-29T16:57:22+00:00",
+   "basis": "short",
+   "brief_zh": "John D. Cook 在假期里对网站做了大量维护，其中最主要的是更新了站内的各个小计算器页面。",
+   "background_zh": "他利用假期休息的时间整理自己的网站，这些改动读者平时基本不会察觉。",
+   "conclusion_zh": "",
+   "brief_en": "John D. Cook did a lot of maintenance on his site over the break, mainly updating the small calculator pages.",
+   "background_en": "He used the break to work on his site. He says readers will not consciously notice the changes.",
+   "conclusion_en": "",
+   "points_zh": [
+    "最大的改动是更新了网站上的各个小计算器页面：现在对边界情况的处理更稳健，界面也稍微好用了一些。"
+   ],
+   "points_en": [
+    "The biggest change is an update to the small calculator pages. They now handle edge cases more robustly and the UI works a little better."
+   ],
+   "topics": [
+    "site maintenance",
+    "calculators"
+   ]
+  },
+  {
+   "id": "e1d7e54cd926",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Game Review: Split Fiction ★★★☆☆",
+   "url": "https://shkspr.mobi/blog/2026/12/game-review-split-fiction/",
+   "published": "2026-12-29T12:34:14+00:00",
+   "basis": "full",
+   "brief_zh": "作者给《Split Fiction》打了三星（满分五星），认为它和《It Takes Two》大体相似，但故事、趣味和 Boss 战的设计都不如后者。",
+   "background_zh": "作者今年的目标是多和妻子一起玩双人合作游戏，于是两人一起玩了《Split Fiction》，妻子操控 Mio，作者操控 Zoe。",
+   "conclusion_zh": "作者的评价是三星，不如《It Takes Two》。他最后请读者在评论里推荐 PS5 或 Switch 上好玩的双人合作游戏。",
+   "brief_en": "The author gives Split Fiction three stars out of five. He finds it broadly similar to It Takes Two, but weaker in story, playfulness and boss fights.",
+   "background_en": "The author's aim this year was to play more co-operative games with his wife. She played Mio and he played Zoe.",
+   "conclusion_en": "The author rates the game three stars, below It Takes Two. He asks readers to recommend fun two-player co-op games on PS5 or Switch in the comments.",
+   "points_zh": [
+    "游戏的玩法是两人必须配合才能解谜。两个主角被卷进一台要抽取她们故事创意的机器，在 Mio 的科幻世界和 Zoe 的奇幻世界里闯关。关卡基本是单线推进，不能自由探索；两人轮流分工，比如一个人移动机关、另一个人跳跃。科幻关卡有点像《Mass Effect》，奇幻关卡则像《Dragon Age》。",
+    "关卡有亮点，但谜题偏重复。游戏会在 2D、俯视角、3D 射击、飞行模拟等十几种类型之间切换，带来一些变化；中途有一关把两人变成一对香肠，作者觉得很出色。不过作者认为太多谜题大同小异，整体也缺少《It Takes Two》那种俏皮感。",
+    "Boss 战是作者最不满意的部分。流程是躲攻击、避开旋转刀刃或激光、反复死亡再重来，非常重复。作者和妻子曾因此中途放弃，隔了几周才继续玩，作者说从没这么想要一个“跳过战斗”的按钮。",
+    "剧情写得平淡。作者指出，这是一款讲写作者重要性的游戏，文字却很一般：缺少情感张力，大的转折提前很久就能猜到，反派 Rader 是个模板化的企业掠夺者，两位主角不断斗嘴，最后也只是落到“成为好朋友”的老套结局。",
+    "耐玩度低。弄清每一段的窍门之后，剩下的只是把时间卡准。作者承认和搭档边聊边琢磨顺序挺有趣，有些关卡也很漂亮，但整体有时让人觉得是一段不留情面的苦工。"
+   ],
+   "points_en": [
+    "The game is built around two players solving puzzles together. Both heroes are pulled into a machine that wants to extract their story ideas, and they move through Mio's sci-fi world and Zoe's fantasy world. The levels are on rails with no free exploring, and the players take turns, for example one moves an object while the other jumps. The sci-fi levels look like Mass Effect and the fantasy levels like Dragon Age.",
+    "The levels have some good touches, but many puzzles feel alike. The game switches between 2D, top down, 3D shooter, flight sim and about a dozen other genres. A side level that turns the players into a pair of sausages is the author's one bright spot. He finds too many puzzles samey and says the game has almost no whimsy compared with It Takes Two.",
+    "The boss fights are the author's main complaint. Each one repeats the same pattern of dodging attacks, avoiding spinning blades or lasers, dying and starting again. He and his wife quit during these fights and did not return for a few weeks. He has never wished so much for a skip battle button.",
+    "The writing is dull. The author notes that the game is about the importance of writers, yet it has no real emotional tension and its major twists are telegraphed. The villain Rader is a cookie-cutter corporate raider, and the constant bickering between the heroes ends in a cliched friendship.",
+    "The game has little replay value. Once a player learns the trick of each section, only the timing is left. The author says chatting with a partner to work out the order is fun and some levels are gorgeous, but the game felt like an unforgiving slog at times."
+   ],
+   "topics": [
+    "game review",
+    "co-op games"
+   ]
+  },
+  {
+   "id": "3eacac748260",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "What happened to Abit motherboards",
+   "url": "https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-abit-motherboards",
+   "published": "2026-12-29T12:00:04+00:00",
+   "basis": "full",
+   "brief_zh": "Abit 主板厂商在 2008 年底倒闭，作者认为原因是电容用料差导致质量下滑、核心工程师离职，以及财务丑闻这几件事叠加。",
+   "background_zh": "Abit 曾是最受推崇的主板厂商之一，作者 David Farquhar 长期写复古电脑，这里回顾它为什么会消失。",
+   "conclusion_zh": "作者说，Abit 主板如今是收藏家的宝贝，想实际使用就得更换电容；换上高品质的知名品牌电容后性能没问题，很可能比新的时候还好，因为老 Abit 板子做工扎实。他觉得 Abit 在电容上省钱很可惜。",
+   "brief_en": "Abit went out of business at the end of 2008. The author says declining quality from cheap capacitors, the loss of a key engineer and an accounting scandal together took it down.",
+   "background_en": "Abit was one of the most legendary motherboard makers. The author, David Farquhar, writes about retro computers and looks back at why the company disappeared.",
+   "conclusion_en": "The author says Abit boards are now prized by collectors. Anyone who wants to use one must replace the capacitors. With high quality, brand name capacitors the boards will perform, probably better than when new, because the classic Abit boards were well built. He regrets that Abit cheaped out on capacitors.",
+   "points_zh": [
+    "Abit 靠超频友好的设计出名。公司成立于 1989 年，作者 1996 年才开始留意它，Tom's Hardware Guide 和 Anandtech 等早期硬件网站帮它在 Socket 7 时代打出名气。Abit IT5H 基于 Intel 430HX 芯片组，没有跳线，装上处理器后先用安全设置启动，再通过 CPU Softmenu 调电压、前端总线频率和倍频。作者举例：把 166 MHz 的 CPU 跑在 83 MHz 总线、2 倍频上，比 66 MHz 总线、3 倍频的 200 MHz CPU 还快。",
+    "BP6 是另一款传奇产品。Socket 370 时代的 Celeron 内核与 Pentium II 相同，但 Intel 锁了倍频，也禁用了多处理器运行。BP6 在板子设计上直接支持，让用户用两颗便宜的 Celeron 组成廉价双 CPU 系统。",
+    "衰落的第一个原因是电容质量。Abit 的电容不如 Asus，板子老化得更快。作者说 90 年代玩家两三年就升级，问题不明显；进入 2000 年后人们想用得更久，Abit 在电容瘟疫（capacitor plague）中成为受创最重的厂商之一。",
+    "第二个原因是外包和人员流失。从 2002 年起，Abit 把部分低端板子交给以压成本著称的 Elite Computer Systems（ECS）代工，而人们买 Abit 正是为了避开 ECS 这类产品。2003 年 3 月，CPU Softmenu 和大部分硬件设计的主导者 Oscar Wu 离开，转投竞争对手 DFI。",
+    "第三个原因是财务丑闻。2004 年 12 月，会计做法有问题导致 Abit 股票被摘牌；作者称公司虚增数字，还可能侵占资金，但规模不及 Miniscribe、Media Vision 或 Worldcom。2006 年 1 月 25 日 Abit 把自己卖给 Universal Scientific Industrial（USI），新品牌叫 Universal Abit，但没有成功，宣布 2008 年 12 月 31 日关闭，2009 年 1 月 1 日正式不复存在。"
+   ],
+   "points_en": [
+    "Abit became known for overclocking-friendly designs. The company was founded in 1989, and early sites such as Tom's Hardware Guide and Anandtech helped make it known in the Socket 7 era. The Abit IT5H used the Intel 430HX chipset and had no jumpers. It started with safe settings, and the CPU Softmenu let users change voltages, front side bus speed and multiplier. The author gives one example: a 166 MHz CPU at 83 MHz with a 2X multiplier ran faster than a 200 MHz CPU on a 66 MHz bus with a 3X multiplier.",
+    "The BP6 was another legendary board. Socket 370 Celerons had a Pentium II core, but Intel disabled multiplier changes and multi-processor use. The BP6 was wired so that users could put in two cheap Celerons and have an inexpensive dual CPU system.",
+    "The first cause of the decline was capacitor quality. Abit used lower quality capacitors than Asus, so its boards aged worse. The author says this mattered little in the 1990s, when enthusiasts upgraded every two or three years. When people wanted to keep computers longer, Abit was one of the hardest hit by the capacitor plague.",
+    "The second cause was outsourcing and the loss of a key person. From 2002 Abit had some low end boards made by Elite Computer Systems (ECS), a notorious cost-cutting manufacturer. Buyers chose Abit to avoid such boards. In March 2003 Oscar Wu, the mastermind behind the CPU Softmenu and much of the hardware design, left for rival DFI.",
+    "The third cause was the scandal. In December 2004 questionable accounting led to the delisting of its stock. The author says Abit inflated its counts and possibly embezzled funds, though not on the scale of Miniscribe, Media Vision or Worldcom. Abit sold itself to Universal Scientific Industrial (USI) on 25 January 2006. The Universal Abit brand was not successful, and the company announced it would close on 31 December 2008 and cease to exist on 1 January 2009."
+   ],
+   "topics": [
+    "Abit",
+    "motherboards",
+    "retro computing"
+   ]
+  },
+  {
+   "id": "027104113a75",
+   "kind": "blog",
+   "source": "maurycyz.com",
+   "source_url": "https://maurycyz.com",
+   "title": "Barnard 33: The Horsehead nebula",
+   "url": "https://maurycyz.com/astro/b33_2/",
+   "published": "2026-12-29T00:00:00+00:00",
+   "basis": "short",
+   "brief_zh": "作者拍摄了马头星云（Barnard 33）的第三次成像，受热气流模糊和光污染梯度影响，画面不够理想，而且无法用平常的方法去除梯度。",
+   "background_zh": "作者在自己的后院用望远镜拍天文照片，这是对马头星云的第三次尝试。",
+   "conclusion_zh": "作者没有给出明确结论，只是说要等拍到这片天区的广角图像后，再尝试合成空白天区来去除梯度。",
+   "brief_en": "The author shares a third attempt at imaging the Horsehead nebula (Barnard 33). The image is blurry and has a light-pollution gradient that the usual method cannot remove.",
+   "background_en": "The author takes astronomical photos with his own telescope. This is his third try at the Horsehead nebula.",
+   "conclusion_en": "The author gives no firm conclusion. He says he will try synthetic empty space for gradient removal once he has a widefield image of the region.",
+   "points_zh": [
+    "照片有两个问题：一是附近屋顶的热气让画面比较模糊，二是 5 公里外的小镇造成了明显的光污染梯度。",
+    "通常的去梯度办法行不通。作者平时会在图像的空白区域之间插值，生成背景参考再减掉，对星系这类小天体效果很好，但这个视场里没有空白天区。他想到可能用同一区域的广角图像造出“合成空白天区”，但要等拍到广角图之后再做。",
+    "拍摄参数：总曝光 262 张、每张 30 秒，共约 2.2 小时，叠加时用了 220 张，约 1.8 小时。望远镜为 C9.25（口径 230mm、f/10、焦距 2300mm）加 0.63 倍 Starizona 减焦镜，相机为 IMX533（对角线 16mm，方形，彩色）。",
+    "处理步骤：先做暗场和平场校正并去拜耳（debayer），再用带剔除的平均法叠加，然后做白平衡和背景扣除（没有去梯度），接着做保持颜色的 asinh 拉伸，最后旋转裁剪并调整色调曲线。作者还提供了原始叠加文件的下载。"
+   ],
+   "points_en": [
+    "The image has two problems. Heat from a nearby roof makes it quite blurry, and a town 5 km away causes a significant light-pollution gradient.",
+    "The usual gradient removal does not work here. The author normally subtracts a background reference made by interpolating between empty parts of the image, which works well for small objects like galaxies. This field has no empty space. He says it may be possible to create synthetic empty space from a widefield image of the same region, but that must wait until he has one.",
+    "Capture details: 262 exposures of 30 seconds give 2.2 hours in total, and 220 of them (1.8 hours) went into the stack. The telescope is a C9.25 (230mm, f/10, focal length 2300mm) with a 0.63 Starizona reducer. The camera is an IMX533 (16mm diagonal, square, color).",
+    "Processing steps: calibration with dark and flat frames and debayering, stacking by average with rejection, white balance and background subtraction without gradient removal, a color-preserving asinh stretch, rotation and crop, and a tone curve. The author also links the raw stacks."
+   ],
+   "topics": [
+    "astrophotography",
+    "image processing"
+   ]
+  },
+  {
+   "id": "a499da3ecde0",
+   "kind": "blog",
+   "source": "rakhim.exotext.com",
+   "source_url": "https://rakhim.exotext.com",
+   "title": "Simple VM isolation for agents on macOS",
+   "url": "https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos",
+   "published": "2026-12-29T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者用 OrbStack 虚拟机把 AI agent 隔离在 Mac 之外，并写了一个叫 orbcage 的脚本来自动完成配置，但这种隔离并不是完整的安全边界。",
+   "background_zh": "作者不想让 AI agent 接触自己 Mac 上的 SSH 密钥和个人文件。常见方案有独立开发机、完整虚拟机、Docker 沙箱和信任“auto”权限，他想要更轻量、用完即弃的做法。",
+   "conclusion_zh": "作者提醒，所有 OrbStack 机器共用一个内核，OrbStack 自己也说它们不是完整的安全边界。agent 仍能读取你给它的任何令牌，也能向互联网发送数据，所以建议只给它权限限定在少数仓库的 GitHub 令牌，并保护好主分支。",
+   "brief_en": "The author isolates AI agents from his Mac with OrbStack VMs and wrote a script called orbcage to automate the setup, but he notes that the isolation is not a full security boundary.",
+   "background_en": "The author does not want AI agents near the SSH keys and personal files on his Mac. Common options are a separate dev machine, a full VM, Docker sandboxes or trusting \"auto\" permissions, and he wanted something lighter and ephemeral.",
+   "conclusion_en": "The author notes that all OrbStack machines share one kernel and that OrbStack itself says they are not a full security boundary. Agents can still read any token they are given and send data to the internet. He advises giving them a GitHub token limited to a few repos and protecting the main branches.",
+   "points_zh": [
+    "基本做法是用 OrbStack 创建隔离虚拟机，只挂载 ~/code 目录。命令是 orb create --isolated --mount ~/code ubuntu agent-box，作者在里面装了 Claude Code、Codex 和 T3 Code，并复制了 git 配置。",
+    "“isolated”并不等于网络隔离，虚拟机仍能通过 host.orb.internal 访问 Mac 的 localhost，包括只监听本地的开发服务器、调试器和菜单栏应用的端口。OrbStack 文档里写了这一点，但作者没料到。再加一个 --isolate-network 参数即可堵上，互联网仍可正常访问。",
+    "直接挂载 ~/code 有风险：虚拟机里的 agent 可以修改 Mac 上之后会运行的东西，比如 git hooks 和 Claude Code hooks。作者说唯一的办法是不挂载，把虚拟机当作完全独立的文件系统并在里面克隆仓库。他目前选择接受这个风险，因为不想去处理分布式系统的麻烦。",
+    "orbcage 脚本把这些步骤自动化。运行 ./orbcage up 后回答几个问题，约两分钟就能建好虚拟机，并从 Claude Code、Codex、Antigravity CLI、Pi、T3 Code 和 gh 中装上所选工具。另有三个命令：login 通过浏览器登录各服务，doctor 检查隔离是否生效（例如尝试连接 Mac 上的真实端口），teardown 先显示未推送的工作再删除虚拟机。",
+    "使用上有几点要注意。用 ssh NAME@orb 进入 shell，支持远程 SSH 的应用也可用同一地址。网络隔离是双向的，Mac 不能直接访问虚拟机里的开发服务器，需要用 ssh -N -L 3000:localhost:3000 NAME@orb 建隧道。codex login 要求浏览器回到 localhost:1455，脚本会自动开隧道；设备码登录不需要隧道，但有些 ChatGPT 工作区不允许。OrbStack 写在 ~/.ssh/config 里的 Include 行必须放在所有 Host 块之上。选装 T3 Code 时，脚本会创建 systemd 用户服务，使其在虚拟机重启后仍然运行。"
+   ],
+   "points_en": [
+    "The basic setup is an isolated OrbStack VM that mounts only ~/code. The command is orb create --isolated --mount ~/code ubuntu agent-box. The author installed Claude Code, Codex and T3 Code inside and copied his git config.",
+    "\"Isolated\" does not cover the network by default. The VM can still reach the Mac's localhost through host.orb.internal, including dev servers, debuggers and menu bar apps that listen only locally. OrbStack documents this, but the author did not expect it. Adding the --isolate-network flag closes the gap, and the internet still works.",
+    "Mounting ~/code directly carries a risk. An agent in the VM can edit files that the Mac may later run, such as git hooks and Claude Code hooks. The author says the only way around it is to mount nothing and clone repos inside the VM as a fully separate file system. For now he accepts the risk because he does not want to deal with distributed systems.",
+    "The orbcage script automates these steps. After ./orbcage up and a few questions, it builds the VM in about two minutes and installs the chosen tools from Claude Code, Codex, Antigravity CLI, Pi, T3 Code and gh. Three more commands exist: login signs in to each service through the browser, doctor checks that isolation works (for example by trying to reach a real port on the Mac) and teardown shows unpushed work before deleting the VM.",
+    "The author lists some practical caveats. A shell is available with ssh NAME@orb, and apps that support remote SSH hosts can use the same address. Network isolation works both ways, so the Mac needs a tunnel such as ssh -N -L 3000:localhost:3000 NAME@orb to reach VM dev servers. codex login expects the browser to return to localhost:1455, so the script opens a tunnel. Device code login needs no tunnel, but some ChatGPT workspaces do not allow it. The OrbStack Include line in ~/.ssh/config must stay above all Host blocks. If T3 Code is chosen, the script creates a systemd user service so it survives VM restarts."
+   ],
+   "topics": [
+    "AI agents",
+    "sandboxing",
+    "macOS"
+   ]
+  },
+  {
+   "id": "93c3eb771af7",
+   "kind": "blog",
+   "source": "entropicthoughts.com",
+   "source_url": "https://entropicthoughts.com",
+   "title": "One-liner for percentile annotations",
+   "url": "https://entropicthoughts.com/percentile-annotations-oneliner",
+   "published": "2026-12-28T23:00:00+00:00",
+   "basis": "short",
+   "brief_zh": "作者给出一个小的 Perl 脚本，可以在终端里给排好序的数字列表标注每个数的百分位。",
+   "background_zh": "节日期间作者和读者都没时间看长的技术文章，所以这周只放一个小片段。它用来处理终端里的数值数据，比如从 PostgreSQL 慢查询日志里提取出的耗时。",
+   "conclusion_zh": "",
+   "brief_en": "The author presents a short Perl one-liner that annotates each number in a sorted list with its percentile in the terminal.",
+   "background_en": "During the holidays neither the author nor his readers have time for long technical articles, so he shares a short snippet for handling numeric data in the terminal, such as durations pulled from a PostgreSQL slow query log.",
+   "conclusion_en": "",
+   "points_zh": [
+    "使用场景是某个命令每行输出一个数字。作者的例子是用 journalctl 加 grep 从 PostgreSQL 慢查询日志中取出最近 90 天的 duration 数值，得到约 50 个数字，太长，不容易凭直觉看出分布。",
+    "做法是先把列表排序，再用管道交给一个很短的 Perl 脚本，由它给每个数字标注百分位。给出的文本在这里截断，Perl 脚本本身没有出现在内容中。"
+   ],
+   "points_en": [
+    "The use case is a command that prints one number per line. The author's example extracts duration values from the last 90 days of a PostgreSQL slow query log with journalctl and grep. This gives about 50 numbers, which is still too many to see the shape of the data at a glance.",
+    "The method is to sort the list and pipe it to a tiny Perl script that adds the percentile to each number. The text is cut off here, so the Perl script itself is not included."
+   ],
+   "topics": [
+    "command line",
+    "Perl",
+    "statistics"
+   ]
+  },
+  {
+   "id": "74680821005a",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+   "url": "https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/",
+   "published": "2026-12-28T12:34:12+00:00",
+   "basis": "full",
+   "brief_zh": "作者认为 EBL 的 USB-C 充电 AA 电池用起来很好，充电快、电压够用，但标称容量可能不准，单价也比普通电池高。",
+   "background_zh": "很多设备仍要用户自备电池，而作者认为所有设备都该用 USB-C 充电。EBL 寄来一组可直接插 USB-C 线充电的 AA 电池，作者试用后写了这篇评测，给了接近满分的评价（5 星里的 4.5 星）。",
+   "conclusion_zh": "作者在多种设备里用过这些电池，都工作得很好，对想让小型便携设备改用 USB-C 充电的人来说够用。他试过的设备都能用，并且因为充电快，他不在意真实容量。",
+   "brief_en": "The author finds EBL's USB-C rechargeable AA batteries work well, with quick charging and adequate voltage, but he doubts the stated capacity and notes the higher price.",
+   "background_en": "Many devices still need user-supplied batteries, and the author thinks every device should charge over USB-C. EBL sent him a set of AA batteries that charge from a USB-C cable, and he reviews them here with a rating of 4.5 out of 5 stars.",
+   "conclusion_en": "The author has used the batteries in several devices and they have worked well in all of them. He says they suit small portable electronics that should charge over USB-C, and he does not mind the unverified capacity because they charge quickly.",
+   "points_zh": [
+    "充电表现不错。充电口在电池顶端，作者猜这是为了防止有人边用边充。盒内附两条较短的 USB-A 转 C 线，作者改用 PD 充电器，也能正常充。充电时蓝灯闪烁，充满后常亮，电池只是微热。放了几个小时就充满，功率表显示 5V、0.5A，约 2.5W，接近充满时降到约 0.5W。作者另说，一般只需充约一小时。",
+    "电压和尺寸基本够用。标称输出 1.5V，作者的电池测试仪读数为 1.45V，普通 AA 约 1.55V，他认为对大多数家用电子产品足够。正极触点比标准 AA 短，作者试过的设备都没出问题，但公差很紧的设备要留意。",
+    "容量标注可疑。包装标 3500mAh，对 AA 来说极高，官网写 2,333mAh，作者也觉得偏乐观，并说自己无法方便地测出真实容量。不过他认为充电够快，所以并不在意。",
+    "价格较高。一包四节 £15 到 £17，约每节四英镑；普通一次性电池每节 50p 到 £1。作者说只要充上几次，就比买普通电池划算。"
+   ],
+   "points_en": [
+    "Charging works well. The USB port is on top of the battery, which the author guesses is meant to stop people charging them while in use. The box has two short USB-A to C cables, but a PD charger also worked fine. A blue LED flashes while charging and turns solid when full, and the cells get only slightly warm. They were full after a couple of hours. His power meter read 5V and 0.5A, about 2.5W, dropping to around 0.5W near full. He also says about an hour is enough.",
+    "Voltage and size are mostly fine. The nominal output is 1.5V and his battery tester read 1.45V, against about 1.55V for a standard AA. He considers this good enough for most household electronics. The positive terminal is shorter than on a standard AA. This caused no problems in his equipment, but it may matter for devices with tight tolerances.",
+    "The capacity figure looks doubtful. The label says 3500mAh, which would be extremely high for an AA, and the official site says 2,333mAh, which the author also finds optimistic. He cannot easily test the true capacity, but he does not mind because charging is fast.",
+    "The price is higher. A pack of four costs £15 to £17, about £4 per cell, while a normal disposable battery costs 50p to £1. The author says that after a few recharges the pack is cheaper than buying regular batteries."
+   ],
+   "topics": [
+    "hardware",
+    "batteries",
+    "USB-C"
+   ]
+  }
+ ],
+ "picks": {
+  "important": [],
+  "liked": []
+ },
+ "generated_at": "2026-12-30T23:37:50.827947+00:00"
+}
