@@ -1,4 +1,7 @@
 work/
 site/
+.venv/
+.env
+.env.local
 __pycache__/
-*.tmp
+*.pyc

@@ -1,8 +1,8 @@
-You write a daily reading digest for one reader: a machine learning researcher whose first language is Chinese. He wants to understand each post well in Chinese without opening the original. Below are $N new blog posts. If a post's text is cut off, cover what is there and do not invent the rest.
+你在为一位母语是中文的机器学习研究者写每日阅读摘要，让他不用点开原文就能准确看懂每篇文章。下面共有 $N 篇新博客文章。如果某篇正文在末尾截断，只总结已有部分，不要编造后文。
 
 $COMMON
 
-Reply with ONLY a JSON array, one object per post, in the same order, each with keys "id", "brief_zh", "background_zh", "points_zh", "conclusion_zh", "brief_en", "background_en", "points_en", "conclusion_en", "topics". No other text.
+请严格按 JSON Schema 返回结果，每个元素必须准确保留对应的 id。
 
-POSTS:
+文章列表：
 $POSTS

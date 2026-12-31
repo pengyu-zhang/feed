@@ -1,7 +1,7 @@
-"""Shared paths and helpers for the daily feed pipeline."""
+"""Shared paths, JSON/YAML helpers, and local .env loading."""
 
 import json
-import re
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -11,15 +11,12 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 DAYS = DATA / "days"
-WORK = ROOT / "work"          # scratch, not committed (holds article text)
-SITE = ROOT / "site"          # build output, deployed to GitHub Pages
+VIDEOS = DATA / "videos"
+SITE = ROOT / "site"
 STATE_FILE = DATA / "state.json"
 STATUS_FILE = DATA / "sources_status.json"
-# YouTube, written by youtube.py (youtube.yml on GitHub), never by the blog runs
-VIDEOS = DATA / "videos"
 VIDEO_STATE_FILE = DATA / "youtube_state.json"
 VIDEO_STATUS_FILE = DATA / "youtube_status.json"
-ITEMS_FILE = WORK / "items.json"
 
 
 def load_yaml(name):
@@ -53,14 +50,18 @@ def local_date(cfg, dt=None):
     return (dt or now_utc()).astimezone(tz).date().isoformat()
 
 
-_CJK = re.compile(r"[㐀-鿿]")
-
-
-def read_minutes(text):
-    """Rough reading time: 230 English words or 450 CJK characters per minute."""
-    if not text:
-        return None
-    cjk = len(_CJK.findall(text))
-    words = len(re.findall(r"[A-Za-z0-9']+", text))
-    minutes = cjk / 450 + words / 230
-    return max(1, round(minutes))
+def load_env():
+    """Load KEY=VALUE pairs from .env or .env.local without overwriting existing env vars."""
+    for name in (".env", ".env.local"):
+        path = ROOT / name
+        if not path.is_file():
+            continue
+        for raw in path.read_text(encoding="utf-8").splitlines():
+            line = raw.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            k = k.strip()
+            v = v.strip().strip('"').strip("'")
+            if k and v and k not in os.environ:
+                os.environ[k] = v

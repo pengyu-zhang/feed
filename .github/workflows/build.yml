@@ -1,9 +1,6 @@
 name: build
 
-# Build the site from what is in the repository and deploy it, without fetching or summarising:
-# after a push to main by a person (a code change, or data pushed from elsewhere), or by hand.
-# The bot's own pushes in daily.yml and resummarize.yml use GITHUB_TOKEN, and GitHub starts no
-# workflow for those, so this never runs in a loop.
+# Build the static Feed site from data/ and deploy to GitHub Pages on every push to main.
 on:
   push:
     branches: [main]
@@ -14,13 +11,8 @@ permissions:
   pages: write
   id-token: write
 
-# The same group as daily.yml and resummarize.yml: one run at a time, so a build always starts
-# from the latest data and code and is never overtaken by an older build. (GitHub keeps only the
-# newest pending run of a group; a pending daily run could be replaced by a build queued behind
-# it. That needs a push within the minute a build is running at the daily run's start; the next
-# daily run then catches up on the missed posts.)
 concurrency:
-  group: daily
+  group: pages
   cancel-in-progress: false
 
 jobs:
@@ -35,14 +27,12 @@ jobs:
 
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.15"
-          cache: pip
+          python-version: "3.13"
 
-      - run: pip install -r requirements.txt
+      - run: pip install --no-cache-dir PyYAML
 
       - name: Build site
-        working-directory: scripts
-        run: python build.py
+        run: python scripts/build.py
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
@@ -51,7 +41,6 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v5
         continue-on-error: true
-      # GitHub's Pages API fails now and then ("Fetching artifact metadata failed"): wait, try once more
       - if: steps.deploy.outcome == 'failure'
         run: sleep 60
       - if: steps.deploy.outcome == 'failure'

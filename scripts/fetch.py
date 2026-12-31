@@ -1,13 +1,10 @@
-"""Step 1: read every feed in sources.yml and collect posts published since the last run.
-
-Writes work/items.json (with article text, never committed) and data/sources_status.json.
-"""
+"""Fetch new blog posts and YouTube videos from RSS/Atom feeds."""
 
 import hashlib
 import html
 import re
-import sys
 import time
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
@@ -15,12 +12,34 @@ import feedparser
 import requests
 import trafilatura
 
-from common import (ITEMS_FILE, STATE_FILE, STATUS_FILE, load_json, load_yaml,
-                    now_utc, save_json)
-from runlog import code, err, log
+from common import (
+    STATE_FILE,
+    STATUS_FILE,
+    VIDEO_STATE_FILE,
+    VIDEO_STATUS_FILE,
+    load_json,
+    local_date,
+    now_utc,
+)
 
-UA = "pengyu-zhang-feed/1.0 (+https://pengyu-zhang.github.io/feed/)"
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+FEED_HEADERS = {
+    "User-Agent": BROWSER_UA,
+    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*;q=0.8",
+}
+PAGE_HEADERS = {
+    "User-Agent": BROWSER_UA,
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+}
 TIMEOUT = 25
+YT_NS = {
+    "a": "http://www.w3.org/2005/Atom",
+    "media": "http://search.yahoo.com/mrss/",
+    "yt": "http://www.youtube.com/xml/schemas/2015",
+}
 
 
 def item_id(url):
@@ -45,85 +64,65 @@ def entry_time(entry):
     return None
 
 
-def page_fetch(url):
-    """(text of the article page, HTTP status or error code): for the run log."""
-    try:
-        r = requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT)
-        r.raise_for_status()
-        return trafilatura.extract(r.text, include_comments=False) or "", r.status_code
-    except Exception as e:
-        return "", code(e)
-
-
 def page_text(url):
-    return page_fetch(url)[0]
+    try:
+        r = requests.get(url, headers=PAGE_HEADERS, timeout=TIMEOUT)
+        r.raise_for_status()
+        return trafilatura.extract(r.text, include_comments=False) or ""
+    except Exception:
+        return ""
 
 
-def fetch_source(src, since, seen, cap, baselined):
-    """Return (new items, status, undated urls to remember without publishing, trace for the run
-    log). The trace holds counts and lengths only, never the text."""
+def _fetch_one_blog(src, since, seen, cap, baselined):
     status = {"feed": src["feed"]}
-    trace = {"source": src["name"], "since": since.isoformat(timespec="seconds"), "retried": False}
-    r = None
     try:
         try:
-            r = requests.get(src["feed"], headers={"User-Agent": UA}, timeout=TIMEOUT)
+            r = requests.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT)
             r.raise_for_status()
-        except requests.RequestException as first:  # one retry for flaky hosts
-            trace.update(retried=True, first_error=code(first))
-            time.sleep(5)
-            r = requests.get(src["feed"], headers={"User-Agent": UA}, timeout=TIMEOUT)
+        except requests.RequestException:
+            time.sleep(4)
+            r = requests.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT)
             r.raise_for_status()
-        trace["http"] = r.status_code
         parsed = feedparser.parse(r.content)
         if parsed.bozo and not parsed.entries:
             raise ValueError(f"unparseable feed: {parsed.bozo_exception}")
-    except Exception as e:  # one broken feed must not stop the others
+    except Exception as e:
         status["error"] = str(e)[:200]
-        trace.update(ok=False, code=code(e), error=err(e))
-        if r is not None and "http" not in trace:
-            trace["http"] = r.status_code
-        return [], status, [], trace
-    trace.update(ok=True, entries=len(parsed.entries), bozo=bool(parsed.bozo))
-    counts = {"no_link_or_seen": 0, "old": 0, "undated_first_seen": 0, "sponsor": 0}
+        return [], status, []
 
     now = now_utc()
     status["ok"] = now.isoformat()
     latest = None
     items, quiet = [], []
+
     for entry in parsed.entries:
         url = entry.get("link")
         if not url or url in seen:
-            counts["no_link_or_seen"] += 1
             continue
         when = entry_time(entry)
         undated = when is None
         if undated:
-            # feeds without dates (e.g. paulgraham.com): the first time we see a feed,
-            # remember everything in it; after that, any unseen link is new
             if src["name"] not in baselined:
                 quiet.append(url)
-                counts["undated_first_seen"] += 1
                 continue
             when = now
         else:
             if latest is None or when > latest:
                 latest = when
             if when <= since:
-                counts["old"] += 1
                 continue
         if re.match(r"\s*\[sponsor", entry.get("title", ""), re.I):
-            counts["sponsor"] += 1
-            continue  # paid posts (Daring Fireball's "[Sponsor] ..."): the writing rules skip ads
+            continue
+
         content = ""
         if entry.get("content"):
             content = entry.content[0].get("value", "")
         text = html_to_text(content or entry.get("summary", ""))
-        feed_chars, page = len(text), None
-        if len(text) < 600:  # feed only has a teaser: read the page itself
-            full, page = page_fetch(url)
+        if len(text) < 600:
+            full = page_text(url)
             if len(full) > len(text):
                 text = full
+
         items.append({
             "id": item_id(url),
             "kind": "blog",
@@ -135,26 +134,18 @@ def fetch_source(src, since, seen, cap, baselined):
             "basis": "full" if len(text) >= 1500 else "short",
             "text": text,
             "undated": undated,
-            "_trace": {"url": url, "chars": len(text), "feed_chars": feed_chars, "page": page,
-                       "basis": "full" if len(text) >= 1500 else "short", "undated": undated},
         })
+
     if latest:
         status["last_post"] = latest.isoformat()
     items.sort(key=lambda x: x["published"], reverse=True)
-    trace.update(counts, new_before_cap=len(items))
     if len(items) > cap:
         status["capped"] = len(items) - cap
-        trace["dropped_cap"] = [it["url"] for it in items[cap:]]
         items = items[:cap]
-    trace["dropped_cap_count"] = len(trace.get("dropped_cap", []))
-    trace["new"] = len(items)
-    trace["items"] = [it.pop("_trace") for it in items]
-    return items, status, quiet, trace
+    return items, status, quiet
 
 
-def main():
-    cfg = load_yaml("config.yml")
-    sources = load_yaml("sources.yml")["blogs"]
+def fetch_blogs(cfg, sources, since_hours=None):
     state = load_json(STATE_FILE, {})
     seen = set(state.get("seen", {})) | set(state.get("seen_undated", []))
     baselined = set(state.get("baselined", []))
@@ -163,45 +154,170 @@ def main():
     now = now_utc()
     oldest = now - timedelta(hours=cfg.get("max_catchup_hours", 168))
     first = now - timedelta(hours=cfg.get("first_run_hours", 26))
+    blog_cfg = cfg.get("blogs") or {}
+    cap = blog_cfg.get("max_per_source", 5)
 
     def since_for(src):
-        # each feed resumes from its own last good fetch, so a feed that was
-        # blocked for a few days catches up instead of losing those posts
+        if since_hours is not None:
+            return now - timedelta(hours=since_hours)
         ok = old_status.get(src["name"], {}).get("ok")
         if not ok:
             return first
         return max(datetime.fromisoformat(ok) - timedelta(hours=1), oldest)
 
-    cap = cfg.get("max_per_source", 5)
     with ThreadPoolExecutor(max_workers=12) as pool:
-        results = list(pool.map(lambda s: fetch_source(s, since_for(s), seen, cap, baselined), sources))
+        results = list(pool.map(lambda s: _fetch_one_blog(s, since_for(s), seen, cap, baselined), sources))
 
     status, items, quiet = {}, [], []
-    for src, (got, st, q, trace) in zip(sources, results):
-        log("blog_source", **trace)
+    for src, (got, st, q) in zip(sources, results):
         prev = old_status.get(src["name"], {})
-        if "error" in st:  # keep the last good facts next to the new error
+        if "error" in st:
             st = {**{k: v for k, v in prev.items() if k in ("ok", "last_post")}, **st}
         status[src["name"]] = st
         items.extend(got)
         quiet.extend(q)
 
-    # same post reachable from two feeds: keep one
     unique = {}
     for it in items:
         unique.setdefault(it["id"], it)
     items = sorted(unique.values(), key=lambda x: x["published"], reverse=True)
-
-    save_json(STATUS_FILE, status)
     ok_sources = [s["name"] for s in sources if "error" not in status[s["name"]]]
-    save_json(ITEMS_FILE, {"run_at": now.isoformat(), "items": items,
-                           "quiet_urls": quiet, "baselined": ok_sources})
-    errors = len(sources) - len(ok_sources)
-    log("blog_fetch", sources=len(sources), failed=errors, new_posts=len(items),
-        failed_sources=[s["name"] for s in sources if "error" in status[s["name"]]])
-    print(f"{len(items)} new posts, {errors}/{len(sources)} feeds failed")
-    return 0
+    failed_sources = [s["name"] for s in sources if "error" in status[s["name"]]]
+    return {
+        "run_at": now.isoformat(),
+        "items": items,
+        "quiet_urls": quiet,
+        "baselined": ok_sources,
+        "status": status,
+        "failed_sources": failed_sources,
+    }
 
 
-if __name__ == "__main__":
-    sys.exit(main())
+def _fetch_one_channel(src):
+    try:
+        try:
+            r = requests.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT)
+            r.raise_for_status()
+        except requests.RequestException:
+            time.sleep(3)
+            r = requests.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT)
+            r.raise_for_status()
+        root = ET.fromstring(r.content)
+    except Exception as e:
+        return [], f"{type(e).__name__}: {e}"[:200]
+
+    out = []
+    for e in root.findall("a:entry", YT_NS):
+        link_el = e.find("a:link", YT_NS)
+        link = link_el.get("href", "") if link_el is not None else ""
+        group = e.find("media:group", YT_NS)
+        out.append({
+            "video_id": e.findtext("yt:videoId", "", YT_NS),
+            "title": e.findtext("a:title", "", YT_NS),
+            "url": link,
+            "published": e.findtext("a:published", "", YT_NS),
+            "description": group.findtext("media:description", "", YT_NS) if group is not None else "",
+            "channel": src["name"],
+            "channel_url": src.get("site", ""),
+            "short": "/shorts/" in link,
+        })
+    return out, None
+
+
+def fetch_videos(cfg, sources, since_hours=None, max_videos=None):
+    yt_cfg = cfg.get("youtube") or {}
+    cap = max_videos if max_videos is not None else yt_cfg.get("max_videos_per_run", 10)
+    per_day = yt_cfg.get("max_per_channel_per_day", 2)
+
+    valid_sources = [s for s in (sources or []) if s.get("feed")]
+    state = load_json(VIDEO_STATE_FILE, {})
+    done = dict(state.get("done", {}))
+    waiting = dict(state.get("waiting", {}))
+    old_status = load_json(VIDEO_STATUS_FILE, {})
+
+    now = now_utc()
+    oldest = now - timedelta(hours=cfg.get("max_catchup_hours", 168))
+    last = state.get("last_run")
+    since = (
+        max(datetime.fromisoformat(last) - timedelta(hours=1), oldest)
+        if last
+        else now - timedelta(hours=cfg.get("first_run_hours", 26))
+    )
+    if since_hours is not None:
+        since = min(since, now - timedelta(hours=since_hours))
+        oldest = min(oldest, since)
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(_fetch_one_channel, valid_sources))
+
+    today = local_date(cfg)
+    taken = state.get("taken") or {}
+    if taken.get("date") != today:
+        taken = {"date": today, "channels": {}}
+    else:
+        taken = {"date": today, "channels": dict(taken.get("channels", {}))}
+
+    status = {}
+    new_count, skipped_cap = 0, 0
+    for src, (entries, err) in zip(valid_sources, results):
+        prev = old_status.get(src["name"], {})
+        if err:
+            status[src["name"]] = {**{k: v for k, v in prev.items() if k in ("ok", "last_post")}, "error": err}
+            continue
+        latest = max((x["published"] for x in entries), default=prev.get("last_post", ""))
+        status[src["name"]] = {"ok": now.isoformat(), "last_post": latest}
+        for v in sorted(entries, key=lambda x: x["published"], reverse=True):
+            vid = v["video_id"]
+            if v["short"] or not vid or vid in done or vid in waiting:
+                continue
+            if datetime.fromisoformat(v["published"]) > since:
+                n = taken["channels"].get(src["name"], 0)
+                if n >= per_day:
+                    done[vid] = today
+                    skipped_cap += 1
+                    continue
+                taken["channels"][src["name"]] = n + 1
+                v["url"] = f"https://www.youtube.com/watch?v={vid}"
+                waiting[vid] = {**v, "tries": 0}
+                new_count += 1
+
+    names = {s["name"] for s in valid_sources}
+    for vid in list(waiting):
+        if datetime.fromisoformat(waiting[vid]["published"]) < oldest or waiting[vid]["channel"] not in names:
+            waiting.pop(vid)
+
+    todo = sorted(waiting.values(), key=lambda v: v["published"], reverse=True)[:cap]
+    state.update(last_run=now.isoformat(), waiting=waiting, done=done, taken=taken)
+    failed_channels = [s["name"] for s in valid_sources if "error" in status[s["name"]]]
+    return {
+        "run_at": now.isoformat(),
+        "todo": todo,
+        "state": state,
+        "status": status,
+        "new_count": new_count,
+        "skipped_cap": skipped_cap,
+        "failed_channels": failed_channels,
+    }
+
+
+def check_feeds(sources, extra_urls=None):
+    targets = [{"name": u, "feed": u} for u in extra_urls] if extra_urls else sources
+
+    def _check(src):
+        try:
+            r = requests.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT, allow_redirects=True)
+            code = r.status_code
+        except Exception as e:
+            return f"{src['name']:<40} status={type(e).__name__}"
+        if code != 200:
+            return f"{src['name']:<40} status={code}"
+        p = feedparser.parse(r.content)
+        dates = [entry_time(e) for e in p.entries]
+        valid = [d for d in dates if d]
+        newest = max(valid).date().isoformat() if valid else "-"
+        undated = sum(1 for d in dates if d is None)
+        redir = f"  -> {r.url}" if r.url != src["feed"] else ""
+        return f"{src['name']:<40} status=200  entries={len(p.entries):<4} undated={undated:<4} newest={newest}{redir}"
+
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        return list(pool.map(_check, targets))

@@ -216,9 +216,6 @@ a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
               box-shadow 0.2s ease, fill 0.2s ease, filter 0.2s ease !important;
 }
 
-/* language switch: both languages are in the page, the root attribute picks one */
-html:not([data-lang="en"]) [data-l="en"],
-html[data-lang="en"] [data-l="zh"] { display: none; }
 /* without JS: no buttons (they would do nothing) and every panel shows */
 .no-js .icon-btn, .no-js .back-to-top { display: none; }
 
@@ -418,48 +415,13 @@ body::after {
    ========================================================================== */
 .feed-side { max-height: calc(100vh - 3em); overflow-y: auto; }
 
-/* Text that differs in length between the two languages (.stack, build.py): both sit in one
-   grid cell and the one not on display keeps its space, so the box is as tall as the taller
-   text and nothing below it moves when the language is switched. */
-.stack { display: grid; }
-.stack > [data-l] { grid-area: 1 / 1; }
-html:not([data-lang="en"]) .stack > [data-l="en"],
-html[data-lang="en"] .stack > [data-l="zh"] { display: block; visibility: hidden; }
-
 .feed-side__top { display: flex; align-items: baseline; justify-content: space-between; gap: 1em; }
-/* the language switch and, on small screens, the theme toggle */
+/* on small screens, the theme toggle moves here */
 .feed-side__controls { flex: none; display: flex; align-items: center; }
 .feed-side__title { margin: 0; font-size: 1.25em; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
-/* language switch: both languages always show and the one in use is underlined, so the button
-   keeps its size and place when pressed */
-.lang-toggle {
-  flex: none;
-  display: inline-flex;
-  align-items: baseline;
-  margin-block: -0.6em;
-  margin-inline: 0 -0.5em;
-  padding: 0;
-  border: 0;
-  border-radius: var(--radius-inner);
-  background: transparent;
-  color: var(--muted);
-  font: 500 0.8em/1.6 var(--font-label);
-  letter-spacing: 0.03em;
-  cursor: pointer;
-  transition: background 0.15s ease;
-}
-.lang-toggle:hover { background: var(--hover-bg); }
-.lang-toggle__opt { padding: 0.6em 0.5em; }
-html:not([data-lang="en"]) [data-lang-opt="zh"],
-html[data-lang="en"] [data-lang-opt="en"] {
-  color: var(--text);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.35em;
-}
-.no-js .lang-toggle { display: none; }
 
 .feed-side__intro { margin-block-start: 0.55em; font-size: 0.875em; line-height: 1.6; color: var(--muted); }
+.feed-side__intro + .feed-side__intro { margin-block-start: 0.45em; }
 .feed-side__pages { margin-block-start: 1.1em; padding-block-start: 1em; border-block-start: 1px solid var(--border); }
 .feed-side__links { margin: 0; padding: 0; list-style: none; }
 .feed-side__links a {
@@ -481,9 +443,6 @@ html[data-lang="en"] [data-lang-opt="en"] {
   text-underline-offset: 0.3em;
 }
 
-.cols { display: flex; flex-wrap: wrap; gap: 1.5em; }
-.cols > .card { flex: 1 1 26em; min-width: 0; }
-.col-title { margin: 0.25em 0 0.15em; font-size: 1.25em; font-weight: 600; letter-spacing: -0.01em; }
 .count-note { font-weight: 400; color: var(--muted); }
 
 /* ==========================================================================
@@ -659,8 +618,7 @@ ul.days li { padding: 0.55em 0; border-block-start: 1px solid var(--border); dis
   /* the site's tab bar: the same rules as the homepage's _theme.scss */
   .tabbar__tab { display: flex; align-items: center; min-block-size: 44px; }
   .theme-toggle { min-inline-size: 44px; min-block-size: 44px; }
-  .lang-toggle, .seg [role="tab"] { min-inline-size: 44px; min-block-size: 44px; }
-  .lang-toggle { align-items: center; }
+  .seg [role="tab"] { min-inline-size: 44px; min-block-size: 44px; }
   .feed-side__links a { display: flex; align-items: center; min-block-size: 44px; }
 }
 
@@ -716,7 +674,6 @@ ul.days li { padding: 0.55em 0; border-block-start: 1px solid var(--border); dis
      row of their own below the title, still at the right, instead of squeezing the title. */
   .feed-side__top { flex-wrap: wrap; gap: 0 1em; }
   .feed-side__controls { margin-inline-start: auto; }
-  .lang-toggle { margin-block: 0; }
   .feed-side__intro { margin: 0; }
   .feed-side__pages { margin: 0; padding: 0; border: 0; }
   .feed-side__links { display: flex; flex-wrap: wrap; gap: 0 1.4em; }
@@ -741,7 +698,6 @@ ul.days li { padding: 0.55em 0; border-block-start: 1px solid var(--border); dis
      icon, not its 44 px box, ends near the edge of the text; by no more than the header's own
      padding (0.35em), so that the box stays inside the header */
   .feed-side__controls { gap: 0.15em; }
-  .feed-side__controls .lang-toggle { margin-inline-end: 0; }
   .theme-toggle--side { margin-inline-end: -0.3em; }
 }
 
@@ -761,8 +717,8 @@ ul.days li { padding: 0.55em 0; border-block-start: 1px solid var(--border); dis
    page that changes on hover or press is a colour, which stays. */
 @media (prefers-reduced-motion: no-preference) {
   .tabbar__tab { transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease; }
-  .icon-btn, .lang-toggle { transition: background 0.15s ease, transform 0.15s ease; }
-  .tabbar__tab:active, .icon-btn:active, .lang-toggle:active {
+  .icon-btn { transition: background 0.15s ease, transform 0.15s ease; }
+  .tabbar__tab:active, .icon-btn:active {
     transform: scale(0.97);
     transition: transform 100ms ease-out;
   }

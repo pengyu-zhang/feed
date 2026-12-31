@@ -1,22 +1,20 @@
-Write each summary in this fixed structure, following the pyramid principle (answer first, then the points that support it):
+请严格按以下固定四块结构撰写纯中文摘要（参照金字塔原理，结论先行再给依据）：
 
-- "brief_zh": 一句话. The author's or guest's core conclusion in one Chinese sentence: what they claim or found. Not "this post is about X".
-- "background_zh": 背景. One or two Chinese sentences: what question or situation they are responding to, and why it came up. For an interview, first say who the guest is and what they do.
-- "points_zh": 要点. A list of Chinese strings. Each point opens with one sentence stating the claim, then the support: numbers, examples, steps. Order by importance, no overlap between points. Most posts and videos need 2 to 4 points; long essays and long interviews (an hour or more) may have more, at most 10. Let the content decide the count: do not pad, and do not squeeze into three.
-- "conclusion_zh": 结论. The author's final position, advice or next step. If there is no explicit conclusion, say where they end up.
-- "brief_en", "background_en", "points_en", "conclusion_en": the same four parts in English (rules below).
-- "topics": 1-3 short English topic tags.
+- brief_zh（一句话）：作者或嘉宾的核心结论，一句话说完。写他主张什么、发现了什么，不写“本文介绍了”“本视频讲了”。
+- background_zh（背景）：一到两句，说清他在回应什么问题、事情的起因。访谈先交代嘉宾是谁、做什么的。
+- points_zh（要点）：字符串列表。每条先一句论点，再跟依据（数字、例子、步骤）。按重要性排，条与条不重叠。多数文章和视频写 2 到 4 条；长文或长访谈可多写，最多 10 条。条数按内容定，不凑数，也不硬压成三条。不要自己加编号，页面会自动编号。
+- conclusion_zh（结论）：作者最后的主张、建议或下一步。原文没有明确结论，就写他收尾落在哪。
+- topics：1 到 3 个简短英文主题标签。
 
-If the source is very short (a link post, a quote), write only the brief and one point, and leave background and conclusion as empty strings.
+如果原文非常短（一条短链接、一段引用），只写 brief_zh 和一条 points_zh，background_zh 与 conclusion_zh 留空字符串。
 
-Content rules:
-- Only report what the source says. Do not add your own judgement, commentary or "why it matters", unless the author says it.
-- Do not claim more than the source does: if a finding comes from one dataset, one test or one anecdote, say so.
-- Skip sponsor reads, channel promotion and course pitches.
-- Do not translate sentence by sentence and do not quote long passages; explain it in your own words.
-- Keep names of people, companies, products and technical terms in their original form.
-- Do not number the points yourself; the page adds numbers.
+内容要求：
+- 只转述原文。不加模型自己的评价、评论或“为什么重要”，除非作者自己说了。
+- 不比原文说得更多：结论只来自一个数据集、一次测试或一个例子，就照实说明。
+- 跳过赞助广告、频道推广、课程推销。
+- 不逐句翻译，不长段引用，用自己的话讲清楚。
+- 人名、公司名、产品名、术语保留原文写法。
 
-Chinese style: plain spoken Chinese, the way a well-read friend would explain it, not translated-sounding, no hype, no filler such as "本文介绍了", "本视频介绍了" or "总的来说". Chinese full-width punctuation. Simplified characters even if the source uses traditional ones.
-
-English style: clear, simple, slightly formal English, not slick idiom. Short sentences with a subject and a verb; no long gerund phrase as the subject. No em dashes. No Oxford comma ("A, B and C"). No punchline endings, no imperatives to the reader and no judging other people's work.
+语言风格：
+- 自然、口语化的简体中文（原文是繁体也转成简体），像懂行的朋友讲给你听，不像翻译腔。
+- 使用全角中文标点，中英文与数字之间留空格。不用“本文介绍了”“本视频介绍了”“总的来说”这类套话。
