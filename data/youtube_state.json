@@ -1,18 +1,6 @@
 {
- "last_run": "2026-12-28T23:30:50.976802+00:00",
- "waiting": {
-  "sc-jtlUkm-8": {
-   "video_id": "sc-jtlUkm-8",
-   "title": "「Github一周热点143期」谷歌开源 3D 数字人模型、Anthropic 自己做了一门编程语言、用代码做动画的 Skill",
-   "url": "https://www.youtube.com/watch?v=sc-jtlUkm-8",
-   "published": "2026-12-25T17:00:12+00:00",
-   "description": "1、项目名称：GNM – 谷歌开源的 3D 数字人模型\nGitHub 链接：https://github.com/google/GNM\n2、项目名称：Rattle – Anthropic 的新编程语言\nGitHub 链接：https://github.com/anthropics/rattle\n3、项目名称：Cinetic – 让 AI 用代码做动画的 Skill\nGitHub 链接：https://github.com/Leonxlnx/cinetic\n4、项目名称：Anarlog – 可以离线使用的 AI 会议笔记\nGitHub 链接：https://github.com/fastrepl/anarlog\n5、项目名称：Argus – 现代化的 Windows 任务管理器\nGitHub 链接：https://github.com/Ray-lea/Argus",
-   "channel": "IT咖啡馆",
-   "channel_url": "https://www.youtube.com/@it-coffee",
-   "short": false,
-   "tries": 1
-  }
- },
+ "last_run": "2026-12-30T23:32:11.258289+00:00",
+ "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
   "jP9yjEDlc4k": "2026-11-24",
@@ -235,14 +223,29 @@
   "lLYHbagSFko": "2026-12-29",
   "mjvhjs5OExc": "2026-12-29",
   "LfqL57S8ev4": "2026-12-29",
-  "qzx17BUTM2A": "2026-12-29"
+  "qzx17BUTM2A": "2026-12-29",
+  "ZGeXfLQwguk": "2026-12-31",
+  "WtUp62A9o90": "2026-12-31",
+  "GJDQyuDmQ9g": "2026-12-31",
+  "sc-jtlUkm-8": "2026-12-31",
+  "gTVCG2L9x30": "2026-12-31",
+  "ffgVU5-0bpg": "2026-12-31",
+  "kc-HHB5yTzU": "2026-12-31",
+  "CNO8M3IXIxg": "2026-12-31",
+  "y5oHwVreTn8": "2026-12-31",
+  "iG5mGnMM0zc": "2026-12-31",
+  "pPsnQwN96gM": "2026-12-31",
+  "Pb-Y532z57Y": "2026-12-31"
  },
  "taken": {
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "channels": {
-   "Best Partners TV": 1,
-   "Nodus Labs": 1,
-   "凱文大叔AI程式設計教室": 1
+   "Best Partners TV": 2,
+   "TLDR News EU": 1,
+   "Stefan Mischook": 1,
+   "Theo - t3.gg": 2,
+   "氪學家": 1,
+   "废才俱乐部Club": 1
   }
  }
 }

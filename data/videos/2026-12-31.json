@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "yt-CNO8M3IXIxg",
+   "kind": "video",
+   "source": "Stefan Mischook",
+   "source_url": "https://www.youtube.com/@StefanMischook",
+   "title": "You’re Wasting Months Learning the Wrong Dev Skills",
+   "url": "https://www.youtube.com/watch?v=CNO8M3IXIxg",
+   "published": "2026-12-30T21:14:40+00:00",
+   "basis": "transcript",
+   "brief_zh": "AI 时代学 React 或 C++ 已经不能保证找到工作，开发者的价值转到了架构设计和 AI 编排上，所以仍要学一两门语言的基础，但要把重点放在新方法上。",
+   "background_zh": "Stefan Mischook（Uncle Stef）自 1994 年起做商业软件，他在回应「2027 年该学什么才能当开发者」的问题，并回应了评论里关于数据库驱动设计的讨论。",
+   "conclusion_zh": "他对 2027 年的开发者持乐观态度，但前提是做新的事：学基础，学架构和系统思维，学编排 AI，接受写代码的方式在变。他以自己的年龄为例，说不要像老人一样怀念旧时代。",
+   "brief_en": "Learning React or C++ no longer guarantees a developer job, because the value has moved to architecture and AI orchestration. Programming fundamentals still matter, but the focus should be on the new way of working.",
+   "background_en": "Stefan Mischook (Uncle Stef) has built commercial software since 1994. He responds to the question of what to learn to become a developer in 2027, and to a comment about database-driven design.",
+   "conclusion_en": "He is optimistic about developers in 2027, on the condition that they do the new things: learn the fundamentals, learn architecture and system thinking, learn to orchestrate AI and accept that the way of writing software is changing. He points to his own age and says that people should not long for the old days.",
+   "points_zh": [
+    "学 React 不再是求职的关键，只需知道它是什么、用在哪里。他说 React 在 2017 到 2019 年前后因需求旺盛而能直接换工作，现在代码多由 AI 来写。开发者的工作变成为 AI 搭建架构和基础设施，按项目决定用 React、Angular、Vue 还是都不用。",
+    "仍要学编程基础，不是为了手写代码，而是为了学会结构化地思考，避免 AI 产出「slop」代码。他推荐 JavaScript 和 Python：JavaScript 是网页开发的粘合语言，JSON 就是 JavaScript 对象，学它能理解 web 的无状态特性和架构；Python 是多数 AI 技术的底层语言；两者都比较好学。他还建议学数据库。他预计 Rust 会被越来越多地用来部署应用，因为它安全且运行速度远超 Python、JavaScript 和 Java。",
+    "AI 会撞上「80% 墙」，所以开发者不会消失。应用做到约 80% 后复杂度会陡增，传统开发里也有这种现象。他认为靠 vibe coding 做到这一步再请高级开发者来修，是行不通的，因为 slop 已经埋在里面。必须在开始生成代码之前就把结构配置好。他举例说，有人用最新的 ChatGPT 做游戏时，明确要求 AI 用 C++，才获得更大的灵活度；而简单的游戏在深入后同样会撞墙。选语言、选数据库（MongoDB/NoSQL、关系型或面向对象数据库）这类决定，AI 能执行，但需要人在项目开头来做。",
+    "开发者的新工作是 AI 编排：选模型，并与客户沟通。模型每周都在变，Claude、GPT、Gemini 各有强项。有的模型智能很高但 token 成本极高，有的稍弱但成本只有几分之一。他用「不需要法拉利接送孩子上学」来比喻。他还说，客户（比如餐厅）不懂 AI、模型和数据库，需要开发者替他们判断。",
+    "开发周期被压缩，商业模式也要跟着变。过去一年的项目现在可能一个月甚至两周做完。他举了自己的经历：一个早期社交网站用 Perl CGI 写了一年多都没跑通，代码风格各不相同，他改用当时的新技术 ASP，从头重写，30 天交付，因为新技术的生产力高出约 10 倍。他还强调代码库的一致性很重要，所以要在开头就为 AI 定好架构。"
+   ],
+   "points_en": [
+    "Learning React is no longer the key to a job. A developer only needs to know what it is and where it is used. He says React led to jobs around 2017 to 2019 because demand was high, but AI now writes much of the code. The developer's job becomes setting up architecture and infrastructure for AI, and choosing React, Angular, Vue or none of them for each project.",
+    "Programming fundamentals are still worth learning, not to write code by hand but to learn to structure applications and avoid sloppy AI code. He recommends JavaScript and Python. JavaScript is the glue language of the web, JSON is made of JavaScript objects, and learning it teaches the stateless nature and architecture of the web. Python underlies much AI technology. Both are fairly easy to learn. He also advises learning databases. He expects more apps to be deployed in Rust, which is safe and much faster at runtime than Python, JavaScript or Java.",
+    "AI hits an \"80% wall\", so developers will not disappear. After an app is about 80% done, complexity rises steeply, as it also does in traditional development. He says that vibe coding to that point and then hiring an advanced developer to fix it will not work, because the slop is already in place. The structure must be set up before code generation starts. As an example, he says people building games with the latest ChatGPT told the AI to use C++ and gained flexibility, and that simple games still hit the wall when examined beyond a demo. Choices such as the language or the database (MongoDB/NoSQL, relational or object-oriented) can be carried out by the AI, but a human must make them at the start.",
+    "The developer's new job is AI orchestration: choosing models and talking to clients. Models change every week, and Claude, GPT and Gemini each lead in different areas. Some models are very intelligent but have a very high token cost, while others are somewhat weaker at a fraction of the cost. He compares this to not needing a Ferrari to take children to school. He adds that clients such as a restaurant know nothing about AI, models or databases, so the developer must judge for them.",
+    "Development cycles are compressed, and the business model has to change with them. A project that took a year may now take a month or two weeks. He gives a personal example: an early social media site written in Perl CGI had not worked after more than a year, and every Perl implementation differed from the others. He rebuilt it from scratch in 30 days with the then-new ASP, which he calls about 10 times more productive. He stresses that consistency in a codebase matters, so the architecture should be laid out for the AI at the start."
+   ],
+   "topics": [
+    "AI coding",
+    "Developer careers",
+    "Software architecture"
+   ]
+  },
+  {
+   "id": "yt-gTVCG2L9x30",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "Claude 被扒出暗藏采集器，去 Claude化风暴全拆解​ | Addy Osmani | Anthropic | Claude Desktop | Umber Finch | DeClaude",
+   "url": "https://www.youtube.com/watch?v=gTVCG2L9x30",
+   "published": "2026-12-30T12:00:28+00:00",
+   "basis": "transcript",
+   "brief_zh": "Claude 桌面端被发现暗藏一个加密的设备检查模块 Umber Finch，静默采集 136 个字段的设备信息且无法关闭，Anthropic 承认这是反账号倒卖的测试并已移除，但官方说明与社区发现之间仍有落差，这件事还加剧了正在发酵的 DeClaude 抵制。",
+   "background_zh": "12 月上旬不少 Claude 用户被无故封号，一位被封多个账号的开发者用抓包和反编译工具分析桌面客户端，发现了从未披露的加密文件 amberfinch.bin。12 月 27 日 Anthropic 工程师 Addy Osmani 在 X 上公开承认此事。（转写把名字写成 AmberFinch，标题写作 Umber Finch，这里按标题。）",
+   "conclusion_zh": "主讲人认为反爬虫、反倒卖和设备指纹本身是行业常规，不必妖魔化，问题出在做法：不披露范围，没有单独关闭选项，说关闭了代码却留在本地还能远程重启，采集范围远超测试所需。他认为这等于软件供应商单方面重新划定了用户电脑的边界，对做企业生意的公司代价很大。他引用 Gergely Orosz 的提醒作结：不要被任何一家厂商锁死，把工作流改成可以在不同模型之间迁移的形态。",
+   "brief_en": "Claude's desktop app was found to contain an encrypted device-check module, Umber Finch, that silently collected a 136-field device report with no way to turn it off. Anthropic says it was a test against account resale and has removed it, but gaps remain between its account and what the community found, and the episode fed the growing DeClaude boycott.",
+   "background_en": "In early December many Claude users were banned without warning. A developer who lost several accounts decompiled the desktop client and found an undisclosed encrypted file, amberfinch.bin. On 27 December Anthropic engineer Addy Osmani confirmed the module on X. (The transcript spells the name AmberFinch; the title says Umber Finch, which is used here.)",
+   "conclusion_en": "The presenter says that blocking scrapers and resellers and using device fingerprints are normal industry practice and should not be demonised. The problem is the way it was done: no disclosed scope, no separate off switch, code that stays on the machine and can be restarted remotely, and collection far beyond what the test needed. He says this lets a software vendor redraw the boundary of the user's computer on its own, which is costly for a company selling to businesses. He ends with Gergely Orosz's advice: do not lock in to one vendor, and keep workflows able to move between models.",
+   "points_zh": [
+    "这个模块采集的内容很细，足以形成顽固的设备指纹。开发者离线分析得到 136 个字段的报告，共 153 次系统查询：硬件层面有 CPU、GPU、主板 BIOS、磁盘型号和机器标识；安全层面有 Windows Defender、安全启动和磁盘加密状态；网络层面有 IP、DNS、代理配置、本机监听端口，以及 hosts 文件是否屏蔽了某些域名；还能识别虚拟机和远程桌面，并统计 5 秒内的键盘和鼠标操作次数。视频说，这些字段组合起来，即使换 IP、重装、换邮箱注册，也可能认出同一台电脑。",
+    "它的触发由服务器控制，用户看不到也关不掉。12 月 25 日开源项目 LightloaderCC 的维护者实测：登录约 30 秒后，客户端向服务器请求，服务器下发解密密钥和检查清单，客户端解密并执行，约 2 秒内回传结果。条件是直接登录 Anthropic 账号（第三方中转不算），且服务端开关和组织配置允许。设置里没有单独关闭的选项。",
+    "Anthropic 的解释是反账号农场和转售的测试，但社区指出至少四处落差。官方说明：测试从 12 月 15 日到 27 日，覆盖不到 10% 的个人账户（免费版到最高档订阅都有），团队版、企业版、API 和政府版不受影响，iOS 和安卓客户端也曾含同类代码；没有读取聊天内容，正在删除数据。社区指出的落差：一是只说“部分账户”，用户无法判断自己是否被扫过；二是说已关闭，但代码仍留在安装包里，可被服务端远程重新启用；三是采集了 TPM 公钥、系统标识、Windows 用户名和键鼠统计，本身就是具体的设备画像；四是官方曾承诺若将来正式纳入风控会提前说明，这次测试已经违背了这点。爆料者追问的三个问题（测试占比、数据是否彻底清除、以后是否提前提醒），视频录制时均未得到正面回答。",
+    "12 月 28 日的新版本移除了模块，但更新说明沿用上一版，只字未提。一位 macOS 用户翻出日志，显示 12 月 22 日模块就在他电脑上运行过。视频给出自查办法：Windows 和 macOS 的 20.315.2 以及 19.39161.8 之后的版本已确认移除，仍在用 20.315.1 的应该手动更新。检查应用数据目录（macOS 在 Application Support 下的 Claude 文件夹，Windows 在 LocalAppData 下）：有 Amberfinch.json 说明客户端准备过检查请求；日志里有 Workerforket 字样说明检查程序启动过；有 Amberfinch3.json 说明服务器已成功接收报告。",
+    "社区反应强烈，并翻出了此前的类似做法。有人引用 Fortinet 对间谍软件的定义，有人引用加州刑法第 502 条；密码学研究者 Nadim Kobeissi 指出，模块检查代理和 hosts 文件，等于能判断用户是否在屏蔽 Anthropic 的追踪。视频还说，年中 Claude Code 命令行工具被反编译发现：会检查中转代理环境变量，把域名与内置名单比对（含美团、网易、百度、阿里、字节跳动），上海或乌鲁木齐时区会被标记；结果通过系统提示词里“Today's date is 2026-07-01”的细微变化回传，撇号被换成肉眼难辨的 Unicode 变体，命中敏感时区时日期分隔符横杠变成斜杠。视频认为两次事件手法不同，套路一样：本可在服务端公开做的反欺诈，被做成客户端的静默采集。",
+    "DeClaude 抵制运动在此之前已在发酵，这次事件是最后一把柴。12 月 16 日 Claude Code 团队的 Lydia Hallie 承认加大了打击账号转售和模型蒸馏的力度，正常用户也被误伤；两天后联合创始人 Sam McCandlish 宣布，从下一代 Claude Opus 起限制用 Claude 做预训练相关研究（数据、分词器、架构、优化器、scaling），同时称内部研究模型不受限。杨立昆转发引用，Stability AI 创始人 Emad Mostaque 发起退订投票并退订，马斯克回了 Good point；两天多里 X 上有超过 4200 条原创推文带 DeClaude 标签。Gergely Orosz 卸载了桌面端。",
+    "科研界也有人弃用。AlphaFold2 论文共同作者、首尔大学副教授 Martin Steinegger 12 月 20 日公开决定实验室不再用 Claude，12 月 29 日韩国媒体对此做了采访。他的理由有三：Anthropic 12 月 17 日发布的科学项目里一项研究用了他团队开源的 Foldseek，随后提交了专利申请；他问疫苗和抗原设计相关问题会触发安全过滤器，而 9 月提交的生命科学研究者认证申请三个月没有回音；他把未公开的想法输入 Claude 讨论后，收到 Anthropic 员工内容明显重合的邮件，但他承认无法证明二者有因果关系。"
+   ],
+   "points_en": [
+    "The module collected enough detail to form a durable device fingerprint. A developer analysing it offline got a 136-field report from 153 system queries. It covered hardware (CPU, GPU, motherboard BIOS, disk model, machine identifiers), security settings (Windows Defender, secure boot, disk encryption) and network details (IP, DNS, proxy settings, local listening ports, and whether the hosts file blocks certain domains). It could also detect virtual machines and remote desktop, and it counted keyboard and mouse actions over five seconds. The video says that together these fields could identify the same computer even after a new IP, a reinstall or a new email address.",
+    "The server controls when the module runs, and users can neither see nor disable it. On 25 December the maintainer of the open-source project LightloaderCC tested it. About 30 seconds after login the client asks the server, which returns a decryption key and a checklist. The client decrypts and runs the code, and the result goes back within about two seconds. It runs only when the user logs in directly with an Anthropic account (third-party relays do not count) and when the server-side switch and organisation settings allow it. Settings have no option to turn it off.",
+    "Anthropic describes a test against account farms and resale, but the community found at least four gaps. Anthropic says the test ran from 15 to 27 December and covered under 10% of personal accounts, from the free tier to the top plan. Team, Enterprise, API and government accounts were not covered, and the iOS and Android clients had similar code. It says chat content was not read and that collected data is being deleted. The gaps are these. First, it says only \"some accounts\", so users cannot tell whether they were scanned. Second, it says the test is off, but the code stays in the installer and can be re-enabled from the server. Third, the TPM public key, system identifiers, Windows username and input statistics form a specific device profile in themselves. Fourth, Anthropic had promised to give notice before any such measure became part of formal risk control, and this test already broke that promise. The discoverer asked three questions: what share of users was tested, whether the data will be fully erased, and whether it will warn before repeating such checks. None had a direct answer when the video was made.",
+    "The 28 December release removed the module, but its release notes copied the previous version and did not mention it. A macOS user found logs showing the module ran on his machine on 22 December. The video gives a self-check. Versions 20.315.2 and 19.39161.8 or later, on Windows and macOS, are confirmed to have it removed. Anyone on 20.315.1 should update by hand. Then look in the app data folder (Application Support in the Library on macOS, LocalAppData on Windows). Amberfinch.json means the client prepared a check request. A Workerforket entry in the logs means the check ran. Amberfinch3.json means the server received the report.",
+    "The community reacted strongly, and the video recalls an earlier similar case. Some cited Fortinet's definition of spyware, and others cited California Penal Code section 502. Cryptography researcher Nadim Kobeissi noted that checking proxy settings and the hosts file amounts to checking whether users are blocking Anthropic's tracking. The video also describes a finding from mid-year about the Claude Code command-line tool. Decompiling showed that it checks proxy environment variables, compares relay domains with a built-in list (including Meituan, NetEase, Baidu, Alibaba and ByteDance) and flags Shanghai or Urumqi time zones. The results were sent back through small changes in the system prompt line \"Today's date is 2026-07-01\": the apostrophe was swapped for a look-alike Unicode character, and the date hyphens became slashes when a sensitive time zone was found. The video says the two cases use different methods but the same pattern: anti-fraud work that could be done openly on the server was done as silent collection on the client.",
+    "The DeClaude boycott was already growing, and this incident added to it. On 16 December Lydia Hallie of the Claude Code team admitted a tougher crackdown on account resale and model distillation had hit normal users too. Two days later co-founder Sam McCandlish announced that from the next Claude Opus, users could not use it for pretraining research (data, tokenizers, architecture, optimizers, scaling), while internal research models would not be restricted. Yann LeCun reposted the news, Stability AI founder Emad Mostaque started a poll on cancelling and cancelled himself, and Elon Musk replied \"Good point\". Over about two days, more than 4,200 original posts on X used the DeClaude tag. Gergely Orosz uninstalled the desktop app.",
+    "Some researchers have also left. Martin Steinegger, an associate professor at Seoul National University and co-author of the AlphaFold2 paper, said publicly on 20 December that his lab would stop using Claude. Korean media interviewed him on 29 December. He gave three reasons. A study in Anthropic's 17 December science project used his team's open-source Foldseek, and a patent application followed. Questions about vaccine and antigen design trigger safety filters, and his September application to Anthropic's life-science researcher programme has had no reply in three months. After he discussed an unpublished idea with Claude, he received an email from an Anthropic employee that clearly overlapped with it, though he admits he cannot show a causal link."
+   ],
+   "topics": [
+    "Anthropic",
+    "Claude Desktop",
+    "Privacy"
+   ]
+  },
+  {
+   "id": "yt-ffgVU5-0bpg",
+   "kind": "video",
+   "source": "Best Partners TV",
+   "source_url": "https://www.youtube.com/@bestpartners",
+   "title": "苹果新掌门特努斯柏林首秀：只做最好，不追最多​ | ​苹果 | 约翰·特努斯 | 蒂姆·库克 | iPhone Duo | 苹果AI | Siri AI | 苹果自研芯片 | 慕尼黑芯片设计中心",
+   "url": "https://www.youtube.com/watch?v=ffgVU5-0bpg",
+   "published": "2026-12-30T00:00:34+00:00",
+   "basis": "transcript",
+   "brief_zh": "约翰·特努斯接任苹果CEO三个多月后表示，苹果的做法仍是以产品为中心、只做最好而不追求最多，AI上要做保护隐私的“智能个人中枢”，最大的威胁是公司自己迷失方向。",
+   "background_zh": "约翰·特努斯在苹果工作25年，接替蒂姆·库克出任CEO三个多月。他在柏林参加OMR Podcast，与主持人菲利普·韦斯特迈尔对谈近半小时。当天他刚在慕尼黑参观芯片设计中心，苹果也在德国开设了首个欧洲开发者中心。主持人问到接班经过、新品、AI是否被动和竞争等问题。",
+   "conclusion_zh": "特努斯没有宣布新的重大战略，反复谈的是产品、体验、隐私和客户满意度。他的立场是：只做最好的产品，AI走保护隐私的私有路线，并时刻提防公司自己迷失方向。",
+   "brief_en": "Three months into his tenure as Apple CEO, John Ternus says Apple will keep building the best products rather than the most, will pursue AI as a privacy-preserving \"intelligent personal hub\", and sees losing its own way as its biggest threat.",
+   "background_en": "John Ternus has worked at Apple for 25 years and succeeded Tim Cook as CEO a little over three months ago. He recorded a nearly half-hour talk on the OMR Podcast in Berlin with host Philipp Westermeyer. That day he had visited the Munich chip design center, and Apple had opened its first European developer center in Germany. The host asked about the succession, new products, whether Apple is passive on AI, and competition.",
+   "conclusion_en": "Ternus announces no major new strategy. He keeps returning to products, experience, privacy and customer satisfaction. His position is to build only the best products, pursue AI through a privacy-preserving private approach and guard against Apple losing its own direction.",
+   "points_zh": [
+    "AI上，特努斯否认苹果在“场边观望”，称做法一直是用技术做人们喜欢的功能，不为技术而技术。苹果的底线是保护用户隐私和安全，方向是私有AI，内部称为“智能个人中枢”：苹果无权访问手机里的信息，但用户可以通过私有AI调用这些信息。他说目标有两个：把Siri做成能调动这个中枢的独特系统，让苹果设备成为各类AI最好的设备。他自己每天多次用私有AI找照片和消息，也用视觉智能功能，并举例说早上在酒店向Siri问过咖啡机的用法。在慕尼黑，他看到一家建筑事务所的非程序员在Mac上用本地模型做定制工具，数据留在设备里。",
+    "苹果最大的威胁是迷失方向。特努斯没有点任何竞争对手的名字，说如果苹果不再聚焦客户、不再聚焦做最好的产品，就会出问题，这是苹果的北极星。他说每个市场都有激烈竞争，这是好事，专注做好自己的事就是最好的应对。他还认为苹果的职能型组织（软件、硬件、设计各有深厚人才）带来了专业深度和协作，大家会争论，但最后都回到“什么对用户最好”。",
+    "产品上，他强调小想法也能带来大影响，并且要挑选真正重要的事来做。以新发布的折叠屏iPhone Duo为例，外屏展开到内屏时有一段很小的过渡动画，却让产品有魔力，每次打开都会让人微笑。他说苹果有能力造出几乎任何东西，难点是挑选对苹果最重要、影响最大的事，并确认做出来的东西有意义。做产品最重要的能力之一，是认出什么东西还不够好，然后果断放下。被问到是否想造车时，他说自己爱车，但那属于工作之外的爱好。",
+    "他每天首先看的是客户满意度，而不是销量或利润。他认为公司的使命是做让人快乐、帮人创造、帮人保持连接的产品，营收、利润、销量和使用量都来自“人们是否热爱这些产品”。在媒体与服务上，他说苹果一贯的重点是做最好的而不是最多的，并提到Apple TV最近势头很猛。",
+    "接班过程中，库克开口谈接班时，特努斯说自己很庆幸当时是坐着的，因为他从未想过这件事。他没有立刻答应，花时间自我审视并与家人商量，妻子对他说：“你爱苹果，这件事你必须做。”他2001年入职时，苹果还是一家围着Mac转的公司，第一代iPod还在开发中。他说今天每年出货几亿部iPhone，质量要求与25年前完全不同，做出来的东西质量也好得多。",
+    "德国和欧洲方面，慕尼黑是苹果在欧洲最大的工程基地，有2000多名工程师，工作涉及自研芯片、蜂窝与无线调制解调器和电源管理。他称德国有严谨、讲工艺、追求工程品质的文化，与苹果想做高质量、耐用产品的想法一致。对地缘政治变化，他说还谈不上担心，苹果与欧洲是长期的伙伴关系。他也说不确定有哪个国家是纯粹的苹果国家，每个地方都有增长空间。"
+   ],
+   "points_en": [
+    "On AI, Ternus rejects the idea that Apple is watching from the sidelines. He says Apple's approach is unchanged: use technology to build features people like, and not adopt technology for its own sake. The firm limit is protecting user privacy and security. The direction is private AI, which Apple internally calls an \"intelligent personal hub\". Apple cannot access the information on a phone, but the user can draw on it through private AI. He names two goals: make Siri a distinctive system that can use this hub, and make Apple devices the best devices for every kind of AI. He uses private AI several times a day to find photos and messages, and also uses visual intelligence. He says he asked Siri that morning how to run a coffee machine in his Berlin hotel. In Munich he saw people at an architecture firm, without a software background, build custom tools on a Mac with local models, with all data staying on the device.",
+    "Ternus says Apple's biggest threat is losing its direction. He named no competitor. He says trouble would come if Apple stopped focusing on customers and on making the best products, and he calls this Apple's north star. He says every market has strong competition, which he sees as good, and that the best response is to focus on doing its own work well. He also credits Apple's functional organization, with deep expertise in software, hardware and design. People argue, he says, but the focus always returns to what is best for the user.",
+    "On products, he stresses that small ideas can have large effects and that the hard part is choosing what matters. His example is the new foldable iPhone Duo. A small transition animation when the device opens from the outer to the inner screen makes it feel magical and brings a smile each time. He says Apple can build almost anything, so the difficulty is choosing what matters most to Apple and making sure the result is meaningful. He also says a key skill is recognizing when something is not good enough and dropping it. Asked about building a car, he says he loves cars but keeps that separate from his work.",
+    "The first thing he looks at each day is customer satisfaction, not sales or profit. He says the company's mission is to make products that bring joy, help people create and keep them connected. Revenue, profit, units and usage all follow from whether people love the products. On media and services, he says Apple's focus has always been the best and not the most, and he notes that Apple TV has strong momentum.",
+    "On the succession, Ternus says he was glad to be sitting down when Cook raised it, because he had never imagined it. He did not say yes at once. He took time to reflect and talk with his family, and his wife told him he loves Apple and must do it. When he joined in 2001, Apple was a company centered on the Mac and the first iPod was still in development. He says Apple now ships several hundred million iPhones a year, which demands a different level of quality rigor, and that its products are much better than 25 years ago.",
+    "On Germany and Europe, he says Munich is Apple's largest engineering base in Europe, with more than 2,000 engineers working on custom chips, cellular and wireless modems and power management. He describes a German culture of rigor, craft and engineering quality that matches Apple's wish to build durable, high-quality products. On geopolitical change he says he is not worried and calls Apple's relationship with Europe a long-term partnership. He says he is not sure any country is purely an Apple country, and that every market has room to grow."
+   ],
+   "topics": [
+    "Apple",
+    "AI strategy",
+    "Leadership"
+   ]
+  },
+  {
+   "id": "yt-y5oHwVreTn8",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "Claude gave up. I didn't.",
+   "url": "https://www.youtube.com/watch?v=y5oHwVreTn8",
+   "published": "2026-12-29T21:42:57+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 说，让 AI agent 把 T3 Code 的本地 SQLite 数据库缩小，它们最多只做到约 30%；他自己加了监控、拿数据反驳模型，最后采用「删除旧的工具调用输出」，整个设备群平均回收 82% 的空间。",
+   "background_zh": "Theo 是 YouTube 频道 t3.gg 的作者，也是 T3 Code 的维护者。T3 Code 把大部分数据存在用户本机的 SQLite 数据库里，他自己约 20 台机器、5000 多个 thread 的数据库加起来超过 150GB，单台有的超过 30GB。有人问这些改动有多少是 agent 想出来的，他就讲了自己如何在模型帮不上忙时接手。",
+   "conclusion_zh": "Theo 的结论是：如果你确信某件事可以更简单，就先想办法测量它，有了数据，agent（过去也包括同事）就不再争辩。在拿到数据之前，模型会幻觉、说谎、PUA 你，尤其是任务困难或有风险时。他认为以后更聪明的模型会至少自己做测量，甚至直接完成修改，但眼下仍需要人当「船长」，深入细节，帮 agent 解锁。",
+   "brief_en": "Theo says AI agents could shrink T3 Code's local SQLite databases by only about 30%, so he added monitoring, used the data to overrule the models, and deleted old tool call outputs, which reclaimed 82% of space across his fleet on average.",
+   "background_en": "Theo runs the t3.gg channel and maintains T3 Code, which keeps most of its data in SQLite databases on the user's own machine. His roughly 20 machines and 5,000-plus threads had grown past 150 GB in total, and some single machines passed 30 GB. Someone asked how much of the fix came from agents, so he explained how he took over when the models could not help.",
+   "conclusion_en": "Theo concludes that when you know something can be simpler, you should find a way to measure it, because once you have data the agents (and, in the past, coworkers) stop arguing. Before that, he says, models hallucinate, lie and gaslight, especially when the task is hard or risky. He expects smarter models to take the measurements themselves, and later make the changes, but for now he thinks a person must steer, dig into details and help the agents get unblocked.",
+   "points_zh": [
+    "各家模型在这个任务上都帮不上忙，而且一直坚持错误方向。他在各自的原生 harness 里让几个模型分析如何缩小数据库，最好只到约 30%，还带着不少妥协。模型反复推荐无损压缩，但他的数据显示无损压缩只能省约 13%。它们还说不能清理工具调用输出，风险太大。他在 13 日第一次提出这个想法，改动到 23 日才合并。",
+    "让 agent 到处找性能优化，得到的大多是不重要的小改进。他用一个「朋友说有 10 倍提升」的模糊 prompt，让 Opus 5.6 开多个 sub agent 去找优化，最终合并了近 30 个 PR。有些有价值，比如网络切换时 agent 更稳、大文件打开代码页不卡、Safari 在大量 thread 下快约 7 倍。很多则是很窄的场景，比如 OpenCode MCP 并行启动，或者在大仓库里发消息快了 0.1 秒，他自己都感觉不到。",
+    "真正起作用的是加监控，用数据说服 agent。他加了一个用环境变量开关的调试标志，记录数据库里哪些字段被读取。在他约 6 天、价值约 8 万美元 token 的使用中，agent 读取旧工具输出只发生了 12 次，占工具调用读取的不到 0.1%。他还让 agent 分析：所有消息（含中间回复和 sub agent）只占 380MB，约 0.4%。拿出这些数据后，Opus 才同意可以删除。",
+    "最终方案是删除旧的工具调用输出，这正是他最初的想法。只裁剪旧输出只省一小部分，删除最多能省约 60%。第一个小 PR 就把一个超过 10GB 的数据库缩到 4GB 以下。因为有人在 PR 里要求别默认开启，他把它放在 Labs 里的「delete old tool calls」开关，需要用户自己打开，以后若没问题可能改成默认。",
+    "审查和上线过程中还有一些问题。让其他模型做 review 时，Claude 提出的两个反对意见里有一个无关紧要（保留失败命令，依据是它臆造的文档），却漏掉真正重要的问题：如果压缩在工具输出删除完成前开始，压缩会因缺数据而失败。他说 Opus 目前不太会判断问题的轻重。他随后修了这个边界情况，又修了一台机器没更新导致 Labs 里不显示该选项的问题，还加快了清理速度（原实现在他的机器上可能要 6 天才清完）。",
+    "最终结果：他的整个设备群平均回收 82% 的空间，从 150GB 以上降到 30GB 以下。一台实验机从 30GB 降到 4.2GB，主力游戏和 iOS 开发机 Left book 从 26.5GB 降到 1.5GB（减少 94%）。"
+   ],
+   "points_en": [
+    "The models were not helpful on this task and kept pushing the wrong direction. He asked several models in their native harnesses how to shrink the databases, and the best result was about 30% with many compromises. They kept recommending lossless compression, but his data showed it would save only about 13%. They also said purging tool call outputs was too risky. He first proposed that on the 13th, and the change merged on the 23rd.",
+    "Vague prompts for performance wins mostly produced small, unimportant improvements. He gave Opus 5.6 a prompt about a friend claiming a 10x speedup and told it to use many sub agents, and almost 30 PRs were merged. Some were useful, such as steadier agents when the network changes, no freezing when opening large files in the code tab, and about 7x better Safari performance with many threads. Many were narrow, such as starting OpenCode MCP servers in parallel or a 0.1 second gain when sending a message in a large repo, which he did not feel.",
+    "What worked was adding monitoring and using the data to persuade the agent. He added a debug flag, switched by an environment variable, that records which database fields are read. Over about 6 days and roughly $80,000 of token usage, agents read old tool outputs 12 times, under 0.1% of tool call reads. An analysis also showed that all messages, including intermediate replies and sub agents, took only 380 MB, about 0.4% of the space. After he showed this, Opus agreed that deletion was acceptable.",
+    "The final fix was to delete old tool call outputs, which was his original idea. Only trimming old outputs saved a small share, while deleting them saved up to 60%. The first small PR cut one database from over 10 GB to under 4 GB. Because commenters asked that it not be on by default, he put it behind a \"delete old tool calls\" switch in Labs. Users must turn it on, and it may become the default later if no problems appear.",
+    "Review and rollout surfaced more problems. In the cross-model review, one of Claude's two objections was trivial (keeping failed commands, based on docs it hallucinated), while a serious one was easy to miss: if compaction starts before tool output deletion finishes, compaction fails for lack of data. He said Opus currently struggles to judge how important an issue is. He fixed that edge case, fixed a machine that had not updated so the Labs option did not appear, and sped up cleanup, which could have taken up to 6 days on his machines.",
+    "The final results averaged 82% reclaimed across his fleet, which went from over 150 GB to under 30 GB. One experimental machine went from 30 GB to 4.2 GB. His main game and iOS dev machine, Left book, went from 26.5 GB to 1.5 GB, a 94% reduction."
+   ],
+   "topics": [
+    "AI agents",
+    "SQLite",
+    "T3 Code"
+   ]
+  },
+  {
+   "id": "yt-Pb-Y532z57Y",
+   "kind": "video",
+   "source": "废才俱乐部Club",
+   "source_url": "https://www.youtube.com/@feicaiclub",
+   "title": "AI 动漫打戏怎么做才流畅？Astra 6.3 + 可灵 4.5 全流程实战",
+   "url": "https://www.youtube.com/watch?v=Pb-Y532z57Y",
+   "published": "2026-12-29T20:54:40+00:00",
+   "basis": "transcript",
+   "brief_zh": "作者用 GPT-6.3 Astra（在 Codex 里）加 Kling 4.5 Preview 做出了流畅的 AI 动漫打戏，关键在于动作因果链提示词、动态首帧，以及先出无配乐视频再让模型看片配乐。",
+   "background_zh": "作者发现 Kling 4.5 Preview 特别适合做动画和动漫打斗场景，于是演示从一句创意到成片配乐的完整流程，并保留了中间不理想的版本，讲自己遇到的问题和局限。",
+   "conclusion_zh": "作者认为这套组合已经能做出相当流畅的动漫打戏，但提示词质量和风格稳定性仍需要人工投入。他建议动态首帧、动作因果链和先出视频再配乐，并提到若再改一版，会让打斗节奏更快、打击感更强。Skill 是开源的，可以自己使用或修改。",
+   "brief_en": "The author made smooth AI anime fight scenes with GPT-6.3 Astra in Codex and Kling 4.5 Preview. He says the keys are cause-and-effect action prompts, dynamic first frames, and adding music after the video is made.",
+   "background_en": "The author found that Kling 4.5 Preview works especially well for animation and anime fights. He walks through the whole process from a one-line idea to a finished video with music, and he keeps the weaker drafts to show the problems and limits he met.",
+   "conclusion_en": "The author concludes that this combination can already produce fairly smooth anime fights, but prompt quality and style stability still need manual effort. He recommends dynamic first frames, cause-and-effect action chains and adding music after the video. He adds that in another revision he would speed up the fight and strengthen the impact. The Skill is open source and can be used or modified.",
+   "points_zh": [
+    "作者整理了一个开源的「废才动画导演」Skill，用动作索引和提示词模板来写打戏提示词。Skill 里有 736 条动作描述，分成 44 类并建了索引，还有一套打斗提示词模板。GPT-6.3 Astra 会先拆解创意，再按索引找动作描述，组装成提示词。作者强调提示词要写清因果逻辑，每个动作由上一个动作推动，很多人的打戏又慢又假，原因之一就是没写好动作之间的因果。",
+    "整个流程在 Codex 里完成：先接入 Higgsfield CLI，再分段确认各步骤。接入方法是在 Higgsfield 官网选 MCP 下的 CLI，复制安装提示词发给 Codex，再在浏览器里授权。演示中作者选了胶片赛璐珞风格、GPT Image 2.5 Sunburst 生图、Kling 4.5 Preview 精准模式和 480p 草稿，制作方式选分段确认。系统先生成两位主角的近特写、三视图、场景图和红漆银头长槍的参考图，再写出 18 个镜头、17 次切、共 25 秒的提示词。作者选 GPT Image 2.5 Sunburst，是因为他自己测下来它的画风迁移表现特别好，他还展示了自己测的各模型适用场景对照表。",
+    "第一版画风跑偏，作者用「让 AI 复述理解」加「动态首帧」来修正。第一版的问题是画风与人物参考不一致，看不出是赛璐珞。作者让 Codex 改用首帧参考加提示词的方式锁画风，并进一步优化打斗提示词。他没有直接让模型执行，而是先让它用自己的话复述要求来对齐理解，这个做法他提到来自 SpaceX 的 Grokbot 团队工程师分享。他特别强调首帧要是动态的而不是摆拍，否则视频开头容易顿一下，显得假。第二版有进步，但画风仍不够好。作者另提到一个更稳的办法：每一段都准备一张首帧，分段生成再剪辑，更容易锁画风，但可能牺牲长视频的流畅感。",
+    "配乐要等视频生成后，让 GPT-6.3 Astra 看着视频再配，而不是单独生成音乐再铺上去。Codex 现在能调用 Sound 功能，模型能看懂视频，按画面动作和节奏生成配乐并融进视频。作者让它生成一段随打斗走向高潮的配乐，觉得效果不错，能跟上打斗节奏。他说以前靠铺音乐，现在已经不这么做了。",
+    "作者总结了三个坑。一是 GPT-6.3 Astra 写动作类提示词仍比 Opus 5.6 弱，写出来偏僵硬，需要更多人工优化，他建议想省心可以用 Opus 5.6。二是风格迁移时好时坏：片头那条视频用人物参考图加提示词一次就完美迁移，但演示中用首帧加提示词双重锁定，也只是人物大致像，细看风格仍有差距，他不确定是否和算力限制有关。三是配乐的生成方式，即上一点所说。"
+   ],
+   "points_en": [
+    "The author built an open-source Skill, \"废才动画导演\", that uses an action index and prompt templates to write fight prompts. It holds 736 action descriptions in 44 categories, plus a fight prompt template. GPT-6.3 Astra breaks down the idea, finds matching action descriptions in the index and assembles the prompt. He stresses that the prompt must state cause and effect, with each move driven by the one before. He says one reason many fight videos look slow and fake is that this chain is missing.",
+    "The whole workflow runs in Codex: connect the Higgsfield CLI first, then confirm each stage in turn. To connect, he picks CLI under MCP on the Higgsfield site, copies the install prompt into Codex and authorizes in the browser. In the demo he chose a film cel style, GPT Image 2.5 Sunburst for images, Kling 4.5 Preview precise mode at 480p draft, and stage-by-stage confirmation. The system first made close-ups and three-view sheets of the two leads, a scene reference and the red-lacquered, silver-tipped spear. It then wrote a prompt with 18 shots, 17 cuts and 25 seconds in total. He chose GPT Image 2.5 Sunburst because, in his own tests, it handled style transfer especially well. He also showed a table of how different image models performed in his tests.",
+    "The first version drifted in style, and he fixed it by asking the AI to restate the request and by using a dynamic first frame. In the first version the look did not match the character references and did not read as cel style. He asked Codex to use first-frame references plus the prompt to lock the style, and to improve the fight prompt. Before it acted, he asked it to repeat the requirements in its own words to check alignment. He says he took this habit from a talk by an engineer on the SpaceX Grokbot team. He stresses that the first frame must show motion, not a posed shot, or the video stalls at the start and looks fake. The second version improved, but the style was still not right. He also notes a more reliable option: prepare a first frame for each segment, generate segments separately and edit them together. This locks style better but may cost smoothness in a long video.",
+    "Music should be added after the video exists, with GPT-6.3 Astra watching the footage, not generated separately and laid over it. Codex can now call a Sound function, and the model can understand video. It builds music from the action and rhythm on screen and mixes it into the video. He asked for music that builds to a climax with the fight, and he liked the result because it follows the fight rhythm. He says he used to lay music over the video and no longer does.",
+    "He lists three problems. First, GPT-6.3 Astra is weaker than Opus 5.6 at action prompts. Its prompts feel stiff and need more manual work, and he suggests Opus 5.6 for an easier time. Second, style transfer is inconsistent. The opening clip got a perfect transfer in one try with character references plus a prompt. In the demo, even first frames plus a prompt gave only a rough likeness, and he is not sure whether limited compute is the cause. Third is the music method described above."
+   ],
+   "topics": [
+    "AI video",
+    "Kling",
+    "Prompt engineering"
+   ]
+  },
+  {
+   "id": "yt-kc-HHB5yTzU",
+   "kind": "video",
+   "source": "TLDR News EU",
+   "source_url": "https://www.youtube.com/@TLDRnewsEU",
+   "title": "Why Ukraine Had a Surprisingly Good 2026",
+   "url": "https://www.youtube.com/watch?v=kc-HHB5yTzU",
+   "published": "2026-12-29T10:30:35+00:00",
+   "basis": "transcript",
+   "brief_zh": "2026年乌克兰的处境出人意料地好:俄军几乎没有净推进,技术投入见效,欧洲补上了资金缺口,美国国会风向也在转向,所以2027年开局的战略位置比2026年初更强。",
+   "background_zh": "全面入侵将满五周年,俄罗斯持续打击乌克兰能源设施和平民,美国也被指限制乌方使用Starshield、推迟交付爱国者导弹,局面看上去很糟。TLDR News EU 在年底回顾这一年,认为整体账面比表面好。",
+   "conclusion_zh": "2027年对乌克兰仍会艰难:预算有约700亿欧元缺口,法国、意大利和波兰的选举可能动摇欧洲的资金支持。但视频指出,乌克兰比一年前更穷、更黑暗、兵力更少,俄罗斯同样如此,而且乌克兰表现出更强的适应力,俄罗斯则更被动。整体上,乌克兰进入2027年的战略位置仍强于进入2026年时。",
+   "brief_en": "Ukraine had a surprisingly good 2026: Russia made almost no net territorial gains, Ukraine's tech investment paid off, Europe covered the funding gap and the US Congress is shifting, so Ukraine enters 2027 in a stronger strategic position than it entered 2026.",
+   "background_en": "The full-scale invasion is nearing its fifth anniversary. Russia keeps striking Ukrainian energy infrastructure and civilians, and the US is said to have limited Ukraine's access to Starshield and delayed Patriot deliveries. TLDR News EU reviews the year and argues that the overall balance is better than it looks.",
+   "conclusion_en": "2027 will probably be hard for Ukraine. It faces a 70 billion euro shortfall, and elections in France, Italy and Poland could put European financial support at risk. The video notes that Ukraine is poorer, darker and has fewer soldiers than a year ago, but so is Russia. Ukraine has adapted to changing circumstances, while Russia has been more reactive. The video concludes that Ukraine still starts 2027 in a stronger strategic position than it started 2026.",
+   "points_zh": [
+    "俄军2026年几乎没有净领土收益,伤亡却极高。主要智库估计2026年俄军净推进为112至891平方公里,而2025年约为4200至4300平方公里。乌军称11月俄军伤亡约6.8万,是战争中最血腥的一个月(来自乌方,需谨慎看待)。格拉西莫夫声称俄军占领了8100多平方公里,远高于俄方智库最宽松的2820平方公里。据《纽约时报》消息源,克里姆林宫内部把这些数字当真,滑翔炸弹的落点也沿着这条虚假前线分布。视频认为这会让克里姆林宫因错误的自信而更愿意打下去,不利于未来谈判,但乌方正利用这种混乱。",
+    "技术投入开始见效。对俄炼油厂等的纵深打击已经波及俄罗斯整体经济(视频提到此前专门做过一期)。乌军把无人系统融入战术,在 Whale 和 Vivaldi 行动中降低了己方伤亡并收复了更多土地。中程无人机项目打击敌后勤,有报道称部分俄军因此挨饿致死。视频把这些进展很大程度归功于 Brave1 平台:士兵把战场战绩换成积分,再用积分购买先进装备,军工企业也能立刻得到战场反馈。",
+    "资金出人意料地稳住了。2025年美国大幅撤出支持后,外界担心欧洲补不上,但欧洲做到了。匈牙利的欧尔班败选,新总理 Péter Magyar 上台后,匈牙利解除了对乌克兰和摩尔多瓦入盟最后几个谈判集群的阻挡。欧盟凑出900亿欧元联合贷款,德国、英国、荷兰等国另有双边援助。原计划动用约2100亿欧元被冻结的俄罗斯资产,因比利时担心俄方的诉讼和混合攻击报复而落空;比利时政府最近倒台,该问题可能重新谈判。",
+    "美国国会的“蓝色海啸”可能改变政治环境。视频称新一届国会大概率更亲乌克兰,已表示会在中期选举前审查特朗普对俄罗斯石油的制裁豁免,并推动更多军事和财政援助。特朗普仍是三军统帅并可以否决法案,推翻否决需要两院三分之二多数。视频认为爱泼斯坦事件显示他对国会共和党的控制在松动,即便无法让他全盘接受,国会也可以在必须通过的法案中附加涉乌克兰的条件,但援助如何执行他仍有一定裁量权。"
+   ],
+   "points_en": [
+    "Russia made almost no net territorial gain in 2026 and suffered very high casualties. The main think tanks estimate net Russian gains of 112 to 891 square kilometers for 2026, against about 4,200 to 4,300 for 2025. The Ukrainian military says November was the bloodiest month, with 68,000 Russian casualties (a Ukrainian claim, to be treated with caution). General Gerasimov claimed Russia took over 8,100 square kilometers, far above the most generous Russian think tank estimate of 2,820. According to New York Times sources, the Kremlin treats these figures as fact, and glide bomb impacts follow the false front lines. The video says this false confidence may push the Kremlin to fight longer and hurts future negotiations, but Ukraine is exploiting the confusion.",
+    "Ukraine's investment in technology is bearing fruit. Its deep strikes on Russian oil refineries have reached the wider Russian economy (the channel covered this in an earlier video). The military has integrated unmanned systems into its tactics, as in Operation Whale and Operation Vivaldi, which kept Ukrainian casualties down while liberating more land. A mid-range drone program hits logistics far behind the lines, and some reports say Russian troops have starved. The video credits much of this to the Brave1 platform, where soldiers turn battlefield success into points and spend them on equipment, and the military technology industry gets instant battlefield feedback.",
+    "Funding held up better than expected. After the US withdrew much of its support in 2025, many doubted that Europe could fill the gap, but it did. Viktor Orbán lost power in Hungary, and under the new Prime Minister Péter Magyar Hungary lifted its block on opening the last negotiating clusters for Ukraine and Moldova to join the EU. The EU assembled a 90 billion euro joint loan, and Germany, the UK and the Netherlands added bilateral aid. The original plan to use part of the roughly 210 billion euros in frozen Russian assets failed because Belgium feared litigation and hybrid attacks from Russia. The Belgian government has now fallen, so talks could reopen.",
+    "The \"blue tsunami\" in the US Congress may change the political picture. The video says the incoming Congress will probably be more pro-Ukraine. It has signaled that it will examine Trump's sanctions relief on Russian oil before the midterms and push for more military and financial aid. Trump remains commander in chief and can veto bills, and a override needs two-thirds of both chambers. The video argues that the Epstein affair suggests his grip on congressional Republicans is loosening. Even if Congress cannot force new legislation on him, it can attach Ukraine conditions to must-pass bills, though Trump keeps some discretion over how aid is delivered."
+   ],
+   "topics": [
+    "Ukraine war",
+    "Geopolitics",
+    "European politics"
+   ]
+  },
+  {
+   "id": "yt-pPsnQwN96gM",
+   "kind": "video",
+   "source": "氪學家",
+   "source_url": "https://www.youtube.com/@kexue",
+   "title": "Kling 4.5 + Astra 6.3 做 AI 动漫打戏，从零到成片完整教程 | AI Anime教程",
+   "url": "https://www.youtube.com/watch?v=pPsnQwN96gM",
+   "published": "2026-12-29T00:49:15+00:00",
+   "basis": "transcript",
+   "brief_zh": "用 Higgsfield Anime Studio（Kling 4.5 驱动）加 ChatGPT 里的 GPT 6.3 Astra，一个新手也能从零做出 45 秒动漫打戏，穿帮能只修几秒，还能用尾帧接力延长时长。",
+   "background_zh": "Kling 4.5 上线后，网上出现了很多用它做的龙珠、复仇者联盟五二创打斗视频，打戏质量明显提高。作者想完整演示从网页手动操作到接入 GPT 的全过程，包括中途翻车的地方。",
+   "conclusion_zh": "作者认为有了 Kling 4.5 和 GPT 6.3 Astra，没有经验的人也能做出满意的动漫打戏。建议新手先想好剧情，必要时分步确认提示词，并生成不带 BGM 的视频以便后期修改和衔接。",
+   "brief_en": "With Higgsfield Anime Studio (powered by Kling 4.5) and GPT 6.3 Astra in ChatGPT, a beginner can make a 45-second anime fight from scratch. Flaws can be fixed by redoing only a few seconds, and last-frame hand-offs extend the length.",
+   "background_en": "After Kling 4.5 launched, many fight videos made with it appeared online, such as Dragon Ball and Avengers 5 fan edits, and their fight quality is clearly higher. The author demonstrates the whole process, from manual work on the web to using GPT, and shows the failures along the way.",
+   "conclusion_en": "The author concludes that with Kling 4.5 and GPT 6.3 Astra, people with no experience can make satisfying anime fights. He advises beginners to plan the plot first, check the prompt in a separate step if needed, and generate videos without BGM so that editing and joining are easier.",
+   "points_zh": [
+    "网页手动做最简单：在 Higgsfield 的 Anime Studio 里上传角色图，选风格、题材、节奏，再写一句提示词就行。作者选了「少年热血动作」风格、「打斗」题材、「快速」节奏，提示词只写了「做一个熊猫和女人打斗的场景」，用 1080p、45 秒生成。作者认为仅靠预设就有不错的效果，45 秒是 Kling 4.5 单次生成的上限。",
+    "接入 ChatGPT 后可以只提要求，提示词由 GPT 6.3 Astra 来写。步骤是：在 Higgsfield 的 MCP 页面点 GPT 插件链接，在 ChatGPT 里搜索并添加 Higgsfield，授权后输入 @ 调用。作者上传角色图，描述场景（从商场到公交站、从肉搏到召唤守护神）和参数（45 秒、1080p、暗黑作画、热血动作）。Astra 会先把图片转绘成动漫风，再生成视频。作者认为 Kling 4.5 是目前动漫打斗类模型里的第一，守护神对战的力量感尤其强。",
+    "发现穿帮时，可以让 Astra 只重做那几秒再替换回去。例子是 11 秒左右，角色把熊猫推出去时熊猫背后的门是开着的，下一个镜头却是熊猫打碎玻璃飞出去。这样做能保留大部分没问题的内容，省积分，速度也快。这次 Astra 实际没有重新生成，而是用蒙板给飞出的镜头加了速度线。作者说镜头很短，不暂停看不出是后期修的，他觉得这办法也可以。",
+    "用尾帧接力可以突破单次 45 秒的上限，理论上能延长到无限。做法是取上一段的尾帧作为下一段的开头，最后由 Astra 取回并拼接所有分段。作者让它再打 30 秒，要求技能更丰富并包含至少 10 秒的长镜头。因为 Astra 只提交了尾帧图，没有提交两个角色的图，所以这 30 秒变成了两个守护神在打，变相绕开了角色一致性的问题。Astra 也会给出拼好的完整版。",
+    "给新手的两条建议。第一，仍然要先想好剧情和要注意的点再交给 Astra，也可以分两步：先让它写提示词，确认没问题后再让它连接 Higgsfield 生成，更稳妥。第二，在提示词里加上「不要任何背景音乐」，BGM 留到后期配。原因是做延长或替换片段时，两段都带 BGM 很难接上，而去掉 BGM 后打斗音效可能也会没有，但便于修改和衔接。"
+   ],
+   "points_en": [
+    "The manual web route is the simplest. In Higgsfield's Anime Studio, the user uploads character images, picks a style, theme and pace, and writes one prompt. The author chose the shonen action style, the fight theme and fast pace. The prompt was only a request for a fight scene between a panda and a woman, at 1080p and 45 seconds. He finds the result good from presets alone, and says 45 seconds is the limit of one Kling 4.5 generation.",
+    "Connecting to ChatGPT lets the user give only requirements while GPT 6.3 Astra writes the prompts. On Higgsfield's MCP page, the user opens the GPT plugin link, searches for and adds Higgsfield in ChatGPT, authorizes it and calls it with @. The author uploaded the character images and described the scenes (a mall, then a bus stop, from melee to summoned guardians) and the settings (45 seconds, 1080p, dark art style, intense action). Astra first redraws the images in anime style, then generates the video. The author considers Kling 4.5 the top anime fight model at present, with especially strong guardian battles.",
+    "When a flaw appears, Astra can redo only those seconds and replace them. The example is around 11 seconds: the panda is pushed out while the door behind it is open, but the next shot shows it smashing through glass. This keeps most of the video, saves credits and runs faster. Astra did not regenerate here. It added speed lines to the flying shot with a mask. The author says the shot is so short that one would not notice the edit without pausing, and he finds this acceptable.",
+    "Last-frame hand-offs get past the 45-second limit, and in theory the video can be extended without end. The last frame of one segment becomes the start of the next, and Astra retrieves and joins all segments. The author asked for 30 more seconds with richer skills and a fight shot of at least 10 seconds. Astra submitted only the last-frame image and not the two character images, so the new 30 seconds show only the two guardians fighting. This sidesteps the character consistency problem. Astra also returns the joined full version.",
+    "The author gives two tips for beginners. First, think through the plot and key points before telling Astra. The work can also be split: have Astra write the prompt first, then connect to Higgsfield once the prompt looks right. Second, add a note to the prompt asking for no background music and add BGM later. When extending a video or replacing a segment, two clips that both have BGM are hard to join. Without BGM the fight sound effects may also be missing, but the clips are easier to edit and connect."
+   ],
+   "topics": [
+    "AI video",
+    "Kling",
+    "Anime"
+   ]
+  },
+  {
+   "id": "yt-iG5mGnMM0zc",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "Please stop using SSH",
+   "url": "https://www.youtube.com/watch?v=iG5mGnMM0zc",
+   "published": "2026-12-29T00:20:40+00:00",
+   "basis": "transcript",
+   "brief_zh": "Theo 认为 SSH 是一个很糟的方式，不该用来跑 coding agent 这类交互式应用；T3 Code 这类本地渲染界面、只同步状态的 GUI 应用，在流量、延迟和功能上都更好。",
+   "background_zh": "Theo 是 t3.gg 的创作者，也是 T3 Code 的作者。他发了一条推文，调侃有人在终端里直接用 Claude Code。一位做机器人的用户回复说，弱网环境下 SSH 比 T3 Code 的远程连接更省流量、更可靠。Theo 对此回应，并做了这期视频。他自己的投票显示，他的受众里只有 27% 认为 SSH 不是用应用的正确方式。",
+   "conclusion_zh": "Theo 的结论是：SSH 本身是好协议，但用它做 agent 编程体验很差，应该把 SSH 留给 agent 自己用。人应该换成专门设计的应用，T3 Code 是他推荐的一个，也有别的选择。如果非要用终端，就用 Mosh 加 tmux。",
+   "brief_en": "Theo argues that SSH is a poor way to run interactive coding agents, and that GUI apps like T3 Code, which render locally and sync only state, are better on bandwidth, latency and features.",
+   "background_en": "Theo is the creator behind t3.gg and the author of T3 Code. He tweeted a joke about someone using Claude Code directly in a terminal. A robotics user replied that SSH uses less bandwidth and is more reliable than T3 Code's remote connection on weak networks. Theo made this video in response. In his own poll, only 27% of his audience said SSH is the wrong way to use applications.",
+   "conclusion_en": "Theo concludes that SSH is a good protocol but a bad way to code with agents, and that it should be left for agents to use. People should move to apps built for the purpose. He recommends T3 Code and says there are other options. If someone insists on the terminal, he suggests Mosh with tmux.",
+   "points_zh": [
+    "SSH 不适合反复重绘整个屏幕的终端应用，因为它只是把原始转义序列（escape sequences）加密后经 TCP 转发出去。Theo 引用 Grok 的说法：60fps 全缓冲区重绘，每帧可能有 5 到 20 KB 数据，协议里没有差分压缩。他还说，Claude Code 早期的加载动画按 60fps 更新，每秒产生数 MB 数据。Jared 入职后把它降到约 10fps，换来超过 60 倍的提升。他自己演示了 cowsay，说明改一行文字也要靠转义序列。",
+    "用 SSH 相当于用 TeamViewer 一类的屏幕共享远程操作另一台电脑，应用跑在远端，每次按键都要先传过去、处理，再传回来。Theo 说，滚动和频繁刷新都会产生大量多余文本，丢几个包就会卡住，出现按键粘滞（sticky keys）。他还说，贴图片、渲染 HTML 这类功能在 SSH 上做不了。",
+    "T3 Code 在本地渲染界面，只通过 websocket 同步状态，所以流量小得多。Theo 称它的带宽用量不到三个远程 Claude Code 会话的百分之一。Cory Quinn 也指出，T3 渲染在本地，可以跑在 SSH 隧道里，性能仍然很好，重绘整个屏幕才是问题。Theo 还说，Claude Code 和 Codex 自己的远程功能很差：他说要传几十 MB 才能更新一条消息，他自己试 Codex 远程时断线 8 次，发出提示后等了 5 分钟才开始。",
+    "如果仍想留在终端，Theo 推荐 Mosh。它用 UDP，能容忍丢包、休眠和 Wi-Fi 掉线，总体用的数据也少得多。代价是它没有原生滚动回看，需要搭配 tmux 或 Screen。Theo 说自己也曾是重度终端用户，做过多机器的 tmux 配置，但在弱网和手机上用起来很糟。",
+    "Theo 引用了一批用户反馈：这些人原本偏爱终端，换到 T3 Code 后，觉得手机上操控 agent、多设备连接、切换模型、同一线程里用不同 provider 都更方便。他还提到，最能写 T3 Code PR 的 Julius 很讨厌终端。Theo 的判断是，长期盯着小小的终端窗口对用 AI 写代码没有优势，还会限制能做的事，人们继续用终端主要出于惯性。"
+   ],
+   "points_en": [
+    "SSH is a poor fit for terminal apps that redraw the whole screen, because it only encrypts a raw stream of escape sequences and forwards it over TCP. Theo cites Grok: a full redraw at 60fps can mean 5 to 20 KB per frame, and the protocol has no differential compression. He says Claude Code's loading spinner once updated at 60fps and produced megabytes per second. Jared lowered it to about 10fps after joining, which gave a gain of more than 60 times. Theo also demonstrates cowsay to show that even changing one line of text needs escape sequences.",
+    "Using SSH is like using TeamViewer or screen sharing to control another computer. The app runs on the remote machine, so every key press travels there, is applied and comes back. Theo says scrolling and frequent updates create a lot of unneeded text, and a few lost packets stall input and cause sticky keys. He also says pasting images and rendering HTML do not work over SSH.",
+    "T3 Code renders the interface locally and syncs only state over websockets, so it sends far less data. Theo says it uses less than a hundredth of the bandwidth of three remote Claude Code sessions. Cory Quinn notes that T3 can run over an SSH tunnel with good performance, and that the problem is redrawing the screen over SSH. Theo also says the remote features of Claude Code and Codex are poor. He says they send dozens of megabytes for one message update. In his own test of Codex remote, it disconnected 8 times and took 5 minutes to start a prompt.",
+    "For people who want to stay in the terminal, Theo recommends Mosh. It uses UDP and handles packet loss, sleep and Wi-Fi drops, and it uses much less data overall. The catch is that it has no native scrollback, so it needs tmux or Screen. Theo says he was a heavy terminal user himself and built a multi-machine tmux setup, but it worked badly on weak Wi-Fi and on his phone.",
+    "Theo quotes a series of users who preferred terminals and then moved to T3 Code. They cite controlling agents from a phone, connecting several devices, switching models and mixing providers in one thread. He adds that Julius, who ships most T3 Code PRs, dislikes terminals. Theo's view is that staring at a small terminal window gives no advantage when working with AI and limits what can be done, and that continued use comes mostly from habit."
+   ],
+   "topics": [
+    "SSH",
+    "AI coding agents",
+    "developer tools"
+   ]
+  },
+  {
+   "id": "yt-sc-jtlUkm-8",
+   "kind": "video",
+   "source": "IT咖啡馆",
+   "source_url": "https://www.youtube.com/@it-coffee",
+   "title": "「Github一周热点143期」谷歌开源 3D 数字人模型、Anthropic 自己做了一门编程语言、用代码做动画的 Skill",
+   "url": "https://www.youtube.com/watch?v=sc-jtlUkm-8",
+   "published": "2026-12-25T17:00:12+00:00",
+   "basis": "transcript",
+   "brief_zh": "这期周报介绍了五个 GitHub 项目：谷歌的开源 3D 数字人模型 GNM、Anthropic 的实验性编程语言 Rattle、用代码做动画的 Skill Cinetic、离线 AI 会议笔记 Anarlog，以及用 Rust 写的 Windows 任务管理器 Argus。",
+   "background_zh": "这是 IT咖啡馆 的「Github 一周热点」第 143 期，主讲人每周挑选几个值得关注的开源项目，逐个说明用途并给出自己的看法。",
+   "conclusion_zh": "主讲人的建议集中在 Cinetic 上：入门者直接用模型，不必用 Skill；进阶者可以学习它的思路，打磨适合自己场景的定制 Skill。结尾他还分享了两份资料：111 页的《Coding agent in 2026》回顾这一年编程 Agent 的发展；另一份是 AI 与剧集的制作白皮书，讲如何规划真人拍摄与 AI 共同参与的剧集。他认为明年更有价值的是实现 AI 与人的配合，而不是让 AI 替代一切。",
+   "brief_en": "This weekly roundup covers five GitHub projects: Google's open-source 3D digital human model GNM, Anthropic's experimental language Rattle, the code-animation Skill Cinetic, the offline AI meeting notes tool Anarlog and the Rust-based Windows task manager Argus.",
+   "background_en": "This is episode 143 of the IT咖啡馆 weekly GitHub series. The host picks a few open-source projects each week, explains what each does and gives personal comments.",
+   "conclusion_en": "The host's advice centers on Cinetic: beginners should use the model directly without a Skill, and advanced users can learn from its approach and build a custom Skill for their own use. He also shares two documents. One is the 111-page \"Coding agent in 2026\", which reviews the year's progress in coding agents. The other is a white paper on producing TV series with AI, on planning a series that combines live shooting and AI. He thinks that next year, making AI and humans work together will be more valuable than having AI replace everything.",
+   "points_zh": [
+    "GNM 是谷歌的开源参数化 3D 数字人模型，加上一套表情捕捉工具。它把长相、表情、头部转动拆成独立参数，连牙齿、舌头、瞳孔大小都能单独调整；输入普通摄像头视频，也能反算出这些参数。同一段表情可以在四个不同虚拟形象上保持一致。配套的 Head Prediction 先用同一套参数锁定身份，再逐帧算表情和姿势，最后转成 68 个 ARKit 风格的标准表情参数（转写为 openX2，原文可能有误），可直接驱动其他虚拟形象。这一周谷歌又放出全身模型 GNM Body 预览版，头、身体和手在同一个模型里，四肢加了 24 个辅助关节分摊扭转，整套骨架共 88 个关节。头部工具可本地运行，官方也提供 Colab。主讲人建议做角色动画的人用自己录的视频试试表情捕捉。",
+    "Rattle 是 Anthropic 的实验性编程语言，语法接近 Rust，目标是回答一个问题：AI 接管大部分编码后，如何证明代码正确。仓库包含语言本身、证明助手，以及 x86 处理器和 Linux 的形式化模型。思路是人只审核几行简短的约定，实现和优化交给 AI 写，再由证明助手自动检查。官方示例是一个经过验证的 DEFLATE 解压程序（约 500 行），给了三种实现，最快的一种用到汇编，每种都附有证明。目前只是研究预览版，官方明确说不要用于生产环境。主讲人认为它是早期科研方向，思考价值大于工程意义。",
+    "Cinetic 是让 Claude Code、Codex 用代码做动画的 Skill，把动画的设计、剪辑和注意事项整理成一套给 AI 用的工程流程。3.0 版本不再只绑定 remotion，也可以用自带的拍摄工具加 FFmpeg 本地渲染。流程依次是分析需求、构思创意、设计分镜运镜转场、把文案画面声音排到时间轴、写动画代码、先测关键镜头再整片渲染，最后做逐帧分析、节奏检测和视觉审核，反复优化后交付。用 npx 安装，使用时提供文案、产品截图或录屏、时长，有参考视频更好。大模型要同时当导演、设计师、程序员和审片人，所以换模型效果差异会很大；项目自己推荐 GPT-5.3（原文如此）或 Opus 5.5。主讲人指出这两个模型不用 Skill 做视频效果也很好，有的 Skill 反而拖后腿，并说这套思路和他自己在用的动画 Skill 接近，但专业细节更严谨。",
+    "Anarlog 是开源的本地优先 AI 会议笔记工具，不用往会议里拉机器人。它在自己电脑上用麦克风录自己的声音，用系统音频录对方，所以与会议软件无关。支持 Windows 和 Linux，部分苹果芯片的 Mac 可以边开会边本地转写。录音、文字稿和笔记都保存在本机，不用注册账号。语音转文字和会议整理可以分别选模型，例如本机用 Whisper 转写、用 Ollama 跑本地模型做总结。另有 CLI 和 MCP，会后可以让自己的 Agent 查询会议记录。首次打开会有一场录好的示例会议，可用来检查录音和转写效果。",
+    "Argus 是用 Rust 写的 Windows 任务管理器，主要卖点是启动快。项目做了对比测试，在不同条件下启动都明显快于系统自带的任务管理器，而且波动小。常用功能基本齐全，还提供 AI 功能和 MCP 服务器，可以问 AI 某些进程是怎么回事。官网有免安装版本，也可以设置成替代系统任务管理器。"
+   ],
+   "points_en": [
+    "GNM is Google's open-source parametric 3D human model with a set of expression capture tools. It splits face shape, expression and head rotation into separate parameters, and even teeth, tongue and pupil size can be adjusted on their own. It can also recover these parameters from ordinary webcam video. In the demo, the same expressions stay consistent across four different avatars. The companion Head Prediction tool first locks identity with the same parameters, then computes expression and pose frame by frame, and finally converts the result into 68 standard expression parameters (transcribed as openX2; the spelling may be wrong) that can drive other avatars. This week Google also released a preview of the full-body model GNM Body, with head, body and hands in one model. It adds 24 helper joints on the limbs to spread out twisting, for 88 joints in total. The head tools run locally and a Colab is provided. The host suggests that character animators try expression capture on their own videos.",
+    "Rattle is an experimental programming language from Anthropic with Rust-like syntax. It addresses one question: once AI writes most of the code, how can anyone prove the code is correct? The repository holds the language, a proof assistant and formal models of the x86 processor and Linux. The idea is that humans review only a few short specifications, AI writes the implementation and optimizations, and the proof assistant checks them. The official demo is a verified DEFLATE decompressor of about 500 lines, with three implementations, the fastest using assembly, each with a proof. It is a research preview, and the project says not to use it in production. The host sees it as an early research direction whose value lies more in the thinking than in engineering use.",
+    "Cinetic is a Skill that lets Claude Code and Codex make animations with code. It turns animation design, editing and the issues to consider into an engineering workflow for AI. Version 3.0 is no longer tied to remotion and can use its own capture tool with FFmpeg for local rendering. The steps are: analyze the request, develop the idea, design storyboard, camera moves and transitions, lay script, visuals and sound on a timeline, write the animation code, test key shots first, render the full video, then refine through frame analysis, rhythm checks and visual review until delivery. It installs with npx, and the user supplies a script, product screenshots or screen recordings, a length and ideally a reference video. The model acts as director, designer, programmer and reviewer, so results vary a lot between models. The project itself recommends GPT-5.3 (as stated in the video) or Opus 5.5. The host notes that these models already do well on video without a Skill and that some Skills even hold them back. He says the approach resembles an animation Skill he uses, but with more rigorous professional detail.",
+    "Anarlog is an open-source, local-first AI meeting notes tool that does not need a bot in the meeting. It records the user's voice through the microphone and the other side through system audio, so the meeting software does not matter. It runs on Windows and Linux, and some Apple silicon Macs can transcribe locally during the meeting. Recordings, transcripts and notes stay on the computer, and no account is needed. The speech-to-text model and the summary model can be chosen separately, for example Whisper for transcription and a local Ollama model for summaries. It also offers a CLI and MCP so an Agent can query meeting records afterwards. On first launch it provides a sample recorded meeting for checking recording and transcription.",
+    "Argus is a Windows task manager written in Rust, and its main selling point is fast startup. The project includes comparison tests in which it starts much faster than the built-in task manager under different conditions, with little variation. It covers the common features and also offers AI features and an MCP server, so users can ask AI about processes. A portable version is available on the website, and it can be set to replace the system task manager."
+   ],
+   "topics": [
+    "GitHub",
+    "Open Source",
+    "AI Tools"
+   ]
+  }
+ ],
+ "generated_at": "2026-12-31T00:07:16.715515+00:00"
+}
