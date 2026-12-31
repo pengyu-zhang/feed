@@ -1,6 +1,18 @@
 {
- "last_run": "2026-12-30T23:32:11.258289+00:00",
- "waiting": {},
+ "last_run": "2026-12-31T15:38:39.434665+00:00",
+ "waiting": {
+  "LmP7SZ2PjGU": {
+   "video_id": "LmP7SZ2PjGU",
+   "title": "一段話做出一款遊戲！SOZOPOP 封測實測，一行程式都沒寫｜說出口，就成真！",
+   "url": "https://www.youtube.com/watch?v=LmP7SZ2PjGU",
+   "published": "2026-12-31T09:34:44+00:00",
+   "description": "一行程式都沒寫，只用一段 Prompt，就在 AI 生成遊戲平台 SOZOPOP 孵出一款遊戲。說出口，就成真！\n官方網站（免費玩）: https://sozopop.com/\n台北電腦街-組裝王 : https://play.sozopop.com/mxxk49ie-94dd1c/%E5%8F%B0%E5%8C%97%E9%9B%BB%E8%85%A6%E8%A1%97-%E7%B5%84%E8%A3%9D%E7%8E%8B?sr=cWULSCemhQ&pic=capsule\n\nSOZOPOP 已開啟全球封測，我很榮幸受邀搶先體驗。這支影片從寫 Prompt、孵蛋、試玩，到用一句話修改遊戲，完整記錄《台北電腦街：組裝王》怎麼做出來，還用 POP 蛋做了一話漫畫。\n\n▍凱文大叔觀眾專屬福利\n輸入專屬分享碼「UNCLEKEVIN」，就能拿到 1 顆 SOZO 蛋、1 顆 POP 蛋和 200 Mana。\n名額只有 50 個，使用期限到 2027 年 2 月 9 日，要搶要快！\n\n▍追蹤 SOZOPOP\nFacebook：https://www.facebook.com/people/Sozopop/61595707874168/\nYouTube：https://www.youtube.com/@SOZOPOP-Official-TW\nDiscord：https://discord.com/invite/wGANy8jm5t\n\n▍如何成為創作者\n1. 購買封測專屬禮包，直接取得創作資格：https://sozopop.com/#/shop\n2. 使用邀請碼：官方不定期發放，或是尋找有購買封測禮包的用戶獲得\n3. 登記等候名單，官方審核通過後發送體驗資格：https://play.sozopop.com/waitlist\n※ 想玩遊戲不用資格，打開 sozopop.com 就能免費玩\n\n▍本集章節\n00:00 一段話做出來的遊戲\n00:23 SOZOPOP 全球封測\n01:06 寫 Prompt、孵一顆蛋\n02:57 等待孵化，逛逛平台\n03:33 試玩孵化成果\n04:16 用 Mana 修改遊戲\n06:54 玩玩其他創作者的作品\n07:13 POP 蛋做漫畫、創作者後台\n08:21 真實心得，適合誰\n09:06 怎麼開始＋觀眾專屬福利\n\n#sozopop #說出口就成真 #AI生成遊戲平台\n\n================================================\n成為這個頻道的會員並獲得專屬福利：\nhttps://www.youtube.com/channel/UClPN2rjY4im2LC9vG3Y8vkg/join",
+   "channel": "凱文大叔AI程式設計教室",
+   "channel_url": "https://www.youtube.com/@pg-kt",
+   "short": false,
+   "tries": 1
+  }
+ },
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
   "jP9yjEDlc4k": "2026-11-24",
@@ -235,7 +247,12 @@
   "y5oHwVreTn8": "2026-12-31",
   "iG5mGnMM0zc": "2026-12-31",
   "pPsnQwN96gM": "2026-12-31",
-  "Pb-Y532z57Y": "2026-12-31"
+  "Pb-Y532z57Y": "2026-12-31",
+  "ENaySlVPYiY": "2026-12-31",
+  "-g8QUE47mnk": "2026-12-31",
+  "wcggb08BiX4": "2026-12-31",
+  "-haJ6dFMavY": "2026-12-31",
+  "963LmxDKOQQ": "2026-12-31"
  },
  "taken": {
   "date": "2026-12-31",
@@ -245,7 +262,11 @@
    "Stefan Mischook": 1,
    "Theo - t3.gg": 2,
    "氪學家": 1,
-   "废才俱乐部Club": 1
+   "废才俱乐部Club": 1,
+   "Two Minute Papers": 1,
+   "硅谷101": 1,
+   "程序员老王": 1,
+   "凱文大叔AI程式設計教室": 1
   }
  }
 }

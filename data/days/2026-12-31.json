@@ -2,6 +2,145 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "bfa58d09e24c",
+   "kind": "blog",
+   "source": "jeffgeerling.com",
+   "source_url": "https://jeffgeerling.com",
+   "title": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+   "url": "https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/",
+   "published": "2026-12-31T15:30:00+00:00",
+   "basis": "full",
+   "brief_zh": "Raspberry Pi 5 在 macOS 移植项目 Pectin 上实现了 Wake-on-LAN，但由于缺乏底层固件支持，休眠几乎不省电，实用价值有限。",
+   "background_zh": "在 Raspberry Pi 5 上运行 macOS 的项目 Pectin 和 Project Malum 近期新增了休眠与 Wake-on-LAN (WoL) 支持，作者对此进行了实测，并探讨为何官方 Pi OS 一直没有加入该功能。",
+   "conclusion_zh": "由于缺乏 RP1 到 BCM2712 的 GPIO 唤醒固件支持，Pi 5 上的 WoL 无法带来实质性的省电效果，这正是 Pi OS 不支持该功能的原因。作者希望预计 2028 年推出的 Pi 6 能原生支持 WoL。",
+   "points_zh": [
+    "Pectin 采用的 WoL 方案只是权宜之计：由于 RP1 芯片上用于唤醒主控 BCM2712 的 GPIO47 (2712_WAKE) 引脚缺乏固件支持，Pectin 让 BCM2712 保持通电但处于空闲状态，改用 PCIe 来唤醒。",
+    "休眠模式几乎不省电：作者实测接有多个 USB 外设和 eGPU 的 Pi 5 时，最初休眠功耗甚至高于空闲；修复一个导致 CPU0 占用率 100% 的 bug 后，休眠也仅比空闲省下约 0.5W，远不如 Pi 官方的 Suspend-to-RAM 模式。",
+    "Wake-on-LAN 功能本身可以跑通，但有使用限制：向网卡发送 magic packet 确实能唤醒系统，但不会唤醒外接显示器（需通过 SSH 运行 `caffeinate -u -t 5`）；此外，若有活跃的 SSH 会话，macOS 默认会阻止进入休眠。"
+   ],
+   "topics": [
+    "Raspberry Pi",
+    "macOS",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "8930269c632a",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "2026 is ending with a fizzle rather than a bang",
+   "url": "https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather",
+   "published": "2026-12-31T14:52:05+00:00",
+   "basis": "short",
+   "brief_zh": "Gary Marcus 认为 2026 年 AI 在数学和编程上凭借神经符号结合取得了巨大进展，但年底整体发展却显得虎头蛇尾。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "points_zh": [
+    "通过将神经网络与符号 AI 结合形成 neurosymbolic hybrids，AI 在 2026 年的数学和编程领域取得了长足进步，但作者认为在其他方面这一年过得并不顺利。"
+   ],
+   "topics": [
+    "AI",
+    "Neurosymbolic"
+   ]
+  },
+  {
+   "id": "db9afcedb02f",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "Kieran Healy: ‘Cars and Income in New York City’",
+   "url": "https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/",
+   "published": "2026-12-31T14:02:54+00:00",
+   "basis": "full",
+   "brief_zh": "纽约市的车辆拥有率整体上随收入升高而增加；社区层面的数据容易造成误导，在同一区域内对比个体家庭，高收入群体更可能有车。",
+   "background_zh": "针对 TikTok 上关于“真正纽约客和工薪穷人才拥有汽车”的争论，作者使用 2020 至 2024 年美国社区调查中约 123,000 个纽约家庭的微观数据进行了核查，以避免社会学中常见的生态谬误。",
+   "conclusion_zh": "作者最后通过地图总结出两个规律：住在哪里（是否有地铁）极大影响你是否拥有汽车；但在纽约同一区域内比较，收入越高的家庭越有条件开车。",
+   "points_zh": [
+    "全纽约市范围内，家庭收入越高，有车的比例越高：年收入低于 25,000 美元的家庭有车率为 25%，而 20 万至 30 万美元的家庭高达 70%，拥有两辆及以上车的比例也从 4% 升至 36%。",
+    "最高收入组（超 30 万美元）有车率微降至 65%，主要受曼哈顿拉低：约 40% 的最富裕家庭住在曼哈顿，而曼哈顿在各收入水平下的有车率都是全市最低的。",
+    "直接看社区中位数收入会得出相反结论，产生误导：按社区排名，最富裕的 10% 社区只有 34% 的家庭有车；但若在同一个 PUMA 区域内按家庭自身收入对比，最富裕的 10% 家庭有车率最高，达 67%。",
+    "纽约的车辆分布高度受地铁覆盖影响，但在同一地区内仍是富人更可能有车：低收入群体确实占所有有车人的约 39%，但同时也占所有无车人的 63%。"
+   ],
+   "topics": [
+    "Data Analysis",
+    "Urban Economics",
+    "Statistics"
+   ]
+  },
+  {
+   "id": "7ef40638f075",
+   "kind": "blog",
+   "source": "construction-physics.com",
+   "source_url": "https://construction-physics.com",
+   "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+   "url": "https://www.construction-physics.com/p/the-federal-government-should-do",
+   "published": "2026-12-31T13:02:34+00:00",
+   "basis": "full",
+   "brief_zh": "美国建筑规范影响着每年约 2.2 万亿美元的建筑支出，却普遍缺乏严谨的成本效益分析，作者主张应由联邦政府接手这项工作。",
+   "background_zh": "美国联邦机构在制定重大法规（如 NHTSA 的自动紧急刹车规则）时必须进行成本效益分析，但国会立法和由私人组织制定的建筑规范却没有这一要求。",
+   "conclusion_zh": "作者建议将这一职责交给 HUD（美国住房和城市发展部）或 NIST（美国国家标准与技术研究院），并呼吁立法者在酝酿中的“ROAD to Housing Act 2.0”中加入由联邦机构开展建筑规范成本效益分析的条款。",
+   "points_zh": [
+    "现行建筑规范更新的成本分析极其薄弱：主导 IRC 和 IBC 的 ICC 要求估算成本，但不要求对效益做经济预测；被其引用的专业标准（如混凝土协会的 ACI 318）甚至完全没有成本效益分析要求。",
+    "各州的审查也流于形式：虽然 47 个州要求对新规做财政分析，但罗德岛州更新规范时仅分析了 1300 多项变动中的约 40 项，宾夕法尼亚和缅因州则直接拒绝估算，马里兰州则声称“无经济影响”。",
+    "现有第三方机构的填补努力非常有限：如 Center for Building in North America、NAHB 等组织的分析要么只针对少数条款，要么只算成本不算效益。",
+    "由联邦政府统一负责成本效益分析更具优势：不仅能覆盖所有主要示范规范（不止 ICC 的），还能避免各州重复劳动，既能找出过于繁琐的条款加以放宽，也能发现值得收紧的领域（如学校空气过滤标准）。"
+   ],
+   "topics": [
+    "Policy",
+    "Construction",
+    "Economics"
+   ]
+  },
+  {
+   "id": "e18c79a6bd6b",
+   "kind": "blog",
+   "source": "shkspr.mobi",
+   "source_url": "https://shkspr.mobi",
+   "title": "Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆",
+   "url": "https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/",
+   "published": "2026-12-31T12:34:18+00:00",
+   "basis": "full",
+   "brief_zh": "Essager ES-BT30 是一款不到 £15 的蓝牙发射接收器，带小 OLED 屏和双设备配对功能，适合给老旧电视低成本加上蓝牙。",
+   "background_zh": "作者健身房里的电视没有蓝牙功能，想在不打扰邻居的情况下用蓝牙耳机看电视，于是花了约 £14 买了这个转换器。",
+   "conclusion_zh": "装上 ES-BT30 后，作者的老电视顺利支持了蓝牙，再也不用外放吵到邻居了。",
+   "points_zh": [
+    "上手很简单，即插即用。3.5mm 音频口插电视耳机孔，USB-A 转 C 线接电视 USB 口或外部电源供电，拨到发射模式就能用，作者还额外花了 £0.92 买了根音频延长线。",
+    "最大的亮点是自带 OLED 小屏幕，配对省心。它能扫描并显示附近的耳机，用滚轮和多功能键就能操作，还支持同时连接两副蓝牙耳机，方便和朋友一起看电视。",
+    "音质和续航表现中规中矩，但够用。作者没测 250mAh 内置电池能撑多久（一直插电用），也没测它的接收模式；音质大概率不支持 LDAC 或 aptX，最大音量下有点轻微底噪，但播放音乐时听不出来。",
+    "性价比很高，同价位里少见带屏又支持双配对的型号。在英国卖不到 £15，在 AliExpress 上有时能 £11 左右拿下。"
+   ],
+   "topics": [
+    "Bluetooth",
+    "Hardware Review",
+    "DIY"
+   ]
+  },
+  {
+   "id": "7012c6e687d2",
+   "kind": "blog",
+   "source": "dfarq.homeip.net",
+   "source_url": "https://dfarq.homeip.net",
+   "title": "Apple II+ discontinued December 31, 1982",
+   "url": "https://dfarq.homeip.net/apple-ii-discontinued-december-31-1982/?utm_source=rss&utm_medium=rss&utm_campaign=apple-ii-discontinued-december-31-1982",
+   "published": "2026-12-31T12:00:57+00:00",
+   "basis": "full",
+   "brief_zh": "Apple II+ 在 1979 年 6 月推出、1982 年底停产，共售出约 38 万台，虽然硬件存在局限，但为苹果软件版权诉讼确立了先例，如今反而因存世量少而更具收藏价值。",
+   "background_zh": "作者在回顾 1982 年 12 月 31 日停产的 Apple II+，介绍这款 Apple II 系列第二代机型在个人电脑早期历史中的定位和演进。",
+   "conclusion_zh": "虽然 Apple IIe 更好用、也是该系列生命周期最长的机型，但因为 IIe 销量大得多，存世更少的 Apple II+ 如今反而更稀有、更值钱。",
+   "points_zh": [
+    "内存和扩展性相比前代有调整，定价 1,195 美元（折合 2026 年约 5,375 美元）。早期可选 16K 到 64K 内存，1980 年内存降价后 48K 成为标配，再插一张插在 0 号槽的语言卡就能扩到 64K，并通过 bank switching 技术与 12K ROM 和 4K I/O 共存。",
+    "支持从磁盘自动启动，并升级了带图形命令的 Applesoft Basic。不过它和初代一样不支持小写字母，想用的话得换 ROM、买第三方显卡，还得重新给键盘接线。",
+    "兼容机和诉讼留下了重要影响。除了 Bell and Howell 的贴牌版本，市场上还出现了 Franklin Ace 等克隆机，苹果起诉 Franklin 一案确立了计算机软件受版权保护的法律先例。",
+    "停产是因为市场竞争和产品老化。1980 年推出的 Apple III 销量低迷，Apple II+ 反而继续卖了一阵，但到了 1982 年，面对比它更便宜、自带小写字母和声音功能的 Atari 800 和 Commodore 64，它显得过时了，随后被 1983 年 1 月推出的 IIe 取代。"
+   ],
+   "topics": [
+    "Retro Computing",
+    "Apple",
+    "Tech History"
+   ]
+  },
+  {
    "id": "fb242c55b039",
    "kind": "blog",
    "source": "idiallo.com",
@@ -232,6 +371,29 @@
     "Investigative journalism",
     "Baseball",
     "Predatory lending"
+   ]
+  },
+  {
+   "id": "6ebc2b269d39",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Power and (ir)responsibility, versus results",
+   "url": "https://garymarcus.substack.com/p/power-and-irresponsibility-versus",
+   "published": "2026-12-30T15:35:59+00:00",
+   "basis": "full",
+   "brief_zh": "作者猛烈抨击硅谷 AI 高管和从业者在缺乏问责与实际回报的情况下过度膨胀的权力欲，认为他们的产品目前带来的更多是灾难和“slop”。",
+   "background_zh": "近期多名硅谷 AI 从业者（包括 Anthropic 员工 Michael Graczyck 和 Tao Lin、Meta 首席 AI 官 Alexandr Wang）发表了争议言论，引发了作者对“这群未经选举的人凭什么决定人类未来”的质疑。",
+   "conclusion_zh": "作者希望美国国会能尽快认清这一现实，并对这些科技巨头有所回应。",
+   "points_zh": [
+    "争议言论暴露了硅谷从业者的真实心态。作者点名提到 Anthropic 员工 Michael Graczyck 认为可以让 Claude 决定谁生谁死，以及 Alexandr Wang 和另一位 Anthropic 员工 Tao Lin 的言论，并讽刺他们事后道歉只是为了掩盖痕迹。",
+    "AI 产品在现实中带来的负面影响远大于实际收益。作者列举了网络犯罪激增、AI 相关的妄想甚至死亡事件、认知退化、对中学和大学教育的破坏以及大规模虚假信息，同时指出多项研究显示大多数公司使用 AI 产品的投资回报率（RoI）很低。",
+    "就连被视为 AI 价值标杆的编程领域，最主要的副产品似乎也是“slop”（低质垃圾内容）。作者认为，擅长制造生成垃圾内容的工具或许能帮这些人博取关注、收割相信他们做出了 AGI 的投资人，但绝不足以让他们成为社会的合格管理者。"
+   ],
+   "topics": [
+    "AI Ethics",
+    "AI Industry",
+    "Regulation"
    ]
   },
   {
@@ -691,6 +853,29 @@
    ]
   },
   {
+   "id": "20be2867d53d",
+   "kind": "blog",
+   "source": "garymarcus.substack.com",
+   "source_url": "https://garymarcus.substack.com",
+   "title": "Is Scott Aaronson a “raging doofus”?",
+   "url": "https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus",
+   "published": "2026-12-29T14:02:21+00:00",
+   "basis": "full",
+   "brief_zh": "Gary Marcus 反驳了量子计算学者 Scott Aaronson 对自己此前质疑 AI 数学证明的攻击，并指出 Aaronson 自己后来也承认 AI 生成的证明写得很糟、且曾因过度迷恋 AI 引发过加密被破解的虚假恐慌。",
+   "background_zh": "Scott Aaronson 此前发文盛赞生成式 AI 发现了“数学真理的新大陆”，并在博客里猛烈抨击 Gary Marcus 和研究生 Jennifer Nielsen 对 Claude 辅助证明黎曼猜想的质疑，甚至称 Marcus 为“raging doofus”。",
+   "conclusion_zh": "作者最后总结道，这个故事的教训是：哪怕像 Aaronson 这样聪明的人，一旦爱上某个想法或技术，也可能彻底失去客观性。",
+   "points_zh": [
+    "Marcus 澄清自己从未说黎曼猜想的 AI 证明是错的，而是关注证明的质量与优雅度。他当时部分声援了遭到人身攻击的 Nielsen，认为她的两点质疑值得评估：一是证明里包含垃圾内容（这一点后来似已得到证实），二是 Lean 代码里可能存在污染验证的重言式（这一点后来被证伪，Marcus 也在 11 月 24 日发帖更新了结果）。",
+    "Aaronson 自己在 12 月中旬的播客里打脸了此前的立场。他在节目中亲口批评当前 AI 模型产出的证明“写得很糟糕”“没必要地晦涩冗长”，这恰恰印证了 Marcus 和 Terence Tao 等人的担忧，Tao 甚至把未经筛选的大量 AI 新定理比作“有毒废料”。",
+    "过度迷恋 AI 还让 Aaronson 闹出过加密货币领域的虚假恐慌。感恩节期间，他暗示最常见的加密算法已被 AI 破解，导致比特币下跌、科技圈人心惶惶，但 YouTuber 兼软件工程师 Mo Bitar 指出，RSA-2048 至今并未被破解，这场恐慌完全是过早的误判。"
+   ],
+   "topics": [
+    "AI in Math",
+    "AI Hype",
+    "Cryptography"
+   ]
+  },
+  {
    "id": "e1d7e54cd926",
    "kind": "blog",
    "source": "shkspr.mobi",
@@ -893,5 +1078,5 @@
   "important": [],
   "liked": []
  },
- "generated_at": "2026-12-30T23:37:50.827947+00:00"
+ "generated_at": "2026-12-31T15:38:39.418731+00:00"
 }
