@@ -1,0 +1,311 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "id": "c530fce9a48a",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Quoting Ben Collins",
+   "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "published": "2027-01-01T01:39:12+00:00",
+   "basis": "short",
+   "brief_zh": "Ben Collins 建议每当某件作品真正打动自己时，就主动联系创作者表达感谢，因为真诚的赞美并不常见，却能鼓励对方坚持下去。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "points_zh": [
+    "他回忆自己做过最棒的新年决心，就是一旦文章、歌曲、影视或任何作品打动自己，就尽力联系创作者，告诉对方这让自己的生活变得更好；许多人都会回复，而且总能让他们开心一整天。",
+    "很多人误以为创作者每天都被赞美淹没，但当下网络环境其实颇为负面，一句免费的赞美可能真的能让人有动力继续创作下去。"
+   ],
+   "topics": [
+    "Creativity",
+    "Life",
+    "Community"
+   ]
+  },
+  {
+   "id": "e7f20616daed",
+   "kind": "blog",
+   "source": "lcamtuf.substack.com",
+   "source_url": "https://blog.coredump.cx",
+   "title": "The rest is noise",
+   "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+   "published": "2027-01-01T01:18:23+00:00",
+   "basis": "full",
+   "brief_zh": "计算机本身是确定性的，但我们可以利用齐纳二极管的雪崩噪声配合廉价的运放电路，低成本地生成可靠的物理随机噪声，并按需加工成白噪声、粉红噪声或布朗噪声。",
+   "background_zh": "文章接续前作对声音合成波形的讨论，解决如何在不使用昂贵传感器或复杂屏蔽设计的前提下，获得可用于音频合成或作为熵源的随机噪声信号。",
+   "conclusion_zh": "作者给出了该雪崩噪声放大电路的实录音频样例，认为它比网上常见的单三极管方案对偏置和电源电压的要求更宽松，在低频段是更合适的低成本选择。",
+   "points_zh": [
+    "白噪声、粉红噪声和布朗噪声的区别在于频率衰减特征，白噪声在各频率上强度恒定（电压读数彼此独立，不要求均匀分布，只要没有时间相关性即可），布朗噪声按 1/f² 功率谱（1/f 电压幅度）衰减，粉红噪声则介于两者之间，按 1/f 功率谱（1/√f 电压幅度）衰减。",
+    "在软件中，可以用确定性的伪随机数直接生成白噪声，用带衰减系数（如 0.999）的随机游走生成布朗噪声，或者用 Voss-McCartney 算法将约十路按 2 的幂次间隔更新的白噪声流相加来近似粉红噪声。",
+    "在模拟电路中，给白噪声接一个一阶 R-C 低通滤波器（例如 1 kΩ 和 10 µF，截止频率约 16 Hz）即可得到布朗噪声；若要近似粉红噪声，则需将白噪声分成多路按十倍频程衰减的副本，分别通过不同截止频率的低通滤波器再求和。",
+    "普通电子元件的热噪声太弱，极易被电源或 Wi-Fi 干扰淹没，但反向击穿电压在 7 V 以上的齐纳二极管（如 BZX79-C10）会产生强得多的雪崩噪声，只需约 1 mA 电流和 11–16 V 偏置电压（可用电容电荷泵生成），配合 MCP6022 等带宽至少 10 MHz 的运放搭建约 500 倍增益的交流耦合放大电路，就能直接驱动小扬声器输出音频噪声。"
+   ],
+   "topics": [
+    "Electronics",
+    "Signal Processing",
+    "Randomness"
+   ]
+  },
+  {
+   "id": "57a8213f0367",
+   "kind": "blog",
+   "source": "eli.thegreenplace.net",
+   "source_url": "https://eli.thegreenplace.net",
+   "title": "Summary of reading: October - December 2026",
+   "url": "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/",
+   "published": "2027-01-01T01:06:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者整理并点评了自己在 2026 年 10 月至 12 月读完的 13 本新书和 3 本重读书目，涵盖科技史、数学与形式化验证、文学小说和历史传记。",
+   "background_zh": "这是 Eli Bendersky 的季度阅读总结，逐一记录了每本书的内容概况与个人阅读评价。",
+   "conclusion_zh": "文章以列出重读书目直接收尾，没有做额外总结。",
+   "points_zh": [
+    "科技、数学与形式化验证方面，作者高度评价《The Proof in the Code》，认为它高质量地梳理了 Lean 定理证明器与数学形式化的发展史（停在 2025 年 AI 拐点之前）；《Ignition!》把液体火箭推进剂史写得既扎实又幽默；《Problem-Solving Through Problems》虽然不少题超出自己水平但读起来很过瘾；而《Functional Programming in Lean》定位有些摇摆，只能算不错的入门书，《Logic for Programmers》则前半过于浅显、后半拼凑感强，作者并不满意。",
+    "历史与传记方面，《The Age of Wonder》通过多位英国科学家的群像写活了浪漫主义时期的科学史，值得一看；《Beyond the Horizons》详述了洛克希德的发展，但过于偏向公司与历任 CEO、缺乏批评视角；《We the People》虽获普利策历史奖，但作者读后感到失望，明确不推荐；《When Einstein Walked with Gödel》的随笔前三分之二有启发，后三分之一明显变弱。",
+    "文学与非虚构方面，作者很喜欢心理咨询师自传《Maybe You Should Talk to Someone》，认为充满智慧与共情；小说《Olive Kitteridge》和《Eventide》都很耐读，《A Time to Love and a Time to Die》不错但文学水准略逊于作者重读的《All Quiet on the Western Front》。",
+    "除了上述 13 本新书，作者还重读了《Lab Girl》、《All Quiet on the Western Front》和《Factfulness》这三本书。"
+   ],
+   "topics": [
+    "Books",
+    "Reading",
+    "Mathematics"
+   ]
+  },
+  {
+   "id": "909fe197fb7c",
+   "kind": "blog",
+   "source": "idiallo.com",
+   "source_url": "https://idiallo.com",
+   "title": "My 2026 Web Traffic",
+   "url": "https://idiallo.com/blog/my-2026-web-traffic",
+   "published": "2027-01-01T00:00:01+00:00",
+   "basis": "full",
+   "brief_zh": "2026 年作者单篇博客浏览量暴跌至上一年的约三分之一，但得益于 RSS、AI 机器人摘要和 Mastodon，网站总流量反而翻倍超过 1870 万。",
+   "background_zh": "作者回顾自己 2026 年的博客产出与流量数据，并与 2025 年进行对比，同时交代了 2027 年的写作计划。",
+   "conclusion_zh": "由于除了本职工作外还在经营副业创业，作者表示 2027 年会把更多精力放在业务上，博客更新频率会进一步降低，内容可能更多围绕自己的创业项目展开。",
+   "points_zh": [
+    "2026 年作者共写了 101 篇博客文章和 38 篇短文（2025 年为 177 篇和 24 篇），所统计的 101 篇文章总浏览量为 1,087,365 次，远低于 2025 年的 2,816,357 次。",
+    "尽管单篇阅读量下滑，但网站总流量从 2025 年的 9,158,823 翻倍到了 18,703,423，主要增量来自暴涨的 RSS 订阅、AI 机器人摘要抓取以及 Mastodon。",
+    "流量曲线在 2 月出现明显跳升，作者称之为“Karpathy 效应”——Andrej Karpathy 把他的博客加入了必读技术博客清单，导致它迅速进入了各大 RSS 阅读器的推荐列表。"
+   ],
+   "topics": [
+    "Blogging",
+    "Web Traffic",
+    "RSS"
+   ]
+  },
+  {
+   "id": "ad4e492db3a9",
+   "kind": "blog",
+   "source": "seangoedecke.com",
+   "source_url": "https://seangoedecke.com",
+   "title": "Moral mazes in big tech companies",
+   "url": "https://seangoedecke.com/moral-mazes/",
+   "published": "2027-01-01T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "Robert Jackall 的《Moral Mazes》揭示了大公司的真实运作逻辑，这些基于 1980 年代传统巨头的观察在今天的科技大厂中依然高度适用。",
+   "background_zh": "作者长期受社会学著作《Moral Mazes》启发并撰写关于科技大厂动态的博客。他想回应一个常见疑问：一本写于 80 年代、研究 Dow Chemical 和 Ford 等工厂型巨头的书，为什么对 2027 年的现代科技从业者仍有意义。",
+   "conclusion_zh": "大规模人类协作中永远存在“道德迷宫”，甚至在 AI Agent 群体中也出现了类似现象，无法彻底消除只能尽量减少；作者强烈推荐在大型科技公司工作的人阅读《Moral Mazes》，看清现实总比盲目乐观好。",
+   "points_zh": [
+    "研究公司运作应关注实际机制而非“商业伦理”。Jackall 反对从第一性原理推导公司“应该”怎么做，而是逆向研究决定经理人真实行为的激励机制，这也是作者博客一贯的分析方法。",
+    "职场第一法则是做经理在乎的事，而不是自认为“正确”或“技术很酷”的事。工程师应先搞清楚经理及上级经理的考核目标，并确保经理明白你的工作如何帮他们达成目标。",
+    "上下级之间存在保护与忠诚的隐性契约。下属必须避免让老板当众出丑、及时同步信息、不越级汇报；作为回报，老板会保护你免受组织动荡的波及，否则下属会被抛弃。",
+    "层级制中“细节下放，功劳上收”，下放细节的本质是下放风险。如果上级把指令说得模糊，出了事故责任就在执行者头上，因此大厂期望资深工程师在技术不确定时替经理承担风险并做决定。",
+    "职场中的“公司黑话”是一种避免经理人心理崩溃的社交润滑剂。管理层常被迫在公开场合说违心话，能听懂潜台词、不逼着经理“说谎”的员工会让经理感到“舒适”（comfort），从而被视为可信赖的同盟。"
+   ],
+   "topics": [
+    "tech culture",
+    "management",
+    "book review"
+   ]
+  },
+  {
+   "id": "9756bf06b758",
+   "kind": "blog",
+   "source": "borretti.me",
+   "source_url": "https://borretti.me",
+   "title": "Books I Enjoyed In 2026H2",
+   "url": "https://borretti.me/article/books-i-enjoyed-in-2026h2",
+   "published": "2027-01-01T00:00:00+00:00",
+   "basis": "full",
+   "brief_zh": "作者盘点了自己在 2026 年下半年喜欢的 17 本书，涵盖科幻、哲学、历史、逻辑学和太空殖民设计等多个领域，并为其中 5 本打了星标。",
+   "background_zh": "继上半年的书单后，作者分享了自己在 2026 年下半年的阅读清单和简短评注。",
+   "conclusion_zh": "原文以对《Elements of Argumentation》的简短评价收尾，没有给出整体总结。",
+   "points_zh": [
+    "科幻与文学类中有多本星标推荐，作者偏爱设定独特且文笔克制的作品。包括重读两次、描绘快速起飞奇点的《The Metamorphosis of Prime Intellect》，充满 19 世纪灵学世界观的《Summerland》，文风超现实的《Aladdin’s Problem》，以及比《Neuromancer》更易读的赛博朋克佳作《Hardwired》。",
+    "哲学与伦理类书籍中，作者认可 Quine 的《The Web of Belief》和《Philosophy of Logic》，但批评 MacIntyre 的《After Virtue》在复兴亚里士多德主义时显得枯燥乏味。",
+    "历史与社会科学方面，《Emperor of China》（康熙帝）展现了皇帝在信息不对称环境下的独特处境，《Moscow 1941》记录了苏联在二战初期的混乱与荒诞，此外还读了预测领域的《Superforecasting》。",
+    "技术、逻辑与太空题材方面，作者读了介绍斯坦福环面和奥尼尔圆柱体原始设计的《Space Settlements》，以及入门集合论《Set Theory》、离散数学《A Logical Approach to Discrete Math》和形式化论证《Elements of Argumentation》。"
+   ],
+   "topics": [
+    "books",
+    "sci-fi",
+    "philosophy"
+   ]
+  },
+  {
+   "id": "7e12399281ec",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "unkernel",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "published": "2026-12-31T23:47:39+00:00",
+   "basis": "short",
+   "brief_zh": "unkernel 是一种在 WebAssembly 中运行 Linux 的更小、更快的机制，它直接由原生 WASM 内核处理系统调用，比模拟整台电脑的 v86 更高效。",
+   "background_zh": "作者此前曾尝试过用 v86 在 WebAssembly 中运行 Linux，最近在研究将 Linux 机器运行在 Cloudflare Durable Objects 中的 computerplease 项目时发现了 unkernel。",
+   "conclusion_zh": "原文以介绍 computerplease 如何利用 unkernel 在 Cloudflare Durable Objects 中运行廉价完整 Linux 机器收尾。",
+   "points_zh": [
+    "unkernel 的核心优势在于精简和高速，它省去了整机模拟，直接通过原生 WASM 内核处理 syscalls。该项目于 11 月上线，目前已吸引不少关注。",
+    "它不仅适用于浏览器端，作者还看好它作为服务端代码安全沙箱的潜力。",
+    "unkernel-rs 提供了基于 Wasmtime 的 Rust 和 Python 包，可通过一条 uv 命令直接运行 Linux 7.x 微型虚拟机并执行 shell 指令。"
+   ],
+   "topics": [
+    "webassembly",
+    "linux",
+    "sandboxing"
+   ]
+  },
+  {
+   "id": "3c8da843a2a4",
+   "kind": "blog",
+   "source": "simonwillison.net",
+   "source_url": "https://simonwillison.net",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "published": "2026-12-31T23:33:36+00:00",
+   "basis": "full",
+   "brief_zh": "2026 年最后一天，SpaceX Super Intelligence 发布了闭源模型 Grok 5，新晋团队 River 发布了开源权重模型 River-1-Base，两家都少见地公开了详细的训练算力数据。",
+   "background_zh": "在 2026 年底，两家实验室同时赶在最后一天推出了新模型，作者汇总了它们的参数规模、性能表现和训练成本信息。",
+   "conclusion_zh": "作者表示自己尚未试用 River-1（正在等待 OpenRouter 上线指令微调版本），并认为年底能同时看到闭源和开源实验室透明披露训练算力数据让人耳目一新。",
+   "points_zh": [
+    "Grok 5 是 1.8T 参数的 looped transformer 模型，使用 100T tokens 和全新 C++ 技术栈，在 22 万张 NVIDIA GPU 上训练了 11 天。其在 SpaceX 和 Tesla 工程基准上超越了所有公开模型，在 Artificial Analysis 上得分 60，追平 Gemini 4 Neon，比 Grok 4.7 高出 25 分。",
+    "SpaceXSI 罕见地披露了训练时的功耗利用率：每个 GB300 NVL72 机架额定功率为 136 千瓦，Grok 5 训练期间中位数机架运行在额定功率的 86%，而下一代模型已达到 91%。",
+    "River-1-Base 由 xAI 联合创始人 Igor Babuschkin 创立的 River 发布，是一个 2.66T 参数（52.8B 激活，1M 上下文）的开源权重模型，权重体积达 5.32 TB。它仅由 4 人团队在约 60 天内基于 GB300 GPU 完成，消耗约 138 万 GB300 GPU 小时，总成本约 750 万美元。"
+   ],
+   "topics": [
+    "llm release",
+    "training compute",
+    "open weights"
+   ]
+  },
+  {
+   "id": "6e9a48d1430d",
+   "kind": "blog",
+   "source": "idiallo.com",
+   "source_url": "https://idiallo.com",
+   "title": "You Were Never Getting That Job",
+   "url": "https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job",
+   "published": "2026-12-31T23:08:01+00:00",
+   "basis": "full",
+   "brief_zh": "很多公开招聘的岗位根本不会录用外部候选人，只是为了走公司内部提拔的合规流程。",
+   "background_zh": "求职者在 LinkedIn 等平台投递简历后经常石沉大海，作者结合自身经历揭示了这背后的职场潜规则。",
+   "conclusion_zh": "文章在揭示这一现实后戛然而止，指出你拿不到工作甚至收不到回复，往往只是因为那个岗位本身就是为了满足内部流程而设的。",
+   "points_zh": [
+    "外部招聘帖有时只是一场走过场的仪式。当公司想内部提拔某位员工时，政策要求必须先将岗位向公众开放，只有外部找不到合适人选时才能提拔内部员工，但实际上这个坑早已被预定。",
+    "求职者不需要过度内耗或怀疑自己简历写得不好。虽然公司会收集简历甚至安排面试，但从一开始就没有打算录用外部人选，求职者无论怎么优化准备都没用。",
+    "这种做法通常不是法律要求，而是公司内部的人力资源政策。作者查证后没有找到相关法律条文，这类政策主要是为了防止裙带关系、显得流程公平，以及规避公司的法律风险。"
+   ],
+   "topics": [
+    "career",
+    "hiring",
+    "workplace"
+   ]
+  },
+  {
+   "id": "6618f5ba8779",
+   "kind": "blog",
+   "source": "joanwestenberg.com",
+   "source_url": "https://joanwestenberg.com",
+   "title": "How to Build God",
+   "url": "https://www.joanwestenberg.com/p/how-to-build-god",
+   "published": "2026-12-31T21:05:50+00:00",
+   "basis": "full",
+   "brief_zh": "从工程设计的角度看，人类是“造神”的物种，真正能跨越时代留存下来的信仰、组织或理念，都需要遵循一套特定的构建法则。",
+   "background_zh": "土耳其 Göbekli Tepe 遗址的发现表明，人类是先建造了神庙才开始定居和务农的。作者以此为引，抛开宗教本身，像工程师一样拆解如何设计一个能自我延续、超越个人寿命的价值体系（即“神”）。",
+   "conclusion_zh": "原文在介绍第四条法则（用日常节奏取代宣言）列举组织例证时截断，未展示后续内容。",
+   "points_zh": [
+    "“偶像”与“工具”不同，它能让陌生人建立大规模信任与合作。人类靠八卦和熟人监督只能维持几百人的小群体，而共同的信仰、货币或规则就像运行在人脑上的软件，让素不相识的人也能协同工作，同时为生活提供优先级并赋予痛苦以意义。",
+    "成熟的“神”会变得像重力一样被视为理所当然，且完全不依赖创始人的存在。比如人权、八小时工作制或国家概念，它们早已融入日常；即使没有教士或奇迹，现代人也在不知不觉中崇拜着地位、外貌或舒适感等“神”。",
+    "法则一：直击人类无法用技术解决的深层创伤，而不是像创业公司那样推销“改进方案”。产品只能解决具体问题，一旦有更便宜的替代品就会被抛弃；而持久的信仰直面的是善恶、孤独、死亡等存在主义困境。",
+    "法则二：建立不依赖个人魅力的可复制机制，避免创始人成为单点故障。以公元 530 年左右的《圣本笃规》为例，这本像 COO 手册一样极其务实的小书让本笃会修道院延续了千年，而靠个人威望建立的军阀割据往往一两代就消亡了。",
+    "法则三：设置高门槛和牺牲机制，而不是像互联网产品那样消除所有阻力。经济学家 Laurence Iannaccone 的研究表明，免费且毫无要求的群体只会吸引随波逐流的看客，而需要付出代价（如早起、禁欲、严苛考核）的组织反而能筛选出高忠诚度成员，因为牺牲会催生神圣感。",
+    "法则四：靠日常仪式和生活节奏来维持，而不是光靠宣言或理念。宣言只能调动大脑的理性分析，在疲惫和压力下很快会被遗忘；真正有效的宗教和组织会通过祈祷、聚会、固定休息日或每周例会等习惯来接管人的日常。"
+   ],
+   "topics": [
+    "culture",
+    "psychology",
+    "history"
+   ]
+  },
+  {
+   "id": "d373eb5382b1",
+   "kind": "blog",
+   "source": "daringfireball.net",
+   "source_url": "https://daringfireball.net",
+   "title": "★ The Ten Badge Commandments",
+   "url": "https://daringfireball.net/2026/12/the_ten_badge_commandments",
+   "published": "2026-12-31T20:25:47+00:00",
+   "basis": "full",
+   "brief_zh": "应用图标上的红点角标应当只用于需要用户处理的操作，并且必须清晰易懂、跨设备同步且容易清除或关闭。",
+   "background_zh": "Michael Lopp 提出了十条“角标戒律”，作者结合自己在苹果设备上的糟糕体验，重点讨论了其中最让人抓狂的几条。",
+   "conclusion_zh": "文章以作者借橄榄球比赛开玩笑收尾，强调了遵守这些基本交互规范对于避免惹怒用户的重要性。",
+   "points_zh": [
+    "作者能容忍苹果在设置里用角标提示 AppleCare 等广告信息，但无法接受这些角标难以清除且无法彻底关闭。他在九月测试多台新评测机时，AppleCare 提醒角标一度涨到 7 个，无论怎么点击都消不掉，还同步到了所有设备上，严重违反了“一键清除”和“轻松隐藏”的原则。",
+    "最容易被忽视但同样惹人厌烦的是“含义不明”和“跨设备不同步”的问题。作者在新的 iPad Mini 上用 Apple News 玩填字游戏时，Puzzles 标签页突然冒出一个数字 7 的红点，既不知道它代表什么，也没法消掉，其他设备上更是没有，直到几天后它又莫名其妙地消失了。"
+   ],
+   "topics": [
+    "UI/UX",
+    "Apple",
+    "software-design"
+   ]
+  },
+  {
+   "id": "99650fa7cd33",
+   "kind": "blog",
+   "source": "troyhunt.com",
+   "source_url": "https://troyhunt.com",
+   "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+   "url": "https://www.troyhunt.com/weekly-update-536/",
+   "published": "2026-12-31T15:44:51+00:00",
+   "basis": "short",
+   "brief_zh": "网络安全领域正处于前所未有的动荡期，AI 的加速发展让明年的安全局势变得极难预测。",
+   "background_zh": "",
+   "conclusion_zh": "",
+   "points_zh": [
+    "即便在录制这期视频之后，又发生了多起极其糟糕的安全事件，随着 AI 加速一切，加密风险、向后量子密码学（PQC）的加速迁移以及更多的数据泄露都将成为明年的重点，但没人能准确预言还会发生什么。"
+   ],
+   "topics": [
+    "cybersecurity",
+    "AI",
+    "encryption"
+   ]
+  },
+  {
+   "id": "548040a3e742",
+   "kind": "blog",
+   "source": "berthub.eu",
+   "source_url": "https://berthub.eu",
+   "title": "How software development lost its way, and how we can continue to make serious software",
+   "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+   "published": "2026-12-31T14:45:00+00:00",
+   "basis": "full",
+   "brief_zh": "“编程就是理解”，当前 AI 驱动的软件开发正在摧毁团队对代码的理解和长期维护能力，严肃的软件开发者必须通过亲手编写、减少依赖并维护独立基础设施来坚守阵地。",
+   "background_zh": "软件开发界正大批转向 agentic AI 编程，作者认为这让本就衰落的“严肃软件开发”（即人们长期依赖的关键软件）濒临死亡，因此撰写本文反思 AI 编程的隐患及应对之道。",
+   "conclusion_zh": "坚持严肃软件开发的团队必须进行“双重离婚”：一方面亲手编写并理解代码，另一方面脱离动辄 1600 个依赖的主流框架，转而维护自己的基础设施，甚至在原项目维护者迷失方向前进行 fork，只使用彼此信任、可理解的依赖，等待世界重新认识到“编程即理解”的价值。",
+   "points_zh": [
+    "AI 生成代码无法建立对系统的理解，这是长期维护的致命伤。作者引用 Kristen Nygaard 的话“编程就是理解”，指出人类团队通过亲手编写和迭代，能同时理解“代码怎么做”和“软件要做什么”，从而控制复杂度；而 AI 不仅本身缺乏持续的上下文理解，还让开发者不再阅读代码，甚至吹嘘这一点。",
+    "适度的“摩擦”对控制软件复杂度至关重要。手工敲代码和重构很费力，这种摩擦会迫使开发者提前思考、编写模块化代码，并三思而后行（例如避免引入类似 left-pad 那样多达 1600 个依赖的庞杂结构）。AI 消除了这种摩擦，反而容易制造出失控的庞大代码库。",
+    "押注未来 AI 能解决自己制造的代码山风险极高。目前的开发模式实际上是在赌未来 LLM 总能理解庞杂代码并救场，或者采用“一次性软件”推倒重来；虽然极少数顶尖团队（如 SQLite）或许能驾驭 AI，但绝大多数开发者只会因此丧失自身编程技能。",
+    "AI 编程流行的一大诱因是 AI 出现前的软件生态已经过于臃肿。现代项目动辄层层叠加框架、引入上百万行未经审查的依赖，新手门槛极高，因此能自动生成样板代码的 AI 备受欢迎。作者承认必须正视这一历史问题，回到更简单、健壮的状态。",
+    "航空、医疗、核电等关键领域仍需要真正懂代码的人。尽管“严肃软件开发者”的圈子在缩小，工具链和文档可能面临断层，但这些容错率极低的细分领域仍会需要能驾驭“理解”的团队。"
+   ],
+   "topics": [
+    "Software Engineering",
+    "AI Coding",
+    "Complexity Management"
+   ]
+  }
+ ],
+ "generated_at": "2027-01-01T05:01:28.327672+00:00"
+}
