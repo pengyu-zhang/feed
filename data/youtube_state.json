@@ -1,5 +1,5 @@
 {
- "last_run": "2027-01-01T05:01:28.352945+00:00",
+ "last_run": "2027-01-02T05:01:08.897511+00:00",
  "waiting": {},
  "done": {
   "PlnT4uQQZlg": "2026-11-24",
@@ -242,12 +242,21 @@
   "-haJ6dFMavY": "2026-12-31",
   "963LmxDKOQQ": "2026-12-31",
   "NljjYWP_4g0": "2027-01-01",
-  "LmP7SZ2PjGU": "2027-01-01"
+  "LmP7SZ2PjGU": "2027-01-01",
+  "AS0iA9930UE": "2027-01-02",
+  "qdKB46RM2N4": "2027-01-02",
+  "hbCbXQ6D-yM": "2027-01-02",
+  "DPIPZaoeKoY": "2027-01-02",
+  "KY4A6v7QQ58": "2027-01-02",
+  "4WIcjTNSbVw": "2027-01-02"
  },
  "taken": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "channels": {
-   "Lex Fridman": 1
+   "Best Partners TV": 2,
+   "Stefan Mischook": 1,
+   "硅谷101": 1,
+   "Machine Learning Street Talk": 1
   }
  }
 }

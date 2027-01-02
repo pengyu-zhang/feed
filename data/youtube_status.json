@@ -1,72 +1,63 @@
 {
  "Yannic Kilcher": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-28T07:37:41+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZHmQk67mSJgfCCTn7xBfew"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-28T07:37:41+00:00"
  },
  "Best Partners TV": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-31T12:00:33+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCGWYKICLOE8Wxy7q3eYXmPA"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2027-01-02T04:55:02+00:00"
  },
  "TLDR News EU": {
-  "ok": "2027-01-01T05:01:28.352945+00:00",
+  "ok": "2027-01-02T05:01:08.897511+00:00",
   "last_post": "2026-12-29T10:30:35+00:00"
  },
  "Stefan Mischook": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-30T21:14:40+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCyUBW72KU30dfAYWLVNZO8Q"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2027-01-01T18:25:27+00:00"
  },
  "Last Week in AI": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-09T16:02:00+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCKARTq-t5SPMzwtft8FWwnA"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-09T16:02:00+00:00"
  },
  "This Day in AI Podcast": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-04T04:21:30+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCwpNW6o_Kc13HQY5ol4rzsw"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-04T04:21:30+00:00"
  },
  "Theo - t3.gg": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-29T21:42:57+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbRP3c757lWg9M-U7TyEkXA"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-31T15:55:00+00:00"
  },
  "氪學家": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-29T00:49:15+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCIhvITDKK9AoRHLg1Kn-0Dw"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-29T00:49:15+00:00"
  },
  "Lex Fridman": {
-  "ok": "2027-01-01T05:01:28.352945+00:00",
+  "ok": "2027-01-02T05:01:08.897511+00:00",
   "last_post": "2026-12-31T23:18:28+00:00"
  },
  "Two Minute Papers": {
-  "ok": "2027-01-01T05:01:28.352945+00:00",
+  "ok": "2027-01-02T05:01:08.897511+00:00",
   "last_post": "2026-12-31T10:15:08+00:00"
  },
  "Fireship": {
-  "ok": "2027-01-01T05:01:28.352945+00:00",
+  "ok": "2027-01-02T05:01:08.897511+00:00",
   "last_post": "2026-12-22T20:12:56+00:00"
  },
  "The Knowledge Graph Conference": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-17T13:26:35+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC7SaxsvCtjp2TuzI4yTqNAw"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-17T13:26:35+00:00"
  },
  "Latent Space": {
-  "ok": "2027-01-01T05:01:28.352945+00:00",
+  "ok": "2027-01-02T05:01:08.897511+00:00",
   "last_post": "2026-12-26T11:01:34+00:00"
  },
  "硅谷101": {
-  "ok": "2027-01-01T05:01:28.352945+00:00",
-  "last_post": "2026-12-31T00:30:11+00:00"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2027-01-01T16:00:13+00:00"
  },
  "AI Explained": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-17T18:39:07+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-17T18:39:07+00:00"
  },
  "Temporal Graph Learning": {
   "ok": "2026-12-31T15:38:39.434665+00:00",
@@ -74,9 +65,8 @@
   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCaOzW5FnpAgArLZ3HPtKy3A"
  },
  "Nodus Labs": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-27T20:52:14+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK2IvRB36OUwXwMRD1iDmvg"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-27T20:52:14+00:00"
  },
  "IT咖啡馆": {
   "ok": "2026-12-31T15:38:39.434665+00:00",
@@ -84,32 +74,30 @@
   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXLV-KfDQAFUJ_as9H1Lfbw"
  },
  "程序员老王": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-31T09:00:20+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCL7SP6Q4VLVPv_zvzuZ_mwQ"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-31T09:00:20+00:00"
  },
  "凱文大叔AI程式設計教室": {
   "ok": "2027-01-01T05:01:28.352945+00:00",
-  "last_post": "2027-01-01T04:00:27+00:00"
+  "last_post": "2027-01-01T04:00:27+00:00",
+  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UClPN2rjY4im2LC9vG3Y8vkg"
  },
  "Machine Learning Street Talk": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-31T07:31:49+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2027-01-01T15:00:51+00:00"
  },
  "废才俱乐部Club": {
   "ok": "2027-01-01T05:01:28.352945+00:00",
-  "last_post": "2026-12-29T20:54:40+00:00"
+  "last_post": "2026-12-29T20:54:40+00:00",
+  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCu29zm48e9sYB0ZUUiwEn5A"
  },
  "HC AI說人話": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-04-29T10:55:55+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCvGfUB-wBdG4i_TdDGBCwJg"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-04-29T10:55:55+00:00"
  },
  "WhynotTV": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-05-01T11:35:50+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC5xLV_gJAP9psKcyrJ3ZIcw"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-05-01T11:35:50+00:00"
  },
  "马克的技术工作坊": {
   "ok": "2026-12-31T15:38:39.434665+00:00",
@@ -118,20 +106,20 @@
  },
  "Andrej Karpathy 的 RSS 订阅清单": {
   "ok": "2027-01-01T05:01:28.352945+00:00",
-  "last_post": "2026-10-16T07:49:17+00:00"
+  "last_post": "2026-10-16T07:49:17+00:00",
+  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCLMXsrf_1zc5h77VBwKHeSA"
  },
  "跟李沐学AI": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-11-05T23:34:32+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8WCW6C3BWLKSZ5cMzD8Gyw"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-11-05T23:34:32+00:00"
  },
  "Data Engineering Podcast": {
   "ok": "2027-01-01T05:01:28.352945+00:00",
-  "last_post": "2026-11-01T23:36:38+00:00"
+  "last_post": "2026-11-01T23:36:38+00:00",
+  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCAAjS3LwRquG6XPRHGiG2cg"
  },
  "NVIDIA AI Podcast": {
-  "ok": "2026-12-31T15:38:39.434665+00:00",
-  "last_post": "2026-12-17T11:00:10+00:00",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLZHnYvH1qtOZ3tS6azbUnzVcGa1uTCEKe"
+  "ok": "2027-01-02T05:01:08.897511+00:00",
+  "last_post": "2026-12-17T11:00:10+00:00"
  }
 }
