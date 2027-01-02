@@ -193,16 +193,24 @@ def fetch_blogs(cfg, sources, since_hours=None):
     }
 
 
-def _fetch_one_channel(src):
-    try:
+def _fetch_one_channel(session, src):
+    last_err = None
+    content = None
+    for attempt, wait in enumerate((2, 5, 10, 0)):
         try:
-            r = requests.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT)
+            r = session.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT)
             r.raise_for_status()
-        except requests.RequestException:
-            time.sleep(3)
-            r = requests.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT)
-            r.raise_for_status()
-        root = ET.fromstring(r.content)
+            content = r.content
+            break
+        except requests.RequestException as e:
+            last_err = e
+            if wait:
+                time.sleep(wait)
+    if content is None:
+        return [], f"{type(last_err).__name__}: {last_err}"[:200]
+
+    try:
+        root = ET.fromstring(content)
     except Exception as e:
         return [], f"{type(e).__name__}: {e}"[:200]
 
@@ -237,18 +245,19 @@ def fetch_videos(cfg, sources, since_hours=None, max_videos=None):
 
     now = now_utc()
     oldest = now - timedelta(hours=cfg.get("max_catchup_hours", 168))
+    first = now - timedelta(hours=cfg.get("first_run_hours", 26))
     last = state.get("last_run")
-    since = (
-        max(datetime.fromisoformat(last) - timedelta(hours=1), oldest)
-        if last
-        else now - timedelta(hours=cfg.get("first_run_hours", 26))
-    )
+    fallback_since = max(datetime.fromisoformat(last) - timedelta(hours=1), oldest) if last else first
     if since_hours is not None:
-        since = min(since, now - timedelta(hours=since_hours))
-        oldest = min(oldest, since)
+        oldest = min(oldest, now - timedelta(hours=since_hours))
 
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        results = list(pool.map(_fetch_one_channel, valid_sources))
+    # Fetch YouTube Atom feeds sequentially with a short pause so YouTube does not burst-throttle with 503
+    results = []
+    with requests.Session() as session:
+        for i, src in enumerate(valid_sources):
+            if i:
+                time.sleep(0.35)
+            results.append(_fetch_one_channel(session, src))
 
     today = local_date(cfg)
     taken = state.get("taken") or {}
@@ -264,13 +273,19 @@ def fetch_videos(cfg, sources, since_hours=None, max_videos=None):
         if err:
             status[src["name"]] = {**{k: v for k, v in prev.items() if k in ("ok", "last_post")}, "error": err}
             continue
+        if since_hours is not None:
+            ch_since = now - timedelta(hours=since_hours)
+        elif prev.get("ok"):
+            ch_since = max(datetime.fromisoformat(prev["ok"]) - timedelta(hours=1), oldest)
+        else:
+            ch_since = fallback_since
         latest = max((x["published"] for x in entries), default=prev.get("last_post", ""))
         status[src["name"]] = {"ok": now.isoformat(), "last_post": latest}
         for v in sorted(entries, key=lambda x: x["published"], reverse=True):
             vid = v["video_id"]
             if v["short"] or not vid or vid in done or vid in waiting:
                 continue
-            if datetime.fromisoformat(v["published"]) > since:
+            if datetime.fromisoformat(v["published"]) > ch_since:
                 n = taken["channels"].get(src["name"], 0)
                 if n >= per_day:
                     done[vid] = today

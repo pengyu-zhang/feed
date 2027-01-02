@@ -197,7 +197,7 @@ def summarize_blogs(items, cfg, tracker=None):
         prompt = template.replace("$N", str(len(batch))).replace("$POSTS", posts)
         t0 = time.monotonic()
         try:
-            parsed, used, _ = _call_with_fallback(client, models, prompt, BlogBatchResponse, thinking, tracker)
+            parsed, used, resp = _call_with_fallback(client, models, prompt, BlogBatchResponse, thinking, tracker)
             by_id = {r.get("id"): r for r in parsed.get("items", []) if isinstance(r, dict)}
             ok = 0
             for it in batch:
@@ -206,7 +206,9 @@ def summarize_blogs(items, cfg, tracker=None):
                     apply_summary(it, r)
                     if it.get("brief_zh") and it.get("points_zh"):
                         ok += 1
-            print(f"  [blog batch {idx}] {ok}/{len(batch)} ok in {time.monotonic() - t0:.1f}s ({used})", flush=True)
+            u = getattr(resp, "usage_metadata", None)
+            tok = f"in={getattr(u, 'prompt_token_count', 0) or 0} out={getattr(u, 'candidates_token_count', 0) or 0} th={getattr(u, 'thoughts_token_count', 0) or 0}"
+            print(f"  [blog batch {idx}] {ok}/{len(batch)} ok in {time.monotonic() - t0:.1f}s ({used}, {tok})", flush=True)
         except Exception as e:
             print(f"  [blog batch {idx}] FAILED: {str(e)[:220]}", flush=True)
 
@@ -265,14 +267,16 @@ def summarize_videos(videos, cfg, tracker=None):
         contents = types.Content(parts=[part, types.Part(text=prompt)])
         t0 = time.monotonic()
         try:
-            parsed, used, _ = _call_with_fallback(client, models, contents, VideoSummary, thinking, tracker)
+            parsed, used, resp = _call_with_fallback(client, models, contents, VideoSummary, thinking, tracker)
             dt = time.monotonic() - t0
+            u = getattr(resp, "usage_metadata", None)
+            tok = f"in={getattr(u, 'prompt_token_count', 0) or 0} out={getattr(u, 'candidates_token_count', 0) or 0} th={getattr(u, 'thoughts_token_count', 0) or 0}"
             brief = (parsed.get("brief_zh") or "").strip()
             pts = _clean_points(parsed.get("points_zh"))
             if parsed.get("no_usable_transcript") or not brief or not pts:
-                print(f"  [video {vid}] no usable transcript ({dt:.1f}s, {used}) - {v['channel']}", flush=True)
+                print(f"  [video {vid}] no usable transcript ({dt:.1f}s, {used}, {tok}) - {v['channel']}", flush=True)
                 return vid, {"outcome": "no_transcript"}
-            print(f"  [video {vid}] ok ({len(pts)} pts, {dt:.1f}s, {used}) - {v['channel']}", flush=True)
+            print(f"  [video {vid}] ok ({len(pts)} pts, {dt:.1f}s, {used}, {tok}) - {v['channel']}", flush=True)
             return vid, {"outcome": "ok", "summary": parsed}
         except Exception as e:
             msg = str(e)[:240]
