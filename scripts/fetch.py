@@ -193,12 +193,12 @@ def fetch_blogs(cfg, sources, since_hours=None):
     }
 
 
-def _fetch_one_channel(session, src):
+def _fetch_one_channel(src):
     last_err = None
     content = None
-    for attempt, wait in enumerate((2, 5, 10, 0)):
+    for wait in (2, 4, 0):
         try:
-            r = session.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT)
+            r = requests.get(src["feed"], headers=FEED_HEADERS, timeout=TIMEOUT)
             r.raise_for_status()
             content = r.content
             break
@@ -251,13 +251,8 @@ def fetch_videos(cfg, sources, since_hours=None, max_videos=None):
     if since_hours is not None:
         oldest = min(oldest, now - timedelta(hours=since_hours))
 
-    # Fetch YouTube Atom feeds sequentially with a short pause so YouTube does not burst-throttle with 503
-    results = []
-    with requests.Session() as session:
-        for i, src in enumerate(valid_sources):
-            if i:
-                time.sleep(0.35)
-            results.append(_fetch_one_channel(session, src))
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = list(pool.map(_fetch_one_channel, valid_sources))
 
     today = local_date(cfg)
     taken = state.get("taken") or {}
