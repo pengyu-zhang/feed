@@ -2,11 +2,13 @@
 
 import hashlib
 import html
+import os
 import re
 import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from urllib.parse import parse_qs, urlparse
 
 import feedparser
 import requests
@@ -193,7 +195,89 @@ def fetch_blogs(cfg, sources, since_hours=None):
     }
 
 
-def _fetch_one_channel(src):
+def _playlist_id_from_feed(feed_url):
+    qs = parse_qs(urlparse(feed_url).query)
+    if qs.get("playlist_id"):
+        return qs["playlist_id"][0]
+    if qs.get("channel_id"):
+        cid = qs["channel_id"][0]
+        return ("UU" + cid[2:]) if cid.startswith("UC") else cid
+    return None
+
+
+def _iso_duration_seconds(dur):
+    m = re.match(r"^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$", dur or "")
+    if not m:
+        return None
+    h, mn, s = (int(x or 0) for x in m.groups())
+    return h * 3600 + mn * 60 + s
+
+
+def _fetch_one_channel_api(src, api_key):
+    pl_id = _playlist_id_from_feed(src["feed"])
+    if not pl_id:
+        return [], "missing channel_id/playlist_id"
+    url = "https://www.googleapis.com/youtube/v3/playlistItems"
+    params = {"part": "snippet", "playlistId": pl_id, "maxResults": 10, "key": api_key}
+    try:
+        r = requests.get(url, params=params, timeout=TIMEOUT)
+        r.raise_for_status()
+        data = r.json()
+    except Exception as e:
+        return [], f"{type(e).__name__}: {e}"[:200]
+    out = []
+    for item in data.get("items", []):
+        sn = item.get("snippet") or {}
+        vid = (sn.get("resourceId") or {}).get("videoId", "")
+        if not vid:
+            continue
+        out.append({
+            "video_id": vid,
+            "title": sn.get("title", ""),
+            "url": f"https://www.youtube.com/watch?v={vid}",
+            "published": sn.get("publishedAt", ""),
+            "description": sn.get("description", ""),
+            "channel": src["name"],
+            "channel_url": src.get("site", ""),
+            "short": False,
+        })
+    return out, None
+
+
+def _filter_shorts_and_live_api(videos, api_key):
+    """Use one batched videos.list call (1 quota unit) to drop Shorts (<=60s) and unended livestreams."""
+    if not videos or not api_key:
+        return videos, []
+    skipped = []
+    by_id = {v["video_id"]: v for v in videos}
+    ids = list(by_id)
+    keep_ids = set(ids)
+    for i in range(0, len(ids), 50):
+        batch = ids[i:i + 50]
+        try:
+            r = requests.get(
+                "https://www.googleapis.com/youtube/v3/videos",
+                params={"part": "contentDetails,liveStreamingDetails", "id": ",".join(batch), "key": api_key},
+                timeout=TIMEOUT,
+            )
+            r.raise_for_status()
+            for item in r.json().get("items", []):
+                vid = item.get("id")
+                live = item.get("liveStreamingDetails") or {}
+                # Upcoming or currently running livestream: wait until it finishes
+                if live and not live.get("actualEndTime"):
+                    keep_ids.discard(vid)
+                    continue
+                secs = _iso_duration_seconds((item.get("contentDetails") or {}).get("duration", ""))
+                if secs is not None and secs <= 60:
+                    keep_ids.discard(vid)
+                    skipped.append(vid)
+        except Exception:
+            pass
+    return [v for v in videos if v["video_id"] in keep_ids], skipped
+
+
+def _fetch_one_channel_rss(src):
     last_err = None
     content = None
     for wait in (2, 4, 0):
@@ -236,6 +320,7 @@ def fetch_videos(cfg, sources, since_hours=None, max_videos=None):
     yt_cfg = cfg.get("youtube") or {}
     cap = max_videos if max_videos is not None else yt_cfg.get("max_videos_per_run", 10)
     per_day = yt_cfg.get("max_per_channel_per_day", 2)
+    api_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
 
     valid_sources = [s for s in (sources or []) if s.get("feed")]
     state = load_json(VIDEO_STATE_FILE, {})
@@ -251,8 +336,12 @@ def fetch_videos(cfg, sources, since_hours=None, max_videos=None):
     if since_hours is not None:
         oldest = min(oldest, now - timedelta(hours=since_hours))
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(_fetch_one_channel, valid_sources))
+    if api_key:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            results = list(pool.map(lambda s: _fetch_one_channel_api(s, api_key), valid_sources))
+    else:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            results = list(pool.map(_fetch_one_channel_rss, valid_sources))
 
     today = local_date(cfg)
     taken = state.get("taken") or {}
@@ -262,7 +351,7 @@ def fetch_videos(cfg, sources, since_hours=None, max_videos=None):
         taken = {"date": today, "channels": dict(taken.get("channels", {}))}
 
     status = {}
-    new_count, skipped_cap = 0, 0
+    candidates = []
     for src, (entries, err) in zip(valid_sources, results):
         prev = old_status.get(src["name"], {})
         if err:
@@ -281,15 +370,26 @@ def fetch_videos(cfg, sources, since_hours=None, max_videos=None):
             if v["short"] or not vid or vid in done or vid in waiting:
                 continue
             if datetime.fromisoformat(v["published"]) > ch_since:
-                n = taken["channels"].get(src["name"], 0)
-                if n >= per_day:
-                    done[vid] = today
-                    skipped_cap += 1
-                    continue
-                taken["channels"][src["name"]] = n + 1
-                v["url"] = f"https://www.youtube.com/watch?v={vid}"
-                waiting[vid] = {**v, "tries": 0}
-                new_count += 1
+                candidates.append(v)
+
+    if api_key and candidates:
+        candidates, short_ids = _filter_shorts_and_live_api(candidates, api_key)
+        for sid in short_ids:
+            done[sid] = today
+
+    new_count, skipped_cap = 0, 0
+    for v in candidates:
+        vid = v["video_id"]
+        ch = v["channel"]
+        n = taken["channels"].get(ch, 0)
+        if n >= per_day:
+            done[vid] = today
+            skipped_cap += 1
+            continue
+        taken["channels"][ch] = n + 1
+        v["url"] = f"https://www.youtube.com/watch?v={vid}"
+        waiting[vid] = {**v, "tries": 0}
+        new_count += 1
 
     names = {s["name"] for s in valid_sources}
     for vid in list(waiting):
