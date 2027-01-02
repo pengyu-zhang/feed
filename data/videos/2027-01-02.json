@@ -136,7 +136,61 @@
     "AI Agents",
     "Open-Endedness"
    ]
+  },
+  {
+   "id": "yt-myFfuMzP0Ok",
+   "kind": "video",
+   "source": "IT咖啡馆",
+   "source_url": "https://www.youtube.com/@it-coffee",
+   "title": "Github 2026年度汇总，一年热点项目一次看完",
+   "url": "https://www.youtube.com/watch?v=myFfuMzP0Ok",
+   "published": "2027-01-01T05:53:31Z",
+   "basis": "transcript",
+   "brief_zh": "2026 年 GitHub 开源生态与 AI 领域的重心已从大模型本身全面转向 Agent，Star 数量迎来通货膨胀，围绕通用个人助手、编程 Agent、Harness 架构、Skill 封装、长期记忆及本地推理涌现出大量高增长项目。",
+   "background_zh": "IT咖啡馆在 2026 年底迎来栏目年度汇总第三年，今年共更新 45 期《GitHub 一周热点》、分享了 226 个项目。当前 GitHub 仓库总数已超 8 亿，AI 工程领域的热点正快速演进，作者按方向梳理了全年不可错过的重点项目与趋势思考。",
+   "conclusion_zh": "面对 AI 急速迭代带来的焦虑与迷茫，作者感叹这既是最好的时代也是最坏的时代，虽不知 AI 是技术革命还是泡沫，但明年仍会继续在 GitHub 上探索并尝试新变化。",
+   "points_zh": [
+    "开源项目迎来 Star 通胀，Agent 成为绝对主线。2025 年全年增长最多的项目仅 13 万 Star，而 2026 年 OpenClaw 单月 12.5 万、DeepSeek Harness 单月 20 万（16 天破 20 万，对比 React 用了 10 年）、REA 单月 41 万且全年新增超 51 万登顶年度第一；厂商主导贡献者增长前三为 CloudCode、Codex 和 OpenCode。",
+    "个人通用 Agent 兴起“养龙虾”热潮，核心价值转向用户可带走的个人数字资产。OpenClaw 凭借常驻网关 Gateway 和 Markdown 记忆系统（Agent.md、user.md、memory.md）爆火，甚至催生联想百应上门部署服务，作者 Peter Steinberger 随后加入 OpenAI；HammersAgent 则主打一键迁移和“自我进化”，把解决问题的经验沉淀为可复用 Skill，但自我进化的方向校准仍是难题。",
+    "编程 Agent 赛道竞争最激烈，模型能力与开源中立性并行演进。作者认为综合体验最好的是 OpenAI 的 Codex（周活超 500 万，五分之一为非程序员），它从代码开发扩展到 Computer Use 和 Skydive；Claude Code 虽闭源但在 3 月因 NPM 包多放了源码映射文件而意外曝光 50 多万行代码；OpenCode 则主打开源中立，允许用户自由接入不同厂商或本地模型。",
+    "Harness（调度与执行层）走向极致插件化或极简减法。DeepSeek Harness（DSH）提出“一切皆插件”，连调用工具的循环本身都是插件，引发社区“养鱼”热潮；Pyt 拆分为独立组件，缺什么自己写；微软的 Freehand 实验仅给模型 200 词说明和单一 bash 命令，在前沿模型上得分平均高 5 个百分点、成本降 45%，但在弱模型上反而落后，证明减法效果与模型能力直接挂钩。",
+    "多 Agent 统一调度成为刚需，但强行组建“AI 团队”容易浪费 Token。Aura 可同时向 5 个 Agent 派发任务并支持手机端管理，类似项目还有 T3Code、WebCanb、PaperClip 等；作者实测后认为，强模型额度不足时拆给弱模型有意义，但形式化地让多个 Agent 互相传上下文会大幅烧钱。",
+    "“蒸馏自己”成为新潮流，Skill、CLI 和逆向工程扩展了 Agent 的能力边界。Superpowers 将软件开发流程拆解为 Skill，强调用测试驱动开发保障工程质量；港大推出的 CLI Anything 尝试将图形软件转化为命令行接口供 Agent 调用；年度榜首 REA（ReverseEngineerAnything）则让编程 Agent 通过 MCP 调用逆向工具，直接分析编译后的二进制程序。",
+    "长期记忆与上下文压缩缓解“AI 健忘”，本地 MoE 推理对抗订阅费上涨。Hindsight（年增 7.6 万 Star）通过 Retain、Recall、Reflect 三个操作实现跨对话记忆并保留判断依据，Heightroom 和 ContextMode 则通过压缩或本地索引应对长上下文，但需警惕影响准确性；本地部署方面，Strata 利用 MoE 特性将常用专家缓存在显存、未命中交给 CPU、查表放 SSD，让有限显存跑动更大模型。",
+    "内容创作、代码理解与科研教育出现实用化 Agent 工具。Remotion 推出 Agent Skill 支持用 React 代码生成科普动画和数据榜单视频；PPTMaster 可输出原生可编辑的 PPTX；PhotoCraft 用 Rust 实现离线分层 PSD 编辑；Graphify 用 tree-sitter 结合大模型生成代码知识图谱；卡帕西的 AutoResearch 展示了低成本试错、自动验证与自主调整的任务部署范式；清华 OpenMACS 可将教材生成带 AI 老师和学生的互动课堂。",
+    "开发者与极客工具同样亮点不断。AnyPS5 探索将 PS5 程序重新链接并移植到 Windows/Linux；DHH 发起的 Omarchy 是基于 Arch Linux 和 Hyprland 的键盘驱动开发发行版；Clean TV 可通过局域网 ADB 停用安卓电视预装应用和广告桌面。"
+   ],
+   "topics": [
+    "GitHub",
+    "AI Agents",
+    "Open Source"
+   ]
+  },
+  {
+   "id": "yt-5pQO2pXevQs",
+   "kind": "video",
+   "source": "Theo - t3.gg",
+   "source_url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+   "title": "I made a new thing",
+   "url": "https://www.youtube.com/watch?v=5pQO2pXevQs",
+   "published": "2026-12-31T15:55:00Z",
+   "basis": "transcript",
+   "brief_zh": "Theo 发布了专为 AI 编程代理（如 Claude、Codex）打造的定制 Linux 环境 T3 OS，它在并行任务和文件操作上能以十分之一的硬件成本全面碾压顶配 MacBook，但绝对不适合人类日常使用。",
+   "background_zh": "Theo 在管理多台远程机器的机群时，发现 macOS 和常规 Linux 发行版对 AI 代理极不友好，经常出现权限报错、Shell 语法混淆和并发冲突。在一次让 Codex 通过远程 KVM 自主修复损坏启动盘的经历后，他决定基于真实的代理报错日志和评测集，专门为代理设计一套丢进衣柜里无人值守的操作系统。",
+   "conclusion_zh": "Theo 坦白 T3 OS 的更新机制还比较混乱且未在无硬件加速的 VPS 上充分测试，因此他并不建议大家盲目照搬安装整个系统，而是建议把 T3 OS 的开源仓库丢给自己的代理，让代理对比现有 Linux 环境并提取有用的优化方案，从而在廉价硬件上大幅节省 Token 并提升并发效率。",
+   "points_zh": [
+    "在代理高频执行的并行文件与依赖操作上，700 美元的 T3 OS 迷你主机远超 8000 美元的 M5 Max MacBook。虽然 MacBook 的单核性能、代码检查和视频编码更快，但在创建 worktree、git status、搜索代码、安装和删除依赖等任务上，T3 OS 要快 50% 到 1080%；实际 10 个代理并发的测试中，迷你主机比顶配 MacBook 早 30% 完成。",
+    "T3 OS 的核心设计理念是完全迁就 AI 代理的偏好，而不是人类自己的使用习惯。例如 Theo 个人更喜欢 Zsh 和 Fish，但代理在 macOS 上有 40% 到 50% 的错误源于把 Zsh 当成 Bash，因此 T3 OS 强制使用代理最熟悉的 Bash、Ubuntu/Debian 生态和 apt 包管理器，并移除了 Snap 和容易阻拦代理运行浏览器或 Electron 的 AppArmor 限制。",
+    "为了实现高并发且低开销的计算机控制，T3 OS 用 XVNC（基于 X11）配合 Openbox 为每个线程分配独立的工作区。后台守护进程默认支持最多 40 个独立显示屏幕，配合 MCP 服务器提供截图、键鼠控制和独立 Chrome 配置文件，免去了为每个线程开虚拟机的沙盒开销。",
+    "针对代理容易撑爆内存和硬盘的特性，T3 OS 对存储、权限和稳定性做了大量底层改造。系统盘采用 ext4，代码和代理所在的 /home 使用带压缩的 XFS 以便低成本创建大量 worktree，/tmp 挂载到硬盘而非内存防止被代理塞满；同时开启了无密码 sudo、预装常用 CLI 工具（ripgrep、Playwright、ffmpeg 等）、禁用休眠、修复了 Ubuntu 默认限制一半性能的电源策略，并加入崩溃 10 秒自动重启和每 2 分钟网络自检修复。",
+    "安装镜像并非通用版，而是由用户的代理根据需求动态生成。只要把 T3 OS 仓库地址交给代理，它会下载 Ubuntu ISO 并询问你的 Wi-Fi、SSH 密钥、GitHub 授权、代理配置、Tailscale 等信息，打包出专属的启动盘，实现插上机器后彻底免人工干预。"
+   ],
+   "topics": [
+    "AI Agents",
+    "Linux",
+    "Developer Tools"
+   ]
   }
  ],
- "generated_at": "2027-01-02T05:02:04.443135+00:00"
+ "generated_at": "2027-01-02T06:51:17.591337+00:00"
 }
